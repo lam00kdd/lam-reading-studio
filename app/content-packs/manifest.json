@@ -40,6 +40,14 @@
       "levelSystemId": "CEFR",
       "levelId": "A2",
       "file": "./en-cefr-a2-core.json"
+    },
+    {
+      "packId": "zh-hans-hsk2-core",
+      "title": "中文简体 HSK 2 Core Reading Pack",
+      "languageId": "zh-Hans",
+      "levelSystemId": "HSK",
+      "levelId": "HSK 2",
+      "file": "./zh-hans-hsk2-core.json"
     }
   ]
 }
