@@ -32,6 +32,14 @@
       "levelSystemId": "LAM-VI-READING",
       "levelId": "L1",
       "file": "./vi-l1-core.json"
+    },
+    {
+      "packId": "en-cefr-a2-core",
+      "title": "English A2 Core Reading Pack",
+      "languageId": "en",
+      "levelSystemId": "CEFR",
+      "levelId": "A2",
+      "file": "./en-cefr-a2-core.json"
     }
   ]
 }
