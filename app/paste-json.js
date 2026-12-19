@@ -4,17 +4,19 @@ function findJsonObjects(source) {
   let depth = 0;
   let inString = false;
   let escaped = false;
+  let stringEnd = '"';
 
   for (let index = 0; index < source.length; index += 1) {
     const char = source[index];
     if (inString) {
       if (escaped) escaped = false;
       else if (char === '\\') escaped = true;
-      else if (char === '"') inString = false;
+      else if (char === stringEnd && (stringEnd === '"' || isStructuralQuoteEnd(source, index))) inString = false;
       continue;
     }
-    if (char === '"' && depth > 0) {
+    if ((char === '"' || char === '“' || char === '‘') && depth > 0) {
       inString = true;
+      stringEnd = char === '“' ? '”' : char === '‘' ? '’' : '"';
       continue;
     }
     if (char === '{') {
@@ -31,6 +33,47 @@ function findJsonObjects(source) {
   return objects;
 }
 
+function isStructuralQuoteEnd(source, index) {
+  const next = source.slice(index + 1).match(/\S/)?.[0];
+  return !next || ',:}]'.includes(next);
+}
+
+function normalizeSmartJsonQuotes(candidate) {
+  let result = '';
+  let inString = false;
+  let escaped = false;
+  let stringEnd = '"';
+
+  for (let index = 0; index < candidate.length; index += 1) {
+    const char = candidate[index];
+    if (inString) {
+      if (char === stringEnd && (stringEnd === '"' || isStructuralQuoteEnd(candidate, index))) {
+        result += stringEnd === '"' ? char : '"';
+        inString = false;
+        continue;
+      }
+      result += char;
+      if (escaped) escaped = false;
+      else if (char === '\\') escaped = true;
+      continue;
+    }
+    if (char === '“' || char === '‘') {
+      inString = true;
+      stringEnd = char === '“' ? '”' : '’';
+      result += '"';
+    } else if (char === '”' || char === '’') {
+      result += '"';
+    } else {
+      result += char;
+      if (char === '"') {
+        inString = true;
+        stringEnd = '"';
+      }
+    }
+  }
+  return result;
+}
+
 export function parsePastedJson(text) {
   const source = String(text || '').replace(/^\uFEFF/, '').trim();
   const candidates = [];
@@ -42,9 +85,13 @@ export function parsePastedJson(text) {
 
   for (const candidate of candidates) {
     try {
-      return JSON.parse(candidate);
+      return JSON.parse(candidate) ?? JSON.parse(normalizeSmartJsonQuotes(candidate));
     } catch {
-      // Try another fenced or balanced JSON object from the copied response.
+      try {
+        return JSON.parse(normalizeSmartJsonQuotes(candidate));
+      } catch {
+        // Try another fenced or balanced JSON object from the copied response.
+      }
     }
   }
 
