@@ -1,0 +1,3926 @@
+{
+  "schemaVersion": "1.0.0",
+  "pack": {
+    "packId": "en-cefr-a2-core",
+    "packVersion": "1.0.0",
+    "title": "English A2 Core Reading Pack",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languages": [
+    "en",
+    "vi"
+  ],
+  "levelSystems": [
+    {
+      "levelSystemId": "CEFR",
+      "languageId": "en"
+    }
+  ],
+  "contents": [
+    {
+      "contentId": "EN-CEFR-A2-01",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "daily-routine"
+      ],
+      "title": "A Rainy Morning",
+      "description": "Mina điều chỉnh lịch buổi sáng khi trời mưa.",
+      "segments": [
+        {
+          "segmentId": "en-a2-01-01",
+          "order": 1,
+          "text": "Mina woke up early, but heavy rain covered the street.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈmiːnə woʊk ʌp ˈɝːli bət ˈhɛvi reɪn ˈkʌvərd ðə striːt/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mina thức dậy sớm, nhưng mưa lớn phủ kín con phố.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-01-02",
+          "order": 2,
+          "text": "She checked the bus schedule and saw a short delay.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi tʃɛkt ðə bʌs ˈskɛdʒuːl ænd sɔː ə ʃɔːrt dɪˈleɪ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô xem lịch xe buýt và thấy xe bị trễ một chút.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-01-03",
+          "order": 3,
+          "text": "Instead of waiting outside, she made a warm cup of tea.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ɪnˈstɛd əv ˈweɪtɪŋ ˌaʊtˈsaɪd ʃi meɪd ə wɔːrm kʌp əv tiː/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Thay vì đứng chờ bên ngoài, cô pha một tách trà ấm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-01-04",
+          "order": 4,
+          "text": "The rain became lighter while she packed her books.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə reɪn bɪˈkeɪm ˈlaɪtər waɪl ʃi pækt hɜːr bʊks/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mưa nhẹ dần trong lúc cô xếp sách vào cặp.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-01-05",
+          "order": 5,
+          "text": "She left home calmly and arrived at work on time.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi lɛft hoʊm ˈkɑːmli ænd əˈraɪvd æt wɝːk ɑːn taɪm/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô bình tĩnh rời nhà và đến chỗ làm đúng giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-02",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "daily-routine"
+      ],
+      "title": "A Better Evening Plan",
+      "description": "Nam thay đổi thói quen buổi tối để ngủ ngon hơn.",
+      "segments": [
+        {
+          "segmentId": "en-a2-02-01",
+          "order": 1,
+          "text": "Nam often stayed up late watching videos on his phone.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/nɑːm ˈɔːfən steɪd ʌp leɪt ˈwɑːtʃɪŋ ˈvɪdioʊz ɑːn hɪz foʊn/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nam thường thức khuya xem video trên điện thoại.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-02-02",
+          "order": 2,
+          "text": "In the morning, he felt tired and rushed through breakfast.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ɪn ðə ˈmɔːrnɪŋ hi fɛlt ˈtaɪərd ænd rʌʃt θruː ˈbrɛkfəst/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi sáng, cậu thấy mệt và ăn sáng vội vàng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-02-03",
+          "order": 3,
+          "text": "On Monday, he put his phone away at nine o’clock.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ɑːn ˈmʌndeɪ hi pʊt hɪz foʊn əˈweɪ æt naɪn əˈklɑːk/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Thứ Hai, cậu cất điện thoại lúc chín giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-02-04",
+          "order": 4,
+          "text": "He read a few pages and prepared his clothes for tomorrow.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi rɛd ə fjuː ˈpeɪdʒɪz ænd prɪˈpɛrd hɪz kloʊðz fər təˈmɑːroʊ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu đọc vài trang sách và chuẩn bị quần áo cho ngày mai.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-02-05",
+          "order": 5,
+          "text": "After a week, Nam woke up with more energy.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈæftər ə wiːk nɑːm woʊk ʌp wɪð mɔːr ˈɛnərdʒi/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau một tuần, Nam thức dậy với nhiều năng lượng hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-03",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "daily-routine"
+      ],
+      "title": "The New Walking Route",
+      "description": "Lan chọn đi bộ một đoạn đường mỗi ngày.",
+      "segments": [
+        {
+          "segmentId": "en-a2-03-01",
+          "order": 1,
+          "text": "Lan used to take a taxi to the office every day.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/læn juːst tə teɪk ə ˈtæksi tə ði ˈɔːfɪs ˈɛvri deɪ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Lan từng đi taxi đến văn phòng mỗi ngày.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-03-02",
+          "order": 2,
+          "text": "One morning, her car was not available, so she walked.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/wʌn ˈmɔːrnɪŋ hɜːr kɑːr wəz nɑːt əˈveɪləbəl soʊ ʃi wɔːkt/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một buổi sáng, xe không dùng được nên cô đi bộ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-03-03",
+          "order": 3,
+          "text": "She found a quiet street with trees and a small bakery.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi faʊnd ə ˈkwaɪət striːt wɪð triːz ænd ə smɔːl ˈbeɪkəri/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô tìm thấy một con phố yên tĩnh có cây và tiệm bánh nhỏ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-03-04",
+          "order": 4,
+          "text": "Now she walks part of the way and buys bread there.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/naʊ ʃi wɔːks pɑːrt əv ðə weɪ ænd baɪz brɛd ðɛr/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Giờ cô đi bộ một đoạn và mua bánh mì ở đó.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-03-05",
+          "order": 5,
+          "text": "The new route takes a little longer, but she enjoys it.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə nuː ruːt teɪks ə ˈlɪtəl ˈlɔːŋɡər bət ʃi ɪnˈdʒɔɪz ɪt/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tuyến đường mới mất nhiều thời gian hơn một chút nhưng cô thích đi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-04",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "family-and-friends"
+      ],
+      "title": "A Visit from Grandpa",
+      "description": "Ông đến thăm gia đình và cùng các cháu chăm cây.",
+      "segments": [
+        {
+          "segmentId": "en-a2-04-01",
+          "order": 1,
+          "text": "Grandpa visited us on Saturday and brought a box of seeds.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈɡrændˌpɑː ˈvɪzɪtɪd ʌs ɑːn ˈsætərdeɪ ænd brɔːt ə bɑːks əv siːdz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ông đến thăm chúng tôi vào thứ Bảy và mang theo một hộp hạt giống.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-04-02",
+          "order": 2,
+          "text": "He showed my sister how to plant them in small pots.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi ʃoʊd maɪ ˈsɪstər haʊ tə plænt ðɛm ɪn smɔːl pɑːts/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ông chỉ cho em gái tôi cách gieo chúng vào những chậu nhỏ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-04-03",
+          "order": 3,
+          "text": "I carried water while Grandpa covered the seeds with soil.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/aɪ ˈkærid ˈwɔːtər waɪl ˈɡrændˌpɑː ˈkʌvərd ðə siːdz wɪð sɔɪl/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi xách nước còn ông phủ đất lên hạt giống.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-04-04",
+          "order": 4,
+          "text": "He told us that plants need time, light, and care.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi toʊld ʌs ðæt plænts niːd taɪm laɪt ænd kɛr/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ông nói cây cần thời gian, ánh sáng và sự chăm sóc.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-04-05",
+          "order": 5,
+          "text": "Before he left, we promised to water them every day.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/bɪˈfɔːr hi lɛft wi ˈprɑːmɪst tə ˈwɔːtər ðɛm ˈɛvri deɪ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trước khi ông về, chúng tôi hứa sẽ tưới cây mỗi ngày.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-05",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "family-and-friends"
+      ],
+      "title": "The Missing Birthday Card",
+      "description": "Một tấm thiệp sinh nhật bị thất lạc trước buổi tiệc.",
+      "segments": [
+        {
+          "segmentId": "en-a2-05-01",
+          "order": 1,
+          "text": "Mai made a birthday card for her best friend.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/maɪ meɪd ə ˈbɝːθdeɪ kɑːrd fər hɜːr bɛst frɛnd/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mai làm một tấm thiệp sinh nhật cho người bạn thân nhất.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-05-02",
+          "order": 2,
+          "text": "She put it in her schoolbag, but it was gone after class.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi pʊt ɪt ɪn hɜːr ˈskuːlˌbæɡ bət ɪt wəz ɡɔːn ˈæftər klæs/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô để thiệp vào cặp, nhưng sau giờ học thì không thấy nữa.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-05-03",
+          "order": 3,
+          "text": "Mai looked under her desk and asked two classmates for help.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/maɪ lʊkt ˈʌndər hɜːr dɛsk ænd æskt tuː ˈklæsˌmeɪts fər hɛlp/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mai tìm dưới bàn và nhờ hai bạn cùng lớp giúp đỡ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-05-04",
+          "order": 4,
+          "text": "They found the card beside a book in the library.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ faʊnd ðə kɑːrd bɪˈsaɪd ə bʊk ɪn ðə ˈlaɪˌbrɛri/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ tìm thấy tấm thiệp bên cạnh một cuốn sách trong thư viện.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-05-05",
+          "order": 5,
+          "text": "Her friend smiled when Mai gave it to her that evening.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hɜːr frɛnd smaɪld wɛn maɪ ɡeɪv ɪt tə hɜːr ðæt ˈiːvnɪŋ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bạn cô mỉm cười khi Mai tặng thiệp vào tối hôm đó.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-06",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "family-and-friends"
+      ],
+      "title": "A Phone Call Home",
+      "description": "Một cuộc gọi ngắn giúp hai anh em xa nhà gần nhau hơn.",
+      "segments": [
+        {
+          "segmentId": "en-a2-06-01",
+          "order": 1,
+          "text": "Minh moved to another city for his first job.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/mɪn mʊvd tə əˈnʌðər ˈsɪti fər hɪz fɝːst dʒɑːb/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Minh chuyển đến thành phố khác để bắt đầu công việc đầu tiên.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-06-02",
+          "order": 2,
+          "text": "At first, he called his family only on weekends.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/æt fɝːst hi kɔːld hɪz ˈfæməli ˈoʊnli ɑːn ˈwiːkˌɛndz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ban đầu, anh chỉ gọi cho gia đình vào cuối tuần.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-06-03",
+          "order": 3,
+          "text": "His younger brother sent him a funny photo from school.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hɪz ˈjʌŋɡər ˈbrʌðər sɛnt hɪm ə ˈfʌni ˈfoʊtoʊ frəm skuːl/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Em trai gửi cho anh một bức ảnh vui ở trường.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-06-04",
+          "order": 4,
+          "text": "Minh called that night, and they talked about the picture.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/mɪn kɔːld ðæt naɪt ænd ðeɪ tɔːkt əˈbaʊt ðə ˈpɪktʃər/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tối đó Minh gọi về và họ trò chuyện về bức ảnh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-06-05",
+          "order": 5,
+          "text": "Now they share small moments more often, even when they are busy.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/naʊ ðeɪ ʃɛr smɔːl ˈmoʊmənts mɔːr ˈɔːfən ˈiːvən wɛn ðeɪ ɑːr ˈbɪzi/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Giờ họ thường chia sẻ những khoảnh khắc nhỏ hơn, dù bận rộn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-07",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "food-and-cooking"
+      ],
+      "title": "Dinner with Leftovers",
+      "description": "Gia đình sáng tạo món ăn mới từ thức ăn còn lại.",
+      "segments": [
+        {
+          "segmentId": "en-a2-07-01",
+          "order": 1,
+          "text": "There was some rice and chicken left after lunch.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðɛr wəz səm raɪs ænd ˈtʃɪkɪn lɛft ˈæftər lʌntʃ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau bữa trưa còn lại một ít cơm và thịt gà.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-07-02",
+          "order": 2,
+          "text": "Instead of throwing them away, Hoa added fresh vegetables.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ɪnˈstɛd əv ˈθroʊɪŋ ðɛm əˈweɪ hoʊˈɑː ˈædɪd frɛʃ ˈvɛdʒtəbəlz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Thay vì bỏ đi, Hoa thêm rau tươi vào.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-07-03",
+          "order": 3,
+          "text": "She warmed everything in a pan and made a quick dinner.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi wɔːrmd ˈɛvriˌθɪŋ ɪn ə pæn ænd meɪd ə kwɪk ˈdɪnər/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô làm nóng mọi thứ trong chảo và chuẩn bị bữa tối nhanh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-07-04",
+          "order": 4,
+          "text": "Her brother set the table while their mother made a salad.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hɜːr ˈbrʌðər sɛt ðə ˈteɪbəl waɪl ðɛr ˈmʌðər meɪd ə ˈsæləd/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Anh trai cô dọn bàn trong khi mẹ làm món salad.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-07-05",
+          "order": 5,
+          "text": "Everyone liked the meal, and nothing was wasted.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈɛvriˌwʌn laɪkt ðə miːl ænd ˈnʌθɪŋ wəz ˈweɪstɪd/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mọi người đều thích bữa ăn và không có gì bị lãng phí.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-08",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "food-and-cooking"
+      ],
+      "title": "Learning to Make Soup",
+      "description": "Một người học nấu súp theo công thức của bố.",
+      "segments": [
+        {
+          "segmentId": "en-a2-08-01",
+          "order": 1,
+          "text": "Khoa wanted to cook dinner while his father was away.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/kwoʊ wɑːntɪd tə kʊk ˈdɪnər waɪl hɪz ˈfɑːðər wəz əˈweɪ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Khoa muốn nấu bữa tối khi bố đi vắng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-08-02",
+          "order": 2,
+          "text": "He read the recipe twice before cutting the vegetables.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi rɛd ðə ˈrɛsəpi twaɪs bɪˈfɔːr ˈkʌtɪŋ ðə ˈvɛdʒtəbəlz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu đọc công thức hai lần trước khi cắt rau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-08-03",
+          "order": 3,
+          "text": "The soup needed more time than he expected.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə suːp ˈniːdɪd mɔːr taɪm ðæn hi ɪkˈspɛktɪd/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Món súp cần nhiều thời gian hơn cậu nghĩ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-08-04",
+          "order": 4,
+          "text": "He set the table and waited until the vegetables were soft.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi sɛt ðə ˈteɪbəl ænd ˈweɪtɪd ənˈtɪl ðə ˈvɛdʒtəbəlz wɜːr sɔːft/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu dọn bàn và đợi đến khi rau mềm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-08-05",
+          "order": 5,
+          "text": "His father tasted it and said the first try was delicious.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hɪz ˈfɑːðər ˈteɪstɪd ɪt ænd sɛd ðə fɝːst traɪ wəz dɪˈlɪʃəs/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bố nếm thử và nói lần nấu đầu tiên rất ngon.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-09",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "food-and-cooking"
+      ],
+      "title": "A Busy Market",
+      "description": "Linh đi chợ mua nguyên liệu cho bữa tối.",
+      "segments": [
+        {
+          "segmentId": "en-a2-09-01",
+          "order": 1,
+          "text": "Linh went to the market before it became too crowded.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/lɪn wɛnt tə ðə ˈmɑːrkɪt bɪˈfɔːr ɪt bɪˈkeɪm tuː ˈkraʊdɪd/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Linh đi chợ trước khi nơi đó quá đông.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-09-02",
+          "order": 2,
+          "text": "She compared the prices of tomatoes at two different stalls.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi kəmˈpɛrd ðə ˈpraɪsɪz əv təˈmeɪtoʊz æt tuː ˈdɪfərənt stɔːlz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô so sánh giá cà chua ở hai quầy khác nhau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-09-03",
+          "order": 3,
+          "text": "A kind seller helped her choose ripe fruit.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ə kaɪnd ˈsɛlər hɛlpt hɜːr tʃuːz raɪp fruːt/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một người bán hàng tốt bụng giúp cô chọn trái cây chín.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-09-04",
+          "order": 4,
+          "text": "Linh bought vegetables, eggs, and a small bag of rice.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/lɪn bɔːt ˈvɛdʒtəbəlz ɛɡz ænd ə smɔːl bæɡ əv raɪs/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Linh mua rau, trứng và một túi gạo nhỏ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-09-05",
+          "order": 5,
+          "text": "She reached home with everything she needed for dinner.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi riːtʃt hoʊm wɪð ˈɛvriˌθɪŋ ʃi ˈniːdɪd fər ˈdɪnər/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô về nhà với đầy đủ nguyên liệu cho bữa tối.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-10",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "school-and-learning"
+      ],
+      "title": "A Science Project",
+      "description": "Một nhóm học sinh cùng làm mô hình núi lửa.",
+      "segments": [
+        {
+          "segmentId": "en-a2-10-01",
+          "order": 1,
+          "text": "Our science teacher asked each group to build a simple model.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/aʊər ˈsaɪəns ˈtiːtʃər æskt iːtʃ ɡruːp tə bɪld ə ˈsɪmpəl ˈmɑːdəl/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Giáo viên khoa học yêu cầu mỗi nhóm làm một mô hình đơn giản.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-10-02",
+          "order": 2,
+          "text": "My team chose a volcano because we had studied rocks.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/maɪ tiːm tʃoʊz ə vɑːlˈkeɪnoʊ bɪˈkɔːz wi hæd ˈstʌdid rɑːks/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhóm tôi chọn núi lửa vì chúng tôi đã học về đá.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-10-03",
+          "order": 3,
+          "text": "I painted the mountain while Tuan prepared the labels.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/aɪ ˈpeɪntɪd ðə ˈmaʊntən waɪl tuːən prɪˈpɛrd ðə ˈleɪbəlz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi sơn ngọn núi trong khi Tuấn chuẩn bị nhãn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-10-04",
+          "order": 4,
+          "text": "We practiced our short talk before presenting it to the class.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/wi ˈpræktɪst aʊər ʃɔːrt tɔːk bɪˈfɔːr prɪˈzɛntɪŋ ɪt tə ðə klæs/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi tập nói trước khi trình bày trước lớp.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-10-05",
+          "order": 5,
+          "text": "The teacher praised our teamwork and clear explanation.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈtiːtʃər preɪzd aʊər ˈtiːmˌwɝːk ænd klɪr ˌɛkspləˈneɪʃən/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Giáo viên khen tinh thần làm việc nhóm và phần giải thích rõ ràng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-11",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "school-and-learning"
+      ],
+      "title": "The Helpful Library",
+      "description": "Một học sinh tìm được sách tham khảo nhờ cô thủ thư.",
+      "segments": [
+        {
+          "segmentId": "en-a2-11-01",
+          "order": 1,
+          "text": "An asked the librarian for a book about local birds.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/æn æskt ðə laɪˈbrɛriən fər ə bʊk əˈbaʊt ˈloʊkəl bɝːdz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "An hỏi cô thủ thư tìm sách về các loài chim địa phương.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-11-02",
+          "order": 2,
+          "text": "She showed him a shelf near the quiet reading area.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi ʃoʊd hɪm ə ʃɛlf nɪr ðə ˈkwaɪət ˈriːdɪŋ ˈɛriə/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô chỉ cho bạn kệ sách gần khu đọc yên tĩnh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-11-03",
+          "order": 3,
+          "text": "An found a book with bright pictures and simple notes.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/æn faʊnd ə bʊk wɪð braɪt ˈpɪktʃərz ænd ˈsɪmpəl noʊts/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "An tìm thấy cuốn sách có hình ảnh sinh động và ghi chú dễ hiểu.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-11-04",
+          "order": 4,
+          "text": "He wrote down three facts for his class report.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi roʊt daʊn θriː fækts fər hɪz klæs rɪˈpɔːrt/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bạn ghi lại ba thông tin cho bài báo cáo trên lớp.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-11-05",
+          "order": 5,
+          "text": "Before leaving, he thanked the librarian for her help.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/bɪˈfɔːr ˈliːvɪŋ hi θæŋkt ðə laɪˈbrɛriən fər hɜːr hɛlp/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trước khi rời đi, bạn cảm ơn cô thủ thư đã giúp đỡ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-12",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "school-and-learning"
+      ],
+      "title": "A Small Speaking Challenge",
+      "description": "Một học sinh luyện nói tiếng Anh từng chút một.",
+      "segments": [
+        {
+          "segmentId": "en-a2-12-01",
+          "order": 1,
+          "text": "Vy felt nervous about speaking English in front of her class.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/vi fɛlt ˈnɝːvəs əˈbaʊt ˈspiːkɪŋ ˈɪŋɡlɪʃ ɪn frʌnt əv hɜːr klæs/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Vy lo lắng khi phải nói tiếng Anh trước lớp.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-12-02",
+          "order": 2,
+          "text": "Her teacher suggested practicing one minute each day.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hɜːr ˈtiːtʃər səˈdʒɛstɪd ˈpræktɪsɪŋ wʌn ˈmɪnɪt iːtʃ deɪ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Giáo viên gợi ý luyện nói một phút mỗi ngày.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-12-03",
+          "order": 3,
+          "text": "Vy recorded herself describing her favorite food.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/vi rɪˈkɔːrdɪd hɜːrˈsɛlf dɪˈskraɪbɪŋ hɜːr ˈfeɪvərɪt fuːd/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Vy tự ghi âm khi miêu tả món ăn yêu thích.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-12-04",
+          "order": 4,
+          "text": "After several tries, her voice sounded clearer and stronger.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈæftər ˈsɛvərəl traɪz hɜːr vɔɪs ˈsaʊndɪd ˈklɪrər ænd ˈstrɔːŋɡər/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau vài lần thử, giọng bạn nghe rõ và tự tin hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-12-05",
+          "order": 5,
+          "text": "She volunteered to speak first during the next lesson.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi ˌvɑːlənˈtɪrd tə spiːk fɝːst ˈdʊrɪŋ ðə nɛkst ˈlɛsən/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bạn tình nguyện nói đầu tiên trong tiết học tiếp theo.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-13",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "travel-and-directions"
+      ],
+      "title": "A Weekend in the Countryside",
+      "description": "Một gia đình về quê thăm người thân vào cuối tuần.",
+      "segments": [
+        {
+          "segmentId": "en-a2-13-01",
+          "order": 1,
+          "text": "We took an early bus to visit my aunt in the countryside.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/wi tʊk ən ˈɝːli bʌs tə ˈvɪzɪt maɪ ænt ɪn ðə ˈkʌntriˌsaɪd/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi đi xe buýt sớm để thăm dì ở vùng quê.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-13-02",
+          "order": 2,
+          "text": "The road passed green fields and several small villages.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə roʊd pæst ɡriːn fiːldz ænd ˈsɛvərəl smɔːl ˈvɪlɪdʒɪz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Con đường đi qua những cánh đồng xanh và vài ngôi làng nhỏ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-13-03",
+          "order": 3,
+          "text": "My cousin met us at the bus stop with two bicycles.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/maɪ ˈkʌzən mɛt ʌs æt ðə bʌs stɑːp wɪð tuː ˈbaɪsɪkəlz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Anh họ đón chúng tôi ở trạm xe buýt với hai chiếc xe đạp.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-13-04",
+          "order": 4,
+          "text": "We rode slowly beside a canal and stopped for fresh fruit.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/wi roʊd ˈsloʊli bɪˈsaɪd ə kəˈnæl ænd stɑːpt fər frɛʃ fruːt/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi đạp xe chậm bên con kênh và dừng lại ăn trái cây.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-13-05",
+          "order": 5,
+          "text": "The quiet afternoon made the trip feel special.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈkwaɪət ˌæftərˈnuːn meɪd ðə trɪp fiːl ˈspɛʃəl/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi chiều yên tĩnh khiến chuyến đi trở nên đặc biệt.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-14",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "travel-and-directions"
+      ],
+      "title": "Finding the Art Museum",
+      "description": "Hai người bạn tìm đường đến bảo tàng nghệ thuật.",
+      "segments": [
+        {
+          "segmentId": "en-a2-14-01",
+          "order": 1,
+          "text": "Linh and Bao wanted to visit the art museum downtown.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/lɪn ænd baʊ wɑːntɪd tə ˈvɪzɪt ði ɑːrt mjuˈziːəm ˈdaʊnˈtaʊn/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Linh và Bảo muốn thăm bảo tàng nghệ thuật ở trung tâm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-14-02",
+          "order": 2,
+          "text": "They got off the bus one stop too early.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ ɡɑːt ɔːf ðə bʌs wʌn stɑːp tuː ˈɝːli/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ xuống xe sớm hơn một trạm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-14-03",
+          "order": 3,
+          "text": "A shop owner pointed to a map beside the street.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ə ʃɑːp ˈoʊnər ˈpɔɪntɪd tə ə mæp bɪˈsaɪd ðə striːt/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chủ cửa hàng chỉ cho họ tấm bản đồ bên đường.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-14-04",
+          "order": 4,
+          "text": "They walked past a fountain and found the museum entrance.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ wɔːkt pæst ə ˈfaʊntən ænd faʊnd ðə mjuˈziːəm ˈɛntrəns/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ đi qua đài phun nước và tìm thấy lối vào bảo tàng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-14-05",
+          "order": 5,
+          "text": "They had enough time to enjoy the paintings before closing.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ hæd ɪˈnʌf taɪm tə ɪnˈdʒɔɪ ðə ˈpeɪntɪŋz bɪˈfɔːr ˈkloʊzɪŋ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ có đủ thời gian ngắm tranh trước giờ đóng cửa.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-15",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "travel-and-directions"
+      ],
+      "title": "A Stop at the Train Station",
+      "description": "Một hành khách hỏi nhân viên về chuyến tàu bị đổi giờ.",
+      "segments": [
+        {
+          "segmentId": "en-a2-15-01",
+          "order": 1,
+          "text": "The train to the coast was delayed by twenty minutes.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə treɪn tə ðə koʊst wəz dɪˈleɪd baɪ ˈtwɛnti ˈmɪnɪts/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chuyến tàu ra biển bị trễ hai mươi phút.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-15-02",
+          "order": 2,
+          "text": "Huy checked the screen and asked a station worker for details.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hwi tʃɛkt ðə skriːn ænd æskt ə ˈsteɪʃən ˈwɝːkər fər ˈdiːteɪlz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Huy xem bảng điện tử rồi hỏi nhân viên nhà ga.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-15-03",
+          "order": 3,
+          "text": "She explained that a problem on the track caused the delay.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi ɪkˈspleɪnd ðæt ə ˈprɑːbləm ɑːn ðə træk kɔːzd ðə dɪˈleɪ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô giải thích sự cố trên đường ray gây ra việc chậm trễ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-15-04",
+          "order": 4,
+          "text": "Huy bought a drink and waited near the correct platform.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hwi bɔːt ə drɪŋk ænd ˈweɪtɪd nɪr ðə kəˈrɛkt ˈplætˌfɔːrm/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Huy mua nước và chờ gần sân ga đúng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-15-05",
+          "order": 5,
+          "text": "The train arrived safely, and he found his seat easily.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə treɪn əˈraɪvd ˈseɪfli ænd hi faʊnd hɪz siːt ˈiːzəli/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tàu đến an toàn và anh dễ dàng tìm được chỗ ngồi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-16",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "health-and-wellbeing"
+      ],
+      "title": "A Day without Sugar",
+      "description": "Hoa thử giảm đồ uống ngọt trong một tuần.",
+      "segments": [
+        {
+          "segmentId": "en-a2-16-01",
+          "order": 1,
+          "text": "Hoa drank sweet tea several times a day.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hoʊˈɑː dræŋk swiːt tiː ˈsɛvərəl taɪmz ə deɪ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hoa uống trà ngọt vài lần mỗi ngày.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-16-02",
+          "order": 2,
+          "text": "Her dentist suggested choosing water more often.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hɜːr ˈdɛntɪst səˈdʒɛstɪd ˈtʃuːzɪŋ ˈwɔːtər mɔːr ˈɔːfən/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nha sĩ khuyên cô nên chọn nước lọc thường xuyên hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-16-03",
+          "order": 3,
+          "text": "She filled a bottle each morning and carried it to work.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi fɪld ə ˈbɑːtəl iːtʃ ˈmɔːrnɪŋ ænd ˈkærid ɪt tə wɝːk/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mỗi sáng, cô đổ đầy chai và mang đến chỗ làm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-16-04",
+          "order": 4,
+          "text": "At first, she missed the sweet taste, but the change became easier.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/æt fɝːst ʃi mɪst ðə swiːt teɪst bət ðə tʃeɪndʒ bɪˈkeɪm ˈiːziər/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ban đầu cô nhớ vị ngọt, nhưng dần dần việc thay đổi trở nên dễ hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-16-05",
+          "order": 5,
+          "text": "After a week, Hoa felt proud of her new habit.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈæftər ə wiːk hoʊˈɑː fɛlt praʊd əv hɜːr nuː ˈhæbɪt/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau một tuần, Hoa tự hào về thói quen mới.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-17",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "health-and-wellbeing"
+      ],
+      "title": "Rest after a Busy Week",
+      "description": "Một người bạn dành cuối tuần để hồi phục năng lượng.",
+      "segments": [
+        {
+          "segmentId": "en-a2-17-01",
+          "order": 1,
+          "text": "After a busy week, Phuc felt tired and had a slight headache.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈfʊk ˈæftər ə ˈbɪzi wiːk fɛlt ˈtaɪərd ænd hæd ə slaɪt ˈhɛdˌeɪk/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau một tuần bận rộn, Phúc cảm thấy mệt và hơi đau đầu.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-17-02",
+          "order": 2,
+          "text": "He canceled one plan and stayed home on Saturday morning.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi ˈkænsəld wʌn plæn ænd steɪd hoʊm ɑːn ˈsætərdeɪ ˈmɔːrnɪŋ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu hủy một kế hoạch và ở nhà sáng thứ Bảy.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-17-03",
+          "order": 3,
+          "text": "He drank water, ate a simple lunch, and rested quietly.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi dræŋk ˈwɔːtər eɪt ə ˈsɪmpəl lʌntʃ ænd ˈrɛstɪd ˈkwaɪətli/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu uống nước, ăn trưa đơn giản và nghỉ ngơi yên tĩnh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-17-04",
+          "order": 4,
+          "text": "In the afternoon, he took a short walk near his home.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ɪn ði ˌæftərˈnuːn hi tʊk ə ʃɔːrt wɔːk nɪr hɪz hoʊm/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi chiều, cậu đi bộ một đoạn gần nhà.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-17-05",
+          "order": 5,
+          "text": "By Sunday evening, he felt ready for the new week.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/baɪ ˈsʌndeɪ ˈiːvnɪŋ hi fɛlt ˈrɛdi fər ðə nuː wiːk/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đến tối Chủ nhật, cậu đã sẵn sàng cho tuần mới.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-18",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "health-and-wellbeing"
+      ],
+      "title": "Learning to Ride Safely",
+      "description": "Một gia đình tập đi xe đạp an toàn trong công viên.",
+      "segments": [
+        {
+          "segmentId": "en-a2-18-01",
+          "order": 1,
+          "text": "Nhi wanted to ride her bicycle to the nearby park.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ni wɑːntɪd tə raɪd hɜːr ˈbaɪsɪkəl tə ðə ˈnɪrˌbaɪ pɑːrk/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhi muốn đạp xe đến công viên gần nhà.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-18-02",
+          "order": 2,
+          "text": "Her brother checked the brakes and adjusted the seat.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hɜːr ˈbrʌðər tʃɛkt ðə breɪks ænd əˈdʒʌstɪd ðə siːt/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Anh trai kiểm tra phanh và chỉnh yên xe.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-18-03",
+          "order": 3,
+          "text": "They both wore helmets and chose a quiet path.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ boʊθ wɔːr ˈhɛlmɪts ænd tʃoʊz ə ˈkwaɪət pæθ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cả hai đội mũ bảo hiểm và chọn lối đi yên tĩnh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-18-04",
+          "order": 4,
+          "text": "Nhi watched for people and slowed down at each turn.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ni wɑːtʃt fər ˈpiːpəl ænd sloʊd daʊn æt iːtʃ tɝːn/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhi chú ý người đi đường và giảm tốc ở mỗi khúc rẽ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-18-05",
+          "order": 5,
+          "text": "They returned home safely and planned another ride.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ rɪˈtɝːnd hoʊm ˈseɪfli ænd plænd əˈnʌðər raɪd/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ về nhà an toàn và lên kế hoạch cho chuyến đi khác.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-19",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "nature-and-environment"
+      ],
+      "title": "The Neighborhood Garden",
+      "description": "Hàng xóm cùng chăm sóc khu vườn nhỏ.",
+      "segments": [
+        {
+          "segmentId": "en-a2-19-01",
+          "order": 1,
+          "text": "The empty space beside our building was full of dry leaves.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ði ˈɛmpti speɪs bɪˈsaɪd aʊər ˈbɪldɪŋ wəz fʊl əv draɪ liːvz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Khoảng đất trống cạnh tòa nhà đầy lá khô.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-19-02",
+          "order": 2,
+          "text": "Several neighbors decided to turn it into a small garden.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈsɛvərəl ˈneɪbərz dɪˈsaɪdɪd tə tɝːn ɪt ˈɪntu ə smɔːl ˈɡɑːrdən/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một số hàng xóm quyết định biến nơi đó thành khu vườn nhỏ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-19-03",
+          "order": 3,
+          "text": "Children planted flowers while adults fixed the old fence.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈtʃɪldrən ˈplæntɪd ˈflaʊərz waɪl əˈdʌlts fɪkst ði oʊld fɛns/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trẻ em trồng hoa còn người lớn sửa hàng rào cũ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-19-04",
+          "order": 4,
+          "text": "A month later, butterflies began to visit the bright flowers.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ə mʌnθ ˈleɪtər ˈbʌtərˌflaɪz bɪˈɡæn tə ˈvɪzɪt ðə braɪt ˈflaʊərz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một tháng sau, bướm bắt đầu bay đến những bông hoa rực rỡ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-19-05",
+          "order": 5,
+          "text": "The garden gave everyone a pleasant place to meet.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈɡɑːrdən ɡeɪv ˈɛvriˌwʌn ə ˈplɛzənt pleɪs tə miːt/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Khu vườn đem lại cho mọi người một nơi dễ chịu để gặp gỡ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-20",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "nature-and-environment"
+      ],
+      "title": "A Walk after the Storm",
+      "description": "Hai chị em kiểm tra khu phố sau cơn bão.",
+      "segments": [
+        {
+          "segmentId": "en-a2-20-01",
+          "order": 1,
+          "text": "The storm ended during the night, leaving branches on the road.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə stɔːrm ˈɛndɪd ˈdʊrɪŋ ðə naɪt ˈliːvɪŋ ˈbræntʃɪz ɑːn ðə roʊd/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cơn bão kết thúc trong đêm, để lại cành cây trên đường.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-20-02",
+          "order": 2,
+          "text": "In the morning, two sisters walked carefully to the shop.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ɪn ðə ˈmɔːrnɪŋ tuː ˈsɪstərz wɔːkt ˈkɛrfəli tə ðə ʃɑːp/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi sáng, hai chị em cẩn thận đi bộ đến cửa hàng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-20-03",
+          "order": 3,
+          "text": "They saw a neighbor moving leaves away from a drain.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ sɔː ə ˈneɪbər ˈmuːvɪŋ liːvz əˈweɪ frəm ə dreɪn/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ thấy một người hàng xóm đang dọn lá khỏi miệng cống.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-20-04",
+          "order": 4,
+          "text": "The sisters helped him so rainwater could flow again.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈsɪstərz hɛlpt hɪm soʊ ˈreɪnˌwɔːtər kʊd floʊ əˈɡɛn/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai chị em giúp ông để nước mưa có thể chảy lại.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-20-05",
+          "order": 5,
+          "text": "On their way home, the clouds began to open.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ɑːn ðɛr weɪ hoʊm ðə klaʊdz bɪˈɡæn tə ˈoʊpən/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trên đường về, mây bắt đầu tan.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-21",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "nature-and-environment"
+      ],
+      "title": "Saving Water at Home",
+      "description": "Một gia đình tìm cách dùng nước tiết kiệm hơn.",
+      "segments": [
+        {
+          "segmentId": "en-a2-21-01",
+          "order": 1,
+          "text": "Our water bill was higher than it had been last month.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/aʊər ˈwɔːtər bɪl wəz ˈhaɪər ðæn ɪt hæd bɪn læst mʌnθ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hóa đơn nước tháng này cao hơn tháng trước.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-21-02",
+          "order": 2,
+          "text": "Dad checked the taps and found one that was dripping.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/dæd tʃɛkt ðə tæps ænd faʊnd wʌn ðæt wəz ˈdrɪpɪŋ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bố kiểm tra vòi nước và phát hiện một vòi đang rò rỉ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-21-03",
+          "order": 3,
+          "text": "He fixed it while I placed a bucket under the garden tap.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi fɪkst ɪt waɪl aɪ pleɪst ə ˈbʌkɪt ˈʌndər ðə ˈɡɑːrdən tæp/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bố sửa vòi còn tôi đặt một chiếc xô dưới vòi ngoài vườn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-21-04",
+          "order": 4,
+          "text": "We started using that water for the plants.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/wi ˈstɑːrtɪd ˈjuːzɪŋ ðæt ˈwɔːtər fər ðə plænts/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi bắt đầu dùng nước đó để tưới cây.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-21-05",
+          "order": 5,
+          "text": "Small changes helped our family use water more carefully.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/smɔːl ˈtʃeɪndʒɪz hɛlpt aʊər ˈfæməli juːz ˈwɔːtər mɔːr ˈkɛrfəli/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Những thay đổi nhỏ giúp gia đình tôi sử dụng nước cẩn thận hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-22",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "work-and-careers"
+      ],
+      "title": "A New Team Member",
+      "description": "Một nhân viên mới được đồng nghiệp hỗ trợ trong ngày đầu.",
+      "segments": [
+        {
+          "segmentId": "en-a2-22-01",
+          "order": 1,
+          "text": "A new designer joined our office on Monday.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ə nuː dɪˈzaɪnər dʒɔɪnd aʊər ˈɔːfɪs ɑːn ˈmʌndeɪ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một nhà thiết kế mới gia nhập văn phòng vào thứ Hai.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-22-02",
+          "order": 2,
+          "text": "Our team leader introduced her to everyone.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/aʊər tiːm ˈliːdər ˌɪntrəˈduːst hɜːr tə ˈɛvriˌwʌn/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trưởng nhóm giới thiệu cô với mọi người.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-22-03",
+          "order": 3,
+          "text": "I showed her where to find the meeting room and printer.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/aɪ ʃoʊd hɜːr wɛr tə faɪnd ðə ˈmiːtɪŋ ruːm ænd ˈprɪntər/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi chỉ cho cô phòng họp và máy in ở đâu.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-22-04",
+          "order": 4,
+          "text": "At lunch, we shared ideas for the project.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/æt lʌntʃ wi ʃɛrd aɪˈdiːəz fər ðə ˈprɑːdʒɛkt/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trong bữa trưa, chúng tôi chia sẻ ý tưởng cho dự án.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-22-05",
+          "order": 5,
+          "text": "She said the friendly welcome made her first day easier.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi sɛd ðə ˈfrɛndli ˈwɛlkəm meɪd hɜːr fɝːst deɪ ˈiːziər/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô nói sự chào đón thân thiện khiến ngày đầu tiên dễ dàng hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-23",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "work-and-careers"
+      ],
+      "title": "The Busy Repair Shop",
+      "description": "Một người thợ sửa xe giúp khách hàng đang cần đi làm.",
+      "segments": [
+        {
+          "segmentId": "en-a2-23-01",
+          "order": 1,
+          "text": "Mr. Long runs a small bicycle repair shop near the station.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈmɪstər lɔːŋ rʌnz ə smɔːl ˈbaɪsɪkəl rɪˈpɛr ʃɑːp nɪr ðə ˈsteɪʃən/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chú Long mở một tiệm sửa xe đạp nhỏ gần nhà ga.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-23-02",
+          "order": 2,
+          "text": "One morning, a customer arrived with a loose chain.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/wʌn ˈmɔːrnɪŋ ə ˈkʌstəmər əˈraɪvd wɪð ə luːs tʃeɪn/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một buổi sáng, một khách hàng đến với sợi xích bị tuột.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-23-03",
+          "order": 3,
+          "text": "She needed to reach work before nine o’clock.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi ˈniːdɪd tə riːtʃ wɝːk bɪˈfɔːr naɪn əˈklɑːk/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô cần đến chỗ làm trước chín giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-23-04",
+          "order": 4,
+          "text": "Mr. Long repaired the bicycle quickly and checked its brakes.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈmɪstər lɔːŋ rɪˈpɛrd ðə ˈbaɪsɪkəl ˈkwɪkli ænd tʃɛkt ɪts breɪks/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chú Long sửa xe nhanh và kiểm tra phanh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-23-05",
+          "order": 5,
+          "text": "The customer thanked him and rode away with a smile.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈkʌstəmər θæŋkt hɪm ænd roʊd əˈweɪ wɪð ə smaɪl/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Khách hàng cảm ơn chú rồi vui vẻ đạp xe đi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-24",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "work-and-careers"
+      ],
+      "title": "Preparing for an Interview",
+      "description": "Một sinh viên luyện tập trước buổi phỏng vấn xin việc.",
+      "segments": [
+        {
+          "segmentId": "en-a2-24-01",
+          "order": 1,
+          "text": "Trang had an interview for a part-time job at a bookstore.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/træŋ hæd ən ˈɪntərˌvjuː fər ə ˈpɑːrtˌtaɪm dʒɑːb æt ə ˈbʊkˌstɔːr/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trang có buổi phỏng vấn cho công việc bán thời gian ở nhà sách.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-24-02",
+          "order": 2,
+          "text": "She chose a clean shirt and arrived ten minutes early.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi tʃoʊz ə kliːn ʃɝːt ænd əˈraɪvd tɛn ˈmɪnɪts ˈɝːli/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô chọn chiếc áo sạch và đến sớm mười phút.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-24-03",
+          "order": 3,
+          "text": "The manager asked about her studies and favorite books.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈmænɪdʒər æskt əˈbaʊt hɜːr ˈstʌdiz ænd ˈfeɪvərɪt bʊks/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Quản lý hỏi về việc học và những cuốn sách yêu thích của cô.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-24-04",
+          "order": 4,
+          "text": "Trang answered clearly and described how she helps customers.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/træŋ ˈænsərd ˈklɪrli ænd dɪˈskraɪbd haʊ ʃi hɛlps ˈkʌstəmərz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trang trả lời rõ ràng và kể cách cô giúp khách hàng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-24-05",
+          "order": 5,
+          "text": "She left feeling proud because she had prepared well.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi lɛft ˈfiːlɪŋ praʊd bɪˈkɔːz ʃi hæd prɪˈpɛrd wɛl/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô ra về với niềm tự hào vì đã chuẩn bị tốt.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-25",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "technology"
+      ],
+      "title": "A Useful Phone Reminder",
+      "description": "Chiếc điện thoại giúp một người nhớ lịch hẹn.",
+      "segments": [
+        {
+          "segmentId": "en-a2-25-01",
+          "order": 1,
+          "text": "Quang often forgot small appointments during his busy week.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/kwɑːŋ ˈɔːfən fərˈɡɑːt smɔːl əˈpɔɪntmənts ˈdʊrɪŋ hɪz ˈbɪzi wiːk/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Quang thường quên những cuộc hẹn nhỏ trong tuần bận rộn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-25-02",
+          "order": 2,
+          "text": "His sister showed him how to add reminders to his phone.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hɪz ˈsɪstər ʃoʊd hɪm haʊ tə æd rɪˈmaɪndərz tə hɪz foʊn/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chị gái chỉ anh cách thêm lời nhắc vào điện thoại.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-25-03",
+          "order": 3,
+          "text": "He set one for a dentist visit and another for a family dinner.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi sɛt wʌn fər ə ˈdɛntɪst ˈvɪzɪt ænd əˈnʌðər fər ə ˈfæməli ˈdɪnər/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Anh đặt một lời nhắc cho buổi khám răng và một lời nhắc cho bữa tối gia đình.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-25-04",
+          "order": 4,
+          "text": "The phone made a quiet sound at the right time.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə foʊn meɪd ə ˈkwaɪət saʊnd æt ðə raɪt taɪm/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Điện thoại phát ra âm thanh nhẹ vào đúng lúc.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-25-05",
+          "order": 5,
+          "text": "Quang arrived on time and thanked his sister for the tip.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/kwɑːŋ əˈraɪvd ɑːn taɪm ænd θæŋkt hɪz ˈsɪstər fər ðə tɪp/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Quang đến đúng giờ và cảm ơn chị vì mẹo hữu ích.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-26",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "technology"
+      ],
+      "title": "A Short Video Call",
+      "description": "Một cuộc gọi video giúp bạn bè cùng hoàn thành bài tập.",
+      "segments": [
+        {
+          "segmentId": "en-a2-26-01",
+          "order": 1,
+          "text": "Two friends needed to finish a school poster together.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/tuː frɛndz ˈniːdɪd tə ˈfɪnɪʃ ə skuːl ˈpoʊstər təˈɡɛðər/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai người bạn cần cùng hoàn thành áp phích ở trường.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-26-02",
+          "order": 2,
+          "text": "One friend was visiting relatives outside the city.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/wʌn frɛnd wəz ˈvɪzɪtɪŋ ˈrɛlətɪvz ˌaʊtˈsaɪd ðə ˈsɪti/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một bạn đang thăm người thân ở ngoài thành phố.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-26-03",
+          "order": 3,
+          "text": "They started a video call and shared their drawings on screen.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ ˈstɑːrtɪd ə ˈvɪdioʊ kɔːl ænd ʃɛrd ðɛr ˈdrɔːɪŋz ɑːn skriːn/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ bắt đầu cuộc gọi video và chia sẻ bản vẽ trên màn hình.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-26-04",
+          "order": 4,
+          "text": "They chose the best ideas and wrote down what to change.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ tʃoʊz ðə bɛst aɪˈdiːəz ænd roʊt daʊn wʌt tə tʃeɪndʒ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ chọn các ý tưởng tốt nhất và ghi lại điều cần sửa.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-26-05",
+          "order": 5,
+          "text": "The call was short, but it helped the project move forward.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə kɔːl wəz ʃɔːrt bət ɪt hɛlpt ðə ˈprɑːdʒɛkt muːv ˈfɔːrwərd/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cuộc gọi ngắn nhưng giúp dự án tiến triển.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-27",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "technology"
+      ],
+      "title": "Taking Better Photos",
+      "description": "Một bạn nhỏ học cách chụp ảnh đẹp hơn bằng điện thoại.",
+      "segments": [
+        {
+          "segmentId": "en-a2-27-01",
+          "order": 1,
+          "text": "My first photos of the moon looked blurry and too dark.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/maɪ fɝːst ˈfoʊtoʊz əv ðə muːn lʊkt ˈblɝːi ænd tuː dɑːrk/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Những bức ảnh mặt trăng đầu tiên của tôi bị mờ và quá tối.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-27-02",
+          "order": 2,
+          "text": "My uncle showed me how to hold the phone still.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/maɪ ˈʌŋkəl ʃoʊd mi haʊ tə hoʊld ðə foʊn stɪl/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chú tôi chỉ cách giữ điện thoại thật vững.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-27-03",
+          "order": 3,
+          "text": "We waited until the clouds moved away from the moon.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/wi ˈweɪtɪd ənˈtɪl ðə klaʊdz muːvd əˈweɪ frəm ðə muːn/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi đợi đến khi mây trôi khỏi mặt trăng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-27-04",
+          "order": 4,
+          "text": "I took several pictures and chose the clearest one.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/aɪ tʊk ˈsɛvərəl ˈpɪktʃərz ænd tʃoʊz ðə ˈklɪrəst wʌn/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi chụp vài bức và chọn tấm rõ nhất.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-27-05",
+          "order": 5,
+          "text": "The photo was not perfect, but I was happy with it.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈfoʊtoʊ wəz nɑːt ˈpɝːfɪkt bət aɪ wəz ˈhæpi wɪð ɪt/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bức ảnh chưa hoàn hảo, nhưng tôi rất vui với nó.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-28",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "culture-and-traditions"
+      ],
+      "title": "A Family New Year Meal",
+      "description": "Gia đình cùng chuẩn bị món ăn đón năm mới.",
+      "segments": [
+        {
+          "segmentId": "en-a2-28-01",
+          "order": 1,
+          "text": "Before the new year, our family cleaned the house together.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/bɪˈfɔːr ðə nuː jɪr aʊər ˈfæməli kliːnd ðə haʊs təˈɡɛðər/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trước năm mới, gia đình tôi cùng nhau dọn dẹp nhà cửa.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-28-02",
+          "order": 2,
+          "text": "My aunt brought a dish that she had learned from Grandma.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/maɪ ænt brɔːt ə dɪʃ ðæt ʃi hæd lɝːnd frəm ˈɡrændˌmɑː/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Dì tôi mang đến một món ăn dì học từ bà.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-28-03",
+          "order": 3,
+          "text": "The children placed fruit on the table and folded paper decorations.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈtʃɪldrən pleɪst fruːt ɑːn ðə ˈteɪbəl ænd ˈfoʊldɪd ˈpeɪpər ˌdɛkəˈreɪʃənz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bọn trẻ bày trái cây lên bàn và gấp đồ trang trí bằng giấy.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-28-04",
+          "order": 4,
+          "text": "At dinner, everyone shared a story from the past year.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/æt ˈdɪnər ˈɛvriˌwʌn ʃɛrd ə ˈstɔːri frəm ðə pæst jɪr/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trong bữa tối, mọi người kể một câu chuyện của năm vừa qua.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-28-05",
+          "order": 5,
+          "text": "We welcomed the new year with warm wishes and laughter.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/wi ˈwɛlkəmd ðə nuː jɪr wɪð wɔːrm ˈwɪʃɪz ænd ˈlæftər/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi đón năm mới bằng những lời chúc ấm áp và tiếng cười.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-29",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "culture-and-traditions"
+      ],
+      "title": "The Lantern Parade",
+      "description": "Một nhóm bạn tham gia rước đèn ở khu phố.",
+      "segments": [
+        {
+          "segmentId": "en-a2-29-01",
+          "order": 1,
+          "text": "The community center invited children to join a lantern parade.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə kəˈmjuːnəti ˈsɛntər ɪnˈvaɪtɪd ˈtʃɪldrən tə dʒɔɪn ə ˈlæntərn pəˈreɪd/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhà văn hóa mời trẻ em tham gia đoàn rước đèn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-29-02",
+          "order": 2,
+          "text": "Each child brought a lantern made at home.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/iːtʃ tʃaɪld brɔːt ə ˈlæntərn meɪd æt hoʊm/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mỗi bạn nhỏ mang theo chiếc đèn lồng tự làm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-29-03",
+          "order": 3,
+          "text": "We walked through the neighborhood while a drum group played.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/wi wɔːkt θruː ðə ˈneɪbərˌhʊd waɪl ə drʌm ɡruːp pleɪd/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi đi qua khu phố trong khi nhóm trống biểu diễn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-29-04",
+          "order": 4,
+          "text": "Neighbors stood outside and waved as we passed.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈneɪbərz stʊd ˌaʊtˈsaɪd ænd weɪvd æz wi pæst/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hàng xóm đứng bên ngoài vẫy tay khi chúng tôi đi qua.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-29-05",
+          "order": 5,
+          "text": "The parade ended in the square, where everyone shared snacks.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə pəˈreɪd ˈɛndɪd ɪn ðə skwɛr wɛr ˈɛvriˌwʌn ʃɛrd snæks/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đoàn rước kết thúc ở quảng trường, nơi mọi người cùng chia sẻ đồ ăn nhẹ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "EN-CEFR-A2-30",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A2",
+        "label": "CEFR A2"
+      },
+      "topicIds": [
+        "culture-and-traditions"
+      ],
+      "title": "A Visit to the History Museum",
+      "description": "Một gia đình tìm hiểu câu chuyện của địa phương.",
+      "segments": [
+        {
+          "segmentId": "en-a2-30-01",
+          "order": 1,
+          "text": "Our class visited a small history museum near the river.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/aʊər klæs ˈvɪzɪtɪd ə smɔːl ˈhɪstəri mjuˈziːəm nɪr ðə ˈrɪvər/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Lớp tôi thăm một bảo tàng lịch sử nhỏ gần dòng sông.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-30-02",
+          "order": 2,
+          "text": "A guide showed us old tools and photographs of the town.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ə ɡaɪd ʃoʊd ʌs oʊld tuːlz ænd ˈfoʊtəˌɡræfs əv ðə taʊn/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hướng dẫn viên cho chúng tôi xem dụng cụ cũ và ảnh của thị trấn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-30-03",
+          "order": 3,
+          "text": "I recognized the bridge in one picture because I cross it every day.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/aɪ ˈrɛkəɡˌnaɪzd ðə brɪdʒ ɪn wʌn ˈpɪktʃər bɪˈkɔːz aɪ krɔːs ɪt ˈɛvri deɪ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi nhận ra cây cầu trong một bức ảnh vì ngày nào tôi cũng đi qua.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-30-04",
+          "order": 4,
+          "text": "The guide explained how the town had changed over time.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ɡaɪd ɪkˈspleɪnd haʊ ðə taʊn hæd tʃeɪndʒd ˈoʊvər taɪm/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hướng dẫn viên giải thích thị trấn đã thay đổi theo thời gian như thế nào.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-a2-30-05",
+          "order": 5,
+          "text": "I left with a better understanding of my neighborhood.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/aɪ lɛft wɪð ə ˈbɛtər ˌʌndərˈstændɪŋ əv maɪ ˈneɪbərˌhʊd/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi ra về với sự hiểu biết hơn về khu phố của mình.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    }
+  ]
+}
