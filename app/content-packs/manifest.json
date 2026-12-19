@@ -24,6 +24,14 @@
       "levelSystemId": "JLPT",
       "levelId": "N5",
       "file": "./ja-jlpt-n5-core.json"
+    },
+    {
+      "packId": "vi-l1-core",
+      "title": "Tiếng Việt Bậc 1 Core Reading Pack",
+      "languageId": "vi",
+      "levelSystemId": "LAM-VI-READING",
+      "levelId": "L1",
+      "file": "./vi-l1-core.json"
     }
   ]
 }
