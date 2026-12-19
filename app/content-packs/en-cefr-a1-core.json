@@ -1,0 +1,3276 @@
+{
+  "schemaVersion": "1.0.0",
+  "pack": {
+    "packId": "en-cefr-a1-core",
+    "packVersion": "1.0.0",
+    "title": "English A1 Core Reading Pack",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languages": [
+    "en",
+    "vi"
+  ],
+  "levelSystems": [
+    {
+      "levelSystemId": "CEFR",
+      "languageId": "en"
+    }
+  ],
+  "contents": [
+    {
+      "contentId": "en-a1-daily-mia-morning",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "daily-routine"
+      ],
+      "title": "Mia's Morning",
+      "description": "Mia gets ready for school.",
+      "segments": [
+        {
+          "segmentId": "en-a1-daily-mia-morning-sentence-1",
+          "order": 1,
+          "text": "Mia wakes up at seven.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈmiə weɪks ʌp æt ˈsɛvən/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mia thức dậy lúc bảy giờ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-daily-mia-morning-sentence-2",
+          "order": 2,
+          "text": "She makes her bed.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi meɪks hɚ bɛd/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô xếp chăn gối gọn gàng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-daily-mia-morning-sentence-3",
+          "order": 3,
+          "text": "She eats toast with her brother.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi its toʊst wɪð hɚ ˈbrʌðɚ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô ăn bánh mì nướng cùng anh trai.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-daily-mia-morning-sentence-4",
+          "order": 4,
+          "text": "Then they walk to school.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðɛn ðeɪ wɔk tə skul/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau đó, hai anh em đi bộ đến trường.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-daily-leo-dog",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "daily-routine"
+      ],
+      "title": "Leo Walks His Dog",
+      "description": "Leo takes his dog for a walk before breakfast.",
+      "segments": [
+        {
+          "segmentId": "en-a1-daily-leo-dog-sentence-1",
+          "order": 1,
+          "text": "Leo gets up early.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈlioʊ ɡɛts ʌp ˈɝli/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Leo dậy sớm.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-daily-leo-dog-sentence-2",
+          "order": 2,
+          "text": "He takes Max outside.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi teɪks mæks ˌaʊtˈsaɪd/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu đưa Max ra ngoài.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-daily-leo-dog-sentence-3",
+          "order": 3,
+          "text": "They walk around the block.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ wɔk əˈraʊnd ðə blɑk/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai bạn đi bộ quanh khu nhà.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-daily-leo-dog-sentence-4",
+          "order": 4,
+          "text": "Leo gives Max fresh water.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈlioʊ ɡɪvz mæks frɛʃ ˈwɔtɚ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Leo cho Max uống nước sạch.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-daily-tom-evening",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "daily-routine"
+      ],
+      "title": "Tom's Evening",
+      "description": "Tom finishes his evening routine before bed.",
+      "segments": [
+        {
+          "segmentId": "en-a1-daily-tom-evening-sentence-1",
+          "order": 1,
+          "text": "Tom comes home at six.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/tɑm kʌmz hoʊm æt sɪks/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tom về nhà lúc sáu giờ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-daily-tom-evening-sentence-2",
+          "order": 2,
+          "text": "He hangs his coat by the door.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi hæŋz hɪz koʊt baɪ ðə dɔr/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu treo áo khoác cạnh cửa.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-daily-tom-evening-sentence-3",
+          "order": 3,
+          "text": "He eats dinner with his parents.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi its ˈdɪnɚ wɪð hɪz ˈpɛrənts/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu ăn tối cùng bố mẹ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-daily-tom-evening-sentence-4",
+          "order": 4,
+          "text": "Then he reads a story before bed.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðɛn hi ridz ə ˈstɔri bɪˈfɔr bɛd/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau đó, cậu đọc truyện trước khi ngủ.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-family-picnic",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "family-and-friends"
+      ],
+      "title": "A Family Picnic",
+      "description": "Lila enjoys a picnic with her family at the park.",
+      "segments": [
+        {
+          "segmentId": "en-a1-family-picnic-sentence-1",
+          "order": 1,
+          "text": "Lila packs sandwiches with her brother.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈlaɪlə pæks ˈsændwɪtʃɪz wɪð hɚ ˈbrʌðɚ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Lila chuẩn bị bánh mì kẹp cùng anh trai.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-family-picnic-sentence-2",
+          "order": 2,
+          "text": "Their parents bring fruit and water.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðɛr ˈpɛrənts brɪŋ frut ænd ˈwɔtɚ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bố mẹ mang trái cây và nước uống.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-family-picnic-sentence-3",
+          "order": 3,
+          "text": "They spread a blanket under a tree.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ sprɛd ə ˈblæŋkət ˈʌndɚ ə tri/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ trải một tấm chăn dưới gốc cây.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-family-picnic-sentence-4",
+          "order": 4,
+          "text": "After lunch, the family walks by the lake.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈæftɚ lʌntʃ ðə ˈfæməli wɔks baɪ ðə leɪk/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau bữa trưa, cả nhà đi dạo bên hồ.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-family-room",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "family-and-friends"
+      ],
+      "title": "A Shared Bedroom",
+      "description": "Mia and Ben tidy their shared room together.",
+      "segments": [
+        {
+          "segmentId": "en-a1-family-room-sentence-1",
+          "order": 1,
+          "text": "Mia and Ben share a bedroom.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈmiə ænd bɛn ʃɛr ə ˈbɛdˌrum/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mia và Ben ở chung một phòng ngủ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-family-room-sentence-2",
+          "order": 2,
+          "text": "Their toys are on the floor.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðɛr tɔɪz ɑr ɑn ðə flɔr/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đồ chơi của hai bạn nằm trên sàn.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-family-room-sentence-3",
+          "order": 3,
+          "text": "Mia puts the books on a shelf.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈmiə pʊts ðə bʊks ɑn ə ʃɛlf/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mia đặt sách lên kệ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-family-room-sentence-4",
+          "order": 4,
+          "text": "Ben puts his toys in a box.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/bɛn pʊts hɪz tɔɪz ɪn ə bɑks/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ben cho đồ chơi vào hộp.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-family-room-sentence-5",
+          "order": 5,
+          "text": "They make the beds together.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ meɪk ðə bɛdz təˈɡɛðɚ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai bạn cùng dọn giường.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-family-new-neighbor",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "family-and-friends"
+      ],
+      "title": "A New Friend Next Door",
+      "description": "Ava welcomes a new neighbor and invites her to play.",
+      "segments": [
+        {
+          "segmentId": "en-a1-family-new-neighbor-sentence-1",
+          "order": 1,
+          "text": "A new family moves in next door.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ə nu ˈfæməli muvɪz ɪn nɛkst dɔr/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một gia đình mới chuyển đến nhà bên cạnh.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-family-new-neighbor-sentence-2",
+          "order": 2,
+          "text": "Ava sees a girl carrying a box.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈeɪvə siz ə ɡɝl ˈkæriɪŋ ə bɑks/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ava thấy một bạn gái đang mang hộp.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-family-new-neighbor-sentence-3",
+          "order": 3,
+          "text": "She walks over and says hello.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi wɔks ˈoʊvɚ ænd sɛz həˈloʊ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô bước đến và chào bạn ấy.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-family-new-neighbor-sentence-4",
+          "order": 4,
+          "text": "They play together before dinner.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ pleɪ təˈɡɛðɚ bɪˈfɔr ˈdɪnɚ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai bạn cùng chơi trước bữa tối.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-food-fruit-salad",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "food-and-cooking"
+      ],
+      "title": "A Fruit Salad",
+      "description": "Nora makes a fresh fruit salad with her sister.",
+      "segments": [
+        {
+          "segmentId": "en-a1-food-fruit-salad-sentence-1",
+          "order": 1,
+          "text": "Nora washes an apple and two pears.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈnɔrə ˈwɑʃɪz ən ˈæpəl ænd tu pɛrz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nora rửa một quả táo và hai quả lê.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-food-fruit-salad-sentence-2",
+          "order": 2,
+          "text": "Her sister cuts the fruit into small pieces.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hɚ ˈsɪstɚ kʌts ðə frut ˈɪntu smɔl ˈpisɪz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chị gái cắt trái cây thành miếng nhỏ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-food-fruit-salad-sentence-3",
+          "order": 3,
+          "text": "Nora puts the pieces in a bowl.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈnɔrə pʊts ðə ˈpisɪz ɪn ə boʊl/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nora cho các miếng trái cây vào bát.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-food-fruit-salad-sentence-4",
+          "order": 4,
+          "text": "They share the salad after lunch.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ ʃɛr ðə ˈsæləd ˈæftɚ lʌntʃ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai chị em cùng ăn salad sau bữa trưa.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-food-soup",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "food-and-cooking"
+      ],
+      "title": "Soup with Grandpa",
+      "description": "Ben learns to make vegetable soup with Grandpa.",
+      "segments": [
+        {
+          "segmentId": "en-a1-food-soup-sentence-1",
+          "order": 1,
+          "text": "Ben cooks soup with Grandpa.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/bɛn kʊks sup wɪð ˈɡrænpɑ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ben nấu súp cùng ông.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-food-soup-sentence-2",
+          "order": 2,
+          "text": "Grandpa washes carrots and potatoes.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈɡrænpɑ ˈwɑʃɪz ˈkærəts ænd pəˈteɪtoʊz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ông rửa cà rốt và khoai tây.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-food-soup-sentence-3",
+          "order": 3,
+          "text": "Ben puts the vegetables in a pot.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/bɛn pʊts ðə ˈvɛdʒtəbəlz ɪn ə pɑt/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ben cho rau củ vào nồi.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-food-soup-sentence-4",
+          "order": 4,
+          "text": "They wait while the soup cooks.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ weɪt waɪl ðə sup kʊks/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai ông cháu chờ súp chín.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-food-soup-sentence-5",
+          "order": 5,
+          "text": "Ben tastes the soup and smiles.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/bɛn teɪsts ðə sup ænd smaɪlz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ben nếm súp rồi mỉm cười.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-food-market",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "food-and-cooking"
+      ],
+      "title": "At the Market",
+      "description": "Mai helps her mother choose food at the market.",
+      "segments": [
+        {
+          "segmentId": "en-a1-food-market-sentence-1",
+          "order": 1,
+          "text": "Mai goes to the market with her mother.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/maɪ ɡoʊz tə ðə ˈmɑrkət wɪð hɚ ˈmʌðɚ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mai đi chợ cùng mẹ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-food-market-sentence-2",
+          "order": 2,
+          "text": "They buy green beans and tomatoes.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ baɪ ɡrin binz ænd təˈmeɪtoʊz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ mua đậu que và cà chua.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-food-market-sentence-3",
+          "order": 3,
+          "text": "Mai carries a small bag.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/maɪ ˈkæriz ə smɔl bæɡ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mai xách một chiếc túi nhỏ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-food-market-sentence-4",
+          "order": 4,
+          "text": "At home, they put the food in the kitchen.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/æt hoʊm ðeɪ pʊt ðə fud ɪn ðə ˈkɪtʃən/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Về nhà, họ cất thức ăn trong bếp.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-school-library",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "school-and-learning"
+      ],
+      "title": "At the Library",
+      "description": "Ava chooses a book to read after class.",
+      "segments": [
+        {
+          "segmentId": "en-a1-school-library-sentence-1",
+          "order": 1,
+          "text": "Ava goes to the library after class.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈeɪvə ɡoʊz tə ðə ˈlaɪˌbrɛri ˈæftɚ klæs/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ava đến thư viện sau giờ học.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-school-library-sentence-2",
+          "order": 2,
+          "text": "She looks at the storybooks.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi lʊks æt ðə ˈstɔriˌbʊks/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô xem những quyển truyện.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-school-library-sentence-3",
+          "order": 3,
+          "text": "A librarian helps her find a book about birds.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ə laɪˈbrɛriən hɛlps hɚ faɪnd ə bʊk əˈbaʊt bɝdz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Thủ thư giúp cô tìm sách về các loài chim.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-school-library-sentence-4",
+          "order": 4,
+          "text": "Ava reads the first page at a quiet table.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈeɪvə ridz ðə fɝst peɪdʒ æt ə ˈkwaɪət ˈteɪbəl/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ava đọc trang đầu tiên ở một chiếc bàn yên tĩnh.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-school-science",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "school-and-learning"
+      ],
+      "title": "The Science Club",
+      "description": "Friends make a simple paper boat at their school club.",
+      "segments": [
+        {
+          "segmentId": "en-a1-school-science-sentence-1",
+          "order": 1,
+          "text": "The science club meets after school.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈsaɪəns klʌb mits ˈæftɚ skul/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Câu lạc bộ khoa học họp sau giờ học.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-school-science-sentence-2",
+          "order": 2,
+          "text": "Mia brings a sheet of paper.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈmiə brɪŋz ə ʃit əv ˈpeɪpɚ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mia mang theo một tờ giấy.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-school-science-sentence-3",
+          "order": 3,
+          "text": "Her friends fold it into a small boat.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hɚ frɛndz foʊld ɪt ˈɪntu ə smɔl boʊt/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Các bạn gấp tờ giấy thành một chiếc thuyền nhỏ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-school-science-sentence-4",
+          "order": 4,
+          "text": "They put the boat in a bowl of water.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ pʊt ðə boʊt ɪn ə boʊl əv ˈwɔtɚ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ thả thuyền vào một bát nước.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-school-science-sentence-5",
+          "order": 5,
+          "text": "The boat floats across the bowl.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə boʊt floʊts əˈkrɔs ðə boʊl/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chiếc thuyền nổi qua bên kia bát.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-school-poster",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "school-and-learning"
+      ],
+      "title": "A Class Poster",
+      "description": "Four classmates create a poster for their classroom.",
+      "segments": [
+        {
+          "segmentId": "en-a1-school-poster-sentence-1",
+          "order": 1,
+          "text": "Four students make a poster together.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/fɔr ˈstudənts meɪk ə ˈpoʊstɚ təˈɡɛðɚ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bốn học sinh cùng làm một tấm áp phích.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-school-poster-sentence-2",
+          "order": 2,
+          "text": "Luis draws a big tree.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/luˈis drɔz ə bɪɡ tri/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Luis vẽ một cái cây lớn.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-school-poster-sentence-3",
+          "order": 3,
+          "text": "Emma writes the title in blue.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈɛmə raɪts ðə ˈtaɪtəl ɪn blu/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Emma viết tiêu đề bằng màu xanh.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-school-poster-sentence-4",
+          "order": 4,
+          "text": "The class puts the poster on the wall.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə klæs pʊts ðə ˈpoʊstɚ ɑn ðə wɔl/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cả lớp treo áp phích lên tường.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-travel-bus",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "travel-and-directions"
+      ],
+      "title": "The Bus to the Museum",
+      "description": "Nina rides a city bus to visit a museum.",
+      "segments": [
+        {
+          "segmentId": "en-a1-travel-bus-sentence-1",
+          "order": 1,
+          "text": "Nina takes the bus to the museum.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈninə teɪks ðə bʌs tə ðə mjuˈziəm/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nina đi xe buýt đến bảo tàng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-travel-bus-sentence-2",
+          "order": 2,
+          "text": "She checks the number on the front.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi tʃɛks ðə ˈnʌmbɚ ɑn ðə frʌnt/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô xem số xe ở phía trước.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-travel-bus-sentence-3",
+          "order": 3,
+          "text": "She sits by the window.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi sɪts baɪ ðə ˈwɪndoʊ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô ngồi cạnh cửa sổ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-travel-bus-sentence-4",
+          "order": 4,
+          "text": "At the museum stop, she gets off.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/æt ðə mjuˈziəm stɑp ʃi ɡɛts ɔf/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đến trạm bảo tàng, cô xuống xe.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-travel-directions",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "travel-and-directions"
+      ],
+      "title": "Where Is the Park?",
+      "description": "Sam asks a friendly shopkeeper for directions to a park.",
+      "segments": [
+        {
+          "segmentId": "en-a1-travel-directions-sentence-1",
+          "order": 1,
+          "text": "Sam wants to find the town park.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/sæm wɑnts tə faɪnd ðə taʊn pɑrk/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sam muốn tìm công viên trong thị trấn.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-travel-directions-sentence-2",
+          "order": 2,
+          "text": "He asks a shopkeeper for help.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi æsks ə ˈʃɑpˌkipɚ fɚ hɛlp/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu hỏi người bán hàng để được giúp đỡ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-travel-directions-sentence-3",
+          "order": 3,
+          "text": "The shopkeeper points to a wide street.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈʃɑpˌkipɚ pɔɪnts tə ə waɪd strit/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Người bán hàng chỉ về một con phố rộng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-travel-directions-sentence-4",
+          "order": 4,
+          "text": "Sam walks straight and sees the park on his left.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/sæm wɔks streɪt ænd siz ðə pɑrk ɑn hɪz lɛft/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sam đi thẳng và thấy công viên ở bên trái.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-travel-train",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "travel-and-directions"
+      ],
+      "title": "A Train to Visit Ella",
+      "description": "Jack and his mother take a train to visit his cousin.",
+      "segments": [
+        {
+          "segmentId": "en-a1-travel-train-sentence-1",
+          "order": 1,
+          "text": "Jack visits his cousin Ella on Saturday.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/dʒæk ˈvɪzɪts hɪz ˈkʌzən ˈɛlə ɑn ˈsætɚˌdeɪ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Jack đến thăm chị họ Ella vào thứ Bảy.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-travel-train-sentence-2",
+          "order": 2,
+          "text": "He and his mother go to the train station.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi ænd hɪz ˈmʌðɚ ɡoʊ tə ðə treɪn ˈsteɪʃən/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu và mẹ đến nhà ga.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-travel-train-sentence-3",
+          "order": 3,
+          "text": "They wait on the platform.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ weɪt ɑn ðə ˈplætˌfɔrm/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai mẹ con chờ trên sân ga.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-travel-train-sentence-4",
+          "order": 4,
+          "text": "Ella waves when the train arrives.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈɛlə weɪvz wɛn ðə treɪn əˈraɪvz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ella vẫy tay khi tàu đến.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-health-dentist",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "health-and-wellbeing"
+      ],
+      "title": "A Visit to the Dentist",
+      "description": "Nora visits the dentist for a regular checkup.",
+      "segments": [
+        {
+          "segmentId": "en-a1-health-dentist-sentence-1",
+          "order": 1,
+          "text": "Nora goes to the dentist with her father.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈnɔrə ɡoʊz tə ðə ˈdɛntɪst wɪð hɚ ˈfɑðɚ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nora đến nha sĩ cùng bố.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-health-dentist-sentence-2",
+          "order": 2,
+          "text": "The dentist looks at her teeth.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈdɛntɪst lʊks æt hɚ tiθ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nha sĩ kiểm tra răng của cô.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-health-dentist-sentence-3",
+          "order": 3,
+          "text": "Nora listens and opens her mouth.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈnɔrə ˈlɪsənz ænd ˈoʊpənz hɚ maʊθ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nora nghe lời và mở miệng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-health-dentist-sentence-4",
+          "order": 4,
+          "text": "The dentist says her teeth look healthy.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈdɛntɪst sɛz hɚ tiθ lʊk ˈhɛlθi/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nha sĩ nói răng cô trông khỏe mạnh.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-health-walk",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "health-and-wellbeing"
+      ],
+      "title": "A Walk with Mom",
+      "description": "Ben and his mother take a short walk in the morning.",
+      "segments": [
+        {
+          "segmentId": "en-a1-health-walk-sentence-1",
+          "order": 1,
+          "text": "Ben walks with his mother before breakfast.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/bɛn wɔks wɪð hɪz ˈmʌðɚ bɪˈfɔr ˈbrɛkfəst/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ben đi bộ cùng mẹ trước bữa sáng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-health-walk-sentence-2",
+          "order": 2,
+          "text": "They follow a path near their home.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ ˈfɑloʊ ə pæθ nɪr ðɛr hoʊm/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ đi theo con đường gần nhà.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-health-walk-sentence-3",
+          "order": 3,
+          "text": "Ben sees a red bird in a tree.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/bɛn siz ə rɛd bɝd ɪn ə tri/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ben nhìn thấy một con chim đỏ trên cây.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-health-walk-sentence-4",
+          "order": 4,
+          "text": "They return home feeling happy.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ rɪˈtɝn hoʊm ˈfilɪŋ ˈhæpi/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai mẹ con về nhà với tâm trạng vui vẻ.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-health-water",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "health-and-wellbeing"
+      ],
+      "title": "Water After the Game",
+      "description": "Mia rests and drinks water after playing soccer.",
+      "segments": [
+        {
+          "segmentId": "en-a1-health-water-sentence-1",
+          "order": 1,
+          "text": "Mia plays soccer with her friends.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈmiə pleɪz ˈsɑkɚ wɪð hɚ frɛndz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mia chơi bóng đá cùng các bạn.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-health-water-sentence-2",
+          "order": 2,
+          "text": "After the game, she feels warm and tired.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈæftɚ ðə ɡeɪm ʃi filz wɔrm ænd ˈtaɪɚd/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau trận đấu, cô thấy nóng và mệt.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-health-water-sentence-3",
+          "order": 3,
+          "text": "She sits in the shade and drinks water.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi sɪts ɪn ðə ʃeɪd ænd drɪŋks ˈwɔtɚ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô ngồi trong bóng râm và uống nước.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-health-water-sentence-4",
+          "order": 4,
+          "text": "Soon, she feels ready to walk home.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/sun ʃi filz ˈrɛdi tə wɔk hoʊm/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chẳng bao lâu, cô thấy khỏe hơn và sẵn sàng đi bộ về nhà.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-nature-seeds",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "nature-and-environment"
+      ],
+      "title": "Seeds on the Balcony",
+      "description": "A family plants seeds and watches them grow.",
+      "segments": [
+        {
+          "segmentId": "en-a1-nature-seeds-sentence-1",
+          "order": 1,
+          "text": "Kai fills a small pot with soil.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/kaɪ fɪlz ə smɔl pɑt wɪð sɔɪl/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Kai cho đất vào một chiếc chậu nhỏ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-nature-seeds-sentence-2",
+          "order": 2,
+          "text": "He puts three seeds in the soil.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi pʊts θri sidz ɪn ðə sɔɪl/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu đặt ba hạt giống vào đất.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-nature-seeds-sentence-3",
+          "order": 3,
+          "text": "His sister gives the pot some water.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hɪz ˈsɪstɚ ɡɪvz ðə pɑt səm ˈwɔtɚ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chị gái tưới một ít nước cho chậu cây.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-nature-seeds-sentence-4",
+          "order": 4,
+          "text": "They place it by a sunny window.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ pleɪs ɪt baɪ ə ˈsʌni ˈwɪndoʊ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai chị em đặt chậu cây cạnh cửa sổ có nắng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-nature-seeds-sentence-5",
+          "order": 5,
+          "text": "A few days later, tiny green leaves appear.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ə fju deɪz ˈleɪtɚ ˈtaɪni ɡrin livz əˈpɪr/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Vài ngày sau, những chiếc lá xanh nhỏ xíu xuất hiện.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-nature-park",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "nature-and-environment"
+      ],
+      "title": "A Cleaner Park",
+      "description": "Neighbors work together to clean a small park.",
+      "segments": [
+        {
+          "segmentId": "en-a1-nature-park-sentence-1",
+          "order": 1,
+          "text": "A small park has paper on the grass.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ə smɔl pɑrk hæz ˈpeɪpɚ ɑn ðə ɡræs/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một công viên nhỏ có giấy trên bãi cỏ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-nature-park-sentence-2",
+          "order": 2,
+          "text": "Mina and her neighbors bring bags.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈminə ænd hɚ ˈneɪbɚz brɪŋ bæɡz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mina và hàng xóm mang theo những chiếc túi.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-nature-park-sentence-3",
+          "order": 3,
+          "text": "They pick up the paper and empty cups.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ pɪk ʌp ðə ˈpeɪpɚ ænd ˈɛmpti kʌps/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ nhặt giấy và những chiếc cốc rỗng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-nature-park-sentence-4",
+          "order": 4,
+          "text": "Soon, the grass looks clean again.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/sun ðə ɡræs lʊks klin əˈɡɛn/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chẳng bao lâu, bãi cỏ lại sạch sẽ.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-nature-recycling",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "nature-and-environment"
+      ],
+      "title": "Recycling at Home",
+      "description": "Leo sorts household items for recycling with his sister.",
+      "segments": [
+        {
+          "segmentId": "en-a1-nature-recycling-sentence-1",
+          "order": 1,
+          "text": "Leo finds empty bottles in the kitchen.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈlioʊ faɪndz ˈɛmpti ˈbɑtəlz ɪn ðə ˈkɪtʃən/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Leo tìm thấy những chai rỗng trong bếp.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-nature-recycling-sentence-2",
+          "order": 2,
+          "text": "He and his sister wash them.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi ænd hɪz ˈsɪstɚ wɑʃ ðɛm/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu và chị gái rửa sạch chúng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-nature-recycling-sentence-3",
+          "order": 3,
+          "text": "They put the bottles in a blue bin.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ pʊt ðə ˈbɑtəlz ɪn ə blu bɪn/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai chị em bỏ chai vào thùng màu xanh.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-nature-recycling-sentence-4",
+          "order": 4,
+          "text": "Their father takes the bin outside.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðɛr ˈfɑðɚ teɪks ðə bɪn ˌaʊtˈsaɪd/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bố mang thùng ra ngoài.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-work-cafe",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "work-and-careers"
+      ],
+      "title": "Alex Opens the Café",
+      "description": "Alex prepares a small café before the first customer arrives.",
+      "segments": [
+        {
+          "segmentId": "en-a1-work-cafe-sentence-1",
+          "order": 1,
+          "text": "Alex works at a small café.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈælɛks wɝks æt ə smɔl kæˈfeɪ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Alex làm việc ở một quán cà phê nhỏ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-work-cafe-sentence-2",
+          "order": 2,
+          "text": "He arrives at seven in the morning.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi əˈraɪvz æt ˈsɛvən ɪn ðə ˈmɔrnɪŋ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu đến lúc bảy giờ sáng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-work-cafe-sentence-3",
+          "order": 3,
+          "text": "He sets out clean cups and spoons.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi sɛts aʊt klin kʌps ænd spunz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu bày những chiếc cốc và thìa sạch.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-work-cafe-sentence-4",
+          "order": 4,
+          "text": "He smiles when the first customer comes in.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi smaɪlz wɛn ðə fɝst ˈkʌstəmɚ kʌmz ɪn/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu mỉm cười khi vị khách đầu tiên bước vào.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-work-bakery",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "work-and-careers"
+      ],
+      "title": "A Morning at the Bakery",
+      "description": "Rosa helps a baker prepare bread for the day.",
+      "segments": [
+        {
+          "segmentId": "en-a1-work-bakery-sentence-1",
+          "order": 1,
+          "text": "Rosa visits her aunt at the bakery.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈroʊzə ˈvɪzɪts hɚ ænt æt ðə ˈbeɪkəri/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Rosa đến thăm dì ở tiệm bánh.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-work-bakery-sentence-2",
+          "order": 2,
+          "text": "Her aunt mixes flour and water.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hɚ ænt ˈmɪksɪz ˈflaʊɚ ænd ˈwɔtɚ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Dì trộn bột mì và nước.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-work-bakery-sentence-3",
+          "order": 3,
+          "text": "Rosa puts small rolls on a tray.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈroʊzə pʊts smɔl roʊlz ɑn ə treɪ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Rosa đặt những chiếc bánh nhỏ lên khay.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-work-bakery-sentence-4",
+          "order": 4,
+          "text": "The warm bread smells good.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə wɔrm brɛd smɛlz ɡʊd/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bánh mì nóng có mùi thơm.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-work-vet",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "work-and-careers"
+      ],
+      "title": "A Visit to the Animal Clinic",
+      "description": "Noah watches a veterinarian care for a small dog.",
+      "segments": [
+        {
+          "segmentId": "en-a1-work-vet-sentence-1",
+          "order": 1,
+          "text": "Noah takes his dog to the animal clinic.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈnoʊə teɪks hɪz dɔɡ tə ði ˈænəməl ˈklɪnɪk/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Noah đưa chó đến phòng khám thú y.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-work-vet-sentence-2",
+          "order": 2,
+          "text": "The veterinarian listens to the dog's heart.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˌvɛtɚəˈnɛriən ˈlɪsənz tə ðə dɔɡz hɑrt/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bác sĩ thú y nghe tim của chú chó.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-work-vet-sentence-3",
+          "order": 3,
+          "text": "She gives the dog a small treat.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi ɡɪvz ðə dɔɡ ə smɔl trit/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bác sĩ cho chú chó một món ăn nhỏ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-work-vet-sentence-4",
+          "order": 4,
+          "text": "Noah thanks her and takes his dog home.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈnoʊə θæŋks hɚ ænd teɪks hɪz dɔɡ hoʊm/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Noah cảm ơn bác sĩ rồi đưa chó về nhà.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-tech-video-call",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "technology"
+      ],
+      "title": "A Video Call with Cousin",
+      "description": "Kim talks to her cousin who lives far away.",
+      "segments": [
+        {
+          "segmentId": "en-a1-tech-video-call-sentence-1",
+          "order": 1,
+          "text": "Kim calls her cousin after dinner.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/kɪm kɔlz hɚ ˈkʌzən ˈæftɚ ˈdɪnɚ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Kim gọi cho chị họ sau bữa tối.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-tech-video-call-sentence-2",
+          "order": 2,
+          "text": "They see each other on the screen.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ si itʃ ˈʌðɚ ɑn ðə skrin/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai chị em nhìn thấy nhau trên màn hình.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-tech-video-call-sentence-3",
+          "order": 3,
+          "text": "Kim shows her a new drawing.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/kɪm ʃoʊz hɚ ə nu ˈdrɔɪŋ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Kim khoe với chị bức vẽ mới.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-tech-video-call-sentence-4",
+          "order": 4,
+          "text": "Her cousin tells her about a sunny day.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hɚ ˈkʌzən tɛlz hɚ əˈbaʊt ə ˈsʌni deɪ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chị họ kể cho Kim nghe về một ngày nắng đẹp.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-tech-tablet",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "technology"
+      ],
+      "title": "A School Project on a Tablet",
+      "description": "Ben uses a tablet to learn about sea animals.",
+      "segments": [
+        {
+          "segmentId": "en-a1-tech-tablet-sentence-1",
+          "order": 1,
+          "text": "Ben uses a tablet for his school project.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/bɛn ˈjuzɪz ə ˈtæblət fɚ hɪz skul ˈprɑdʒɛkt/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ben dùng máy tính bảng cho bài tập ở trường.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-tech-tablet-sentence-2",
+          "order": 2,
+          "text": "He looks at pictures of sea animals.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi lʊks æt ˈpɪktʃɚz əv si ˈænəməlz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu xem hình ảnh các loài vật biển.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-tech-tablet-sentence-3",
+          "order": 3,
+          "text": "He writes three facts in his notebook.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi raɪts θri fækts ɪn hɪz ˈnoʊtˌbʊk/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu viết ba thông tin vào vở.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-tech-tablet-sentence-4",
+          "order": 4,
+          "text": "Then he turns off the tablet.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðɛn hi tɝnz ɔf ðə ˈtæblət/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau đó, cậu tắt máy tính bảng.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-tech-phone",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "technology"
+      ],
+      "title": "A Safe Phone Call",
+      "description": "Emma learns to ask an adult before answering an unknown call.",
+      "segments": [
+        {
+          "segmentId": "en-a1-tech-phone-sentence-1",
+          "order": 1,
+          "text": "Emma's phone rings while she is at home.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈɛməz foʊn rɪŋz waɪl ʃi ɪz æt hoʊm/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Điện thoại của Emma reo khi cô ở nhà.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-tech-phone-sentence-2",
+          "order": 2,
+          "text": "She does not know the number.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi dʌz nɑt noʊ ðə ˈnʌmbɚ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô không biết số điện thoại đó.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-tech-phone-sentence-3",
+          "order": 3,
+          "text": "She asks her father before answering.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ʃi æsks hɚ ˈfɑðɚ bɪˈfɔr ˈænsɚɪŋ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô hỏi bố trước khi nghe máy.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-tech-phone-sentence-4",
+          "order": 4,
+          "text": "He helps her check the call safely.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hi hɛlps hɚ tʃɛk ðə kɔl ˈseɪfli/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bố giúp cô kiểm tra cuộc gọi một cách an toàn.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-culture-lantern-festival",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "culture-and-traditions"
+      ],
+      "title": "The Lantern Festival",
+      "description": "Linh and her family enjoy a local lantern festival.",
+      "segments": [
+        {
+          "segmentId": "en-a1-culture-lantern-festival-sentence-1",
+          "order": 1,
+          "text": "Linh goes to a lantern festival with her family.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/lɪŋ ɡoʊz tə ə ˈlæntɚn ˈfɛstəvəl wɪð hɚ ˈfæməli/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Linh đi lễ hội đèn lồng cùng gia đình.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-culture-lantern-festival-sentence-2",
+          "order": 2,
+          "text": "People carry bright paper lanterns.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈpipəl ˈkæri braɪt ˈpeɪpɚ ˈlæntɚnz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mọi người mang những chiếc đèn lồng giấy rực rỡ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-culture-lantern-festival-sentence-3",
+          "order": 3,
+          "text": "Linh chooses a yellow lantern.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/lɪŋ ˈtʃuzɪz ə ˈjɛloʊ ˈlæntɚn/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Linh chọn một chiếc đèn lồng màu vàng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-culture-lantern-festival-sentence-4",
+          "order": 4,
+          "text": "They watch the lights move through the street.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ wɑtʃ ðə laɪts muv θru ðə strit/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cả nhà ngắm những ánh đèn di chuyển trên phố.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-culture-holiday-meal",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "culture-and-traditions"
+      ],
+      "title": "A Holiday Meal",
+      "description": "A family prepares a special meal for a holiday.",
+      "segments": [
+        {
+          "segmentId": "en-a1-culture-holiday-meal-sentence-1",
+          "order": 1,
+          "text": "The family prepares a holiday meal together.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈfæməli prɪˈpɛrz ə ˈhɑləˌdeɪ mil təˈɡɛðɚ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cả nhà cùng chuẩn bị bữa ăn ngày lễ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-culture-holiday-meal-sentence-2",
+          "order": 2,
+          "text": "Grandma cooks rice and vegetables.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈɡrænmɑ kʊks raɪs ænd ˈvɛdʒtəbəlz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bà nấu cơm và rau củ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-culture-holiday-meal-sentence-3",
+          "order": 3,
+          "text": "The children put plates on the table.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈtʃɪldrən pʊt pleɪts ɑn ðə ˈteɪbəl/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Các bạn nhỏ đặt đĩa lên bàn.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-culture-holiday-meal-sentence-4",
+          "order": 4,
+          "text": "Everyone shares food and stories.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈɛvriˌwʌn ʃɛrz fud ænd ˈstɔriz/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mọi người cùng chia sẻ món ăn và những câu chuyện.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-a1-culture-paper-lantern",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "CEFR",
+        "levelId": "A1",
+        "label": "A1"
+      },
+      "topicIds": [
+        "culture-and-traditions"
+      ],
+      "title": "Making a Paper Lantern",
+      "description": "A child makes a simple paper lantern with an older cousin.",
+      "segments": [
+        {
+          "segmentId": "en-a1-culture-paper-lantern-sentence-1",
+          "order": 1,
+          "text": "Tuan makes a paper lantern with his cousin.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈtwɑn meɪks ə ˈpeɪpɚ ˈlæntɚn wɪð hɪz ˈkʌzən/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tuấn làm đèn lồng giấy cùng anh họ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-culture-paper-lantern-sentence-2",
+          "order": 2,
+          "text": "His cousin folds a red sheet of paper.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/hɪz ˈkʌzən foʊldz ə rɛd ʃit əv ˈpeɪpɚ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Anh họ gấp một tờ giấy màu đỏ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-culture-paper-lantern-sentence-3",
+          "order": 3,
+          "text": "Tuan cuts short lines along the fold.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈtwɑn kʌts ʃɔrt laɪnz əˈlɔŋ ðə foʊld/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tuấn cắt những đường ngắn dọc theo nếp gấp.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-culture-paper-lantern-sentence-4",
+          "order": 4,
+          "text": "They open the paper and add a handle.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðeɪ ˈoʊpən ðə ˈpeɪpɚ ænd æd ə ˈhændəl/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai anh em mở tờ giấy ra rồi gắn quai.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "en-a1-culture-paper-lantern-sentence-5",
+          "order": 5,
+          "text": "The lantern is ready for the evening.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈlæntɚn ɪz ˈrɛdi fɚ ði ˈivnɪŋ/",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chiếc đèn lồng đã sẵn sàng cho buổi tối.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    }
+  ]
+}

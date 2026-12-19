@@ -28,5 +28,11 @@ Sau khi tải mã nguồn, app chạy cục bộ và không cần API, tài kho�
 - Sau khi workflow hoàn tất, trang ở <https://lam00kdd.github.io/lam-reading-studio/>.
 - Lần đầu, chọn **Settings → Pages → Build and deployment → Source → GitHub Actions** rồi chạy workflow. Các lần cập nhật sau tự triển khai; xem log/trạng thái tại tab **Actions**.
 
-Artifact công khai chỉ gồm HTML, CSS, JavaScript và ba logo watermark cần cho app; các hồ sơ QA, clip kiểm tra, tài liệu kiểm tra nội bộ và học liệu/prompt ngoài thư mục `app/` không được đóng gói.
+Artifact công khai gồm HTML, CSS, JavaScript, các gói học liệu nền JSON trong `app/content-packs/` và ba logo watermark cần cho app; các hồ sơ QA, clip kiểm tra, tài liệu kiểm tra nội bộ và học liệu/prompt ngoài thư mục `app/` không được đóng gói.
 
+## Học liệu nền
+
+- Các gói học liệu nền nằm riêng trong `app/content-packs/`; `manifest.json` liệt kê các gói cần nạp. Gói English A1 hiện tại là `en-cefr-a1-core.json`.
+- App tải manifest và từng gói từ cùng thư mục ứng dụng, kiểm tra bằng validator LRP hiện tại rồi ghép vào thư viện khi khởi động. Gói nền không được ghi vào `localStorage` học liệu người dùng; cập nhật app không xóa hoặc ghi đè dữ liệu riêng.
+- Khi bổ sung gói: đặt JSON đã kiểm tra vào `app/content-packs/`, thêm mục vào `manifest.json`, rồi cập nhật danh sách đóng gói trong `.github/workflows/pages.yml` nếu cần mở rộng cấu hình. Tránh dùng `contentId` đã có; loader báo và bỏ qua ID trùng, không ghi đè bài hiện hữu.
+- Các tệp JSON được phục vụ cùng origin nên chạy offline qua web server cục bộ và dùng đường dẫn tương đối đúng trên GitHub Pages.

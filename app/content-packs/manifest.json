@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0.0",
+  "packs": [
+    {
+      "packId": "en-cefr-a1-core",
+      "title": "English A1 Core Reading Pack",
+      "languageId": "en",
+      "levelSystemId": "CEFR",
+      "levelId": "A1",
+      "file": "./en-cefr-a1-core.json"
+    }
+  ]
+}
