@@ -32,8 +32,7 @@ Artifact công khai gồm HTML, CSS, JavaScript, các gói học liệu nền JS
 
 ## Học liệu nền
 
-- Các gói học liệu nền nằm riêng trong `app/content-packs/`; `manifest.json` liệt kê các gói cần nạp.
-- Quy ước cấp độ tiếng Việt: dùng `KNLTV-DNNN` làm levelSystemId và `Bậc 1` đến `Bậc 6` làm levelId; các alias cũ trong học liệu người dùng được chuẩn hóa khi tải. Các gói hiện có: English A1 (`en-cefr-a1-core.json`), English A2 (`en-cefr-a2-core.json`), Chinese HSK 1 (`zh-hans-hsk1-core.json`), Chinese HSK 2 (`zh-hans-hsk2-core.json`), Japanese JLPT N5 (`ja-jlpt-n5-core.json`) và Tiếng Việt Bậc 1 (`vi-l1-core.json`).
+- Các gói học liệu core nằm riêng trong `app/content-packs/`; `manifest.json` liệt kê các gói cần nạp. Các gói hiện có: English CEFR A1/A2, Chinese HSK 1/2, Japanese JLPT N5 và Vietnamese KNLTV-DNNN Bậc 1. `app/data.js` chỉ giữ hồ sơ ngôn ngữ, không chứa bài đọc mẫu song song.
 - Gói Chinese HSK 2 gồm 30 bài, mỗi bài 5 câu tiếng Trung, có Pinyin và bản dịch tiếng Việt.
 - App tải manifest và từng gói từ cùng thư mục ứng dụng, kiểm tra bằng validator LRP hiện tại rồi ghép vào thư viện khi khởi động. Gói nền không được ghi vào `localStorage` học liệu người dùng; cập nhật app không xóa hoặc ghi đè dữ liệu riêng.
 - Khi bổ sung gói: đặt JSON đã kiểm tra vào `app/content-packs/`, thêm mục vào `manifest.json`, rồi cập nhật danh sách đóng gói trong `.github/workflows/pages.yml` nếu cần mở rộng cấu hình. Tránh dùng `contentId` đã có; loader báo và bỏ qua ID trùng, không ghi đè bài hiện hữu.

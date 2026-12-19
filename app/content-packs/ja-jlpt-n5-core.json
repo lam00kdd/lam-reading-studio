@@ -29,7 +29,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "daily-routine"
@@ -135,7 +135,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "daily-routine"
@@ -241,7 +241,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "daily-routine"
@@ -347,7 +347,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "family-and-friends"
@@ -453,7 +453,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "family-and-friends"
@@ -559,7 +559,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "family-and-friends"
@@ -665,7 +665,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "food-and-cooking"
@@ -771,7 +771,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "food-and-cooking"
@@ -877,7 +877,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "food-and-cooking"
@@ -983,7 +983,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "school-and-learning"
@@ -1089,7 +1089,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "school-and-learning"
@@ -1195,7 +1195,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "school-and-learning"
@@ -1301,7 +1301,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "travel-and-directions"
@@ -1407,7 +1407,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "travel-and-directions"
@@ -1513,7 +1513,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "travel-and-directions"
@@ -1619,7 +1619,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "health-and-wellbeing"
@@ -1725,7 +1725,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "health-and-wellbeing"
@@ -1831,7 +1831,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "health-and-wellbeing"
@@ -1937,7 +1937,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "nature-and-environment"
@@ -2043,7 +2043,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "nature-and-environment"
@@ -2149,7 +2149,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "nature-and-environment"
@@ -2255,7 +2255,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "work-and-careers"
@@ -2361,7 +2361,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "work-and-careers"
@@ -2467,7 +2467,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "work-and-careers"
@@ -2573,7 +2573,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "technology"
@@ -2679,7 +2679,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "technology"
@@ -2785,7 +2785,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "technology"
@@ -2891,7 +2891,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "culture-and-traditions"
@@ -2997,7 +2997,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "culture-and-traditions"
@@ -3103,7 +3103,7 @@
       "levelRef": {
         "levelSystemId": "JLPT",
         "levelId": "N5",
-        "label": "JLPT N5"
+        "label": "N5"
       },
       "topicIds": [
         "culture-and-traditions"

@@ -57,6 +57,26 @@ export function validatePack(pack) {
   return {errors,warnings,items};
 }
 
+export function normalizeLevelMetadata(languageId, levelSystemId, levelId) {
+  const systemByLanguage = {en:'CEFR','zh-Hans':'HSK',ja:'JLPT',vi:'KNLTV-DNNN'};
+  const canonicalSystem = systemByLanguage[languageId] || levelSystemId || 'Custom';
+  let canonicalId = String(levelId ?? '').trim().replace(/\s+/g, ' ');
+  if (languageId === 'en') {
+    canonicalId = canonicalId.replace(/^CEFR\s*[·:–-]?\s*/i, '').toUpperCase();
+  } else if (languageId === 'zh-Hans') {
+    const match = canonicalId.match(/^(?:HSK\s*)?([1-6])$/i);
+    if (match) canonicalId = `HSK ${match[1]}`;
+  } else if (languageId === 'ja') {
+    const match = canonicalId.match(/^(?:JLPT\s*)?N?([1-5])$/i);
+    if (match) canonicalId = `N${match[1]}`;
+  } else if (languageId === 'vi') {
+    canonicalId = canonicalId.replace(/^LAM-VI-READING\s*[·:–-]\s*/i, '').replace(/^Bậc\s*/i, '').replace(/^L(?=\d)/i, '');
+    const match = canonicalId.match(/^([1-6])$/);
+    if (match) canonicalId = `Bậc ${match[1]}`;
+  }
+  return { levelSystemId: canonicalSystem, levelId: canonicalId || String(levelId ?? '').trim() };
+}
+
 export function packToLessons(pack) {
-  return pack.contents.map(c=>({contentId:c.contentId,revision:c.revision,languageId:c.languageId,title:c.title,levelSystem:c.levelRef?.levelSystemId||pack.levelSystems.find(x=>x?.languageId===c.languageId)?.levelSystemId||'Custom',levelId:c.levelRef?.label||c.levelRef?.levelId||'—',topicIds:c.topicIds||[],topicLabels:(c.topicIds||[]).map(x=>x.replaceAll('-',' ')),description:c.description||c.segments.map(x=>x.text).join(' ').slice(0,110),illustrationPrompt:c.illustrationPrompt||c.imageDescription||'',provenance:c.provenance?.sourceDescription||c.provenance?.sourceType||'Imported LRP',userCreated:true,technicalStatus:'not-validated',review:c.review?.contentStatus||'unreviewed',rights:c.review?.rightsStatus||'unknown',segments:[...c.segments].sort((a,b)=>a.order-b.order)}));
+  return pack.contents.map(c=>{const level=normalizeLevelMetadata(c.languageId,c.levelRef?.levelSystemId||pack.levelSystems.find(x=>x?.languageId===c.languageId)?.levelSystemId||'Custom',c.levelRef?.levelId||c.levelRef?.label||'—');return {contentId:c.contentId,revision:c.revision,languageId:c.languageId,title:c.title,levelSystem:level.levelSystemId,levelId:level.levelId,topicIds:c.topicIds||[],topicLabels:(c.topicIds||[]).map(x=>x.replaceAll('-',' ')),description:c.description||c.segments.map(x=>x.text).join(' ').slice(0,110),illustrationPrompt:c.illustrationPrompt||c.imageDescription||'',provenance:c.provenance?.sourceDescription||c.provenance?.sourceType||'Imported LRP',userCreated:true,technicalStatus:'not-validated',review:c.review?.contentStatus||'unreviewed',rights:c.review?.rightsStatus||'unknown',segments:[...c.segments].sort((a,b)=>a.order-b.order)}});
 }
