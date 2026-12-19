@@ -1,0 +1,2696 @@
+{
+  "schemaVersion": "1.0.0",
+  "pack": {
+    "packId": "vi-l1-core",
+    "packVersion": "1.0.0",
+    "title": "Tiếng Việt Bậc 1 · Bộ đọc cốt lõi",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languages": [
+    "vi",
+    "en"
+  ],
+  "levelSystems": [
+    {
+      "levelSystemId": "LAM-VI-READING",
+      "languageId": "vi"
+    }
+  ],
+  "contents": [
+    {
+      "contentId": "VI-L1-CORE-01",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "daily-routine"
+      ],
+      "title": "Nắng sớm bên cửa sổ",
+      "description": "Một buổi sáng nhẹ nhàng bắt đầu trong căn nhà nhỏ.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-01-01",
+          "order": 1,
+          "text": "Tiếng chuông báo thức vang lên khi nắng vừa chạm cửa sổ.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "The alarm rings just as the sunlight touches the window.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc nhẹ câu mở đầu, rồi nhấn vào “nắng vừa chạm cửa sổ”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-01-02",
+          "order": 2,
+          "text": "Em gấp chăn ngay ngắn và mở cửa đón gió mát.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "I fold my blanket neatly and open the window to welcome the cool breeze.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt nhẹ sau “ngay ngắn”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-01-03",
+          "order": 3,
+          "text": "Mùi bánh mì thơm lan từ căn bếp của mẹ.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "The warm smell of bread spreads from the kitchen where my mother is.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn ấm ở cụm “mùi bánh mì thơm”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-01-04",
+          "order": 4,
+          "text": "Một ngày mới bắt đầu thật bình yên.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "A new day begins peacefully.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Hạ giọng ở cuối câu."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-02",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "daily-routine"
+      ],
+      "title": "Chiếc ô màu xanh",
+      "description": "Một cơn mưa bất chợt làm thay đổi đường về nhà.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-02-01",
+          "order": 1,
+          "text": "Tan học, em nhìn thấy mây đen kéo đến từ phía xa.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "After school, I see dark clouds gathering in the distance.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc chậm ở đoạn “kéo đến từ phía xa”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-02-02",
+          "order": 2,
+          "text": "Em mở chiếc ô màu xanh và bước qua con đường ướt.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "I open my blue umbrella and walk along the wet road.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn vào “chiếc ô màu xanh”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-02-03",
+          "order": 3,
+          "text": "Những giọt mưa gõ nhịp trên tán ô như tiếng trống nhỏ.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Raindrops tap on the umbrella like tiny drums.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc câu này với nhịp vui, rõ hình ảnh."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-02-04",
+          "order": 4,
+          "text": "Về đến nhà, em nghe tiếng mưa mà thấy lòng thật dễ chịu.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "When I get home, the sound of rain makes me feel at ease.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt trước “mà thấy lòng”."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-03",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "daily-routine"
+      ],
+      "title": "Bữa cơm cuối ngày",
+      "description": "Một gia đình quây quần sau một ngày bận rộn.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-03-01",
+          "order": 1,
+          "text": "Khi trời vừa tối, cả nhà cùng ngồi bên mâm cơm.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "As evening falls, the whole family gathers around the dinner table.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn nhẹ ở “cả nhà cùng ngồi”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-03-02",
+          "order": 2,
+          "text": "Bố kể chuyện vui ở nơi làm việc, còn em kể về giờ ra chơi.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Dad shares a funny story from work, and I talk about recess.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt tự nhiên ở từ “còn”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-03-03",
+          "order": 3,
+          "text": "Mẹ gắp cho mọi người những miếng cá thơm ngon.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Mom serves everyone delicious pieces of fish.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc với giọng ấm áp."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-03-04",
+          "order": 4,
+          "text": "Tiếng cười làm căn phòng nhỏ trở nên thật gần gũi.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Laughter makes the small room feel warm and close.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết câu dịu dàng."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-04",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "family-and-friends"
+      ],
+      "title": "Bà kể chuyện ngày xưa",
+      "description": "Một buổi chiều nghe bà kể chuyện bên hiên nhà.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-04-01",
+          "order": 1,
+          "text": "Chiều nay, em ngồi cạnh bà dưới hiên nhà.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "This afternoon, I sit beside Grandma on the porch.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc chậm, êm ở câu mở đầu."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-04-02",
+          "order": 2,
+          "text": "Bà kể về con đường làng khi bà còn nhỏ.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "She tells me about the village road from her childhood.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn vào “khi bà còn nhỏ”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-04-03",
+          "order": 3,
+          "text": "Ngày ấy, con đường chưa có đèn và hai bên đầy cỏ xanh.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Back then, the road had no lights and was lined with green grass.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt sau “đèn”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-04-04",
+          "order": 4,
+          "text": "Em thích nghe chuyện cũ vì trong đó có cả tuổi thơ của bà.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "I love hearing old stories because they hold Grandma’s childhood.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn tình cảm ở “tuổi thơ của bà”."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-05",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "family-and-friends"
+      ],
+      "title": "Người bạn mới",
+      "description": "Hai bạn nhỏ bắt đầu làm quen trong giờ ra chơi.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-05-01",
+          "order": 1,
+          "text": "Trong giờ ra chơi, em thấy một bạn mới đứng một mình.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "During recess, I see a new student standing alone.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc nhẹ, thể hiện sự quan tâm."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-05-02",
+          "order": 2,
+          "text": "Em mỉm cười và hỏi bạn có muốn chơi cùng không.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "I smile and ask if they would like to play with us.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn vào lời mời thân thiện."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-05-03",
+          "order": 3,
+          "text": "Bạn gật đầu, rồi cùng chúng em chuyền quả bóng đỏ.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "The student nods and joins us in passing a red ball.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc câu với nhịp tươi vui."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-05-04",
+          "order": 4,
+          "text": "Cuối buổi, chúng em đã có thêm một người bạn.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "By the end of recess, we have made a new friend.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết câu vui và ấm."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-06",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "family-and-friends"
+      ],
+      "title": "Lá thư gửi chị",
+      "description": "Một em nhỏ viết thư hỏi thăm chị gái ở xa.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-06-01",
+          "order": 1,
+          "text": "Chị gái đang học ở một thành phố rất xa.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "My older sister is studying in a faraway city.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc chậm, rõ ở “rất xa”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-06-02",
+          "order": 2,
+          "text": "Tối nay, em ngồi vào bàn và viết thư hỏi thăm chị.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Tonight, I sit at my desk and write to ask how she is.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn từ “hỏi thăm”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-06-03",
+          "order": 3,
+          "text": "Em kể rằng cây hoa trước nhà đã nở thêm nhiều bông mới.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "I tell her that the flowers in front of our house have bloomed again.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc dịu ở hình ảnh “nhiều bông mới”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-06-04",
+          "order": 4,
+          "text": "Em mong sớm nhận được thư để biết chị vẫn khỏe và vui.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "I hope to hear from her soon and know that she is well and happy.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết câu với giọng mong chờ."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-07",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "food-and-cooking"
+      ],
+      "title": "Nồi canh của bà",
+      "description": "Bà nấu món canh rau thơm ngon cho cả nhà.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-07-01",
+          "order": 1,
+          "text": "Bà đặt chiếc nồi nhỏ lên bếp từ lúc trời còn sớm.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Grandma puts a small pot on the stove early in the morning.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc chậm, êm."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-07-02",
+          "order": 2,
+          "text": "Bà rửa rau, cắt cà rốt rồi thả vào nồi nước đang sôi.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "She washes vegetables, cuts carrots, and adds them to the boiling water.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt theo các hành động."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-07-03",
+          "order": 3,
+          "text": "Mùi canh thơm lan khắp gian bếp.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "The fragrant soup fills the kitchen with its aroma.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn vào “thơm lan khắp”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-07-04",
+          "order": 4,
+          "text": "Ai cũng muốn ăn thêm một bát nữa.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Everyone wants to have another bowl.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc vui, nhẹ nhàng."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-08",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "food-and-cooking"
+      ],
+      "title": "Chiếc bánh bị méo",
+      "description": "Hai anh em cùng làm bánh và học cách vui với sai sót.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-08-01",
+          "order": 1,
+          "text": "Cuối tuần, hai anh em quyết định làm bánh quy.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "At the weekend, the two siblings decide to make cookies.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn vào “quyết định”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-08-02",
+          "order": 2,
+          "text": "Anh trộn bột, còn em dùng khuôn tạo hình ngôi sao.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "My brother mixes the dough while I cut out star shapes.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt ở “còn em”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-08-03",
+          "order": 3,
+          "text": "Mẻ bánh đầu tiên hơi méo nhưng thơm lừng.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "The first batch is a little misshapen but smells wonderful.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn đối lập “hơi méo nhưng thơm lừng”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-08-04",
+          "order": 4,
+          "text": "Chúng em nhìn nhau rồi bật cười, sau đó ăn hết bánh.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "We look at each other, laugh, and then eat all the cookies.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết bằng giọng vui."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-09",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "food-and-cooking"
+      ],
+      "title": "Ly nước chanh mát",
+      "description": "Một ly nước chanh giúp người làm vườn giải khát.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-09-01",
+          "order": 1,
+          "text": "Trưa hè, bố vừa làm vườn xong và mồ hôi lấm tấm trên trán.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "On a summer noon, Dad finishes gardening with beads of sweat on his forehead.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc chậm, nhấn “trưa hè”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-09-02",
+          "order": 2,
+          "text": "Em vắt chanh vào ly, thêm nước mát và một ít đường.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "I squeeze lemon into a glass, add cool water, and stir in a little sugar.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc rõ theo từng bước."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-09-03",
+          "order": 3,
+          "text": "Bố uống một ngụm rồi mỉm cười thật tươi.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Dad takes a sip and smiles brightly.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn vào “mỉm cười thật tươi”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-09-04",
+          "order": 4,
+          "text": "Ly nước nhỏ làm buổi trưa nóng trở nên dễ chịu hơn.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "The simple drink makes the hot afternoon more pleasant.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết êm."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-10",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "school-and-learning"
+      ],
+      "title": "Bài toán khó",
+      "description": "Một học sinh kiên trì tìm cách giải bài toán.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-10-01",
+          "order": 1,
+          "text": "Trong giờ Toán, cô giáo viết một bài toán lên bảng.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "In math class, the teacher writes a problem on the board.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc rõ ràng."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-10-02",
+          "order": 2,
+          "text": "Em đọc đề hai lần nhưng vẫn chưa tìm ra cách giải.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "I read it twice but still cannot find a solution.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt trước “nhưng”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-10-03",
+          "order": 3,
+          "text": "Em thử vẽ hình, rồi chợt nhận ra điều mình đã bỏ sót.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "I try drawing a picture and suddenly notice what I missed.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn vào “chợt nhận ra”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-10-04",
+          "order": 4,
+          "text": "Khi tìm được đáp án, em thấy sự kiên trì thật có ích.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "When I find the answer, I see how useful persistence can be.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết tự tin."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-11",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "school-and-learning"
+      ],
+      "title": "Góc sách của lớp",
+      "description": "Các bạn cùng sắp xếp một góc đọc sách nhỏ.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-11-01",
+          "order": 1,
+          "text": "Lớp em có một góc sách cạnh cửa sổ.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Our class has a reading corner by the window.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc sáng, thân thiện."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-11-02",
+          "order": 2,
+          "text": "Mỗi bạn mang đến một cuốn sách mình yêu thích.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Each student brings a book they love.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn vào “mỗi bạn”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-11-03",
+          "order": 3,
+          "text": "Chúng em xếp sách theo màu bìa và ghi tên người tặng.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "We arrange the books by cover color and write down each donor’s name.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt theo hành động."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-11-04",
+          "order": 4,
+          "text": "Giờ ra chơi, góc nhỏ ấy luôn có bạn đang đọc.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "During recess, someone is always reading in that little corner.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết ấm."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-12",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "school-and-learning"
+      ],
+      "title": "Chiếc hộp bút thất lạc",
+      "description": "Một bạn nhỏ tìm lại hộp bút nhờ sự giúp đỡ của bạn bè.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-12-01",
+          "order": 1,
+          "text": "Trước tiết học, em không thấy hộp bút trong cặp.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Before class, I cannot find my pencil case in my bag.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc thể hiện lo lắng nhẹ."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-12-02",
+          "order": 2,
+          "text": "Em tìm dưới bàn, trong ngăn cặp và cả trên kệ sách.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "I look under the desk, in my bag, and on the bookshelf.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Tăng nhịp nhẹ theo các vị trí."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-12-03",
+          "order": 3,
+          "text": "Một người bạn nhìn thấy hộp bút nằm cạnh cửa sổ.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "A classmate spots it beside the window.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn vào “cạnh cửa sổ”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-12-04",
+          "order": 4,
+          "text": "Em cảm ơn bạn và vui vẻ bắt đầu tiết học.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "I thank my friend and happily begin the lesson.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết nhẹ nhõm."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-13",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "travel-and-directions"
+      ],
+      "title": "Chuyến xe buýt đầu tiên",
+      "description": "Một bạn nhỏ tự đi xe buýt đến nhà sách.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-13-01",
+          "order": 1,
+          "text": "Hôm nay, em tự đi xe buýt đến nhà sách gần trường.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Today, I take the bus by myself to a bookstore near school.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn vào “tự đi”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-13-02",
+          "order": 2,
+          "text": "Em xem số xe trên bảng và hỏi chú tài xế để chắc chắn.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "I check the bus number and ask the driver to make sure.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt sau “bảng”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-13-03",
+          "order": 3,
+          "text": "Khi xe đến đúng trạm, em bước xuống và nhìn quanh.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "When the bus reaches the right stop, I get off and look around.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc nhịp rõ theo hành động."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-13-04",
+          "order": 4,
+          "text": "Em tìm thấy nhà sách ngay bên kia con đường.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "I find the bookstore just across the road.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết vui vì đã tự làm được."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-14",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "travel-and-directions"
+      ],
+      "title": "Đường lên ngọn đồi",
+      "description": "Một gia đình cùng đi bộ lên ngọn đồi xanh.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-14-01",
+          "order": 1,
+          "text": "Sáng Chủ nhật, gia đình em đi bộ lên ngọn đồi phía sau làng.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "On Sunday morning, my family walks up the hill behind our village.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc thoáng, mở rộng."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-14-02",
+          "order": 2,
+          "text": "Đường đi hơi dốc nhưng hai bên có nhiều cây xanh.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "The path is a little steep, but there are many trees along it.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt ở “nhưng”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-14-03",
+          "order": 3,
+          "text": "Mẹ dừng lại chụp ảnh, còn em nghe tiếng chim gọi nhau.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Mom stops to take photos while I listen to birds calling.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn vào “tiếng chim”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-14-04",
+          "order": 4,
+          "text": "Từ trên đồi, mái nhà trong làng trông nhỏ như những chiếc hộp.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "From the hilltop, the village roofs look as small as little boxes.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết với giọng ngạc nhiên."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-15",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "travel-and-directions"
+      ],
+      "title": "Ga tàu đông vui",
+      "description": "Một người mẹ và con gái đón người thân ở nhà ga.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-15-01",
+          "order": 1,
+          "text": "Nhà ga sáng nay đông người nhưng rất trật tự.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "The station is crowded this morning, but everyone is orderly.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc nhịp vừa phải."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-15-02",
+          "order": 2,
+          "text": "Mẹ nắm tay em và nhìn bảng giờ tàu.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Mom holds my hand and checks the train schedule.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn vào hành động “nắm tay”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-15-03",
+          "order": 3,
+          "text": "Khi tàu dừng, cậu em họ bước xuống với chiếc ba lô vàng.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "When the train stops, my cousin steps out with a yellow backpack.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc vui ở “ba lô vàng”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-15-04",
+          "order": 4,
+          "text": "Cả nhà chào nhau rộn ràng rồi cùng ra cổng.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "We greet one another warmly and head to the exit together.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết vui tươi."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-16",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "health-and-wellbeing"
+      ],
+      "title": "Buổi tập thể dục",
+      "description": "Một nhóm bạn tập thể dục nhẹ vào đầu ngày.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-16-01",
+          "order": 1,
+          "text": "Sáng nào, cô Lan cũng tập vài động tác ở sân nhà.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Every morning, Ms. Lan does a few exercises in her yard.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc điềm đạm."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-16-02",
+          "order": 2,
+          "text": "Cô xoay vai, vươn tay rồi hít thở thật sâu.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "She rolls her shoulders, stretches her arms, and takes a deep breath.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt theo nhịp động tác."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-16-03",
+          "order": 3,
+          "text": "Con mèo nhỏ nằm dưới ghế, lim dim nhìn cô.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "A small cat lies under a chair, watching her sleepily.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Giọng vui, nhẹ."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-16-04",
+          "order": 4,
+          "text": "Tập một lúc, cô thấy người khỏe khoắn và tinh thần vui hơn.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "After exercising, she feels healthier and happier.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn “khỏe khoắn”."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-17",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "health-and-wellbeing"
+      ],
+      "title": "Ngày nghỉ ở nhà",
+      "description": "Một ngày nghỉ giúp cơ thể hồi phục sau cơn cảm.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-17-01",
+          "order": 1,
+          "text": "Sáng nay, Nam bị cảm nên xin nghỉ học.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "This morning, Nam has a cold and stays home from school.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc nhẹ, thể hiện sự quan tâm."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-17-02",
+          "order": 2,
+          "text": "Mẹ nấu cháo nóng và nhắc em uống thuốc đúng giờ.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "His mother makes warm porridge and reminds him to take his medicine on time.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn vào “đúng giờ”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-17-03",
+          "order": 3,
+          "text": "Nam nằm nghỉ, nghe tiếng lá xào xạc ngoài hiên.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Nam rests and listens to leaves rustling outside the porch.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc chậm, yên tĩnh."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-17-04",
+          "order": 4,
+          "text": "Đến chiều, em thấy dễ chịu hơn và gọi điện cho bạn.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "By afternoon, he feels better and calls a friend.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết nhẹ nhõm."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-18",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "health-and-wellbeing"
+      ],
+      "title": "Chiếc mũ bảo hiểm",
+      "description": "Một bạn nhỏ nhớ đội mũ bảo hiểm khi đi xe cùng bố.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-18-01",
+          "order": 1,
+          "text": "Trước khi lên xe, bố đưa cho bé An chiếc mũ bảo hiểm.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Before they get on the motorbike, Dad gives little An a helmet.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc rõ, nhấn câu mở đầu."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-18-02",
+          "order": 2,
+          "text": "An đội mũ và cài quai thật chắc.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "An puts it on and fastens the strap securely.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn “thật chắc”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-18-03",
+          "order": 3,
+          "text": "Bố kiểm tra lại rồi mới khởi động xe.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Dad checks it before starting the motorbike.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt nhẹ ở “rồi mới”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-18-04",
+          "order": 4,
+          "text": "Trên đường, An ngồi ngay ngắn và vui vẻ nhìn phố xá.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "On the way, An sits properly and happily watches the streets.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết ấm áp."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-19",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "nature-and-environment"
+      ],
+      "title": "Mầm cây nhỏ",
+      "description": "Một hạt đậu nảy mầm trong chiếc cốc giấy.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-19-01",
+          "order": 1,
+          "text": "Mai gieo một hạt đậu vào chiếc cốc giấy nhỏ.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Mai plants a bean seed in a small paper cup.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc dịu dàng."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-19-02",
+          "order": 2,
+          "text": "Em tưới một ít nước rồi đặt cốc gần cửa sổ.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "She waters it and places the cup near the window.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt theo hai hành động."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-19-03",
+          "order": 3,
+          "text": "Vài ngày sau, một mầm xanh nhú lên khỏi mặt đất.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "A few days later, a green sprout appears above the soil.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn vào “mầm xanh”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-19-04",
+          "order": 4,
+          "text": "Mai reo lên vì cây bé xíu đã bắt đầu lớn.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Mai cheers because the tiny plant has begun to grow.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc vui, tươi."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-20",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "nature-and-environment"
+      ],
+      "title": "Bãi biển sạch",
+      "description": "Những bạn nhỏ nhặt rác sau buổi dã ngoại.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-20-01",
+          "order": 1,
+          "text": "Sau buổi dã ngoại, bãi cát còn lại vài chiếc cốc giấy.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "After the picnic, a few paper cups remain on the sand.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc bình tĩnh, không phê phán."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-20-02",
+          "order": 2,
+          "text": "Nhóm bạn chia nhau nhặt rác và bỏ vào túi lớn.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "The friends collect the litter and put it in a large bag.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn hành động “chia nhau”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-20-03",
+          "order": 3,
+          "text": "Một chú chim biển bay qua rồi đậu trên mỏm đá.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "A seabird flies past and lands on a rock.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt sau “bay qua”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-20-04",
+          "order": 4,
+          "text": "Bãi biển sạch trở lại, ai cũng thấy vui.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "The beach is clean again, and everyone feels happy.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết tích cực."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-21",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "nature-and-environment"
+      ],
+      "title": "Cơn gió đầu mùa",
+      "description": "Một buổi chiều lộng gió trên cánh đồng.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-21-01",
+          "order": 1,
+          "text": "Chiều xuống, cơn gió mát thổi qua cánh đồng lúa.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "At dusk, a cool breeze moves across the rice fields.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc rộng, chậm."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-21-02",
+          "order": 2,
+          "text": "Những bông lúa nghiêng mình, tạo thành từng làn sóng xanh.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "The rice plants bend and form waves of green.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn hình ảnh “làn sóng xanh”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-21-03",
+          "order": 3,
+          "text": "Trên bờ ruộng, bác nông dân dừng tay nhìn trời.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "By the field, a farmer pauses and looks at the sky.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt ở “dừng tay”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-21-04",
+          "order": 4,
+          "text": "Bác mỉm cười vì mùa gặt đang đến gần.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "He smiles because harvest time is near.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết ấm áp."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-22",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "work-and-careers"
+      ],
+      "title": "Cô thợ may khéo tay",
+      "description": "Một cô thợ may sửa chiếc áo cũ thành món đồ vừa vặn.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-22-01",
+          "order": 1,
+          "text": "Cô Hạnh làm việc trong tiệm may nhỏ ở cuối phố.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Ms. Hanh works in a small tailor shop at the end of the street.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc trang trọng, nhẹ."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-22-02",
+          "order": 2,
+          "text": "Cô đo chiếc áo cũ rồi cắt phần vải bị sờn.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "She measures an old shirt and cuts away the worn fabric.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt theo hành động."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-22-03",
+          "order": 3,
+          "text": "Đôi tay cô đưa kim qua lại nhanh và đều.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Her hands move the needle quickly and steadily.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn nhịp đều."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-22-04",
+          "order": 4,
+          "text": "Chiếc áo vừa vặn trở lại, khách hàng vui vẻ cảm ơn cô.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "The shirt fits again, and the customer happily thanks her.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết vui."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-23",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "work-and-careers"
+      ],
+      "title": "Bác bảo vệ trường",
+      "description": "Bác bảo vệ giúp học sinh giữ an toàn ở cổng trường.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-23-01",
+          "order": 1,
+          "text": "Sáng nào, bác bảo vệ cũng mở cổng trường từ sớm.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Every morning, the school guard opens the gate early.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc ấm, tôn trọng."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-23-02",
+          "order": 2,
+          "text": "Bác chào từng bạn nhỏ và nhắc mọi người đi chậm.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "He greets each student and reminds everyone to walk slowly.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn vào lời nhắc thân tình."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-23-03",
+          "order": 3,
+          "text": "Khi trời mưa, bác đứng cạnh cổng giúp các em che cặp sách.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "When it rains, he stands by the gate and helps students cover their bags.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt sau “trời mưa”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-23-04",
+          "order": 4,
+          "text": "Ai đi qua cũng quý nụ cười hiền của bác.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Everyone appreciates his kind smile.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết nhẹ nhàng."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-24",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "work-and-careers"
+      ],
+      "title": "Ngày đầu ở cửa hàng",
+      "description": "Một bạn trẻ học cách phục vụ khách hàng.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-24-01",
+          "order": 1,
+          "text": "Ngày đầu làm thêm, Linh đến cửa hàng sớm hơn giờ hẹn.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "On her first day at work, Linh arrives early at the shop.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn “ngày đầu”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-24-02",
+          "order": 2,
+          "text": "Chị quản lý chỉ cho Linh cách xếp hàng lên kệ.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "The manager shows Linh how to arrange items on the shelves.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc rõ ràng."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-24-03",
+          "order": 3,
+          "text": "Lúc có khách, Linh mỉm cười và chào thật lễ phép.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "When a customer arrives, Linh smiles and greets them politely.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn “lễ phép”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-24-04",
+          "order": 4,
+          "text": "Cuối buổi, chị quản lý khen Linh học việc rất nhanh.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "At the end of the shift, the manager praises Linh for learning quickly.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết tự tin."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-25",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "technology"
+      ],
+      "title": "Chiếc đèn học mới",
+      "description": "Một chiếc đèn bàn giúp việc học buổi tối dễ dàng hơn.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-25-01",
+          "order": 1,
+          "text": "Bố đặt một chiếc đèn bàn mới lên góc học tập.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Dad places a new desk lamp on my study table.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc rõ, vui."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-25-02",
+          "order": 2,
+          "text": "Ánh đèn vàng chiếu sáng trang vở mà không làm chói mắt.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Its warm light brightens my notebook without hurting my eyes.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn vào “ánh đèn vàng”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-25-03",
+          "order": 3,
+          "text": "Em bật đèn và tiếp tục hoàn thành bài tập.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "I turn it on and continue doing my homework.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt trước “và tiếp tục”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-25-04",
+          "order": 4,
+          "text": "Góc học nhỏ trở nên sáng sủa và gọn gàng hơn.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "My little study corner looks brighter and tidier.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết hài lòng."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-26",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "technology"
+      ],
+      "title": "Chiếc máy ảnh của bố",
+      "description": "Một chiếc máy ảnh lưu giữ khoảnh khắc gia đình.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-26-01",
+          "order": 1,
+          "text": "Bố mang chiếc máy ảnh cũ theo trong chuyến đi chơi.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Dad brings his old camera on our outing.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc hoài niệm."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-26-02",
+          "order": 2,
+          "text": "Bố chụp mẹ đang cười bên hàng cây xanh.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "He takes a photo of Mom smiling beside the green trees.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn hình ảnh nụ cười."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-26-03",
+          "order": 3,
+          "text": "Đến lượt em, bố chỉ cách nhìn vào ống kính.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "When it is my turn, Dad shows me how to look through the lens.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt ở “đến lượt em”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-26-04",
+          "order": 4,
+          "text": "Tối về, cả nhà xem lại những bức ảnh thật vui.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "At home that evening, we look through the photos together.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết ấm áp."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-27",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "technology"
+      ],
+      "title": "Tin nhắn quan tâm",
+      "description": "Một tin nhắn ngắn làm người đi xa thấy ấm lòng.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-27-01",
+          "order": 1,
+          "text": "Mẹ đi công tác xa nhà trong vài ngày.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Mom is away on a business trip for a few days.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc chậm, nhẹ."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-27-02",
+          "order": 2,
+          "text": "Buổi tối, em gửi cho mẹ một tin nhắn chúc ngủ ngon.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "That evening, I send her a good-night message.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn “chúc ngủ ngon”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-27-03",
+          "order": 3,
+          "text": "Mẹ trả lời bằng một trái tim nhỏ và lời chúc em học tốt.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "She replies with a little heart and wishes me well at school.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc dịu dàng."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-27-04",
+          "order": 4,
+          "text": "Dù ở xa, mẹ vẫn luôn nhớ đến em.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Even far away, Mom is always thinking of me.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết tình cảm."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-28",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "culture-and-traditions"
+      ],
+      "title": "Gói bánh ngày Tết",
+      "description": "Cả nhà cùng gói bánh trong những ngày cuối năm.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-28-01",
+          "order": 1,
+          "text": "Những ngày giáp Tết, cả nhà quây quần bên chiếc bàn lớn.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "In the days before Tet, the family gathers around a large table.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc tươi vui."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-28-02",
+          "order": 2,
+          "text": "Lá xanh được rửa sạch, gạo nếp được vo thật kỹ.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "The green leaves are washed, and the sticky rice is rinsed well.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt nhịp song song."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-28-03",
+          "order": 3,
+          "text": "Bố gấp lá, mẹ cho đậu, còn em buộc lạt.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Dad folds the leaves, Mom adds the beans, and I tie the strips.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc theo nhịp công việc."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-28-04",
+          "order": 4,
+          "text": "Nồi bánh sôi suốt đêm, mang theo hương vị Tết thân quen.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "The pot simmers all night, filling the air with the familiar scent of Tet.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết ấm áp."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-29",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "culture-and-traditions"
+      ],
+      "title": "Ngày hội ở làng",
+      "description": "Người dân cùng tham gia ngày hội truyền thống.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-29-01",
+          "order": 1,
+          "text": "Sáng nay, sân đình treo nhiều lá cờ đủ màu.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "This morning, the communal courtyard is decorated with colorful flags.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc rộn ràng."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-29-02",
+          "order": 2,
+          "text": "Trẻ em chơi kéo co, còn người lớn chuẩn bị gian hàng.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "Children play tug-of-war while adults prepare the stalls.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Ngắt ở “còn”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-29-03",
+          "order": 3,
+          "text": "Tiếng trống vang lên, mọi người cùng vỗ tay theo nhịp.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "The drums sound, and everyone claps along.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn “tiếng trống vang lên”."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-29-04",
+          "order": 4,
+          "text": "Ngày hội làm con đường làng đông vui hơn mọi ngày.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "The festival makes the village livelier than usual.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết tươi sáng."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "VI-L1-CORE-30",
+      "revision": 1,
+      "languageId": "vi",
+      "levelRef": {
+        "levelSystemId": "LAM-VI-READING",
+        "levelId": "L1",
+        "label": "Bậc 1"
+      },
+      "topicIds": [
+        "culture-and-traditions"
+      ],
+      "title": "Trung thu của em",
+      "description": "Một đêm Trung thu có đèn lồng và tiếng trống lân.",
+      "segments": [
+        {
+          "segmentId": "vi-l1-30-01",
+          "order": 1,
+          "text": "Tối Trung thu, em cầm chiếc đèn cá chép đi quanh sân.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "On Mid-Autumn night, I carry my carp lantern around the yard.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Đọc vui và sáng."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-30-02",
+          "order": 2,
+          "text": "Bạn bè nối thành hàng, vừa đi vừa hát.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "My friends form a line and sing as we walk.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Nhấn vào nhịp vui."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-30-03",
+          "order": 3,
+          "text": "Từ đầu phố, tiếng trống múa lân vang đến gần.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "The lion-dance drums grow louder from the end of the street.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Tăng nhịp một chút."
+          ]
+        },
+        {
+          "segmentId": "vi-l1-30-04",
+          "order": 4,
+          "text": "Ánh đèn rực rỡ làm đêm trăng thêm đáng nhớ.",
+          "annotations": [],
+          "translations": [
+            {
+              "targetLanguageId": "en",
+              "text": "The bright lanterns make the moonlit night unforgettable.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": [
+            "Kết dịu, vui."
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    }
+  ]
+}
