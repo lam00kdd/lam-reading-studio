@@ -1,0 +1,65 @@
+function findJsonObjects(source) {
+  const objects = [];
+  let start = -1;
+  let depth = 0;
+  let inString = false;
+  let escaped = false;
+
+  for (let index = 0; index < source.length; index += 1) {
+    const char = source[index];
+    if (inString) {
+      if (escaped) escaped = false;
+      else if (char === '\\') escaped = true;
+      else if (char === '"') inString = false;
+      continue;
+    }
+    if (char === '"' && depth > 0) {
+      inString = true;
+      continue;
+    }
+    if (char === '{') {
+      if (depth === 0) start = index;
+      depth += 1;
+    } else if (char === '}' && depth > 0) {
+      depth -= 1;
+      if (depth === 0 && start >= 0) {
+        objects.push(source.slice(start, index + 1));
+        start = -1;
+      }
+    }
+  }
+  return objects;
+}
+
+export function parsePastedJson(text) {
+  const source = String(text || '').replace(/^\uFEFF/, '').trim();
+  const candidates = [];
+  const fences = /```(?:json)?\s*([\s\S]*?)```/ig;
+  let match;
+  while ((match = fences.exec(source))) candidates.push(match[1].trim());
+  candidates.push(...findJsonObjects(source));
+  candidates.push(source);
+
+  for (const candidate of candidates) {
+    try {
+      return JSON.parse(candidate);
+    } catch {
+      // Try another fenced or balanced JSON object from the copied response.
+    }
+  }
+
+  let message = 'Không tìm thấy JSON hợp lệ trong nội dung đã dán.';
+  try {
+    JSON.parse(source);
+  } catch (error) {
+    const detail = error?.message || '';
+    const position = Number((detail.match(/position\s+(\d+)/i) || [])[1]);
+    if (Number.isFinite(position)) {
+      const before = source.slice(0, position);
+      const line = before.split('\n').length;
+      const column = position - before.lastIndexOf('\n');
+      message = `JSON không hợp lệ tại dòng ${line}, cột ${column}: ${detail}`;
+    } else if (detail) message = `JSON không hợp lệ: ${detail}`;
+  }
+  throw new Error(message);
+}

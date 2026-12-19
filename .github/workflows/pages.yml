@@ -30,7 +30,7 @@ jobs:
       - name: Prepare static site from app/
         run: |
           mkdir -p _site/assets/watermarks
-          cp app/index.html app/styles.css app/app.js app/data.js app/library-authoring.js app/lrp-validator.js app/recording-adapter.js _site/
+          cp app/index.html app/styles.css app/app.js app/data.js app/library-authoring.js app/lrp-validator.js app/recording-adapter.js app/paste-json.js _site/
           cp app/assets/watermarks/*.png _site/assets/watermarks/
           touch _site/.nojekyll
 

@@ -197,3 +197,5 @@ main{flex:1;min-width:0}
 .teleprompter-visibility-options{display:flex;flex-wrap:wrap;gap:5px 12px;padding-top:7px}
 .teleprompter-visibility-options label{display:flex;align-items:center;gap:4px;color:#294D78;font-size:11px}
 .teleprompter-visibility-options input{margin:0}
+.stage-control-overlay{display:none}
+@media(max-width:760px){.stage-wrap{position:relative}.stage-control-overlay{position:absolute;z-index:5;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(360px,calc(100% - 24px));display:flex;align-items:center;gap:8px;padding:8px;border:1px solid #ffffff66;border-radius:14px;background:#082A63D9;box-shadow:0 5px 18px #082A6340;backdrop-filter:blur(8px)}.stage-control-overlay button{flex:0 0 44px;width:44px;height:44px;border:1px solid #ffffff55;border-radius:10px;background:#ffffff1a;color:#fff;font:700 25px/1 Arial,sans-serif;touch-action:manipulation}.stage-control-overlay button:disabled{opacity:.38}.stage-control-overlay button#stage-record-start{color:#FFC20E}.stage-control-overlay button#stage-record-stop{font-size:19px}.stage-control-spacer{flex:1}}
