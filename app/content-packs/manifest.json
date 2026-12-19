@@ -29,8 +29,8 @@
       "packId": "vi-l1-core",
       "title": "Tiếng Việt Bậc 1 Core Reading Pack",
       "languageId": "vi",
-      "levelSystemId": "LAM-VI-READING",
-      "levelId": "L1",
+      "levelSystemId": "KNLTV-DNNN",
+      "levelId": "Bậc 1",
       "file": "./vi-l1-core.json"
     },
     {
