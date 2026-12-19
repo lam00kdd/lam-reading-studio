@@ -16,6 +16,14 @@
       "levelSystemId": "HSK",
       "levelId": "HSK 1",
       "file": "./zh-hans-hsk1-core.json"
+    },
+    {
+      "packId": "ja-jlpt-n5-core",
+      "title": "日本語 JLPT N5 Core Reading Pack",
+      "languageId": "ja",
+      "levelSystemId": "JLPT",
+      "levelId": "N5",
+      "file": "./ja-jlpt-n5-core.json"
     }
   ]
 }
