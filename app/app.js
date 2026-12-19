@@ -2,7 +2,7 @@ import {samples,languageProfiles,languageNames,topicNames} from './data.js';
 import {validatePack,packToLessons} from './lrp-validator.js';
 import {BrowserRecordingAdapter} from './recording-adapter.js';
 import {setupPromptBuilder,enhanceLibrary,loadIllustration,putIllustration,deleteIllustration} from './library-authoring.js';
-import {parsePastedJson} from './paste-json.js';
+import {parsePastedJson} from './paste-json.js?v=20261219-2';
 
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const escapeHTML=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
