@@ -1,0 +1,3196 @@
+{
+  "schemaVersion": "1.0.0",
+  "pack": {
+    "packId": "zh-hans-hsk1-core",
+    "packVersion": "1.0.0",
+    "title": "中文简体 HSK 1 Core Reading Pack",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languages": [
+    "zh-Hans",
+    "vi"
+  ],
+  "levelSystems": [
+    {
+      "levelSystemId": "HSK",
+      "languageId": "zh-Hans"
+    }
+  ],
+  "contents": [
+    {
+      "contentId": "zh-hsk1-daily-morning",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "daily-routine"
+      ],
+      "title": "小明的早上",
+      "description": "小明早上起床，准备去学校。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-daily-morning-sentence-1",
+          "order": 1,
+          "text": "小明早上七点起床。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Míng zǎoshang qī diǎn qǐchuáng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Minh thức dậy lúc bảy giờ sáng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-daily-morning-sentence-2",
+          "order": 2,
+          "text": "他洗脸，然后刷牙。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā xǐ liǎn, ránhòu shuā yá.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu rửa mặt, sau đó đánh răng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-daily-morning-sentence-3",
+          "order": 3,
+          "text": "他吃面包和鸡蛋。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā chī miànbāo hé jīdàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu ăn bánh mì và trứng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-daily-morning-sentence-4",
+          "order": 4,
+          "text": "他和妈妈一起去学校。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā hé māma yìqǐ qù xuéxiào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu cùng mẹ đi đến trường.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-daily-sunday",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "daily-routine"
+      ],
+      "title": "小红的星期天",
+      "description": "小红星期天和爸爸去公园。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-daily-sunday-sentence-1",
+          "order": 1,
+          "text": "星期天，小红早上九点起床。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xīngqītiān, Xiǎo Hóng zǎoshang jiǔ diǎn qǐchuáng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chủ nhật, Tiểu Hồng thức dậy lúc chín giờ sáng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-daily-sunday-sentence-2",
+          "order": 2,
+          "text": "她和爸爸去公园。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā hé bàba qù gōngyuán.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô bé đi công viên cùng bố.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-daily-sunday-sentence-3",
+          "order": 3,
+          "text": "她在公园里走路。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā zài gōngyuán lǐ zǒulù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô bé đi bộ trong công viên.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-daily-sunday-sentence-4",
+          "order": 4,
+          "text": "中午，她和家人一起吃饭。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Zhōngwǔ, tā hé jiārén yìqǐ chīfàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi trưa, cô bé ăn cơm cùng gia đình.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-daily-evening",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "daily-routine"
+      ],
+      "title": "晚上回家",
+      "description": "小李放学回家，做作业和吃晚饭。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-daily-evening-sentence-1",
+          "order": 1,
+          "text": "小李下午五点回家。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Lǐ xiàwǔ wǔ diǎn huí jiā.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Lý về nhà lúc năm giờ chiều.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-daily-evening-sentence-2",
+          "order": 2,
+          "text": "他先做作业。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā xiān zuò zuòyè.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu làm bài tập trước.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-daily-evening-sentence-3",
+          "order": 3,
+          "text": "然后他和妈妈做饭。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Ránhòu tā hé māma zuò fàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau đó, cậu nấu ăn cùng mẹ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-daily-evening-sentence-4",
+          "order": 4,
+          "text": "晚上十点，他去睡觉。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǎnshang shí diǎn, tā qù shuìjiào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mười giờ tối, cậu đi ngủ.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-family-four",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "family-and-friends"
+      ],
+      "title": "我的一家",
+      "description": "小美介绍她的家人。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-family-four-sentence-1",
+          "order": 1,
+          "text": "我家有四个人。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒ jiā yǒu sì ge rén.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhà tôi có bốn người.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-family-four-sentence-2",
+          "order": 2,
+          "text": "爸爸、妈妈、姐姐和我。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Bàba, māma, jiějie hé wǒ.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Có bố, mẹ, chị gái và tôi.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-family-four-sentence-3",
+          "order": 3,
+          "text": "爸爸喜欢看书。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Bàba xǐhuan kàn shū.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bố thích đọc sách.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-family-four-sentence-4",
+          "order": 4,
+          "text": "我们晚上一起吃饭。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒmen wǎnshang yìqǐ chīfàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi tối, chúng tôi cùng ăn cơm.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-family-friend-home",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "family-and-friends"
+      ],
+      "title": "朋友来我家",
+      "description": "小林的朋友来家里玩。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-family-friend-home-sentence-1",
+          "order": 1,
+          "text": "星期六，我的朋友来我家。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xīngqīliù, wǒ de péngyou lái wǒ jiā.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Thứ Bảy, bạn tôi đến nhà.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-family-friend-home-sentence-2",
+          "order": 2,
+          "text": "我给他一杯水。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒ gěi tā yì bēi shuǐ.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi đưa bạn ấy một cốc nước.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-family-friend-home-sentence-3",
+          "order": 3,
+          "text": "我们一起看书。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒmen yìqǐ kàn shū.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi cùng đọc sách.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-family-friend-home-sentence-4",
+          "order": 4,
+          "text": "然后我们在家说话。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Ránhòu wǒmen zài jiā shuōhuà.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau đó, chúng tôi trò chuyện ở nhà.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-family-park",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "family-and-friends"
+      ],
+      "title": "和朋友去公园",
+      "description": "小王和朋友在公园散步。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-family-park-sentence-1",
+          "order": 1,
+          "text": "小王和朋友去公园。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Wáng hé péngyou qù gōngyuán.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Vương đi công viên với bạn.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-family-park-sentence-2",
+          "order": 2,
+          "text": "他们在公园里走路。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tāmen zài gōngyuán lǐ zǒulù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ đi bộ trong công viên.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-family-park-sentence-3",
+          "order": 3,
+          "text": "朋友给小王一个苹果。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Péngyou gěi Xiǎo Wáng yí ge píngguǒ.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Người bạn đưa Tiểu Vương một quả táo.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-family-park-sentence-4",
+          "order": 4,
+          "text": "他们很高兴。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tāmen hěn gāoxìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ rất vui.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-food-breakfast",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "food-and-cooking"
+      ],
+      "title": "早饭好了",
+      "description": "小美和家人一起吃早饭。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-food-breakfast-sentence-1",
+          "order": 1,
+          "text": "妈妈做好了早饭。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Māma zuò hǎo le zǎofàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mẹ đã chuẩn bị xong bữa sáng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-food-breakfast-sentence-2",
+          "order": 2,
+          "text": "桌子上有鸡蛋和米饭。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Zhuōzi shàng yǒu jīdàn hé mǐfàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trên bàn có trứng và cơm.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-food-breakfast-sentence-3",
+          "order": 3,
+          "text": "爸爸喝茶，我喝牛奶。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Bàba hē chá, wǒ hē niúnǎi.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bố uống trà, tôi uống sữa.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-food-breakfast-sentence-4",
+          "order": 4,
+          "text": "我们一起吃早饭。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒmen yìqǐ chī zǎofàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi cùng ăn sáng.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-food-noodles",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "food-and-cooking"
+      ],
+      "title": "我和姐姐做面条",
+      "description": "姐妹俩一起做午饭。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-food-noodles-sentence-1",
+          "order": 1,
+          "text": "我和姐姐在家做面条。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒ hé jiějie zài jiā zuò miàntiáo.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi và chị gái làm mì ở nhà.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-food-noodles-sentence-2",
+          "order": 2,
+          "text": "姐姐洗菜，我看书。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Jiějie xǐ cài, wǒ kàn shū.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chị gái rửa rau, còn tôi đọc sách.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-food-noodles-sentence-3",
+          "order": 3,
+          "text": "面条做好了。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Miàntiáo zuò hǎo le.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mì đã nấu xong.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-food-noodles-sentence-4",
+          "order": 4,
+          "text": "我们一起吃午饭。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒmen yìqǐ chī wǔfàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi cùng ăn trưa.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-food-fruit-shop",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "food-and-cooking"
+      ],
+      "title": "去商店买水果",
+      "description": "小华和妈妈去商店买水果。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-food-fruit-shop-sentence-1",
+          "order": 1,
+          "text": "我和妈妈去商店买水果。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒ hé māma qù shāngdiàn mǎi shuǐguǒ.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi đi cửa hàng mua trái cây cùng mẹ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-food-fruit-shop-sentence-2",
+          "order": 2,
+          "text": "我们买苹果和香蕉。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒmen mǎi píngguǒ hé xiāngjiāo.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi mua táo và chuối.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-food-fruit-shop-sentence-3",
+          "order": 3,
+          "text": "商店里的人很多。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Shāngdiàn lǐ de rén hěn duō.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trong cửa hàng có nhiều người.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-food-fruit-shop-sentence-4",
+          "order": 4,
+          "text": "回家以后，我们洗水果。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Huí jiā yǐhòu, wǒmen xǐ shuǐguǒ.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Về nhà rồi, chúng tôi rửa trái cây.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-school-chinese-class",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "school-and-learning"
+      ],
+      "title": "汉语课",
+      "description": "学生们在汉语课上听老师说话。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-school-chinese-class-sentence-1",
+          "order": 1,
+          "text": "今天我们有汉语课。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Jīntiān wǒmen yǒu Hànyǔ kè.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay chúng tôi có tiết tiếng Trung.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-school-chinese-class-sentence-2",
+          "order": 2,
+          "text": "老师说汉语。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Lǎoshī shuō Hànyǔ.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Thầy giáo nói tiếng Trung.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-school-chinese-class-sentence-3",
+          "order": 3,
+          "text": "学生听老师说话。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xuésheng tīng lǎoshī shuōhuà.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Học sinh nghe thầy giáo nói.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-school-chinese-class-sentence-4",
+          "order": 4,
+          "text": "下课以后，我问老师一个问题。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xià kè yǐhòu, wǒ wèn lǎoshī yí ge wèntí.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau giờ học, tôi hỏi thầy một câu.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-school-teacher",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "school-and-learning"
+      ],
+      "title": "王老师",
+      "description": "王老师给学生上课。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-school-teacher-sentence-1",
+          "order": 1,
+          "text": "我们的老师姓王。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒmen de lǎoshī xìng Wáng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Thầy giáo của chúng tôi họ Vương.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-school-teacher-sentence-2",
+          "order": 2,
+          "text": "她每天来学校。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā měitiān lái xuéxiào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô ấy đến trường mỗi ngày.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-school-teacher-sentence-3",
+          "order": 3,
+          "text": "她教我们汉语。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā jiāo wǒmen Hànyǔ.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô ấy dạy chúng tôi tiếng Trung.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-school-teacher-sentence-4",
+          "order": 4,
+          "text": "我们喜欢她的课。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒmen xǐhuan tā de kè.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi thích tiết học của cô ấy.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-school-study-together",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "school-and-learning"
+      ],
+      "title": "一起学习",
+      "description": "两个同学一起看书和写字。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-school-study-together-sentence-1",
+          "order": 1,
+          "text": "小林和小李是同学。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Lín hé Xiǎo Lǐ shì tóngxué.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Lâm và Tiểu Lý là bạn học.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-school-study-together-sentence-2",
+          "order": 2,
+          "text": "他们在教室里看书。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tāmen zài jiàoshì lǐ kàn shū.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ đọc sách trong lớp học.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-school-study-together-sentence-3",
+          "order": 3,
+          "text": "小林写字，小李看。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Lín xiě zì, Xiǎo Lǐ kàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Lâm viết chữ, Tiểu Lý xem.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-school-study-together-sentence-4",
+          "order": 4,
+          "text": "他们下午一起回家。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tāmen xiàwǔ yìqǐ huí jiā.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi chiều, họ cùng về nhà.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-travel-bus-school",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "travel-and-directions"
+      ],
+      "title": "坐公共汽车去学校",
+      "description": "小张坐公共汽车上学。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-travel-bus-school-sentence-1",
+          "order": 1,
+          "text": "今天我坐公共汽车去学校。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Jīntiān wǒ zuò gōnggòng qìchē qù xuéxiào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay tôi đi xe buýt đến trường.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-travel-bus-school-sentence-2",
+          "order": 2,
+          "text": "车站在我家前面。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Chēzhàn zài wǒ jiā qiánmiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trạm xe ở phía trước nhà tôi.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-travel-bus-school-sentence-3",
+          "order": 3,
+          "text": "我在车上看见朋友。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒ zài chē shàng kànjiàn péngyou.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi nhìn thấy bạn trên xe.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-travel-bus-school-sentence-4",
+          "order": 4,
+          "text": "我们一起下车。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒmen yìqǐ xià chē.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi cùng xuống xe.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-travel-find-park",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "travel-and-directions"
+      ],
+      "title": "公园在哪里",
+      "description": "小美问路去附近的公园。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-travel-find-park-sentence-1",
+          "order": 1,
+          "text": "我想去公园。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒ xiǎng qù gōngyuán.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi muốn đi công viên.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-travel-find-park-sentence-2",
+          "order": 2,
+          "text": "我问一个人公园在哪里。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒ wèn yí ge rén gōngyuán zài nǎlǐ.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi hỏi một người công viên ở đâu.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-travel-find-park-sentence-3",
+          "order": 3,
+          "text": "他说，公园在学校后面。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā shuō, gōngyuán zài xuéxiào hòumiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Người ấy nói công viên ở phía sau trường học.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-travel-find-park-sentence-4",
+          "order": 4,
+          "text": "我走到学校后面，看见了公园。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒ zǒu dào xuéxiào hòumiàn, kànjiàn le gōngyuán.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi đi đến phía sau trường và nhìn thấy công viên.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-travel-train-grandpa",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "travel-and-directions"
+      ],
+      "title": "坐火车看爷爷",
+      "description": "小雨和妈妈坐火车去看爷爷。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-travel-train-grandpa-sentence-1",
+          "order": 1,
+          "text": "星期六，我和妈妈坐火车去看爷爷。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xīngqīliù, wǒ hé māma zuò huǒchē qù kàn yéye.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Thứ Bảy, tôi đi tàu cùng mẹ để thăm ông.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-travel-train-grandpa-sentence-2",
+          "order": 2,
+          "text": "火车很快。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Huǒchē hěn kuài.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tàu chạy rất nhanh.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-travel-train-grandpa-sentence-3",
+          "order": 3,
+          "text": "爷爷在车站等我们。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Yéye zài chēzhàn děng wǒmen.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ông đợi chúng tôi ở nhà ga.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-travel-train-grandpa-sentence-4",
+          "order": 4,
+          "text": "我们一起回爷爷家。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒmen yìqǐ huí yéye jiā.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi cùng về nhà ông.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-health-doctor",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "health-and-wellbeing"
+      ],
+      "title": "去看医生",
+      "description": "小妹妹不舒服，妈妈带她去看医生。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-health-doctor-sentence-1",
+          "order": 1,
+          "text": "妹妹今天不舒服。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Mèimei jīntiān bù shūfu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay em gái không khỏe.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-health-doctor-sentence-2",
+          "order": 2,
+          "text": "妈妈带她去医院。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Māma dài tā qù yīyuàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mẹ đưa em đến bệnh viện.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-health-doctor-sentence-3",
+          "order": 3,
+          "text": "医生看了看她。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Yīshēng kàn le kàn tā.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bác sĩ khám cho em.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-health-doctor-sentence-4",
+          "order": 4,
+          "text": "医生说，她要多喝水。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Yīshēng shuō, tā yào duō hē shuǐ.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bác sĩ nói em cần uống nhiều nước.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-health-doctor-sentence-5",
+          "order": 5,
+          "text": "妹妹回家睡觉。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Mèimei huí jiā shuìjiào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Em gái về nhà ngủ.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-health-morning-exercise",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "health-and-wellbeing"
+      ],
+      "title": "早上运动",
+      "description": "小东每天早上和朋友跑步。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-health-morning-exercise-sentence-1",
+          "order": 1,
+          "text": "小东每天早上跑步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Dōng měitiān zǎoshang pǎobù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Đông chạy bộ mỗi sáng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-health-morning-exercise-sentence-2",
+          "order": 2,
+          "text": "他的朋友也来公园。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā de péngyou yě lái gōngyuán.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bạn của cậu ấy cũng đến công viên.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-health-morning-exercise-sentence-3",
+          "order": 3,
+          "text": "他们一起跑步和走路。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tāmen yìqǐ pǎobù hé zǒulù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ cùng chạy bộ và đi bộ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-health-morning-exercise-sentence-4",
+          "order": 4,
+          "text": "运动以后，他们很高兴。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Yùndòng yǐhòu, tāmen hěn gāoxìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau khi tập thể dục, họ rất vui.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-health-water",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "health-and-wellbeing"
+      ],
+      "title": "运动以后喝水",
+      "description": "小明打球以后休息和喝水。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-health-water-sentence-1",
+          "order": 1,
+          "text": "小明和朋友打篮球。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Míng hé péngyou dǎ lánqiú.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Minh chơi bóng rổ với bạn.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-health-water-sentence-2",
+          "order": 2,
+          "text": "他们觉得很热。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tāmen juéde hěn rè.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ cảm thấy rất nóng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-health-water-sentence-3",
+          "order": 3,
+          "text": "他们坐下喝水。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tāmen zuò xià hē shuǐ.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ ngồi xuống uống nước.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-health-water-sentence-4",
+          "order": 4,
+          "text": "休息以后，他们回家。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiūxi yǐhòu, tāmen huí jiā.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nghỉ ngơi xong, họ về nhà.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-nature-spring",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "nature-and-environment"
+      ],
+      "title": "春天的花",
+      "description": "春天来了，花园里的花开了。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-nature-spring-sentence-1",
+          "order": 1,
+          "text": "春天来了。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Chūntiān lái le.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mùa xuân đã đến.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-nature-spring-sentence-2",
+          "order": 2,
+          "text": "花园里有很多花和树。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Huāyuán lǐ yǒu hěn duō huā hé shù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trong vườn có nhiều hoa và cây.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-nature-spring-sentence-3",
+          "order": 3,
+          "text": "小丽每天给花喝水。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Lì měitiān gěi huā hē shuǐ.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mỗi ngày Tiểu Lệ tưới nước cho hoa.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-nature-spring-sentence-4",
+          "order": 4,
+          "text": "花很好看。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Huā hěn hǎokàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Những bông hoa rất đẹp.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-nature-clean-park",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "nature-and-environment"
+      ],
+      "title": "公园干净了",
+      "description": "小朋友一起把公园收拾干净。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-nature-clean-park-sentence-1",
+          "order": 1,
+          "text": "公园里有纸和空瓶子。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Gōngyuán lǐ yǒu zhǐ hé kōng píngzi.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trong công viên có giấy và chai rỗng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-nature-clean-park-sentence-2",
+          "order": 2,
+          "text": "小朋友一起捡起它们。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎopéngyou yìqǐ jiǎn qǐ tāmen.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Các bạn nhỏ cùng nhặt chúng lên.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-nature-clean-park-sentence-3",
+          "order": 3,
+          "text": "他们把纸和瓶子放进垃圾箱。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tāmen bǎ zhǐ hé píngzi fàng jìn lājīxiāng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ bỏ giấy và chai vào thùng rác.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-nature-clean-park-sentence-4",
+          "order": 4,
+          "text": "现在公园很干净。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiànzài gōngyuán hěn gānjìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bây giờ công viên rất sạch.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-nature-plant-tree",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "nature-and-environment"
+      ],
+      "title": "我们种树",
+      "description": "一家人一起在学校种树。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-nature-plant-tree-sentence-1",
+          "order": 1,
+          "text": "今天我们在学校种树。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Jīntiān wǒmen zài xuéxiào zhòng shù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay chúng tôi trồng cây ở trường.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-nature-plant-tree-sentence-2",
+          "order": 2,
+          "text": "老师和学生一起做。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Lǎoshī hé xuésheng yìqǐ zuò.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Thầy cô và học sinh cùng làm.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-nature-plant-tree-sentence-3",
+          "order": 3,
+          "text": "小王给树喝水。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Wáng gěi shù hē shuǐ.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Vương tưới nước cho cây.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-nature-plant-tree-sentence-4",
+          "order": 4,
+          "text": "我们希望树长大。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒmen xīwàng shù zhǎng dà.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi mong cây lớn lên.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-work-father",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "work-and-careers"
+      ],
+      "title": "爸爸去工作",
+      "description": "爸爸早上出门去工作，晚上回家。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-work-father-sentence-1",
+          "order": 1,
+          "text": "爸爸每天早上去工作。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Bàba měitiān zǎoshang qù gōngzuò.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bố đi làm mỗi sáng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-work-father-sentence-2",
+          "order": 2,
+          "text": "他在一个商店工作。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā zài yí ge shāngdiàn gōngzuò.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bố làm việc ở một cửa hàng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-work-father-sentence-3",
+          "order": 3,
+          "text": "中午，他和朋友一起吃饭。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Zhōngwǔ, tā hé péngyou yìqǐ chīfàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi trưa, bố ăn cơm cùng bạn.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-work-father-sentence-4",
+          "order": 4,
+          "text": "晚上，他回家看书。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǎnshang, tā huí jiā kàn shū.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi tối, bố về nhà đọc sách.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-work-doctor",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "work-and-careers"
+      ],
+      "title": "王医生",
+      "description": "王医生在医院帮助病人。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-work-doctor-sentence-1",
+          "order": 1,
+          "text": "王医生在医院工作。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wáng yīshēng zài yīyuàn gōngzuò.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bác sĩ Vương làm việc ở bệnh viện.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-work-doctor-sentence-2",
+          "order": 2,
+          "text": "早上，她看很多人。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Zǎoshang, tā kàn hěn duō rén.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi sáng, cô khám cho nhiều người.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-work-doctor-sentence-3",
+          "order": 3,
+          "text": "她问病人哪里不舒服。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā wèn bìngrén nǎlǐ bù shūfu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô hỏi bệnh nhân không khỏe ở đâu.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-work-doctor-sentence-4",
+          "order": 4,
+          "text": "病人说谢谢，王医生笑了。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Bìngrén shuō xièxie, Wáng yīshēng xiào le.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bệnh nhân nói cảm ơn, bác sĩ Vương mỉm cười.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-work-shop",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "work-and-careers"
+      ],
+      "title": "小店里的阿姨",
+      "description": "阿姨在小店工作，给客人买东西。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-work-shop-sentence-1",
+          "order": 1,
+          "text": "我阿姨在一个小店工作。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒ āyí zài yí ge xiǎo diàn gōngzuò.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Dì tôi làm việc ở một cửa hàng nhỏ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-work-shop-sentence-2",
+          "order": 2,
+          "text": "她每天早上开门。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā měitiān zǎoshang kāi mén.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mỗi sáng dì mở cửa hàng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-work-shop-sentence-3",
+          "order": 3,
+          "text": "客人来买东西。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Kèrén lái mǎi dōngxi.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Khách đến mua đồ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-work-shop-sentence-4",
+          "order": 4,
+          "text": "下午，阿姨和我一起回家。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiàwǔ, āyí hé wǒ yìqǐ huí jiā.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi chiều, dì về nhà cùng tôi.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-tech-phone-grandma",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "technology"
+      ],
+      "title": "给奶奶打电话",
+      "description": "小美用电话和奶奶说话。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-tech-phone-grandma-sentence-1",
+          "order": 1,
+          "text": "晚上，我给奶奶打电话。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǎnshang, wǒ gěi nǎinai dǎ diànhuà.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi tối, tôi gọi điện cho bà.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-tech-phone-grandma-sentence-2",
+          "order": 2,
+          "text": "奶奶问我今天怎么样。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Nǎinai wèn wǒ jīntiān zěnmeyàng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bà hỏi hôm nay tôi thế nào.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-tech-phone-grandma-sentence-3",
+          "order": 3,
+          "text": "我说，今天很好。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒ shuō, jīntiān hěn hǎo.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi nói hôm nay rất tốt.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-tech-phone-grandma-sentence-4",
+          "order": 4,
+          "text": "星期天，我去看奶奶。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xīngqītiān, wǒ qù kàn nǎinai.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chủ nhật, tôi đến thăm bà.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-tech-computer",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "technology"
+      ],
+      "title": "用电脑学习",
+      "description": "小明用电脑听汉语和写字。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-tech-computer-sentence-1",
+          "order": 1,
+          "text": "小明用电脑学习汉语。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Míng yòng diànnǎo xuéxí Hànyǔ.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Minh dùng máy tính học tiếng Trung.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-tech-computer-sentence-2",
+          "order": 2,
+          "text": "他听汉语，也看书。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā tīng Hànyǔ, yě kàn shū.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu nghe tiếng Trung và cũng đọc sách.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-tech-computer-sentence-3",
+          "order": 3,
+          "text": "然后他在本子上写字。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Ránhòu tā zài běnzi shàng xiě zì.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau đó, cậu viết chữ vào vở.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-tech-computer-sentence-4",
+          "order": 4,
+          "text": "学习以后，他关电脑。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xuéxí yǐhòu, tā guān diànnǎo.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Học xong, cậu tắt máy tính.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-tech-tv",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "technology"
+      ],
+      "title": "晚上看电视",
+      "description": "一家人晚上一起看电视节目。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-tech-tv-sentence-1",
+          "order": 1,
+          "text": "晚上，我们一家人看电视。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǎnshang, wǒmen yì jiā rén kàn diànshì.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi tối, gia đình tôi cùng xem ti vi.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-tech-tv-sentence-2",
+          "order": 2,
+          "text": "电视上有很多动物。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Diànshì shàng yǒu hěn duō dòngwù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trên ti vi có nhiều loài động vật.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-tech-tv-sentence-3",
+          "order": 3,
+          "text": "弟弟问我，这是哪个动物。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Dìdi wèn wǒ, zhè shì nǎge dòngwù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Em trai hỏi tôi đây là con vật nào.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-tech-tv-sentence-4",
+          "order": 4,
+          "text": "我们一起看，也一起说话。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒmen yìqǐ kàn, yě yìqǐ shuōhuà.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi cùng xem và cùng trò chuyện.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-culture-birthday",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "culture-and-traditions"
+      ],
+      "title": "姐姐的生日",
+      "description": "一家人为姐姐过生日。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-culture-birthday-sentence-1",
+          "order": 1,
+          "text": "今天是姐姐的生日。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Jīntiān shì jiějie de shēngrì.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay là sinh nhật của chị gái.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-culture-birthday-sentence-2",
+          "order": 2,
+          "text": "妈妈买了一个蛋糕。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Māma mǎi le yí ge dàngāo.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mẹ mua một chiếc bánh kem.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-culture-birthday-sentence-3",
+          "order": 3,
+          "text": "我们一起唱歌。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒmen yìqǐ chàng gē.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi cùng hát.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-culture-birthday-sentence-4",
+          "order": 4,
+          "text": "姐姐很高兴。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Jiějie hěn gāoxìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chị gái rất vui.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-culture-spring-festival",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "culture-and-traditions"
+      ],
+      "title": "春节到了",
+      "description": "一家人一起准备春节的晚饭。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-culture-spring-festival-sentence-1",
+          "order": 1,
+          "text": "春节到了，我们很高兴。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Chūnjié dào le, wǒmen hěn gāoxìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tết Nguyên đán đến, chúng tôi rất vui.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-culture-spring-festival-sentence-2",
+          "order": 2,
+          "text": "爸爸和妈妈收拾房间。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Bàba hé māma shōushi fángjiān.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bố mẹ dọn dẹp phòng.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-culture-spring-festival-sentence-3",
+          "order": 3,
+          "text": "奶奶做饺子。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Nǎinai zuò jiǎozi.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bà làm bánh chẻo.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-culture-spring-festival-sentence-4",
+          "order": 4,
+          "text": "晚上，我们一起吃饭。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǎnshang, wǒmen yìqǐ chīfàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi tối, chúng tôi cùng ăn cơm.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hsk1-culture-lantern",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 1",
+        "label": "HSK 1"
+      },
+      "topicIds": [
+        "culture-and-traditions"
+      ],
+      "title": "看灯笼",
+      "description": "小雨和家人晚上去看灯笼。",
+      "segments": [
+        {
+          "segmentId": "zh-hsk1-culture-lantern-sentence-1",
+          "order": 1,
+          "text": "晚上，我和家人去看灯笼。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǎnshang, wǒ hé jiārén qù kàn dēnglong.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi tối, tôi đi xem đèn lồng cùng gia đình.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-culture-lantern-sentence-2",
+          "order": 2,
+          "text": "街上有很多灯。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Jiē shàng yǒu hěn duō dēng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trên phố có rất nhiều đèn.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-culture-lantern-sentence-3",
+          "order": 3,
+          "text": "我看见一个红色的灯笼。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒ kànjiàn yí ge hóngsè de dēnglong.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi nhìn thấy một chiếc đèn lồng màu đỏ.",
+              "status": "unreviewed"
+            }
+          ]
+        },
+        {
+          "segmentId": "zh-hsk1-culture-lantern-sentence-4",
+          "order": 4,
+          "text": "我们一起走回家。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒmen yìqǐ zǒu huí jiā.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi cùng đi bộ về nhà.",
+              "status": "unreviewed"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    }
+  ]
+}

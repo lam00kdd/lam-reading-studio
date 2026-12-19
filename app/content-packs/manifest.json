@@ -8,6 +8,14 @@
       "levelSystemId": "CEFR",
       "levelId": "A1",
       "file": "./en-cefr-a1-core.json"
+    },
+    {
+      "packId": "zh-hans-hsk1-core",
+      "title": "中文简体 HSK 1 Core Reading Pack",
+      "languageId": "zh-Hans",
+      "levelSystemId": "HSK",
+      "levelId": "HSK 1",
+      "file": "./zh-hans-hsk1-core.json"
     }
   ]
 }
