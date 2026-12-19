@@ -17,7 +17,7 @@
   ],
   "levelSystems": [
     {
-      "levelSystemId": "LAM-VI-READING",
+      "levelSystemId": "KNLTV-DNNN",
       "languageId": "vi"
     }
   ],
@@ -27,8 +27,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -116,8 +116,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -205,8 +205,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -294,8 +294,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -383,8 +383,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -472,8 +472,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -561,8 +561,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -650,8 +650,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -739,8 +739,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -828,8 +828,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -917,8 +917,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -1006,8 +1006,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -1095,8 +1095,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -1184,8 +1184,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -1273,8 +1273,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -1362,8 +1362,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -1451,8 +1451,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -1540,8 +1540,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -1629,8 +1629,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -1718,8 +1718,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -1807,8 +1807,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -1896,8 +1896,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -1985,8 +1985,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -2074,8 +2074,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -2163,8 +2163,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -2252,8 +2252,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -2341,8 +2341,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -2430,8 +2430,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -2519,8 +2519,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
@@ -2608,8 +2608,8 @@
       "revision": 1,
       "languageId": "vi",
       "levelRef": {
-        "levelSystemId": "LAM-VI-READING",
-        "levelId": "L1",
+        "levelSystemId": "KNLTV-DNNN",
+        "levelId": "Bậc 1",
         "label": "Bậc 1"
       },
       "topicIds": [
