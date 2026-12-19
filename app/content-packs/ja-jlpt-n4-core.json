@@ -1,0 +1,4826 @@
+{
+  "schemaVersion": "1.0.0",
+  "pack": {
+    "packId": "ja-jlpt-n4-core",
+    "packVersion": "1.0.0",
+    "title": "日本語 JLPT N4 Core Reading Pack",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languages": [
+    "ja",
+    "vi"
+  ],
+  "levelSystems": [
+    {
+      "levelSystemId": "JLPT",
+      "languageId": "ja"
+    }
+  ],
+  "contents": [
+    {
+      "contentId": "JA-JLPT-N4-01",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "daily-routine"
+      ],
+      "title": "雨の日の通勤",
+      "description": "電車の遅れをきっかけに、静かな道を見つけた朝の話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-01-01",
+          "order": 1,
+          "text": "朝、駅へ行くと、電車が十分遅れていました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "あさ、えきへいくと、でんしゃがじゅっぷんおくれていました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Asa, eki e iku to, densha ga juppun okurete imashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi sáng, khi đến ga, tôi thấy tàu bị trễ mười phút.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-01-02",
+          "order": 2,
+          "text": "駅の中は人が多かったので、私は少し心配になりました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "えきのなかはひとがおおかったので、わたしはすこししんぱいになりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Eki no naka wa hito ga ookatta node, watashi wa sukoshi shinpai ni narimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trong ga đông người nên tôi hơi lo.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-01-03",
+          "order": 3,
+          "text": "会社に連絡してから、近くの道を歩いてみることにしました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "かいしゃにれんらくしてから、ちかくのみちをあるいてみることにしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Kaisha ni renraku shite kara, chikaku no michi o aruite miru koto ni shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau khi báo cho công ty, tôi quyết định thử đi bộ trên con đường gần đó.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-01-04",
+          "order": 4,
+          "text": "道の両側には木があり、小さなパン屋も見つかりました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "みちのりょうがわにはきがあり、ちいさなぱんやもみつかりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Michi no ryougawa ni wa ki ga ari, chiisana pan-ya mo mitsukarimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai bên đường có cây, và tôi còn tìm thấy một tiệm bánh nhỏ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-01-05",
+          "order": 5,
+          "text": "少し時間はかかりましたが、気持ちよく会社に着きました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "すこしじかんはかかりましたが、きもちよくかいしゃにつきました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Sukoshi jikan wa kakarimashita ga, kimochi yoku kaisha ni tsukimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Dù mất thêm chút thời gian, tôi vẫn đến công ty với tâm trạng dễ chịu.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-02",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "daily-routine"
+      ],
+      "title": "夕食の準備",
+      "description": "家族と協力しながら、仕事の後に夕食を用意する人の話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-02-01",
+          "order": 1,
+          "text": "今日は帰りが遅くなりそうだったので、昼休みに家族へ連絡しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "きょうはかえりがおそくなりそうだったので、ひるやすみにかぞくへれんらくしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Kyou wa kaeri ga osoku narisou datta node, hiruyasumi ni kazoku e renraku shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay có vẻ tôi sẽ về muộn nên tôi liên lạc với gia đình trong giờ nghỉ trưa.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-02-02",
+          "order": 2,
+          "text": "母は野菜を洗い、弟はテーブルを準備してくれることになりました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "はははやさいをあらい、おとうとはてえぶるをじゅんびしてくれることになりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Haha wa yasai o arai, otouto wa teeburu o junbi shite kureru koto ni narimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mẹ sẽ rửa rau, còn em trai sẽ chuẩn bị bàn ăn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-02-03",
+          "order": 3,
+          "text": "私は帰ってから、魚を焼いてみそ汁を作りました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "わたしはかえってから、さかなをやいてみそしるをつくりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Watashi wa kaette kara, sakana o yaite misoshiru o tsukurimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau khi về nhà, tôi nướng cá và nấu canh miso.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-02-04",
+          "order": 4,
+          "text": "みんなで手伝ったので、思ったより早く夕食ができました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "みんなでてつだったので、おもったよりはやくゆうしょくができました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Minna de tetsudatta node, omotta yori hayaku yuushoku ga dekimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Vì mọi người cùng giúp nên bữa tối xong sớm hơn tôi nghĩ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-02-05",
+          "order": 5,
+          "text": "食事の後、弟が「また一緒に作ろう」と言いました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "しょくじのあと、おとうとが「またいっしょにつくろう」といいました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Shokuji no ato, otouto ga “Mata issho ni tsukurou” to iimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau bữa ăn, em trai nói: “Lần sau mình lại cùng nấu nhé”.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-03",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "daily-routine"
+      ],
+      "title": "朝の予定を変える",
+      "description": "雨とバスの遅れに合わせて、朝の行動を工夫する話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-03-01",
+          "order": 1,
+          "text": "目覚まし時計が鳴る前に、外の雨の音で目が覚めました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "めざましどけいがなるまえに、そとのあめのおとでめがさめました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Mezamashi-dokei ga naru mae ni, soto no ame no oto de me ga samemashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi tỉnh giấc vì tiếng mưa bên ngoài trước khi chuông báo thức reo.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-03-02",
+          "order": 2,
+          "text": "バスの時間を調べると、いつもより十五分遅れていました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "ばすのじかんをしらべると、いつもよりじゅうごふんおくれていました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Basu no jikan o shiraberu to, itsumo yori juugofun okurete imashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Khi xem giờ xe buýt, tôi thấy xe trễ hơn thường lệ mười lăm phút.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-03-03",
+          "order": 3,
+          "text": "朝ご飯を食べながら、今日必要な書類をもう一度確認しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "あさごはんをたべながら、きょうひつようなしょるいをもういちどかくにんしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Asagohan o tabenagara, kyou hitsuyou na shorui o mou ichido kakunin shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Vừa ăn sáng, tôi vừa kiểm tra lại giấy tờ cần cho hôm nay.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-03-04",
+          "order": 4,
+          "text": "雨が少し弱くなってから、かばんに折りたたみ傘を入れて家を出ました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "あめがすこしよわくなってから、かばんにおりたたみがさをいれていえをでました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Ame ga sukoshi yowaku natte kara, kaban ni oritatami-gasa o irete ie o demashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau khi mưa nhỏ đi một chút, tôi bỏ ô gấp vào túi rồi ra khỏi nhà.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-03-05",
+          "order": 5,
+          "text": "予定を変えたおかげで、遅れずに仕事を始められました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "よていをかえたおかげで、おくれずにしごとをはじめられました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Yotei o kaeta okage de, okurezu ni shigoto o hajimeraremashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhờ thay đổi kế hoạch, tôi bắt đầu công việc mà không bị muộn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-04",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "family-and-friends"
+      ],
+      "title": "祖母にスマートフォンを教える",
+      "description": "孫が祖母にスマートフォンの使い方を説明する話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-04-01",
+          "order": 1,
+          "text": "祖母は遠くに住んでいる友達と話したいと言いました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "そぼはとおくにすんでいるともだちとはなしたいといいました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Sobo wa tooku ni sunde iru tomodachi to hanashitai to iimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bà nói muốn trò chuyện với người bạn đang sống ở xa.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-04-02",
+          "order": 2,
+          "text": "そこで私は、スマートフォンで電話をかける方法を教えました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "そこでわたしは、すまあとふぉんででんわをかけるほうほうをおしえました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Soko de watashi wa, sumaatofon de denwa o kakeru houhou o oshiemashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Vì vậy, tôi chỉ bà cách gọi điện bằng điện thoại thông minh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-04-03",
+          "order": 3,
+          "text": "祖母は何度か練習してから、自分で友達に電話をしました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "そぼはなんどかれんしゅうしてから、じぶんでともだちにでんわをしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Sobo wa nando ka renshuu shite kara, jibun de tomodachi ni denwa o shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau khi luyện tập vài lần, bà tự gọi cho bạn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-04-04",
+          "order": 4,
+          "text": "二人は昔の旅行の話をしながら、楽しそうに笑っていました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "ふたりはむかしのりょこうのはなしをしながら、たのしそうにわらっていました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Futari wa mukashi no ryokou no hanashi o shinagara, tanoshisou ni waratte imashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai người vừa kể chuyện chuyến đi ngày xưa vừa cười vui vẻ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-04-05",
+          "order": 5,
+          "text": "祖母は「次は写真も送ってみたい」と言いました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "そぼは「つぎはしゃしんもおくってみたい」といいました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Sobo wa “Tsugi wa shashin mo okutte mitai” to iimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bà nói: “Lần tới bà cũng muốn thử gửi ảnh”.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-05",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "family-and-friends"
+      ],
+      "title": "弟の発表会",
+      "description": "兄が弟の学校発表会を見に行き、励ます話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-05-01",
+          "order": 1,
+          "text": "弟は学校で町について発表することになりました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "おとうとはがっこうでまちについてはっぴょうすることになりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Otouto wa gakkou de machi ni tsuite happyou suru koto ni narimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Em trai tôi sẽ thuyết trình về thị trấn ở trường.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-05-02",
+          "order": 2,
+          "text": "人の前で話すのが苦手なので、毎晩家で練習していました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "ひとのまえではなすのがにがてなので、まいばんいえでれんしゅうしていました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Hito no mae de hanasu no ga nigate na node, maiban ie de renshuu shite imashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Vì không quen nói trước đám đông nên tối nào em cũng luyện ở nhà.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-05-03",
+          "order": 3,
+          "text": "私は聞き役になり、分かりにくいところを一緒に直しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "わたしはききやくになり、わかりにくいところをいっしょになおしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Watashi wa kikiyaku ni nari, wakarinikui tokoro o issho ni naoshimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi làm người nghe và cùng em sửa những chỗ khó hiểu.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-05-04",
+          "order": 4,
+          "text": "発表会の日、弟は少し緊張しましたが、最後まで話せました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "はっぴょうかいのひ、おとうとはすこしきんちょうしましたが、さいごまではなせました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Happyoukai no hi, otouto wa sukoshi kinchou shimashita ga, saigo made hanasemashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm thuyết trình, em hơi căng thẳng nhưng đã nói hết bài.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-05-05",
+          "order": 5,
+          "text": "帰り道、弟は「練習してよかった」と笑いました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "かえりみち、おとうとは「れんしゅうしてよかった」とわらいました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Kaerimichi, otouto wa “Renshuu shite yokatta” to waraimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trên đường về, em cười và nói: “Luyện tập thật đáng công”.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-06",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "family-and-friends"
+      ],
+      "title": "引っ越す友達",
+      "description": "引っ越す友達のために、仲間が小さな送別会を開く話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-06-01",
+          "order": 1,
+          "text": "高校の友達が、来月別の町へ引っ越すことになりました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "こうこうのともだちが、らいげつべつのまちへひっこすことになりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Koukou no tomodachi ga, raigetsu betsu no machi e hikkosu koto ni narimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một người bạn thời trung học sẽ chuyển đến thị trấn khác vào tháng tới.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-06-02",
+          "order": 2,
+          "text": "私たちは忙しい友達のために、土曜日の午後に集まることにしました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "わたしたちはいそがしいともだちのために、どようびのごごにあつまることにしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Watashitachi wa isogashii tomodachi no tame ni, doyoubi no gogo ni atsumaru koto ni shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Vì bạn ấy bận, chúng tôi quyết định gặp nhau vào chiều thứ Bảy.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-06-03",
+          "order": 3,
+          "text": "一人はケーキを買い、もう一人は昔の写真を持ってきました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "ひとりはけえきをかい、もうひとりはむかしのしゃしんをもってきました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Hitori wa keeki o kai, mou hitori wa mukashi no shashin o motte kimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một người mua bánh, người khác mang ảnh cũ đến.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-06-04",
+          "order": 4,
+          "text": "友達は写真を見ながら、みんなで過ごした時間を思い出しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "ともだちはしゃしんをみながら、みんなですごしたじかんをおもいだしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Tomodachi wa shashin o minagara, minna de sugoshita jikan o omoidashimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bạn ấy vừa xem ảnh vừa nhớ lại khoảng thời gian bên mọi người.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-06-05",
+          "order": 5,
+          "text": "離れても連絡を続けようと、私たちは約束しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "はなれてもれんらくをつづけようと、わたしたちはやくそくしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Hanarete mo renraku o tsuzukeyou to, watashitachi wa yakusoku shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi hứa sẽ tiếp tục liên lạc dù sống xa nhau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-07",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "food-and-cooking"
+      ],
+      "title": "季節の野菜でカレー",
+      "description": "旬の野菜を使って、家族でカレーを作る話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-07-01",
+          "order": 1,
+          "text": "母は市場でかぼちゃとにんじんを買ってきました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "はははいちばでかぼちゃとにんじんをかってきました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Haha wa ichiba de kabocha to ninjin o katte kimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mẹ mua bí đỏ và cà rốt ở chợ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-07-02",
+          "order": 2,
+          "text": "今日はその野菜を使ってカレーを作るそうです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "きょうはそのやさいをつかってかれえをつくるそうです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Kyou wa sono yasai o tsukatte karee o tsukuru sou desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nghe nói hôm nay mẹ sẽ dùng những loại rau đó để nấu cà ri.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-07-03",
+          "order": 3,
+          "text": "私は野菜を切り、妹はご飯を炊きました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "わたしはやさいをきり、いもうとはごはんをたきました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Watashi wa yasai o kiri, imouto wa gohan o takimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi cắt rau, còn em gái nấu cơm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-07-04",
+          "order": 4,
+          "text": "カレーが煮えるまで、父は台所を片付けてくれました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "かれえがにえるまで、ちちはだいどころをかたづけてくれました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Karee ga nieru made, chichi wa daidokoro o katazukete kuremashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trong lúc chờ cà ri chín, bố giúp dọn bếp.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-07-05",
+          "order": 5,
+          "text": "みんなで食べると、いつものカレーよりおいしく感じました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "みんなでたべると、いつものかれえよりおいしくかんじました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Minna de taberu to, itsumo no karee yori oishiku kanjimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Khi cả nhà cùng ăn, món cà ri có vẻ ngon hơn mọi khi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-08",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "food-and-cooking"
+      ],
+      "title": "職場のお弁当",
+      "description": "同僚とお弁当を交換しながら、昼休みを楽しむ話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-08-01",
+          "order": 1,
+          "text": "昼休みに、私は自分で作ったお弁当を開けました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "ひるやすみに、わたしはじぶんでつくったおべんとうをあけました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Hiruyasumi ni, watashi wa jibun de tsukutta obentou o akemashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trong giờ nghỉ trưa, tôi mở hộp cơm mình tự chuẩn bị.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-08-02",
+          "order": 2,
+          "text": "同僚の佐藤さんは、家の近くで買ったパンを持っていました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "どうりょうのさとうさんは、いえのちかくでかったぱんをもっていました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Douryou no Satou-san wa, ie no chikaku de katta pan o motte imashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đồng nghiệp Sato mang bánh mì mua gần nhà.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-08-03",
+          "order": 3,
+          "text": "私たちは少しずつ分けて食べながら、最近見た映画の話をしました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "わたしたちはすこしずつわけてたべながら、さいきんみたえいがのはなしをしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Watashitachi wa sukoshi zutsu wakete tabenagara, saikin mita eiga no hanashi o shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi chia nhau mỗi thứ một ít rồi kể về bộ phim mới xem.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-08-04",
+          "order": 4,
+          "text": "佐藤さんはその映画をまだ見ていないので、週末に見ると言いました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "さとうさんはそのえいがをまだみていないので、しゅうまつにみるといいました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Satou-san wa sono eiga o mada mite inai node, shuumatsu ni miru to iimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Vì Sato chưa xem phim nên anh ấy nói sẽ xem vào cuối tuần.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-08-05",
+          "order": 5,
+          "text": "短い休みでしたが、午後の仕事も楽しくできました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "みじかいやすみでしたが、ごごのしごともたのしくできました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Mijikai yasumi deshita ga, gogo no shigoto mo tanoshiku dekimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Dù giờ nghỉ ngắn, tôi vẫn làm việc buổi chiều vui vẻ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-09",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "food-and-cooking"
+      ],
+      "title": "辛くない料理を頼む",
+      "description": "旅行中に店員へ料理の希望を伝える話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-09-01",
+          "order": 1,
+          "text": "旅行先で入った店には、地元の料理がたくさんありました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "りょこうさきではいったみせには、じもとのりょうりがたくさんありました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Ryokousaki de haitta mise ni wa, jimoto no ryouri ga takusan arimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Quán chúng tôi vào khi đi du lịch có nhiều món địa phương.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-09-02",
+          "order": 2,
+          "text": "私は辛い食べ物が苦手なので、店員に相談しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "わたしはからいたべものがにがてなので、てんいんにそうだんしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Watashi wa karai tabemono ga nigate na node, tenin ni soudan shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi không ăn được món cay nên hỏi nhân viên.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-09-03",
+          "order": 3,
+          "text": "店員は辛くない魚料理を教えてくれました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "てんいんはからくないさかなりょうりをおしえてくれました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Tenin wa karakunai sakana-ryouri o oshiete kuremashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhân viên giới thiệu món cá không cay.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-09-04",
+          "order": 4,
+          "text": "料理には地元の野菜も入っていて、とても新鮮でした。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "りょうりにはじもとのやさいもはいっていて、とてもしんせんでした。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Ryouri ni wa jimoto no yasai mo haitte ite, totemo shinsen deshita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Món ăn còn có rau địa phương và rất tươi ngon.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-09-05",
+          "order": 5,
+          "text": "お礼を言うと、店員はおすすめの飲み物も教えてくれました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "おれいをいうと、てんいんはおすすめののみものもおしえてくれました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Orei o iu to, tenin wa osusume no nomimono mo oshiete kuremashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Khi tôi cảm ơn, nhân viên còn giới thiệu đồ uống thích hợp.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-10",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "school-and-learning"
+      ],
+      "title": "図書館の調べもの",
+      "description": "図書館で町の歴史を調べ、発表の準備をする話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-10-01",
+          "order": 1,
+          "text": "社会の授業で、私たちは自分の町について調べることになりました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "しゃかいのじゅぎょうで、わたしたちはじぶんのまちについてしらべることになりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Shakai no jugyou de, watashitachi wa jibun no machi ni tsuite shiraberu koto ni narimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trong giờ xã hội, chúng tôi được giao tìm hiểu về thị trấn của mình.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-10-02",
+          "order": 2,
+          "text": "私は図書館で古い地図と写真を探しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "わたしはとしょかんでふるいちずとしゃしんをさがしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Watashi wa toshokan de furui chizu to shashin o sagashimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi tìm bản đồ và ảnh cũ ở thư viện.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-10-03",
+          "order": 3,
+          "text": "司書の人に聞くと、町の歴史が書かれた本を教えてくれました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "ししょのひとにきくと、まちのれきしがかかれたほんをおしえてくれました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Shisho no hito ni kiku to, machi no rekishi ga kakareta hon o oshiete kuremashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Khi hỏi thủ thư, tôi được giới thiệu cuốn sách viết về lịch sử thị trấn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-10-04",
+          "order": 4,
+          "text": "見つけた情報をノートにまとめ、写真も一枚選びました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "みつけたじょうほうをのおとにまとめ、しゃしんもいちまいえらびました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Mitsuketa jouhou o nooto ni matome, shashin mo ichimai erabimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi ghi tóm tắt thông tin vào vở và chọn một bức ảnh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-10-05",
+          "order": 5,
+          "text": "発表の日、調べたことを友達に分かりやすく説明できました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "はっぴょうのひ、しらべたことをともだちにわかりやすくせつめいできました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Happyou no hi, shirabeta koto o tomodachi ni wakariyasuku setsumei dekimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đến ngày thuyết trình, tôi giải thích điều đã tìm hiểu một cách dễ hiểu cho các bạn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-11",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "school-and-learning"
+      ],
+      "title": "日本語クラブの発表",
+      "description": "日本語クラブの仲間が、発表会のために練習する話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-11-01",
+          "order": 1,
+          "text": "日本語クラブでは、来週の発表会に向けて準備しています。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "にほんごくらぶでは、らいしゅうのはっぴょうかいにむけてじゅんびしています。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Nihongo kurabu de wa, raishuu no happyoukai ni mukete junbi shite imasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Câu lạc bộ tiếng Nhật đang chuẩn bị cho buổi trình bày tuần sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-11-02",
+          "order": 2,
+          "text": "私たちのグループは、日本の学校生活について話すことにしました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "わたしたちのぐるうぷは、にほんのがっこうせいかつについてはなすことにしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Watashitachi no guruupu wa, Nihon no gakkou seikatsu ni tsuite hanasu koto ni shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhóm tôi quyết định nói về cuộc sống học đường ở Nhật Bản.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-11-03",
+          "order": 3,
+          "text": "一人が写真を選び、私は説明の文章を書くことになりました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "ひとりがしゃしんをえらび、わたしはせつめいのぶんしょうをかくことになりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Hitori ga shashin o erabi, watashi wa setsumei no bunshou o kaku koto ni narimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một bạn chọn ảnh, còn tôi viết phần thuyết minh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-11-04",
+          "order": 4,
+          "text": "難しい言葉を使いすぎないように、先生に見てもらいました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "むずかしいことばをつかいすぎないように、せんせいにみてもらいました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Muzukashii kotoba o tsukaisuginai you ni, sensei ni mite moraimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Để không dùng quá nhiều từ khó, chúng tôi nhờ giáo viên xem giúp.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-11-05",
+          "order": 5,
+          "text": "練習を重ねるうちに、みんなの声が前よりはっきりしました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "れんしゅうをかさねるうちに、みんなのこえがまえよりはっきりしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Renshuu o kasaneru uchi ni, minna no koe ga mae yori hakkiri shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Càng luyện tập, giọng nói của mọi người càng rõ hơn trước.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-12",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "school-and-learning"
+      ],
+      "title": "試験の後で",
+      "description": "間違いを見直すことで、次の試験に向けて学ぶ話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-12-01",
+          "order": 1,
+          "text": "試験が終わると、私はすぐに答えを友達と比べました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "しけんがおわると、わたしはすぐにこたえをともだちとくらべました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Shiken ga owaru to, watashi wa sugu ni kotae o tomodachi to kurabemashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Kết thúc bài kiểm tra, tôi lập tức so sánh đáp án với bạn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-12-02",
+          "order": 2,
+          "text": "思っていたより間違いが多く、少しがっかりしました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "おもっていたよりまちがいがおおく、すこしがっかりしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Omotte ita yori machigai ga ooku, sukoshi gakkari shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi sai nhiều hơn dự tính nên hơi thất vọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-12-03",
+          "order": 3,
+          "text": "先生は、間違えた理由を考えることが大切だと言いました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "せんせいは、まちがえたりゆうをかんがえることがたいせつだといいました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Sensei wa, machigaeta riyuu o kangaeru koto ga taisetsu da to iimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Giáo viên nói điều quan trọng là suy nghĩ về lý do mình mắc lỗi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-12-04",
+          "order": 4,
+          "text": "私はノートに分からなかった問題を書き、家でもう一度解きました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "わたしはのおとにわからなかったもんだいをかき、いえでもういちどときました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Watashi wa nooto ni wakaranakatta mondai o kaki, ie de mou ichido tokimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi ghi câu chưa hiểu vào vở rồi về nhà giải lại.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-12-05",
+          "order": 5,
+          "text": "次の試験では、同じ間違いをしないようにしたいです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "つぎのしけんでは、おなじまちがいをしないようにしたいです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Tsugi no shiken de wa, onaji machigai o shinai you ni shitai desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trong bài kiểm tra tới, tôi muốn tránh lặp lại lỗi tương tự.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-13",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "travel-and-directions"
+      ],
+      "title": "乗り換えを間違えた日",
+      "description": "駅で乗り換えを間違えた人が、案内を見て目的地へ向かう話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-13-01",
+          "order": 1,
+          "text": "初めて行く町で、私は電車を乗り換える駅を間違えました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "はじめていくまちで、わたしはでんしゃをのりかえるえきをまちがえました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Hajimete iku machi de, watashi wa densha o norikaeru eki o machigaemashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ở thị trấn lần đầu đến, tôi nhầm ga cần đổi tàu.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-13-02",
+          "order": 2,
+          "text": "次の電車に乗れば戻れるかどうか、駅員に聞きました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "つぎのでんしゃにのればもどれるかどうか、えきいんにききました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Tsugi no densha ni noreba modoreru ka dou ka, ekiin ni kikimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi hỏi nhân viên nhà ga liệu có thể quay lại bằng chuyến kế tiếp không.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-13-03",
+          "order": 3,
+          "text": "駅員は地図を見せながら、正しいホームを教えてくれました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "えきいんはちずをみせながら、ただしいほおむをおしえてくれました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Ekiin wa chizu o misenagara, tadashii hoomu o oshiete kuremashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhân viên vừa chỉ bản đồ vừa hướng dẫn sân ga đúng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-13-04",
+          "order": 4,
+          "text": "私は早めにホームへ行き、もう一度行き先を確認しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "わたしははやめにほおむへいき、もういちどいきさきをかくにんしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Watashi wa hayame ni hoomu e iki, mou ichido ikisaki o kakunin shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi đến sân ga sớm và kiểm tra lại điểm đến.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-13-05",
+          "order": 5,
+          "text": "少し時間はかかりましたが、予定していた場所に着きました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "すこしじかんはかかりましたが、よていしていたばしょにつきました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Sukoshi jikan wa kakarimashita ga, yotei shite ita basho ni tsukimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Dù mất thêm chút thời gian, tôi vẫn đến được nơi dự định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-14",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "travel-and-directions"
+      ],
+      "title": "町の小さな旅館",
+      "description": "旅行者が小さな旅館に泊まり、地元の人から町を教わる話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-14-01",
+          "order": 1,
+          "text": "山の近くにある町へ行き、小さな旅館に泊まりました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "やまのちかくにあるまちへいき、ちいさなりょかんにとまりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Yama no chikaku ni aru machi e iki, chiisana ryokan ni tomarimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi đến thị trấn gần núi và nghỉ tại một quán trọ nhỏ kiểu Nhật.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-14-02",
+          "order": 2,
+          "text": "旅館の人は、朝早く川の近くを歩くと景色がきれいだと教えてくれました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "りょかんのひとは、あさはやくかわのちかくをあるくとけしきがきれいだとおしえてくれました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Ryokan no hito wa, asa hayaku kawa no chikaku o aruku to keshiki ga kirei da to oshiete kuremashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chủ quán trọ bảo rằng đi bộ gần sông vào sáng sớm sẽ ngắm được cảnh đẹp.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-14-03",
+          "order": 3,
+          "text": "次の日、私はその道を歩いてから、町の市場へ行きました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "つぎのひ、わたしはそのみちをあるいてから、まちのいちばへいきました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Tsugi no hi, watashi wa sono michi o aruite kara, machi no ichiba e ikimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm sau, tôi đi trên con đường ấy rồi đến chợ trong thị trấn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-14-04",
+          "order": 4,
+          "text": "市場では、近くの農家が作った野菜や果物が売られていました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "いちばでは、ちかくののうかがつくったやさいやくだものがうられていました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Ichiba de wa, chikaku no nouka ga tsukutta yasai ya kudamono ga urarete imashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ở chợ có bán rau quả do nông dân gần đó trồng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-14-05",
+          "order": 5,
+          "text": "地元の人と話したことで、町のことをもっと知ることができました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "じもとのひととはなしたことで、まちのことをもっとしることができました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Jimoto no hito to hanashita koto de, machi no koto o motto shiru koto ga dekimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhờ trò chuyện với người địa phương, tôi hiểu thêm về thị trấn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-15",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "travel-and-directions"
+      ],
+      "title": "海へ行くバス",
+      "description": "海へ行く途中で切符をなくしたが、運転手に助けられる話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-15-01",
+          "order": 1,
+          "text": "友達と海へ行くため、朝のバスに乗りました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "ともだちとうみへいくため、あさのばすにのりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Tomodachi to umi e iku tame, asa no basu ni norimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi lên chuyến xe buýt buổi sáng để đi biển cùng bạn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-15-02",
+          "order": 2,
+          "text": "途中で切符が見つからなくなり、私はかばんの中を何度も探しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "とちゅうできっぷがみつからなくなり、わたしはかばんのなかをなんどもさがしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Tochuu de kippu ga mitsukaranaku nari, watashi wa kaban no naka o nando mo sagashimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trên đường đi, tôi không tìm thấy vé và lục túi nhiều lần.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-15-03",
+          "order": 3,
+          "text": "運転手に相談すると、乗った場所と時間を聞いてくれました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "うんてんしゅにそうだんすると、のったばしょとじかんをきいてくれました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Untenshu ni soudan suru to, notta basho to jikan o kiite kuremashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Khi tôi hỏi, bác tài hỏi nơi và giờ tôi lên xe.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-15-04",
+          "order": 4,
+          "text": "友達が写真を見せたので、切符を買ったことを確認できました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "ともだちがしゃしんをみせたので、きっぷをかったことをかくにんできました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Tomodachi ga shashin o miseta node, kippu o katta koto o kakunin dekimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bạn tôi đưa ảnh ra nên chúng tôi xác nhận được mình đã mua vé.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-15-05",
+          "order": 5,
+          "text": "安心して海まで行き、帰りは切符をすぐ財布に入れました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "あんしんしてうみまでいき、かえりはきっぷをすぐさいふにいれました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Anshin shite umi made iki, kaeri wa kippu o sugu saifu ni iremashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Yên tâm đi đến biển, lúc về tôi cất vé ngay vào ví.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-16",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "health-and-wellbeing"
+      ],
+      "title": "医者のすすめで散歩",
+      "description": "医者にすすめられて、毎日少しずつ歩くようになった人の話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-16-01",
+          "order": 1,
+          "text": "最近、仕事の後に疲れやすいので、病院へ行きました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "さいきん、しごとのあとにつかれやすいので、びょういんへいきました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Saikin, shigoto no ato ni tsukareyasui node, byouin e ikimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Gần đây tôi hay mệt sau giờ làm nên đã đến bệnh viện.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-16-02",
+          "order": 2,
+          "text": "医者は、無理をしないで毎日少し歩くように言いました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "いしゃは、むりをしないでまいにちすこしあるくようにいいました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Isha wa, muri o shinaide mainichi sukoshi aruku you ni iimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bác sĩ bảo tôi đừng cố quá và hãy đi bộ một chút mỗi ngày.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-16-03",
+          "order": 3,
+          "text": "それから、私は帰宅する前に公園を一周しています。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "それから、わたしはきたくするまえにこうえんをいっしゅうしています。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Sorekara, watashi wa kitaku suru mae ni kouen o isshuu shite imasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Từ đó, trước khi về nhà, tôi đi một vòng công viên.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-16-04",
+          "order": 4,
+          "text": "初めは短い距離でも大変でしたが、少しずつ慣れてきました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "はじめはみじかいきょりでもたいへんでしたが、すこしずつなれてきました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Hajime wa mijikai kyori demo taihen deshita ga, sukoshi zutsu narete kimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ban đầu, dù quãng đường ngắn cũng khó khăn, nhưng tôi dần quen.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-16-05",
+          "order": 5,
+          "text": "歩いた後は気分がよく、夜も前より眠れるようになりました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "あるいたあとはきぶんがよく、よるもまえよりねむれるようになりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Aruita ato wa kibun ga yoku, yoru mo mae yori nemureru you ni narimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau khi đi bộ tôi thấy dễ chịu và ngủ ngon hơn trước.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-17",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "health-and-wellbeing"
+      ],
+      "title": "よく眠るための工夫",
+      "description": "夜の過ごし方を変えて、眠りやすくする工夫を続ける話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-17-01",
+          "order": 1,
+          "text": "私は夜遅くまで動画を見てしまうことがよくありました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "わたしはよるおそくまでどうがをみてしまうことがよくありました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Watashi wa yoru osoku made douga o mite shimau koto ga yoku arimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi thường lỡ xem video đến khuya.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-17-02",
+          "order": 2,
+          "text": "そのため、朝起きるのがつらく、朝ご飯も急いでいました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "そのため、あさおきるのがつらく、あさごはんもいそいでいました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Sono tame, asa okiru no ga tsuraku, asagohan mo isoide imashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Vì vậy, buổi sáng tôi khó thức dậy và ăn sáng vội vàng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-17-03",
+          "order": 3,
+          "text": "今は寝る一時間前にスマートフォンを置くようにしています。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "いまはねるいちじかんまえにすまあとふぉんをおくようにしています。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Ima wa neru ichijikan mae ni sumaatofon o oku you ni shite imasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Giờ tôi cố gắng đặt điện thoại xuống trước khi ngủ một tiếng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-17-04",
+          "order": 4,
+          "text": "代わりに、本を読んだり温かいお茶を飲んだりします。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "かわりに、ほんをよんだりあたたかいおちゃをのんだりします。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Kawari ni, hon o yondari atatakai ocha o nondari shimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Thay vào đó, tôi đọc sách hoặc uống trà ấm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-17-05",
+          "order": 5,
+          "text": "この習慣を続けてから、朝の時間に余裕ができました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "このしゅうかんをつづけてから、あさのじかんによゆうができました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Kono shuukan o tsuzukete kara, asa no jikan ni yoyuu ga dekimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Từ khi duy trì thói quen này, buổi sáng tôi có thêm thời gian.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-18",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "health-and-wellbeing"
+      ],
+      "title": "試合前の準備",
+      "description": "友達と運動する前に、体を温めて水分を取る話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-18-01",
+          "order": 1,
+          "text": "日曜日に、私は友達と市民センターでバドミントンをしました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "にちようびに、わたしはともだちとしみんせんたあでばどみんとんをしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Nichiyoubi ni, watashi wa tomodachi to shimin sentaa de badominton o shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chủ nhật, tôi chơi cầu lông với bạn tại trung tâm cộng đồng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-18-02",
+          "order": 2,
+          "text": "久しぶりに運動するので、始める前にゆっくり体を動かしました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "ひさしぶりにうんどうするので、はじめるまえにゆっくりからだをうごかしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Hisashiburi ni undou suru node, hajimeru mae ni yukkuri karada o ugokashimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Vì lâu rồi mới vận động, chúng tôi khởi động nhẹ trước khi chơi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-18-03",
+          "order": 3,
+          "text": "友達は水を持ってきて、休むたびに飲むようにしました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "ともだちはみずをもってきて、やすむたびにのむようにしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Tomodachi wa mizu o motte kite, yasumu tabi ni nomu you ni shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bạn tôi mang nước và uống mỗi lần nghỉ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-18-04",
+          "order": 4,
+          "text": "試合は思ったより長く続きましたが、二人とも楽しめました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "しあいはおもったよりながくつづきましたが、ふたりともたのしめました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Shiai wa omotta yori nagaku tsuzukimashita ga, futari tomo tanoshimemashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trận đấu kéo dài hơn dự tính nhưng cả hai đều vui.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-18-05",
+          "order": 5,
+          "text": "帰る前に、次は別の友達も誘おうと話しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "かえるまえに、つぎはべつのともだちもさそおうとはなしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Kaeru mae ni, tsugi wa betsu no tomodachi mo sasaou to hanashimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trước khi về, chúng tôi nói lần sau sẽ rủ thêm bạn khác.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-19",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "nature-and-environment"
+      ],
+      "title": "町の公園をきれいにする",
+      "description": "近所の人たちが集まり、公園の落ち葉やごみを片付ける話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-19-01",
+          "order": 1,
+          "text": "日曜日の朝、町の公園で清掃活動がありました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "にちようびのあさ、まちのこうえんでせいそうかつどうがありました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Nichiyoubi no asa, machi no kouen de seisou katsudou ga arimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sáng Chủ nhật, có hoạt động dọn vệ sinh ở công viên thị trấn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-19-02",
+          "order": 2,
+          "text": "近所の人や子どもたちが集まり、道に落ちた葉を集めました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "きんじょのひとやこどもたちがあつまり、みちにおちたはをあつめました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Kinjo no hito ya kodomotachi ga atsumari, michi ni ochita ha o atsumemashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hàng xóm và trẻ em tập trung nhặt lá rụng trên lối đi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-19-03",
+          "order": 3,
+          "text": "私は友達とベンチの下にあったごみを拾いました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "わたしはともだちとべんちのしたにあったごみをひろいました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Watashi wa tomodachi to benchi no shita ni atta gomi o hiroimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi cùng bạn nhặt rác dưới ghế dài.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-19-04",
+          "order": 4,
+          "text": "作業の後、公園は前より明るく見えました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "さぎょうのあと、こうえんはまえよりあかるくみえました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Sagyou no ato, kouen wa mae yori akaruku miemashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau khi dọn dẹp, công viên trông sáng sủa hơn trước.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-19-05",
+          "order": 5,
+          "text": "みんなで使う場所を大切にしたいと、参加した人たちは話していました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "みんなでつかうばしょをたいせつにしたいと、さんかしたひとたちははなしていました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Minna de tsukau basho o taisetsu ni shitai to, sanka shita hitotachi wa hanashite imashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Những người tham gia nói rằng họ muốn trân trọng nơi mọi người cùng sử dụng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-20",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "nature-and-environment"
+      ],
+      "title": "台風が来る前に",
+      "description": "家族が台風の前に必要な物を準備し、近所を助ける話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-20-01",
+          "order": 1,
+          "text": "天気予報によると、夜から強い風と雨が来るそうです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "てんきよほうによると、よるからつよいかぜとあめがくるそうです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Tenki-yohou ni yoru to, yoru kara tsuyoi kaze to ame ga kuru sou desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Theo dự báo thời tiết, từ tối sẽ có gió mạnh và mưa lớn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-20-02",
+          "order": 2,
+          "text": "父は窓の近くに置いてあった鉢を家の中へ入れました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "ちちはまどのちかくにおいてあったはちをいえのなかへいれました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Chichi wa mado no chikaku ni oite atta hachi o ie no naka e iremashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bố đem những chậu cây gần cửa sổ vào trong nhà.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-20-03",
+          "order": 3,
+          "text": "母は懐中電灯や水があるかどうか確認しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "はははかいちゅうでんとうやみずがあるかどうかかくにんしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Haha wa kaichuu-dentou ya mizu ga aru ka dou ka kakunin shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mẹ kiểm tra xem có đèn pin và nước hay không.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-20-04",
+          "order": 4,
+          "text": "私たちは一人で住んでいる隣の人にも準備を知らせました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "わたしたちはひとりですんでいるとなりのひとにもじゅんびをしらせました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Watashitachi wa hitori de sunde iru tonari no hito ni mo junbi o shirasemashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi cũng báo cho người hàng xóm sống một mình biết để chuẩn bị.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-20-05",
+          "order": 5,
+          "text": "夜は外に出ず、家族で天気の情報を確認しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "よるはそとにでず、かぞくでてんきのじょうほうをかくにんしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Yoru wa soto ni dezu, kazoku de tenki no jouhou o kakunin shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi tối, gia đình không ra ngoài và cùng theo dõi thông tin thời tiết.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-21",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "nature-and-environment"
+      ],
+      "title": "水を大切に使う",
+      "description": "水道の水漏れを直し、残った水を植物に使う話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-21-01",
+          "order": 1,
+          "text": "今月の水道代が高かったので、父は家の水道を調べました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "こんげつのすいどうだいがたかかったので、ちちはいえのすいどうをしらべました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Kongetsu no suidoudai ga takakatta node, chichi wa ie no suidou o shirabemashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Vì tiền nước tháng này cao, bố kiểm tra đường nước trong nhà.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-21-02",
+          "order": 2,
+          "text": "庭の蛇口から水が少しずつ出ていることが分かりました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "にわのじゃぐちからみずがすこしずつでていることがわかりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Niwa no jaguchi kara mizu ga sukoshi zutsu dete iru koto ga wakarimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bố phát hiện vòi trong vườn đang rỉ nước từng chút một.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-21-03",
+          "order": 3,
+          "text": "父が直す間、私は下にバケツを置いて水を受けました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "ちちがなおすあいだ、わたしはしたにばけつをおいてみずをうけました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Chichi ga naosu aida, watashi wa shita ni baketsu o oite mizu o ukemashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trong lúc bố sửa, tôi đặt xô phía dưới để hứng nước.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-21-04",
+          "order": 4,
+          "text": "その水は花にあげることにし、捨てないで使いました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "そのみずははなにあげることにし、すてないでつかいました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Sono mizu wa hana ni ageru koto ni shi, sutenaide tsukaimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi quyết định dùng nước đó tưới hoa thay vì đổ đi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-21-05",
+          "order": 5,
+          "text": "小さな工夫でも、家族みんなで続けることが大切です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "ちいさなくふうでも、かぞくみんなでつづけることがたいせつです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Chiisana kufuu demo, kazoku minna de tsuzukeru koto ga taisetsu desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Dù chỉ là cách làm nhỏ, điều quan trọng là cả nhà cùng duy trì.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-22",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "work-and-careers"
+      ],
+      "title": "新しい同僚を迎える",
+      "description": "新しい社員が安心して働けるよう、同僚が案内する話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-22-01",
+          "order": 1,
+          "text": "月曜日、新しい社員が私たちのチームに入りました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "げつようび、あたらしいしゃいんがわたしたちのちいむにはいりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Getsuyoubi, atarashii shain ga watashitachi no chiimu ni hairimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Thứ Hai, một nhân viên mới gia nhập nhóm chúng tôi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-22-02",
+          "order": 2,
+          "text": "リーダーはみんなに紹介してから、仕事の予定を説明しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "りいだあはみんなにしょうかいしてから、しごとのよていをせつめいしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Riidaa wa minna ni shoukai shite kara, shigoto no yotei o setsumei shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trưởng nhóm giới thiệu bạn ấy với mọi người rồi giải thích lịch làm việc.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-22-03",
+          "order": 3,
+          "text": "私は会議室や印刷機の場所を案内しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "わたしはかいぎしつやいんさつきをあんないしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Watashi wa kaigishitsu ya insatsuki no basho o annai shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi hướng dẫn vị trí phòng họp và máy in.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-22-04",
+          "order": 4,
+          "text": "昼休みには、近くで食事ができる店を一緒に探しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "ひるやすみには、ちかくでしょくじができるみせをいっしょにさがしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Hiruyasumi ni wa, chikaku de shokuji ga dekiru mise o issho ni sagashimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trong giờ nghỉ trưa, chúng tôi cùng tìm quán ăn gần đó.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-22-05",
+          "order": 5,
+          "text": "帰る時、新しい同僚は「明日も安心して来られそうです」と言いました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "かえるとき、あたらしいどうりょうは「あしたもあんしんしてこられそうです」といいました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Kaeru toki, atarashii douryou wa “Ashita mo anshin shite korare-sou desu” to iimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Lúc ra về, đồng nghiệp mới nói: “Ngày mai tôi cũng có thể yên tâm đến làm”.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-23",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "work-and-careers"
+      ],
+      "title": "自転車を直す仕事",
+      "description": "修理店で働く人が、急いでいる客の自転車を直す話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-23-01",
+          "order": 1,
+          "text": "駅の近くに、龍さんが働いている自転車の修理店があります。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "えきのちかくに、りゅうさんがはたらいているじてんしゃのしゅうりてんがあります。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Eki no chikaku ni, Ryuu-san ga hataraite iru jitensha no shuuriten ga arimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Gần nhà ga có tiệm sửa xe đạp nơi chú Ryu làm việc.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-23-02",
+          "order": 2,
+          "text": "ある朝、仕事へ行く途中の人が、外れたチェーンを持ってきました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "あるあさ、しごとへいくとちゅうのひとが、はずれたちぇえんをもってきました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Aru asa, shigoto e iku tochuu no hito ga, hazureta cheen o motte kimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một buổi sáng, một người đang trên đường đi làm mang chiếc xe bị tuột xích đến.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-23-03",
+          "order": 3,
+          "text": "その人は急いでいましたが、龍さんはブレーキも確認しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "そのひとはいそいでいましたが、りゅうさんはぶれえきもかくにんしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Sono hito wa isoide imashita ga, Ryuu-san wa bureeki mo kakunin shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Người ấy đang vội nhưng chú Ryu vẫn kiểm tra cả phanh xe.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-23-04",
+          "order": 4,
+          "text": "修理が終わると、お客さんは料金を払ってすぐに出発しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "しゅうりがおわると、おきゃくさんはりょうきんをはらってすぐにしゅっぱつしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Shuuri ga owaru to, okyakusan wa ryoukin o haratte sugu ni shuppatsu shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sửa xong, khách trả tiền rồi lập tức lên đường.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-23-05",
+          "order": 5,
+          "text": "龍さんは安全を確かめてから渡すことが大切だと言いました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "りゅうさんはあんぜんをたしかめてからわたすことがたいせつだといいました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Ryuu-san wa anzen o tashikamete kara watasu koto ga taisetsu da to iimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chú Ryu nói điều quan trọng là kiểm tra an toàn rồi mới giao xe.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-24",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "work-and-careers"
+      ],
+      "title": "本屋の面接",
+      "description": "面接の準備をした学生が、本について自分の考えを伝える話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-24-01",
+          "order": 1,
+          "text": "春休みに本屋で働きたいと思い、アルバイトに申し込みました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "はるやすみにほんやではたらきたいとおもい、あるばいとにもうしこみました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Haruyasumi ni honya de hatarakitai to omoi, arubaito ni moushikomimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi muốn làm ở nhà sách trong kỳ nghỉ xuân nên đã đăng ký việc làm thêm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-24-02",
+          "order": 2,
+          "text": "面接の前の日、履歴書を見直し、着ていく服も準備しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "めんせつのまえのひ、りれきしょをみなおし、きていくふくもじゅんびしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Mensetsu no mae no hi, rirekisho o minaoshi, kite iku fuku mo junbi shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ngày trước buổi phỏng vấn, tôi xem lại hồ sơ và chuẩn bị quần áo.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-24-03",
+          "order": 3,
+          "text": "店長は好きな本や、人に本をすすめた経験について質問しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "てんちょうはすきなほんや、ひとにほんをすすめたけいけんについてしつもんしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Tenchou wa suki na hon ya, hito ni hon o susumeta keiken ni tsuite shitsumon shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Quản lý hỏi về sách yêu thích và kinh nghiệm giới thiệu sách cho người khác.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-24-04",
+          "order": 4,
+          "text": "私は短く答えた後、どんな仕事をしたいかも説明しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "わたしはみじかくこたえたあと、どんなしごとをしたいかもせつめいしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Watashi wa mijikaku kotaeta ato, donna shigoto o shitai ka mo setsumei shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau khi trả lời ngắn gọn, tôi cũng giải thích muốn làm công việc gì.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-24-05",
+          "order": 5,
+          "text": "面接が終わると、準備しておいてよかったと思いました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "めんせつがおわると、じゅんびしておいてよかったとおもいました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Mensetsu ga owaru to, junbi shite oite yokatta to omoimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi phỏng vấn kết thúc, tôi thấy thật tốt vì đã chuẩn bị trước.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-25",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "technology"
+      ],
+      "title": "スマートフォンの予定表",
+      "description": "スマートフォンの予定表を使い、仕事と家の用事を忘れないようにする話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-25-01",
+          "order": 1,
+          "text": "光さんは仕事が忙しく、家の用事を忘れることがありました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "ひかりさんはしごとがいそがしく、いえのようじをわすれることがありました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Hikari-san wa shigoto ga isogashiku, ie no youji o wasureru koto ga arimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Anh Hikari bận việc nên đôi khi quên những việc cần làm ở nhà.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-25-02",
+          "order": 2,
+          "text": "姉はスマートフォンの予定表に書いておくと便利だと教えました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "あねはすまあとふぉんのよていひょうにかいておくとべんりだとおしえました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Ane wa sumaatofon no yoteihyou ni kaite oku to benri da to oshiemashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chị gái nói rằng ghi vào lịch trên điện thoại sẽ tiện.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-25-03",
+          "order": 3,
+          "text": "光さんは歯医者の予約と家族との食事を入力しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "ひかりさんははいしゃのよやくとかぞくとのしょくじをにゅうりょくしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Hikari-san wa haisha no yoyaku to kazoku to no shokuji o nyuuryoku shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Anh Hikari nhập lịch hẹn nha sĩ và bữa ăn với gia đình.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-25-04",
+          "order": 4,
+          "text": "時間になると知らせが出るので、忘れにくくなりました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "じかんになるとしらせがでるので、わすれにくくなりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Jikan ni naru to shirase ga deru node, wasurenikuku narimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đến giờ điện thoại báo nên anh ít quên hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-25-05",
+          "order": 5,
+          "text": "それからは、予定を確認してから一日を始めています。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "それからは、よていをかくにんしてからいちにちをはじめています。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Sorekara wa, yotei o kakunin shite kara ichinichi o hajimete imasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Từ đó, anh kiểm tra lịch trước khi bắt đầu ngày mới.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-26",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "technology"
+      ],
+      "title": "離れた家族とのビデオ通話",
+      "description": "ビデオ通話で遠くの家族と話し、近況を伝え合う話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-26-01",
+          "order": 1,
+          "text": "姉は仕事のため、今は別の町に住んでいます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "あねはしごとのため、いまはべつのまちにすんでいます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Ane wa shigoto no tame, ima wa betsu no machi ni sunde imasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chị gái hiện sống ở thị trấn khác vì công việc.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-26-02",
+          "order": 2,
+          "text": "週末、家族はスマートフォンでビデオ通話をしました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "しゅうまつ、かぞくはすまあとふぉんでびでおつうわをしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Shuumatsu, kazoku wa sumaatofon de bideo tsuuwa o shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cuối tuần, gia đình gọi video bằng điện thoại thông minh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-26-03",
+          "order": 3,
+          "text": "母は庭で育てた花を見せ、父は最近直した自転車を見せました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "はははにわでそだてたはなをみせ、ちちはさいきんなおしたじてんしゃをみせました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Haha wa niwa de sodateta hana o mise, chichi wa saikin naoshita jitensha o misemashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mẹ khoe những bông hoa trong vườn, còn bố khoe chiếc xe đạp mới sửa.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-26-04",
+          "order": 4,
+          "text": "姉も新しい部屋を見せながら、近くの店について話しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "あねもあたらしいへやをみせながら、ちかくのみせについてはなしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Ane mo atarashii heya o misenagara, chikaku no mise ni tsuite hanashimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chị vừa cho xem căn phòng mới vừa kể về các cửa hàng gần nhà.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-26-05",
+          "order": 5,
+          "text": "短い時間でしたが、みんなで話せて安心しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "みじかいじかんでしたが、みんなではなせてあんしんしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Mijikai jikan deshita ga, minna de hanasete anshin shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Dù cuộc gọi ngắn, mọi người trò chuyện được với nhau nên thấy yên tâm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-27",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "technology"
+      ],
+      "title": "旅行の情報を調べる",
+      "description": "天気や交通の情報を調べてから、旅行の予定を決める話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-27-01",
+          "order": 1,
+          "text": "友達と山へ行く前に、私は天気の情報を調べました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "ともだちとやまへいくまえに、わたしはてんきのじょうほうをしらべました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Tomodachi to yama e iku mae ni, watashi wa tenki no jouhou o shirabemashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trước khi đi núi với bạn, tôi kiểm tra thông tin thời tiết.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-27-02",
+          "order": 2,
+          "text": "午後から雨が降るそうだったので、出発を早くすることにしました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "ごごからあめがふるそうだったので、しゅっぱつをはやくすることにしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Gogo kara ame ga furu sou datta node, shuppatsu o hayaku suru koto ni shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nghe nói buổi chiều sẽ mưa nên chúng tôi quyết định xuất phát sớm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-27-03",
+          "order": 3,
+          "text": "電車の時間も確認し、帰りの切符を先に買いました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "でんしゃのじかんもかくにんし、かえりのきっぷをさきにかいました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Densha no jikan mo kakunin shi, kaeri no kippu o saki ni kaimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi cũng xem giờ tàu và mua vé về trước.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-27-04",
+          "order": 4,
+          "text": "山では写真を撮りながら、雨が来る前に駅へ戻りました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "やまではしゃしんをとりながら、あめがくるまえにえきへもどりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Yama de wa shashin o torinagara, ame ga kuru mae ni eki e modorimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ở trên núi, chúng tôi vừa chụp ảnh vừa quay lại ga trước khi mưa đến.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-27-05",
+          "order": 5,
+          "text": "調べておいたおかげで、予定を変えずに旅行を楽しめました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "しらべておいたおかげで、よていをかえずにりょこうをたのしめました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Shirabete oita okage de, yotei o kaezu ni ryokou o tanoshimemashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhờ tìm hiểu trước, chúng tôi tận hưởng chuyến đi mà không phải đổi kế hoạch.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-28",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "culture-and-traditions"
+      ],
+      "title": "町のお祭りの準備",
+      "description": "近所の人が協力して、町のお祭りの会場を準備する話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-28-01",
+          "order": 1,
+          "text": "町のお祭りの前日、近所の人たちが公園に集まりました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "まちのおまつりのぜんじつ、きんじょのひとたちがこうえんにあつまりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Machi no omatsuri no zenjitsu, kinjo no hitotachi ga kouen ni atsumarimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ngày trước lễ hội thị trấn, hàng xóm tập trung ở công viên.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-28-02",
+          "order": 2,
+          "text": "大人はテーブルを運び、子どもたちは飾りを作りました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "おとなはてえぶるをはこび、こどもたちはかざりをつくりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Otona wa teeburu o hakobi, kodomotachi wa kazari o tsukurimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Người lớn chuyển bàn, trẻ em làm đồ trang trí.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-28-03",
+          "order": 3,
+          "text": "私は案内の紙を貼り、友達と入口をきれいにしました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "わたしはあんないのかみをはり、ともだちといりぐちをきれいにしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Watashi wa annai no kami o hari, tomodachi to iriguchi o kirei ni shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi dán bảng hướng dẫn và cùng bạn dọn lối vào.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-28-04",
+          "order": 4,
+          "text": "準備が終わるころ、会場はにぎやかな雰囲気になりました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "じゅんびがおわるころ、かいじょうはにぎやかなふんいきになりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Junbi ga owaru koro, kaijou wa nigiyaka na fun'iki ni narimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đến khi chuẩn bị xong, nơi tổ chức đã có không khí nhộn nhịp.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-28-05",
+          "order": 5,
+          "text": "祭りの日は、みんなで楽しい時間を過ごせそうです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "まつりのひは、みんなでたのしいじかんをすごせそうです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Matsuri no hi wa, minna de tanoshii jikan o sugosesou desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Có vẻ hôm lễ hội, mọi người sẽ cùng trải qua khoảng thời gian vui vẻ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-29",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "culture-and-traditions"
+      ],
+      "title": "新年のあいさつ",
+      "description": "新年に親戚を訪ね、家族の習慣について聞く話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-29-01",
+          "order": 1,
+          "text": "新年の朝、私たちは祖父母の家へあいさつに行きました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "しんねんのあさ、わたしたちはそふぼのいえへあいさつにいきました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Shinnen no asa, watashitachi wa sofubo no ie e aisatsu ni ikimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sáng năm mới, chúng tôi đến nhà ông bà để chúc mừng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-29-02",
+          "order": 2,
+          "text": "祖母は昔から作っている料理を用意してくれました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "そぼはむかしからつくっているりょうりをよういしてくれました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Sobo wa mukashi kara tsukutte iru ryouri o youi shite kuremashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bà chuẩn bị món ăn đã làm từ lâu.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-29-03",
+          "order": 3,
+          "text": "食事の後、祖父は子どものころの正月について話しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "しょくじのあと、そふはこどものころのしょうがつについてはなしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Shokuji no ato, sofu wa kodomo no koro no shougatsu ni tsuite hanashimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau bữa ăn, ông kể về Tết thời thơ ấu.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-29-04",
+          "order": 4,
+          "text": "今とは違うところもありましたが、家族で集まる習慣は同じでした。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "いまとはちがうところもありましたが、かぞくであつまるしゅうかんはおなじでした。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Ima to wa chigau tokoro mo arimashita ga, kazoku de atsumaru shuukan wa onaji deshita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Có những điều khác bây giờ, nhưng thói quen sum họp gia đình vẫn vậy.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-29-05",
+          "order": 5,
+          "text": "帰る時、私たちはまた来年も一緒に過ごそうと約束しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "かえるとき、わたしたちはまたらいねんもいっしょにすごそうとやくそくしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Kaeru toki, watashitachi wa mata rainen mo issho ni sugosou to yakusoku shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Lúc ra về, chúng tôi hứa năm sau sẽ lại cùng nhau đón Tết.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "JA-JLPT-N4-30",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "JLPT",
+        "levelId": "N4",
+        "label": "N4"
+      },
+      "topicIds": [
+        "culture-and-traditions"
+      ],
+      "title": "古い道具の展示",
+      "description": "博物館で昔の道具を見て、地域の生活について学ぶ話。",
+      "segments": [
+        {
+          "segmentId": "ja-n4-30-01",
+          "order": 1,
+          "text": "学校のクラスで、町の歴史を紹介する博物館へ行きました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "がっこうのくらすで、まちのれきしをしょうかいするはくぶつかんへいきました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Gakkou no kurasu de, machi no rekishi o shoukai suru hakubutsukan e ikimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cả lớp tôi đến bảo tàng giới thiệu lịch sử thị trấn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-30-02",
+          "order": 2,
+          "text": "案内の人は、昔の農具や台所で使った道具を説明しました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "あんないのひとは、むかしののうぐやだいどころでつかったどうぐをせつめいしました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Annai no hito wa, mukashi no nougu ya daidokoro de tsukatta dougu o setsumei shimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hướng dẫn viên giải thích về nông cụ cũ và vật dụng nhà bếp ngày trước.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-30-03",
+          "order": 3,
+          "text": "私は、祖父の家で見た道具に似ている物を見つけました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "わたしは、そふのいえでみたどうぐににているものをみつけました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Watashi wa, sofu no ie de mita dougu ni nite iru mono o mitsukemashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi tìm thấy một món đồ giống vật từng thấy ở nhà ông.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-30-04",
+          "order": 4,
+          "text": "説明を聞くと、昔の人がどのように使ったか分かりました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "せつめいをきくと、むかしのひとがどのようにつかったかわかりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Setsumei o kiku to, mukashi no hito ga dono you ni tsukatta ka wakarimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nghe giải thích xong, tôi hiểu người xưa đã sử dụng nó như thế nào.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-n4-30-05",
+          "order": 5,
+          "text": "見学の後、家族にも展示の話をしたくなりました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana",
+              "text": "けんがくのあと、かぞくにもてんじのはなしをしたくなりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "Kengaku no ato, kazoku ni mo tenji no hanashi o shitaku narimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau chuyến tham quan, tôi muốn kể cho gia đình về cuộc triển lãm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    }
+  ]
+}

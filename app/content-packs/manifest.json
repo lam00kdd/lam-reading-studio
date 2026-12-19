@@ -26,6 +26,14 @@
       "file": "./ja-jlpt-n5-core.json"
     },
     {
+      "packId": "ja-jlpt-n4-core",
+      "title": "日本語 JLPT N4 Core Reading Pack",
+      "languageId": "ja",
+      "levelSystemId": "JLPT",
+      "levelId": "N4",
+      "file": "./ja-jlpt-n4-core.json"
+    },
+    {
       "packId": "vi-l1-core",
       "title": "Tiếng Việt Bậc 1 Core Reading Pack",
       "languageId": "vi",
