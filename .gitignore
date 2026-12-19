@@ -1,0 +1,15 @@
+# Browser automation profiles, recordings, and QA captures stay local.
+**/.qa-temp/
+**/playwright-report/
+**/test-results/
+_site/
+node_modules/
+
+*.mp4
+*.webm
+*.mov
+*.wav
+*.mp3
+
+Thumbs.db
+.DS_Store

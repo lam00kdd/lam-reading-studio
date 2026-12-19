@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#082A63">
+  <title>LAM Reading Studio</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar" aria-label="Điều hướng chính">
+      <a class="brand" href="#library" aria-label="LAM Reading Studio - thư viện"><span class="brand-mark">L</span><span class="brand-copy">LAM <b>READING STUDIO</b><small>Đọc · Luyện · Ghi</small></span></a>
+      <nav aria-label="Điều hướng">
+        <a class="nav-link active" href="#library" title="Thư viện bài đọc"><span class="nav-icon">▤</span><span class="nav-label">Thư viện</span></a>
+        <a class="nav-link" href="#reader" title="Luyện đọc"><span class="nav-icon">◉</span><span class="nav-label">Luyện đọc</span></a>
+        <a class="nav-link" href="#studio" title="Recording Studio"><span class="nav-icon">▣</span><span class="nav-label">Recording Studio</span></a>
+      </nav>
+      <button id="sidebar-collapse" class="sidebar-collapse" type="button" aria-label="Thu gọn menu">‹ <span>Thu gọn menu</span></button>
+    </aside>
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+    <div class="app-main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" type="button" aria-label="Mở menu">☰</button>
+        <button class="desktop-menu" id="desktop-menu" type="button" aria-label="Thu gọn hoặc mở rộng menu">☰</button>
+        <h1 id="page-heading">Thư viện bài đọc</h1>
+        <span class="local-pill"><i></i> Dữ liệu lưu trên máy</span>
+      </header>
+      <main>
+    <section id="library" class="library-section">
+      <div class="hero"><div><p class="eyebrow">KHÔNG GIAN LUYỆN ĐỌC CỦA BẠN</p><h1>Mỗi ngày một<br><em>đoạn đọc hay.</em></h1><p class="hero-copy">Chọn bài phù hợp, đọc theo nhịp riêng. Học liệu và bản ghi vẫn nằm trên thiết bị của bạn.</p></div><div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="book book-back"></div><div class="book book-front"><span>言葉</span><small>mở ra<br>một thế giới</small></div><div class="sparkle">✳</div></div></div>
+      <div class="section-heading"><div><p class="eyebrow">BẮT ĐẦU TỪ ĐÂU?</p><h2>Thư viện bài đọc <span id="lesson-count" class="count"></span></h2></div><div class="library-import-actions"><button class="button button-outline" id="paste-json-button" type="button">Dán JSON ChatGPT</button><button class="button button-outline" id="import-button" type="button"><span>＋</span> Nhập file JSON</button><input id="import-file" type="file" accept=".json,application/json" hidden></div></div>
+      <details class="content-builder"><summary>Tạo học liệu bằng ChatGPT</summary><div class="builder-grid"><label>Chế độ<select id="prompt-mode"><option value="single">Tạo một bài</option><option value="batch">Tạo nhiều bài</option></select></label><label>Số bài (chế độ nhiều)<input id="prompt-count" type="number" min="2" max="20" value="3"></label><label>Ngôn ngữ gốc<select id="prompt-language"><option value="en">English</option><option value="zh-Hans">中文 · 简体</option><option value="ja">日本語</option><option value="vi">Tiếng Việt</option></select><small>Prompt yêu cầu IPA tiếng Anh, Pinyin tiếng Trung, Furigana và Romaji tiếng Nhật.</small></label><label>Cấp độ<input id="prompt-level" list="prompt-level-suggestions" value="A1" placeholder="Chọn gợi ý hoặc tự nhập"><datalist id="prompt-level-suggestions"></datalist></label><label>Chủ đề<input id="prompt-topics" list="prompt-topic-suggestions" placeholder="Chọn gợi ý hoặc tự nhập"><datalist id="prompt-topic-suggestions"></datalist><small id="prompt-topic-hint">Có thể nhập một chủ đề hoặc danh sách chủ đề, phân tách bằng dấu phẩy.</small></label><label>Độ dài mỗi bài<input id="prompt-length" list="prompt-length-suggestions" value="4–6 câu" placeholder="Chọn gợi ý hoặc tự nhập"><datalist id="prompt-length-suggestions"></datalist><small id="prompt-length-hint">Nhập số câu/đoạn mong muốn hoặc chọn gợi ý.</small></label><label>Ngôn ngữ dịch (tùy chọn)<select id="prompt-translation"><option value="">Không yêu cầu</option><option value="en">English</option><option value="zh-Hans">中文 · 简体</option><option value="ja">日本語</option><option value="vi">Tiếng Việt</option></select></label><label class="prompt-illustration-option"><input id="prompt-illustration" type="checkbox"><span>Thêm trường mô tả ảnh tùy chọn (<code>illustrationPrompt</code>)</span></label><div class="builder-actions"><button id="generate-prompt" class="button button-primary" type="button">Tạo prompt</button><button id="copy-prompt" class="button button-outline" type="button">Sao chép prompt</button><span id="prompt-copy-status" class="muted">Dùng trong ChatGPT; nếu có file tải xuống thì nhập file, nếu chỉ có JSON thì sao chép/dán vào app.</span></div><textarea id="prompt-output" rows="12" spellcheck="false" aria-label="Prompt tạo học liệu"></textarea><small class="prompt-file-note">App yêu cầu ChatGPT đính kèm file JSON nếu giao diện hỗ trợ. Nếu ChatGPT chỉ trả văn bản JSON, dùng nút “Dán JSON ChatGPT” ở thư viện; không cần tự tạo file trước.</small></div></details>
+      <div class="filters" aria-label="Lọc bài đọc"><label class="filter"><span>Ngôn ngữ gốc</span><select id="language-filter"><option value="all">Tất cả ngôn ngữ</option></select></label><label class="filter"><span>Hệ cấp độ</span><select id="level-filter"><option value="all">Mọi cấp độ</option></select></label><label class="filter"><span>Chủ đề</span><select id="topic-filter"><option value="all">Mọi chủ đề</option></select></label><label class="search"><span class="sr-only">Tìm bài đọc</span><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Tìm bài đọc..."></label></div>
+      <div id="lesson-grid" class="lesson-grid"></div>
+      <div class="imported-row"><div><span class="eyebrow">HỌC LIỆU CỦA BẠN</span><h3>Đã nhập cục bộ</h3></div><span id="imported-count" class="count">0 bài</span></div>
+    </section>
+    <section id="reader" class="reader-section hidden" aria-live="polite"></section>
+    <section id="studio" class="studio-section hidden" aria-live="polite"></section>
+      </main>
+      <footer><span>© LAM AI LAB · LRS P02</span><span>Local-first · Không tải dữ liệu lên mạng</span></footer>
+    </div>
+  </div>
+  <dialog id="import-dialog"><form method="dialog"><button class="dialog-close" aria-label="Đóng">×</button><p class="eyebrow">LRP · SCHEMA CANDIDATE 1.0.0</p><h2>Xem trước học liệu</h2><div id="import-report"></div><div class="dialog-actions"><button class="button button-outline" value="cancel">Hủy</button><button class="button button-primary" id="confirm-import" value="default" disabled>Nhập bài hợp lệ</button></div></form></dialog>
+  <dialog id="paste-json-dialog"><form method="dialog"><button class="dialog-close" id="paste-json-close" type="button" aria-label="Đóng">×</button><p class="eyebrow">NHẬP JSON TỪ CHATGPT</p><h2>Dán nội dung JSON</h2><p class="muted">Sao chép JSON ChatGPT trả về rồi dán vào đây. App sẽ kiểm tra và mở preview trước khi lưu.</p><textarea id="paste-json-input" rows="14" spellcheck="false" placeholder="Dán object LRP JSON tại đây"></textarea><div class="dialog-actions"><button class="button button-outline" id="paste-json-cancel" type="button">Hủy</button><button class="button button-primary" id="paste-json-validate" type="button">Kiểm tra và xem trước</button></div></form></dialog>
+  <dialog id="lesson-edit-dialog"><form id="lesson-edit-form"><button class="dialog-close" id="lesson-edit-close" type="button" aria-label="Đóng">×</button><p class="eyebrow">HỌC LIỆU CỦA BẠN</p><h2 id="lesson-edit-heading">Chỉnh sửa bài đọc</h2><input id="lesson-edit-id" type="hidden"><label>Tiêu đề<input id="lesson-edit-title" required></label><label>Mô tả<input id="lesson-edit-description"></label><div class="edit-grid"><label>Hệ cấp độ<input id="lesson-edit-system"></label><label>Cấp độ<input id="lesson-edit-level"></label></div><label>Chủ đề (phân tách bằng dấu phẩy)<input id="lesson-edit-topics"></label><p class="muted">Nội dung từng segment. Khi sửa văn bản, bản dịch/chú giải hiện có vẫn được giữ ở cấp segment; hãy rà lại chúng sau khi sửa.</p><div id="lesson-edit-segments"></div><div class="dialog-actions"><button id="lesson-edit-cancel" class="button button-outline" type="button">Hủy</button><button class="button button-primary" type="submit">Lưu bản riêng</button></div></form></dialog>
+  <dialog id="record-dialog"><form method="dialog"><button class="dialog-close" aria-label="Đóng">×</button><p class="eyebrow">BẢN GHI CỤC BỘ</p><h2 id="record-title">Bản xem trước</h2><video id="record-preview" controls playsinline></video><p id="record-meta" class="muted">Đang chờ video.</p><div class="dialog-actions"><button class="button button-outline" value="close">Đóng</button><button class="button button-primary" id="download-record" type="button" disabled>Tải bản ghi</button></div></form></dialog>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
