@@ -1,0 +1,1829 @@
+{
+  "quizSchemaVersion": "1.0.0",
+  "pack": {
+    "packId": "en-cefr-c1-quiz-core",
+    "packVersion": "1.0.0",
+    "title": "English CEFR C1 · Core Quiz",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languageId": "en",
+  "supportLanguageId": "vi",
+  "framework": {
+    "frameworkId": "CEFR",
+    "levelId": "C1",
+    "label": "CEFR · C1"
+  },
+  "categories": [
+    {
+      "id": "greetings",
+      "name": "Greetings & introductions"
+    },
+    {
+      "id": "family",
+      "name": "Family & friends"
+    },
+    {
+      "id": "school",
+      "name": "School & learning"
+    },
+    {
+      "id": "food",
+      "name": "Food & cooking"
+    },
+    {
+      "id": "places",
+      "name": "Places & directions"
+    },
+    {
+      "id": "health",
+      "name": "Health & wellbeing"
+    },
+    {
+      "id": "nature",
+      "name": "Nature & environment"
+    },
+    {
+      "id": "work",
+      "name": "Work & community"
+    },
+    {
+      "id": "technology",
+      "name": "Technology"
+    },
+    {
+      "id": "culture",
+      "name": "Culture & traditions"
+    },
+    {
+      "id": "daily",
+      "name": "Daily life"
+    }
+  ],
+  "quizzes": [
+    {
+      "questionId": "c1-q001",
+      "order": 1,
+      "categoryId": "greetings",
+      "prompt": "A panelist says your proposal is “ambitious, to say the least.” What is the safest interpretation?",
+      "supportVi": "Thành viên hội đồng nói đề xuất của bạn “tham vọng, phải nói vậy”. Cách hiểu thận trọng nhất là gì?",
+      "options": [
+        "They have unequivocally endorsed every detail.",
+        "They are asking you to stop speaking immediately.",
+        "They have confirmed the proposal is inexpensive.",
+        "They may be signalling reservations about whether it is realistic."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “They may be signalling reservations about whether it is realistic.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “They may be signalling reservations about whether it is realistic.”."
+    },
+    {
+      "questionId": "c1-q002",
+      "order": 2,
+      "categoryId": "greetings",
+      "prompt": "You need to challenge a client’s assumption without damaging rapport. What is the most tactful opening?",
+      "supportVi": "Bạn cần chất vấn giả định của khách hàng mà vẫn giữ quan hệ tốt. Cách mở đầu khéo léo nhất là gì?",
+      "options": [
+        "I will accept it, although I know it is false.",
+        "There is no point in examining the figures.",
+        "Might we test that assumption against the latest figures before deciding?",
+        "That assumption is ridiculous and should be dropped."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Might we test that assumption against the latest figures before deciding?”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Might we test that assumption against the latest figures before deciding?”."
+    },
+    {
+      "questionId": "c1-q003",
+      "order": 3,
+      "categoryId": "greetings",
+      "prompt": "A speaker repeatedly interrupts a quieter colleague. What can you say to restore balance?",
+      "supportVi": "Một diễn giả liên tục ngắt lời đồng nghiệp ít nói. Bạn có thể nói gì để cân bằng cuộc trao đổi?",
+      "options": [
+        "The person speaking loudest should decide.",
+        "I’d like to hear the rest of Priya’s point before we move on.",
+        "We have heard enough from Priya for today.",
+        "Let’s end the discussion because people disagree."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “I’d like to hear the rest of Priya’s point before we move on.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “I’d like to hear the rest of Priya’s point before we move on.”."
+    },
+    {
+      "questionId": "c1-q004",
+      "order": 4,
+      "categoryId": "greetings",
+      "prompt": "You are introduced to a diplomat at a formal reception. Which response best matches the register?",
+      "supportVi": "Bạn được giới thiệu với một nhà ngoại giao tại buổi tiếp đón trang trọng. Câu đáp nào đúng sắc thái?",
+      "options": [
+        "It’s an honour to meet you; I’ve followed your work on regional cooperation.",
+        "Hey, I’ve seen your stuff around.",
+        "You must tell me everything about your career.",
+        "I don’t usually meet people in your position."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “It’s an honour to meet you; I’ve followed your work on regional cooperation.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “It’s an honour to meet you; I’ve followed your work on regional cooperation.”."
+    },
+    {
+      "questionId": "c1-q005",
+      "order": 5,
+      "categoryId": "greetings",
+      "prompt": "A colleague writes, “I’m not sure that follows.” What are they most likely questioning?",
+      "supportVi": "Đồng nghiệp viết “Tôi không chắc điều đó suy ra được”. Họ có khả năng đang chất vấn điều gì?",
+      "options": [
+        "Whether the meeting has already finished.",
+        "Whether the report uses the correct font.",
+        "Whether they are permitted to leave the office.",
+        "Whether the conclusion is logically supported by the preceding point."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Whether the conclusion is logically supported by the preceding point.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Whether the conclusion is logically supported by the preceding point.”."
+    },
+    {
+      "questionId": "c1-q006",
+      "order": 6,
+      "categoryId": "greetings",
+      "prompt": "You need to leave a delicate conversation before it becomes confrontational. What is a measured exit?",
+      "supportVi": "Bạn cần rời cuộc trò chuyện nhạy cảm trước khi căng thẳng. Cách kết thúc điềm tĩnh là gì?",
+      "options": [
+        "I will leave before anyone can disagree with me.",
+        "There is nothing more to say and no need to revisit it.",
+        "I think we should pause here and return to this once we’ve considered the details.",
+        "This is going nowhere, so I’m done with you."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “I think we should pause here and return to this once we’ve considered the details.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “I think we should pause here and return to this once we’ve considered the details.”."
+    },
+    {
+      "questionId": "c1-q007",
+      "order": 7,
+      "categoryId": "greetings",
+      "prompt": "A conference speaker makes an unclear claim about “significant improvement.” What should you ask?",
+      "supportVi": "Diễn giả hội nghị đưa ra nhận định mơ hồ về “cải thiện đáng kể”. Bạn nên hỏi gì?",
+      "options": [
+        "Would you repeat the entire presentation from the beginning?",
+        "Could you specify the measure and time period behind that comparison?",
+        "Why did you use a vague phrase in your talk?",
+        "Can we assume the improvement was enormous?"
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “Could you specify the measure and time period behind that comparison?”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Could you specify the measure and time period behind that comparison?”."
+    },
+    {
+      "questionId": "c1-q008",
+      "order": 8,
+      "categoryId": "greetings",
+      "prompt": "You disagree with a friend’s account of an event but want to preserve the relationship. What is best?",
+      "supportVi": "Bạn không đồng ý với lời kể sự việc của bạn nhưng muốn giữ quan hệ. Cách nào tốt nhất?",
+      "options": [
+        "I remember it differently; could we compare what each of us recalls?",
+        "You always invent things when you are upset.",
+        "My version must be right because I am certain.",
+        "Let’s never discuss what happened again."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “I remember it differently; could we compare what each of us recalls?”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “I remember it differently; could we compare what each of us recalls?”."
+    },
+    {
+      "questionId": "c1-q009",
+      "order": 9,
+      "categoryId": "greetings",
+      "prompt": "A senior researcher gives you unexpected criticism in public. What response is composed and useful?",
+      "supportVi": "Nhà nghiên cứu cấp cao bất ngờ phê bình bạn trước mọi người. Phản hồi nào bình tĩnh và hữu ích?",
+      "options": [
+        "You should have kept that opinion to yourself.",
+        "I reject all criticism unless it is private.",
+        "Your own work is probably worse than mine.",
+        "Thank you; could you point me to the section you think needs the most attention?"
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Thank you; could you point me to the section you think needs the most attention?”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Thank you; could you point me to the section you think needs the most attention?”."
+    },
+    {
+      "questionId": "c1-q010",
+      "order": 10,
+      "categoryId": "greetings",
+      "prompt": "You want a busy committee to choose between two options. Which question is most decision-focused?",
+      "supportVi": "Bạn muốn một ủy ban bận rộn chọn giữa hai phương án. Câu hỏi nào tập trung vào quyết định nhất?",
+      "options": [
+        "Can we keep both choices open indefinitely?",
+        "Who would like to speak the longest about this?",
+        "Which criterion should carry the most weight in making this choice?",
+        "Which option sounds more exciting at first glance?"
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Which criterion should carry the most weight in making this choice?”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Which criterion should carry the most weight in making this choice?”."
+    },
+    {
+      "questionId": "c1-q011",
+      "order": 11,
+      "categoryId": "family",
+      "prompt": "Your friend repeatedly asks for advice but dismisses every suggestion. What boundary is constructive?",
+      "supportVi": "Bạn liên tục xin lời khuyên nhưng gạt bỏ mọi gợi ý. Ranh giới nào mang tính xây dựng?",
+      "options": [
+        "I’ll tell others so they can persuade you.",
+        "I’m happy to listen, but do you want ideas or simply a sounding board today?",
+        "I will decide what you should do from now on.",
+        "You should stop talking about this forever."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “I’m happy to listen, but do you want ideas or simply a sounding board today?”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “I’m happy to listen, but do you want ideas or simply a sounding board today?”."
+    },
+    {
+      "questionId": "c1-q012",
+      "order": 12,
+      "categoryId": "family",
+      "prompt": "A family member’s account of an argument differs sharply from yours. How can you respond fairly?",
+      "supportVi": "Lời kể của người thân về cuộc cãi vã khác nhiều so với bạn. Cách phản hồi công bằng là gì?",
+      "options": [
+        "Acknowledge your recollection may be incomplete and ask how they experienced it.",
+        "Insist that your memory is objectively correct.",
+        "Use the disagreement to reopen every past conflict.",
+        "Assume the person who is angrier must be mistaken."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Acknowledge your recollection may be incomplete and ask how they experienced it.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Acknowledge your recollection may be incomplete and ask how they experienced it.”."
+    },
+    {
+      "questionId": "c1-q013",
+      "order": 13,
+      "categoryId": "family",
+      "prompt": "A relative is making a major move under pressure from others. How can you support their autonomy?",
+      "supportVi": "Người thân quyết định chuyển đi vì áp lực người khác. Làm sao hỗ trợ quyền tự quyết của họ?",
+      "options": [
+        "Tell them which city you would choose for them.",
+        "Warn them that any choice will disappoint the family.",
+        "Make the decision before they have time to reflect.",
+        "Explore what they want independently of other people’s expectations."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Explore what they want independently of other people’s expectations.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Explore what they want independently of other people’s expectations.”."
+    },
+    {
+      "questionId": "c1-q014",
+      "order": 14,
+      "categoryId": "family",
+      "prompt": "Your partner and parents interpret a family custom differently. What is the best way to mediate?",
+      "supportVi": "Bạn đời và cha mẹ diễn giải một phong tục khác nhau. Cách hòa giải tốt nhất là gì?",
+      "options": [
+        "Avoid all family contact until everyone agrees.",
+        "Treat the custom as unimportant because it is old.",
+        "Ask each to explain the value behind their view, then agree on a respectful adaptation.",
+        "Declare one side’s interpretation authentic and the other invalid."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Ask each to explain the value behind their view, then agree on a respectful adaptation.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Ask each to explain the value behind their view, then agree on a respectful adaptation.”."
+    },
+    {
+      "questionId": "c1-q015",
+      "order": 15,
+      "categoryId": "family",
+      "prompt": "A friend shares confidential news that may affect another person’s safety. What should guide your response?",
+      "supportVi": "Bạn kể tin mật có thể ảnh hưởng an toàn người khác. Điều gì nên định hướng phản ứng của bạn?",
+      "options": [
+        "Ignore the risk because the information is confidential.",
+        "Clarify the immediate risk and seek appropriate help while limiting disclosure.",
+        "Promise absolute secrecy regardless of danger.",
+        "Share the story widely to obtain opinions."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “Clarify the immediate risk and seek appropriate help while limiting disclosure.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Clarify the immediate risk and seek appropriate help while limiting disclosure.”."
+    },
+    {
+      "questionId": "c1-q016",
+      "order": 16,
+      "categoryId": "family",
+      "prompt": "A close friend’s success triggers resentment because you feel stuck. What is emotionally mature?",
+      "supportVi": "Thành công của bạn thân khiến bạn bực bội vì thấy mình mắc kẹt. Phản ứng trưởng thành là gì?",
+      "options": [
+        "Celebrate their achievement while privately examining what change you want for yourself.",
+        "Suggest they succeeded only through connections.",
+        "Withdraw affection until they notice your envy.",
+        "Pretend to be happy and criticize them later."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Celebrate their achievement while privately examining what change you want for yourself.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Celebrate their achievement while privately examining what change you want for yourself.”."
+    },
+    {
+      "questionId": "c1-q017",
+      "order": 17,
+      "categoryId": "family",
+      "prompt": "Your sibling asks you to mediate a dispute but refuses to hear the other person’s account. What should you do?",
+      "supportVi": "Anh chị em nhờ bạn hòa giải nhưng không chịu nghe phía còn lại. Bạn nên làm gì?",
+      "options": [
+        "Support them automatically because they are family.",
+        "Confront the other person on their behalf.",
+        "Promise to mediate while keeping the other person uninformed.",
+        "Explain that mediation requires listening to both accounts and set that condition."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Explain that mediation requires listening to both accounts and set that condition.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Explain that mediation requires listening to both accounts and set that condition.”."
+    },
+    {
+      "questionId": "c1-q018",
+      "order": 18,
+      "categoryId": "family",
+      "prompt": "A friend cancels a long-planned visit because of burnout. What response respects both care and limits?",
+      "supportVi": "Bạn hủy chuyến thăm đã lên kế hoạch vì kiệt sức. Phản hồi nào tôn trọng cả sự quan tâm và giới hạn?",
+      "options": [
+        "I will show up anyway so you cannot cancel.",
+        "Your wellbeing is irrelevant to the plan.",
+        "I’m disappointed but understand; let’s find a lower-pressure time when you’re ready.",
+        "You have damaged our friendship beyond repair."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “I’m disappointed but understand; let’s find a lower-pressure time when you’re ready.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “I’m disappointed but understand; let’s find a lower-pressure time when you’re ready.”."
+    },
+    {
+      "questionId": "c1-q019",
+      "order": 19,
+      "categoryId": "family",
+      "prompt": "You realize you have been giving unsolicited advice to an adult child. What is a useful correction?",
+      "supportVi": "Bạn nhận ra đã thường xuyên khuyên con đã trưởng thành dù họ không hỏi. Cách sửa hữu ích là gì?",
+      "options": [
+        "Ask another relative to deliver the advice instead.",
+        "Ask whether they want advice before offering it, and accept their answer.",
+        "Continue advising because experience always overrides consent.",
+        "Stop speaking to them about anything important."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “Ask whether they want advice before offering it, and accept their answer.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Ask whether they want advice before offering it, and accept their answer.”."
+    },
+    {
+      "questionId": "c1-q020",
+      "order": 20,
+      "categoryId": "family",
+      "prompt": "Two relatives disagree about care responsibilities for an older parent. What supports a fair arrangement?",
+      "supportVi": "Hai người thân bất đồng trách nhiệm chăm sóc cha mẹ lớn tuổi. Điều gì giúp phân chia công bằng?",
+      "options": [
+        "List needs, capacity, time, and available support before assigning tasks.",
+        "Give the most work to whoever complains least.",
+        "Assume unpaid care has no measurable burden.",
+        "Leave the arrangement vague to avoid discomfort."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “List needs, capacity, time, and available support before assigning tasks.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “List needs, capacity, time, and available support before assigning tasks.”."
+    },
+    {
+      "questionId": "c1-q021",
+      "order": 21,
+      "categoryId": "school",
+      "prompt": "A research paper has a strong conclusion but relies on a narrow sample. What should the author do?",
+      "supportVi": "Bài nghiên cứu có kết luận mạnh nhưng mẫu hẹp. Tác giả nên làm gì?",
+      "options": [
+        "Present the finding as universally applicable.",
+        "Remove the methods section so readers focus on the conclusion.",
+        "Treat sample size as irrelevant to interpretation.",
+        "Qualify the claim and explain how the sample limits generalization."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Qualify the claim and explain how the sample limits generalization.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Qualify the claim and explain how the sample limits generalization.”."
+    },
+    {
+      "questionId": "c1-q022",
+      "order": 22,
+      "categoryId": "school",
+      "prompt": "A student can reproduce a method but cannot explain why it works. What demonstrates deeper learning?",
+      "supportVi": "Học sinh làm lại được phương pháp nhưng không giải thích được vì sao hiệu quả. Điều gì thể hiện hiểu sâu?",
+      "options": [
+        "Use the method whenever a question contains familiar words.",
+        "Memorize the teacher’s exact explanation.",
+        "Apply the principle to a new case and justify each decision.",
+        "Repeat the original example from memory."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Apply the principle to a new case and justify each decision.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Apply the principle to a new case and justify each decision.”."
+    },
+    {
+      "questionId": "c1-q023",
+      "order": 23,
+      "categoryId": "school",
+      "prompt": "A peer review identifies a gap in your argument that you consider minor. What is the best response?",
+      "supportVi": "Phản biện đồng đẳng chỉ ra lỗ hổng bạn cho là nhỏ. Cách phản hồi tốt nhất là gì?",
+      "options": [
+        "Remove the reviewer’s comment from the record.",
+        "Assess whether it affects the claim and address it transparently either way.",
+        "Dismiss it because the reviewer is not the author.",
+        "Rewrite the conclusion without checking the issue."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “Assess whether it affects the claim and address it transparently either way.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Assess whether it affects the claim and address it transparently either way.”."
+    },
+    {
+      "questionId": "c1-q024",
+      "order": 24,
+      "categoryId": "school",
+      "prompt": "You are comparing studies with conflicting results. What should you examine before choosing one?",
+      "supportVi": "Bạn so sánh các nghiên cứu có kết quả mâu thuẫn. Nên xem xét gì trước khi chọn một?",
+      "options": [
+        "Their methods, populations, measures, and uncertainty.",
+        "Which abstract agrees with your preferred conclusion.",
+        "Which study has the more confident title.",
+        "The publication date alone, regardless of design."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Their methods, populations, measures, and uncertainty.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Their methods, populations, measures, and uncertainty.”."
+    },
+    {
+      "questionId": "c1-q025",
+      "order": 25,
+      "categoryId": "school",
+      "prompt": "A class discussion is dominated by a few confident voices. How can a facilitator broaden participation?",
+      "supportVi": "Thảo luận lớp bị chi phối bởi vài người tự tin. Người điều phối có thể mở rộng tham gia thế nào?",
+      "options": [
+        "Call on quiet students repeatedly until they comply.",
+        "End the discussion and ask the confident students to summarize.",
+        "Allow interruptions to keep the energy high.",
+        "Use brief individual reflection and invite contributions without forcing disclosure."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Use brief individual reflection and invite contributions without forcing disclosure.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Use brief individual reflection and invite contributions without forcing disclosure.”."
+    },
+    {
+      "questionId": "c1-q026",
+      "order": 26,
+      "categoryId": "school",
+      "prompt": "An essay uses several quotations but offers little analysis. What revision would improve it?",
+      "supportVi": "Bài luận dùng nhiều trích dẫn nhưng ít phân tích. Sửa gì sẽ cải thiện?",
+      "options": [
+        "Replace analysis with a longer bibliography.",
+        "Remove the claim and let quotations speak for themselves.",
+        "Explain how each piece of evidence supports or complicates the central claim.",
+        "Add more quotations from the same source."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Explain how each piece of evidence supports or complicates the central claim.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Explain how each piece of evidence supports or complicates the central claim.”."
+    },
+    {
+      "questionId": "c1-q027",
+      "order": 27,
+      "categoryId": "school",
+      "prompt": "Your hypothesis is contradicted by reliable results. What is the strongest scholarly response?",
+      "supportVi": "Giả thuyết bị kết quả đáng tin cậy bác bỏ. Phản hồi học thuật vững nhất là gì?",
+      "options": [
+        "Claim that contradictory evidence is automatically flawed.",
+        "Revise the hypothesis or explain the evidence that would distinguish alternatives.",
+        "Exclude the results as inconvenient.",
+        "Adjust the data until it fits the prediction."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “Revise the hypothesis or explain the evidence that would distinguish alternatives.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Revise the hypothesis or explain the evidence that would distinguish alternatives.”."
+    },
+    {
+      "questionId": "c1-q028",
+      "order": 28,
+      "categoryId": "school",
+      "prompt": "A team project has individual contributions of uneven quality. What process best supports improvement?",
+      "supportVi": "Đóng góp cá nhân trong dự án nhóm không đồng đều. Quy trình nào hỗ trợ cải thiện tốt nhất?",
+      "options": [
+        "Agree on criteria, review drafts early, and give specific actionable feedback.",
+        "Wait until submission to identify weaknesses.",
+        "Let the strongest student replace everyone else’s work.",
+        "Lower the standard without discussing it."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Agree on criteria, review drafts early, and give specific actionable feedback.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Agree on criteria, review drafts early, and give specific actionable feedback.”."
+    },
+    {
+      "questionId": "c1-q029",
+      "order": 29,
+      "categoryId": "school",
+      "prompt": "A lecturer presents a complex issue as having only two possible explanations. What should a student consider?",
+      "supportVi": "Giảng viên trình bày vấn đề phức tạp như chỉ có hai lời giải thích. Học sinh nên cân nhắc gì?",
+      "options": [
+        "Which explanation is more memorable.",
+        "Whether the class can avoid examining the evidence.",
+        "Whether both explanations can be accepted as identical.",
+        "Whether the framing creates a false dilemma and excludes other explanations."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Whether the framing creates a false dilemma and excludes other explanations.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Whether the framing creates a false dilemma and excludes other explanations.”."
+    },
+    {
+      "questionId": "c1-q030",
+      "order": 30,
+      "categoryId": "school",
+      "prompt": "You have limited time to prepare for a cumulative exam. What is an evidence-based strategy?",
+      "supportVi": "Bạn có ít thời gian ôn kỳ thi tổng hợp. Chiến lược nào dựa trên bằng chứng học tập?",
+      "options": [
+        "Study only the newest topic because it feels urgent.",
+        "Highlight every sentence in the textbook.",
+        "Use retrieval practice across topics and revisit errors after spaced intervals.",
+        "Read all notes once without testing recall."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Use retrieval practice across topics and revisit errors after spaced intervals.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Use retrieval practice across topics and revisit errors after spaced intervals.”."
+    },
+    {
+      "questionId": "c1-q031",
+      "order": 31,
+      "categoryId": "food",
+      "prompt": "A recipe’s author says an ingredient is optional, but it provides acidity that balances richness. What should a cook do?",
+      "supportVi": "Tác giả nói nguyên liệu tùy chọn, nhưng nó tạo độ chua cân bằng vị béo. Người nấu nên làm gì?",
+      "options": [
+        "Assume optional ingredients never affect the outcome.",
+        "Consider its functional role and substitute carefully if omitting it.",
+        "Remove it without tasting because it is labelled optional.",
+        "Double the rich ingredients instead."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “Consider its functional role and substitute carefully if omitting it.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Consider its functional role and substitute carefully if omitting it.”."
+    },
+    {
+      "questionId": "c1-q032",
+      "order": 32,
+      "categoryId": "food",
+      "prompt": "You are planning a menu for guests with multiple dietary restrictions. What is the most reliable process?",
+      "supportVi": "Bạn lên thực đơn cho khách có nhiều hạn chế ăn uống. Quy trình đáng tin cậy nhất là gì?",
+      "options": [
+        "Confirm restrictions directly, verify labels, and prevent cross-contact where relevant.",
+        "Rely on memory and guess at ingredient names.",
+        "Serve one dish and ask guests to remove what they cannot eat.",
+        "Assume dietary preferences are interchangeable with allergies."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Confirm restrictions directly, verify labels, and prevent cross-contact where relevant.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Confirm restrictions directly, verify labels, and prevent cross-contact where relevant.”."
+    },
+    {
+      "questionId": "c1-q033",
+      "order": 33,
+      "categoryId": "food",
+      "prompt": "A food business has inconsistent portion sizes across shifts. What intervention is most likely to help?",
+      "supportVi": "Cơ sở ăn uống có khẩu phần không đồng nhất giữa các ca. Biện pháp nào có khả năng giúp?",
+      "options": [
+        "Ask each cook to estimate portions by intuition.",
+        "Reduce the menu descriptions and change nothing else.",
+        "Increase prices to compensate for inconsistency.",
+        "Standardize measurements and train staff while checking actual outcomes."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Standardize measurements and train staff while checking actual outcomes.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Standardize measurements and train staff while checking actual outcomes.”."
+    },
+    {
+      "questionId": "c1-q034",
+      "order": 34,
+      "categoryId": "food",
+      "prompt": "A dish tastes balanced at room temperature but too salty when served hot. What should be considered?",
+      "supportVi": "Món ăn cân bằng khi nguội nhưng quá mặn khi nóng. Cần cân nhắc điều gì?",
+      "options": [
+        "Rinse the plated dish under cold water.",
+        "Assume temperature cannot affect perception.",
+        "Taste it at serving temperature and adjust before plating.",
+        "Add more salt because heat always hides saltiness."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Taste it at serving temperature and adjust before plating.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Taste it at serving temperature and adjust before plating.”."
+    },
+    {
+      "questionId": "c1-q035",
+      "order": 35,
+      "categoryId": "food",
+      "prompt": "A supplier’s “sustainable” label lacks details. What question would best assess the claim?",
+      "supportVi": "Nhãn “bền vững” của nhà cung cấp thiếu chi tiết. Câu hỏi nào đánh giá tuyên bố tốt nhất?",
+      "options": [
+        "Is the product popular with other buyers?",
+        "What standards, traceability, and verification support the claim?",
+        "Why does the label use green colours?",
+        "Can you repeat the word sustainable more often?"
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “What standards, traceability, and verification support the claim?”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “What standards, traceability, and verification support the claim?”."
+    },
+    {
+      "questionId": "c1-q036",
+      "order": 36,
+      "categoryId": "food",
+      "prompt": "You are adapting a regional dish for a new audience. How can you retain cultural integrity?",
+      "supportVi": "Bạn điều chỉnh món vùng miền cho thực khách mới. Làm sao giữ tính toàn vẹn văn hóa?",
+      "options": [
+        "Explain the adaptation and consult people familiar with the tradition.",
+        "Rename it as an ancient recipe from another region.",
+        "Remove defining ingredients and claim nothing changed.",
+        "Assume all regional versions are identical."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Explain the adaptation and consult people familiar with the tradition.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Explain the adaptation and consult people familiar with the tradition.”."
+    },
+    {
+      "questionId": "c1-q037",
+      "order": 37,
+      "categoryId": "food",
+      "prompt": "A kitchen must reduce waste without compromising food safety. What should be tracked?",
+      "supportVi": "Bếp cần giảm lãng phí mà không ảnh hưởng an toàn thực phẩm. Nên theo dõi gì?",
+      "options": [
+        "Only the number of meals sold.",
+        "The colour of the bins and staff opinions.",
+        "The price of ingredients without disposal data.",
+        "Waste by type, storage conditions, demand, and preparation quantities."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Waste by type, storage conditions, demand, and preparation quantities.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Waste by type, storage conditions, demand, and preparation quantities.”."
+    },
+    {
+      "questionId": "c1-q038",
+      "order": 38,
+      "categoryId": "food",
+      "prompt": "A sauce separates after an ingredient is added too quickly. What is the likely corrective technique?",
+      "supportVi": "Nước sốt bị tách sau khi thêm nguyên liệu quá nhanh. Kỹ thuật khắc phục có khả năng phù hợp là gì?",
+      "options": [
+        "Add all remaining ingredients at once.",
+        "Cool it by adding ice without mixing.",
+        "Whisk in the ingredient gradually while controlling temperature.",
+        "Increase heat sharply and stop stirring."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Whisk in the ingredient gradually while controlling temperature.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Whisk in the ingredient gradually while controlling temperature.”."
+    },
+    {
+      "questionId": "c1-q039",
+      "order": 39,
+      "categoryId": "food",
+      "prompt": "A nutrition article compares products using one nutrient while ignoring serving sizes. What is the key limitation?",
+      "supportVi": "Bài dinh dưỡng so sánh sản phẩm theo một chất nhưng bỏ qua khẩu phần. Hạn chế chính là gì?",
+      "options": [
+        "The article is reliable because it uses a number.",
+        "The comparison may mislead unless portions and broader nutritional context are considered.",
+        "One nutrient always determines overall quality.",
+        "Serving size is irrelevant if the label is printed clearly."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “The comparison may mislead unless portions and broader nutritional context are considered.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “The comparison may mislead unless portions and broader nutritional context are considered.”."
+    },
+    {
+      "questionId": "c1-q040",
+      "order": 40,
+      "categoryId": "food",
+      "prompt": "A guest says a dish is “interesting” but leaves most of it uneaten. What should a host infer?",
+      "supportVi": "Khách nói món ăn “thú vị” nhưng để lại phần lớn. Chủ nhà nên suy luận gì?",
+      "options": [
+        "The comment is ambiguous; ask gently if anything could be improved.",
+        "They definitely loved the dish.",
+        "They are being rude and deserve criticism.",
+        "They are asking for a larger serving."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “The comment is ambiguous; ask gently if anything could be improved.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “The comment is ambiguous; ask gently if anything could be improved.”."
+    },
+    {
+      "questionId": "c1-q041",
+      "order": 41,
+      "categoryId": "places",
+      "prompt": "A city advertises a route as accessible, but one station’s lift status is unknown. What should a traveler do?",
+      "supportVi": "Thành phố quảng cáo tuyến đường tiếp cận được nhưng chưa rõ thang máy ở một ga. Người đi nên làm gì?",
+      "options": [
+        "Assume the label guarantees every transfer is available.",
+        "Use the route and address problems only after becoming stranded.",
+        "Avoid checking because accessibility data changes.",
+        "Verify the full route and have a step-free alternative before travelling."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Verify the full route and have a step-free alternative before travelling.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Verify the full route and have a step-free alternative before travelling.”."
+    },
+    {
+      "questionId": "c1-q042",
+      "order": 42,
+      "categoryId": "places",
+      "prompt": "A neighbourhood is debating pedestrianizing its main street. What evidence would support a balanced decision?",
+      "supportVi": "Khu phố tranh luận việc đi bộ hóa đường chính. Bằng chứng nào hỗ trợ quyết định cân bằng?",
+      "options": [
+        "A single weekend observation in good weather.",
+        "The opinions of visitors alone.",
+        "Effects on safety, access, local trade, transit, and residents over time.",
+        "Only the number of social media posts supporting it."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Effects on safety, access, local trade, transit, and residents over time.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Effects on safety, access, local trade, transit, and residents over time.”."
+    },
+    {
+      "questionId": "c1-q043",
+      "order": 43,
+      "categoryId": "places",
+      "prompt": "A visitor is lost and shares a landmark that may be privately owned. What should you do?",
+      "supportVi": "Khách bị lạc và nêu địa danh có thể là tài sản tư nhân. Bạn nên làm gì?",
+      "options": [
+        "Assume the landmark is open to everyone.",
+        "Offer directions using public streets and confirm the landmark safely.",
+        "Tell them to enter the property to ask for help.",
+        "Share their location publicly to find volunteers."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “Offer directions using public streets and confirm the landmark safely.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Offer directions using public streets and confirm the landmark safely.”."
+    },
+    {
+      "questionId": "c1-q044",
+      "order": 44,
+      "categoryId": "places",
+      "prompt": "A train operator changes platforms moments before departure. What is the most reliable action?",
+      "supportVi": "Nhà ga đổi sân ga ngay trước giờ khởi hành. Hành động đáng tin cậy nhất là gì?",
+      "options": [
+        "Follow official station announcements and signs, checking the train number.",
+        "Follow a crowd without confirming its destination.",
+        "Remain on the old platform because it was printed earlier.",
+        "Use an unverified post from an anonymous account."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Follow official station announcements and signs, checking the train number.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Follow official station announcements and signs, checking the train number.”."
+    },
+    {
+      "questionId": "c1-q045",
+      "order": 45,
+      "categoryId": "places",
+      "prompt": "A historic district needs more housing but has strict preservation rules. What should planners seek?",
+      "supportVi": "Khu di tích cần thêm nhà ở nhưng có quy định bảo tồn nghiêm. Nhà quy hoạch nên tìm gì?",
+      "options": [
+        "Remove all restrictions before consulting residents.",
+        "Preserve every building regardless of safety or use.",
+        "Build outside the district and ignore local demand.",
+        "Design options that meet housing needs while assessing heritage impact transparently."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Design options that meet housing needs while assessing heritage impact transparently.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Design options that meet housing needs while assessing heritage impact transparently.”."
+    },
+    {
+      "questionId": "c1-q046",
+      "order": 46,
+      "categoryId": "places",
+      "prompt": "A road is technically open after a storm, but debris remains. What is the prudent choice?",
+      "supportVi": "Đường đã mở sau bão nhưng còn mảnh vỡ. Lựa chọn thận trọng là gì?",
+      "options": [
+        "Drive faster to minimize exposure.",
+        "Move debris into another lane yourself.",
+        "Check current official guidance and use a safer alternative if conditions remain uncertain.",
+        "Treat the reopening notice as proof of perfect conditions."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Check current official guidance and use a safer alternative if conditions remain uncertain.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Check current official guidance and use a safer alternative if conditions remain uncertain.”."
+    },
+    {
+      "questionId": "c1-q047",
+      "order": 47,
+      "categoryId": "places",
+      "prompt": "A hotel booking site shows one price, while the final page adds several fees. What should you compare?",
+      "supportVi": "Trang đặt khách sạn hiển thị một giá nhưng bước cuối thêm nhiều phí. Nên so sánh gì?",
+      "options": [
+        "The hotel’s location without considering terms.",
+        "The full cost, cancellation terms, and what each fee covers before confirming.",
+        "Only the first price displayed.",
+        "The number of photographs on the listing."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “The full cost, cancellation terms, and what each fee covers before confirming.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “The full cost, cancellation terms, and what each fee covers before confirming.”."
+    },
+    {
+      "questionId": "c1-q048",
+      "order": 48,
+      "categoryId": "places",
+      "prompt": "A new park is popular but difficult to reach without a car. What planning response is most inclusive?",
+      "supportVi": "Công viên mới đông khách nhưng khó đến nếu không có ô tô. Phản ứng quy hoạch bao trùm là gì?",
+      "options": [
+        "Assess transit, walking, cycling, and accessible routes with community input.",
+        "Build more parking as the only solution.",
+        "Assume popularity proves everyone can access it.",
+        "Restrict entry to nearby residents."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Assess transit, walking, cycling, and accessible routes with community input.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Assess transit, walking, cycling, and accessible routes with community input.”."
+    },
+    {
+      "questionId": "c1-q049",
+      "order": 49,
+      "categoryId": "places",
+      "prompt": "A map app recommends a route through a temporary event area. What should you verify?",
+      "supportVi": "Ứng dụng bản đồ đề xuất tuyến qua khu vực sự kiện tạm thời. Nên xác minh gì?",
+      "options": [
+        "Whether the route was shortest last month.",
+        "The event’s advertising schedule.",
+        "Whether other users have posted photographs.",
+        "Current closures and local directions from responsible authorities."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Current closures and local directions from responsible authorities.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Current closures and local directions from responsible authorities.”."
+    },
+    {
+      "questionId": "c1-q050",
+      "order": 50,
+      "categoryId": "places",
+      "prompt": "A town’s tourism campaign has increased visitors but rents are rising. What should be investigated?",
+      "supportVi": "Chiến dịch du lịch của thị trấn tăng khách nhưng tiền thuê nhà tăng. Cần điều tra gì?",
+      "options": [
+        "If rent increases can be blamed on one group alone.",
+        "How to increase visitors without examining local effects.",
+        "How tourism interacts with housing supply, local incomes, and other market forces.",
+        "Whether visitors enjoy the campaign slogan."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “How tourism interacts with housing supply, local incomes, and other market forces.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “How tourism interacts with housing supply, local incomes, and other market forces.”."
+    },
+    {
+      "questionId": "c1-q051",
+      "order": 51,
+      "categoryId": "health",
+      "prompt": "A patient receives conflicting advice from two qualified clinicians. What is a constructive next step?",
+      "supportVi": "Bệnh nhân nhận lời khuyên trái ngược từ hai bác sĩ có chuyên môn. Bước tiếp theo mang tính xây dựng là gì?",
+      "options": [
+        "Assume one clinician must be acting dishonestly.",
+        "Ask them to explain the evidence and coordinate, or seek an appropriate second opinion.",
+        "Stop all treatment without discussing the risks.",
+        "Choose the advice that sounds simplest."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “Ask them to explain the evidence and coordinate, or seek an appropriate second opinion.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Ask them to explain the evidence and coordinate, or seek an appropriate second opinion.”."
+    },
+    {
+      "questionId": "c1-q052",
+      "order": 52,
+      "categoryId": "health",
+      "prompt": "A workplace wellness survey shows stress is high but response rates are low. How should leaders interpret it?",
+      "supportVi": "Khảo sát sức khỏe nơi làm việc cho thấy căng thẳng cao nhưng tỷ lệ trả lời thấp. Lãnh đạo nên hiểu thế nào?",
+      "options": [
+        "Treat it as a signal with uncertainty and investigate who may be underrepresented.",
+        "Assume non-responders have no concerns.",
+        "Present the results as representative of everyone.",
+        "Discard the survey because it is not complete."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Treat it as a signal with uncertainty and investigate who may be underrepresented.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Treat it as a signal with uncertainty and investigate who may be underrepresented.”."
+    },
+    {
+      "questionId": "c1-q053",
+      "order": 53,
+      "categoryId": "health",
+      "prompt": "A friend is experiencing persistent low mood and asks you to keep it secret. What is supportive and responsible?",
+      "supportVi": "Bạn buồn bã kéo dài và yêu cầu giữ bí mật. Cách hỗ trợ có trách nhiệm là gì?",
+      "options": [
+        "Promise secrecy even if they may be in danger.",
+        "Diagnose them based on what you have read online.",
+        "Tell them their feelings are simply a lack of discipline.",
+        "Listen, encourage qualified support, and act if there is an immediate safety risk."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Listen, encourage qualified support, and act if there is an immediate safety risk.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Listen, encourage qualified support, and act if there is an immediate safety risk.”."
+    },
+    {
+      "questionId": "c1-q054",
+      "order": 54,
+      "categoryId": "health",
+      "prompt": "A health headline claims a food “prevents” a disease based on one small study. What should a reader ask?",
+      "supportVi": "Tiêu đề sức khỏe nói thực phẩm “ngăn ngừa” bệnh dựa trên nghiên cứu nhỏ. Người đọc nên hỏi gì?",
+      "options": [
+        "How quickly the product can be purchased.",
+        "Whether the claim is repeated by influencers.",
+        "What the study design, sample, effect size, and broader evidence actually show.",
+        "Whether the headline uses an exclamation mark."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “What the study design, sample, effect size, and broader evidence actually show.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “What the study design, sample, effect size, and broader evidence actually show.”."
+    },
+    {
+      "questionId": "c1-q055",
+      "order": 55,
+      "categoryId": "health",
+      "prompt": "An employee requests a workload adjustment after returning from illness. What is an appropriate managerial response?",
+      "supportVi": "Nhân viên xin điều chỉnh khối lượng khi quay lại sau bệnh. Phản hồi quản lý phù hợp là gì?",
+      "options": [
+        "Treat the request as evidence of poor commitment.",
+        "Discuss functional needs privately and explore reasonable options through the proper process.",
+        "Ask them to disclose their full medical history to the team.",
+        "Reject the request before understanding its effect."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “Discuss functional needs privately and explore reasonable options through the proper process.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Discuss functional needs privately and explore reasonable options through the proper process.”."
+    },
+    {
+      "questionId": "c1-q056",
+      "order": 56,
+      "categoryId": "health",
+      "prompt": "You want to build a sustainable exercise routine after a long inactive period. What is a prudent plan?",
+      "supportVi": "Bạn muốn tạo thói quen tập bền vững sau thời gian ít vận động. Kế hoạch thận trọng là gì?",
+      "options": [
+        "Start gradually, monitor how you feel, and seek medical advice where appropriate.",
+        "Begin with maximum intensity every day.",
+        "Ignore pain because discomfort always signals progress.",
+        "Copy an elite athlete’s schedule exactly."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Start gradually, monitor how you feel, and seek medical advice where appropriate.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Start gradually, monitor how you feel, and seek medical advice where appropriate.”."
+    },
+    {
+      "questionId": "c1-q057",
+      "order": 57,
+      "categoryId": "health",
+      "prompt": "A wellness programme improves participation but excludes shift workers. What should organizers change?",
+      "supportVi": "Chương trình sức khỏe tăng tham gia nhưng loại trừ nhân viên làm ca. Ban tổ chức nên đổi gì?",
+      "options": [
+        "Require shift workers to attend outside work hours.",
+        "Conclude that the excluded group is not interested.",
+        "Keep the programme unchanged because totals improved.",
+        "Offer flexible times and formats, then evaluate access across groups."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Offer flexible times and formats, then evaluate access across groups.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Offer flexible times and formats, then evaluate access across groups.”."
+    },
+    {
+      "questionId": "c1-q058",
+      "order": 58,
+      "categoryId": "health",
+      "prompt": "A person is light-headed and confused after exercising in extreme heat. What is the priority?",
+      "supportVi": "Một người chóng mặt và lú lẫn sau khi tập dưới nắng nóng. Ưu tiên là gì?",
+      "options": [
+        "Give them a stimulant and send them home alone.",
+        "Wait several hours to see whether confusion passes.",
+        "Move them to a cooler place and seek urgent medical assistance.",
+        "Ask them to finish the session first."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Move them to a cooler place and seek urgent medical assistance.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Move them to a cooler place and seek urgent medical assistance.”."
+    },
+    {
+      "questionId": "c1-q059",
+      "order": 59,
+      "categoryId": "health",
+      "prompt": "A team’s performance falls during prolonged overtime. What response addresses wellbeing and quality?",
+      "supportVi": "Hiệu suất nhóm giảm khi làm thêm kéo dài. Phản ứng nào xử lý cả sức khỏe và chất lượng?",
+      "options": [
+        "Measure only attendance, not errors or fatigue.",
+        "Review workload and recovery time rather than relying on individual resilience alone.",
+        "Offer a slogan while keeping the same schedule.",
+        "Increase overtime to restore the previous output."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “Review workload and recovery time rather than relying on individual resilience alone.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Review workload and recovery time rather than relying on individual resilience alone.”."
+    },
+    {
+      "questionId": "c1-q060",
+      "order": 60,
+      "categoryId": "health",
+      "prompt": "A public health message is accurate but inaccessible to people with limited literacy. What should be done?",
+      "supportVi": "Thông điệp sức khỏe chính xác nhưng khó tiếp cận với người đọc hạn chế. Nên làm gì?",
+      "options": [
+        "Retain accuracy while testing plain-language versions with the intended audience.",
+        "Remove all important qualifications.",
+        "Add more specialist vocabulary to improve precision.",
+        "Assume readers will ask someone else to explain it."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Retain accuracy while testing plain-language versions with the intended audience.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Retain accuracy while testing plain-language versions with the intended audience.”."
+    },
+    {
+      "questionId": "c1-q061",
+      "order": 61,
+      "categoryId": "nature",
+      "prompt": "A city claims its new transport policy is “carbon neutral” but excludes construction emissions. What should an analyst note?",
+      "supportVi": "Thành phố tuyên bố chính sách giao thông “trung hòa carbon” nhưng loại trừ phát thải xây dựng. Nhà phân tích nên lưu ý gì?",
+      "options": [
+        "The policy has no emissions because it is labelled neutral.",
+        "Construction emissions are always negligible.",
+        "The claim is valid if the policy is popular.",
+        "The claim depends on system boundaries and should disclose excluded lifecycle impacts."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “The claim depends on system boundaries and should disclose excluded lifecycle impacts.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “The claim depends on system boundaries and should disclose excluded lifecycle impacts.”."
+    },
+    {
+      "questionId": "c1-q062",
+      "order": 62,
+      "categoryId": "nature",
+      "prompt": "A conservation project increases forest cover but displaces local communities. What evaluation is needed?",
+      "supportVi": "Dự án bảo tồn tăng diện tích rừng nhưng di dời cộng đồng. Cần đánh giá gì?",
+      "options": [
+        "Whether the project has a memorable name.",
+        "How to publish results before consultation.",
+        "Ecological outcomes alongside rights, livelihoods, consent, and distribution of costs.",
+        "Only the number of trees planted."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Ecological outcomes alongside rights, livelihoods, consent, and distribution of costs.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Ecological outcomes alongside rights, livelihoods, consent, and distribution of costs.”."
+    },
+    {
+      "questionId": "c1-q063",
+      "order": 63,
+      "categoryId": "nature",
+      "prompt": "Two climate models give different local rainfall projections. What is a responsible communication?",
+      "supportVi": "Hai mô hình khí hậu dự báo lượng mưa địa phương khác nhau. Cách truyền đạt có trách nhiệm là gì?",
+      "options": [
+        "Ignore both because they are not identical.",
+        "Explain the range, uncertainties, and decisions robust across scenarios.",
+        "Select the most dramatic projection as certain.",
+        "Average the numbers without explaining assumptions."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “Explain the range, uncertainties, and decisions robust across scenarios.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Explain the range, uncertainties, and decisions robust across scenarios.”."
+    },
+    {
+      "questionId": "c1-q064",
+      "order": 64,
+      "categoryId": "nature",
+      "prompt": "A river’s water quality improves after regulation, but fish numbers remain low. What should researchers consider?",
+      "supportVi": "Chất lượng nước sông cải thiện sau quy định nhưng số cá vẫn thấp. Nhà nghiên cứu nên cân nhắc gì?",
+      "options": [
+        "Recovery may lag, and habitat, migration, and other pressures also matter.",
+        "The regulation must have failed completely.",
+        "Fish numbers are unrelated to river conditions.",
+        "One measure is enough to explain the entire ecosystem."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Recovery may lag, and habitat, migration, and other pressures also matter.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Recovery may lag, and habitat, migration, and other pressures also matter.”."
+    },
+    {
+      "questionId": "c1-q065",
+      "order": 65,
+      "categoryId": "nature",
+      "prompt": "A company advertises packaging as biodegradable without stating conditions. What should consumers ask?",
+      "supportVi": "Công ty quảng cáo bao bì phân hủy sinh học nhưng không nêu điều kiện. Người tiêu dùng nên hỏi gì?",
+      "options": [
+        "Whether the packaging feels natural.",
+        "Why the company chose a leaf logo.",
+        "Whether biodegradable means it disappears anywhere.",
+        "Under what conditions and time frame does it degrade, and where can it be processed?"
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Under what conditions and time frame does it degrade, and where can it be processed?”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Under what conditions and time frame does it degrade, and where can it be processed?”."
+    },
+    {
+      "questionId": "c1-q066",
+      "order": 66,
+      "categoryId": "nature",
+      "prompt": "A drought plan proposes restrictions that affect low-income households more heavily. How can it be improved?",
+      "supportVi": "Kế hoạch hạn hán đặt hạn chế ảnh hưởng hộ thu nhập thấp nặng hơn. Có thể cải thiện thế nào?",
+      "options": [
+        "Exclude household use from all conservation efforts.",
+        "Ask affected residents to solve the issue alone.",
+        "Assess equity and provide targeted support while reducing unnecessary use.",
+        "Apply identical penalties without considering circumstances."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Assess equity and provide targeted support while reducing unnecessary use.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Assess equity and provide targeted support while reducing unnecessary use.”."
+    },
+    {
+      "questionId": "c1-q067",
+      "order": 67,
+      "categoryId": "nature",
+      "prompt": "A wildfire strategy protects homes but removes habitat across a large area. What should decision-makers weigh?",
+      "supportVi": "Chiến lược cháy rừng bảo vệ nhà nhưng phá môi trường sống diện rộng. Người quyết định cần cân nhắc gì?",
+      "options": [
+        "How to avoid documenting trade-offs.",
+        "Risk reduction, ecological effects, alternatives, and long-term monitoring.",
+        "Only the number of trees removed.",
+        "Whether the strategy is easy to describe."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “Risk reduction, ecological effects, alternatives, and long-term monitoring.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Risk reduction, ecological effects, alternatives, and long-term monitoring.”."
+    },
+    {
+      "questionId": "c1-q068",
+      "order": 68,
+      "categoryId": "nature",
+      "prompt": "A company reports lower emissions per product but total output has doubled. What is the key distinction?",
+      "supportVi": "Công ty báo phát thải trên mỗi sản phẩm giảm nhưng tổng sản lượng tăng gấp đôi. Phân biệt chính là gì?",
+      "options": [
+        "Intensity has fallen, but absolute emissions may still have risen.",
+        "Both measures must have decreased together.",
+        "Per-product figures always equal total impact.",
+        "Production volume does not affect emissions."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Intensity has fallen, but absolute emissions may still have risen.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Intensity has fallen, but absolute emissions may still have risen.”."
+    },
+    {
+      "questionId": "c1-q069",
+      "order": 69,
+      "categoryId": "nature",
+      "prompt": "A community opposes a wind project despite broad climate benefits. What is a constructive process?",
+      "supportVi": "Cộng đồng phản đối dự án gió dù có lợi ích khí hậu rộng. Quy trình xây dựng là gì?",
+      "options": [
+        "Treat opposition as proof that residents reject clean energy.",
+        "Approve the project before hearing concerns.",
+        "Offer no local information to avoid conflict.",
+        "Engage early on siting, impacts, benefits, and alternatives with transparent evidence."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Engage early on siting, impacts, benefits, and alternatives with transparent evidence.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Engage early on siting, impacts, benefits, and alternatives with transparent evidence.”."
+    },
+    {
+      "questionId": "c1-q070",
+      "order": 70,
+      "categoryId": "nature",
+      "prompt": "An environmental campaign highlights one dramatic species but ignores ecosystem change. What is a stronger approach?",
+      "supportVi": "Chiến dịch môi trường nhấn mạnh một loài nổi bật nhưng bỏ qua thay đổi hệ sinh thái. Cách tiếp cận tốt hơn là gì?",
+      "options": [
+        "Avoid data because stories are easier to remember.",
+        "Focus only on fundraising and omit the causes.",
+        "Connect the species’ story to broader habitat pressures and measurable actions.",
+        "Use the species as proof that every ecosystem is collapsing."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Connect the species’ story to broader habitat pressures and measurable actions.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Connect the species’ story to broader habitat pressures and measurable actions.”."
+    },
+    {
+      "questionId": "c1-q071",
+      "order": 71,
+      "categoryId": "work",
+      "prompt": "A board wants to scale a successful pilot, but the pilot ran under unusually favourable conditions. What should happen first?",
+      "supportVi": "Hội đồng muốn mở rộng thử nghiệm thành công nhưng thử nghiệm diễn ra trong điều kiện thuận lợi bất thường. Nên làm gì trước?",
+      "options": [
+        "Ignore the pilot because it was not perfect.",
+        "Test whether the results hold across representative conditions and identify limits.",
+        "Assume scale will automatically improve performance.",
+        "Expand immediately to preserve enthusiasm."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “Test whether the results hold across representative conditions and identify limits.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Test whether the results hold across representative conditions and identify limits.”."
+    },
+    {
+      "questionId": "c1-q072",
+      "order": 72,
+      "categoryId": "work",
+      "prompt": "A manager receives a report that contradicts the preferred strategy. What response protects decision quality?",
+      "supportVi": "Quản lý nhận báo cáo trái chiến lược yêu thích. Phản ứng nào bảo vệ chất lượng quyết định?",
+      "options": [
+        "Examine the methods and implications before deciding whether to revise the strategy.",
+        "Suppress the report to maintain alignment.",
+        "Criticize the author’s motives without evaluating the evidence.",
+        "Keep the strategy unchanged because it is already public."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Examine the methods and implications before deciding whether to revise the strategy.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Examine the methods and implications before deciding whether to revise the strategy.”."
+    },
+    {
+      "questionId": "c1-q073",
+      "order": 73,
+      "categoryId": "work",
+      "prompt": "A service team meets its speed target while complaints rise. What should leaders conclude?",
+      "supportVi": "Nhóm dịch vụ đạt mục tiêu tốc độ nhưng khiếu nại tăng. Lãnh đạo nên kết luận gì?",
+      "options": [
+        "The service has improved because one target was met.",
+        "Complaints are irrelevant if calls are shorter.",
+        "Customers should adapt to the new process.",
+        "The metric may be incentivizing speed at the expense of service quality."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “The metric may be incentivizing speed at the expense of service quality.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “The metric may be incentivizing speed at the expense of service quality.”."
+    },
+    {
+      "questionId": "c1-q074",
+      "order": 74,
+      "categoryId": "work",
+      "prompt": "A colleague asks you to endorse a proposal with unresolved financial assumptions. What is responsible?",
+      "supportVi": "Đồng nghiệp nhờ ủng hộ đề xuất còn giả định tài chính chưa rõ. Cách có trách nhiệm là gì?",
+      "options": [
+        "Reject it permanently without examining the figures.",
+        "Present assumptions as confirmed facts.",
+        "Support further review while making your endorsement conditional on validated assumptions.",
+        "Approve it now so the team appears decisive."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Support further review while making your endorsement conditional on validated assumptions.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Support further review while making your endorsement conditional on validated assumptions.”."
+    },
+    {
+      "questionId": "c1-q075",
+      "order": 75,
+      "categoryId": "work",
+      "prompt": "A project’s scope keeps expanding, but the deadline remains fixed. What should the sponsor decide?",
+      "supportVi": "Phạm vi dự án liên tục tăng nhưng hạn không đổi. Nhà tài trợ nên quyết định gì?",
+      "options": [
+        "Delay discussion until the deadline is missed.",
+        "Prioritize scope, time, and resources explicitly, documenting the trade-offs.",
+        "Expect the team to absorb the extra work indefinitely.",
+        "Remove quality checks to preserve the date."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “Prioritize scope, time, and resources explicitly, documenting the trade-offs.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Prioritize scope, time, and resources explicitly, documenting the trade-offs.”."
+    },
+    {
+      "questionId": "c1-q076",
+      "order": 76,
+      "categoryId": "work",
+      "prompt": "A staff survey suggests low trust, but employees fear identification. What is essential?",
+      "supportVi": "Khảo sát nhân viên cho thấy niềm tin thấp nhưng họ sợ bị nhận diện. Điều gì thiết yếu?",
+      "options": [
+        "Protect anonymity, explain data handling, and act visibly on themes.",
+        "Publish raw responses to prove transparency.",
+        "Require names so leaders can follow up individually.",
+        "Ignore the results until participation reaches 100%."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Protect anonymity, explain data handling, and act visibly on themes.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Protect anonymity, explain data handling, and act visibly on themes.”."
+    },
+    {
+      "questionId": "c1-q077",
+      "order": 77,
+      "categoryId": "work",
+      "prompt": "A supplier offers a discount in exchange for a longer contract, but reliability is uncertain. What analysis is needed?",
+      "supportVi": "Nhà cung cấp giảm giá nếu ký dài hạn nhưng độ tin cậy chưa rõ. Cần phân tích gì?",
+      "options": [
+        "Choose the lowest headline price immediately.",
+        "Assume a longer contract guarantees better quality.",
+        "Ignore the offer because negotiation is unnecessary.",
+        "Compare total cost and risk, including service performance and exit terms."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Compare total cost and risk, including service performance and exit terms.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Compare total cost and risk, including service performance and exit terms.”."
+    },
+    {
+      "questionId": "c1-q078",
+      "order": 78,
+      "categoryId": "work",
+      "prompt": "A team member repeatedly misses commitments after their role changed. What is the fairest first step?",
+      "supportVi": "Thành viên liên tục lỡ cam kết sau khi đổi vai trò. Bước đầu công bằng nhất là gì?",
+      "options": [
+        "Reassign all their work without discussion.",
+        "Assume the change in role is unrelated.",
+        "Clarify expectations and explore capacity, dependencies, and support privately.",
+        "Publicly label them unreliable."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Clarify expectations and explore capacity, dependencies, and support privately.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Clarify expectations and explore capacity, dependencies, and support privately.”."
+    },
+    {
+      "questionId": "c1-q079",
+      "order": 79,
+      "categoryId": "work",
+      "prompt": "A city service is being redesigned with input from residents who rarely attend meetings. How can inclusion improve?",
+      "supportVi": "Dịch vụ thành phố được thiết kế lại với góp ý từ cư dân ít dự họp. Làm sao tăng tính bao trùm?",
+      "options": [
+        "Collect feedback after all decisions are final.",
+        "Use multiple accessible channels and compensate or support participation where possible.",
+        "Rely only on people who can attend daytime meetings.",
+        "Assume silence indicates satisfaction."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “Use multiple accessible channels and compensate or support participation where possible.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Use multiple accessible channels and compensate or support participation where possible.”."
+    },
+    {
+      "questionId": "c1-q080",
+      "order": 80,
+      "categoryId": "work",
+      "prompt": "A project review identifies success but no documented lessons. What would make the review useful?",
+      "supportVi": "Đánh giá dự án ghi nhận thành công nhưng không có bài học. Làm sao khiến đánh giá hữu ích?",
+      "options": [
+        "Record what contributed, what did not, and how future teams can verify the lessons.",
+        "Write only a celebratory summary.",
+        "List individual blame without process analysis.",
+        "Close the review because outcomes were positive."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Record what contributed, what did not, and how future teams can verify the lessons.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Record what contributed, what did not, and how future teams can verify the lessons.”."
+    },
+    {
+      "questionId": "c1-q081",
+      "order": 81,
+      "categoryId": "technology",
+      "prompt": "A model performs well on benchmark data but poorly for a subgroup in deployment. What should the team do?",
+      "supportVi": "Mô hình hoạt động tốt trên dữ liệu chuẩn nhưng kém với một nhóm khi triển khai. Nhóm nên làm gì?",
+      "options": [
+        "Report only the overall average score.",
+        "Assume the subgroup result is a statistical nuisance.",
+        "Remove subgroup monitoring to avoid reputational risk.",
+        "Investigate data representativeness, error impact, and mitigations before expanding use."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Investigate data representativeness, error impact, and mitigations before expanding use.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Investigate data representativeness, error impact, and mitigations before expanding use.”."
+    },
+    {
+      "questionId": "c1-q082",
+      "order": 82,
+      "categoryId": "technology",
+      "prompt": "A company proposes collecting more user data because storage is inexpensive. What principle should guide collection?",
+      "supportVi": "Công ty đề xuất thu thêm dữ liệu vì lưu trữ rẻ. Nguyên tắc nào nên định hướng?",
+      "options": [
+        "Collect broadly and let users discover it later.",
+        "Treat low storage cost as consent.",
+        "Collect only what is necessary for a defined purpose and protect it appropriately.",
+        "Keep everything in case it may be useful someday."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Collect only what is necessary for a defined purpose and protect it appropriately.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Collect only what is necessary for a defined purpose and protect it appropriately.”."
+    },
+    {
+      "questionId": "c1-q083",
+      "order": 83,
+      "categoryId": "technology",
+      "prompt": "An automated system is accurate most of the time but its mistakes can have serious consequences. What safeguard matters?",
+      "supportVi": "Hệ thống tự động thường chính xác nhưng lỗi có thể gây hậu quả nghiêm trọng. Biện pháp bảo vệ nào quan trọng?",
+      "options": [
+        "Deploy broadly before monitoring rare failures.",
+        "Define human review and escalation paths proportionate to the harm of errors.",
+        "Remove appeal options to maintain efficiency.",
+        "Judge safety only by average accuracy."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “Define human review and escalation paths proportionate to the harm of errors.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Define human review and escalation paths proportionate to the harm of errors.”."
+    },
+    {
+      "questionId": "c1-q084",
+      "order": 84,
+      "categoryId": "technology",
+      "prompt": "A software vendor promises end-to-end encryption but offers no technical documentation. What should an organization request?",
+      "supportVi": "Nhà cung cấp hứa mã hóa đầu cuối nhưng không có tài liệu kỹ thuật. Tổ chức nên yêu cầu gì?",
+      "options": [
+        "Clear security documentation and independent evidence supporting the claim.",
+        "A more colourful product demonstration.",
+        "A verbal assurance from the sales team.",
+        "An immediate contract before further questions."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Clear security documentation and independent evidence supporting the claim.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Clear security documentation and independent evidence supporting the claim.”."
+    },
+    {
+      "questionId": "c1-q085",
+      "order": 85,
+      "categoryId": "technology",
+      "prompt": "A generative system produces citations that appear plausible but cannot be found. What is the appropriate response?",
+      "supportVi": "Hệ thống tạo sinh đưa trích dẫn có vẻ thật nhưng không tìm thấy. Phản ứng phù hợp là gì?",
+      "options": [
+        "Assume citations are real if formatted correctly.",
+        "Publish the material and let readers verify it.",
+        "Remove the bibliography but keep the claims.",
+        "Verify every citation and treat unsupported outputs as untrusted."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Verify every citation and treat unsupported outputs as untrusted.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Verify every citation and treat unsupported outputs as untrusted.”."
+    },
+    {
+      "questionId": "c1-q086",
+      "order": 86,
+      "categoryId": "technology",
+      "prompt": "A service outage affects users differently because some rely on assistive technology. How should incident review proceed?",
+      "supportVi": "Sự cố dịch vụ ảnh hưởng khác nhau vì một số người dùng công nghệ hỗ trợ. Đánh giá sự cố nên làm gì?",
+      "options": [
+        "Assume accessible users can wait longer.",
+        "Exclude accessibility from technical reliability.",
+        "Include accessibility impacts, affected users, root causes, and recovery measures.",
+        "Measure only total downtime."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Include accessibility impacts, affected users, root causes, and recovery measures.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Include accessibility impacts, affected users, root causes, and recovery measures.”."
+    },
+    {
+      "questionId": "c1-q087",
+      "order": 87,
+      "categoryId": "technology",
+      "prompt": "A team wants to replace a manual process with automation. Which task is least suitable for immediate full automation?",
+      "supportVi": "Nhóm muốn thay quy trình thủ công bằng tự động hóa. Tác vụ nào ít phù hợp để tự động hóa hoàn toàn ngay?",
+      "options": [
+        "A calculation with fixed rules and independent checks.",
+        "A high-impact decision with ambiguous cases and no appeal mechanism.",
+        "A repetitive file-format conversion with validated outputs.",
+        "A routine reminder with a clear opt-out."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “A high-impact decision with ambiguous cases and no appeal mechanism.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “A high-impact decision with ambiguous cases and no appeal mechanism.”."
+    },
+    {
+      "questionId": "c1-q088",
+      "order": 88,
+      "categoryId": "technology",
+      "prompt": "A privacy notice is technically complete but few users understand it. What change would improve meaningful consent?",
+      "supportVi": "Thông báo quyền riêng tư đầy đủ kỹ thuật nhưng ít người hiểu. Thay đổi nào giúp sự đồng thuận có ý nghĩa?",
+      "options": [
+        "Use layered plain language and explain choices at the point they arise.",
+        "Make the notice longer to cover every legal phrase twice.",
+        "Hide the controls below unrelated settings.",
+        "Treat a click as proof of comprehension."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Use layered plain language and explain choices at the point they arise.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Use layered plain language and explain choices at the point they arise.”."
+    },
+    {
+      "questionId": "c1-q089",
+      "order": 89,
+      "categoryId": "technology",
+      "prompt": "A team publishes a security patch but does not know whether all devices installed it. What should it do?",
+      "supportVi": "Nhóm phát hành bản vá bảo mật nhưng không biết mọi thiết bị đã cài chưa. Nên làm gì?",
+      "options": [
+        "Assume publication means installation.",
+        "Disable reporting to avoid incomplete numbers.",
+        "Wait for an incident to confirm success.",
+        "Track deployment, identify exceptions, and verify the vulnerable surface is reduced."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Track deployment, identify exceptions, and verify the vulnerable surface is reduced.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Track deployment, identify exceptions, and verify the vulnerable surface is reduced.”."
+    },
+    {
+      "questionId": "c1-q090",
+      "order": 90,
+      "categoryId": "technology",
+      "prompt": "A dashboard presents a precise forecast without showing its uncertainty. What is a responsible improvement?",
+      "supportVi": "Bảng điều khiển đưa dự báo chính xác nhưng không thể hiện bất định. Cải thiện có trách nhiệm là gì?",
+      "options": [
+        "Remove the forecast and its context entirely.",
+        "Label the value guaranteed.",
+        "Show assumptions, ranges, and factors that could materially change the estimate.",
+        "Add more decimal places to signal confidence."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Show assumptions, ranges, and factors that could materially change the estimate.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Show assumptions, ranges, and factors that could materially change the estimate.”."
+    },
+    {
+      "questionId": "c1-q091",
+      "order": 91,
+      "categoryId": "culture",
+      "prompt": "A museum wants to display sacred objects from a community that is not represented on its staff. What should it do?",
+      "supportVi": "Bảo tàng muốn trưng bày vật thiêng của cộng đồng không có đại diện trong nhân viên. Nên làm gì?",
+      "options": [
+        "Use the objects as decoration without context.",
+        "Consult the community about permission, interpretation, care, and possible non-display.",
+        "Assume public ownership removes cultural concerns.",
+        "Display the objects first and ask later."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “Consult the community about permission, interpretation, care, and possible non-display.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Consult the community about permission, interpretation, care, and possible non-display.”."
+    },
+    {
+      "questionId": "c1-q092",
+      "order": 92,
+      "categoryId": "culture",
+      "prompt": "A journalist is describing a tradition that has changed across generations. What framing is accurate?",
+      "supportVi": "Nhà báo mô tả truyền thống đã thay đổi qua nhiều thế hệ. Cách trình bày chính xác là gì?",
+      "options": [
+        "Show continuity and change, noting variation within the community.",
+        "Present the oldest version as the only authentic one.",
+        "Describe change as proof that the tradition is no longer meaningful.",
+        "Treat all members as having identical views."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Show continuity and change, noting variation within the community.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Show continuity and change, noting variation within the community.”."
+    },
+    {
+      "questionId": "c1-q093",
+      "order": 93,
+      "categoryId": "culture",
+      "prompt": "A company celebrates a cultural holiday at work but asks employees from that culture to organize everything unpaid. What is the concern?",
+      "supportVi": "Công ty tổ chức ngày lễ văn hóa nhưng yêu cầu nhân viên thuộc văn hóa đó làm mọi việc không lương. Vấn đề là gì?",
+      "options": [
+        "The holiday is too unfamiliar to mention at work.",
+        "The company has demonstrated inclusion merely by decorating.",
+        "Employees should not be allowed to contribute.",
+        "The celebration may shift labour and representation burdens onto those employees."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “The celebration may shift labour and representation burdens onto those employees.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “The celebration may shift labour and representation burdens onto those employees.”."
+    },
+    {
+      "questionId": "c1-q094",
+      "order": 94,
+      "categoryId": "culture",
+      "prompt": "A translation preserves the literal wording of a ceremony but loses its social meaning. What should an interpreter prioritize?",
+      "supportVi": "Bản dịch giữ nguyên từ ngữ nghi lễ nhưng mất ý nghĩa xã hội. Phiên dịch nên ưu tiên gì?",
+      "options": [
+        "Replace the ceremony with a familiar local custom.",
+        "Omit references that need context.",
+        "Convey the intended meaning and register, explaining culturally specific terms when needed.",
+        "Preserve word order even if the audience misunderstands."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Convey the intended meaning and register, explaining culturally specific terms when needed.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Convey the intended meaning and register, explaining culturally specific terms when needed.”."
+    },
+    {
+      "questionId": "c1-q095",
+      "order": 95,
+      "categoryId": "culture",
+      "prompt": "A visitor photographs a community ritual without asking. What is a respectful response from an organizer?",
+      "supportVi": "Khách chụp nghi lễ cộng đồng mà không xin phép. Ban tổ chức nên phản ứng tôn trọng thế nào?",
+      "options": [
+        "Ignore the community’s preferences.",
+        "State the photography rules clearly and ask them to stop or seek permission.",
+        "Assume every public event allows unrestricted recording.",
+        "Confiscate their belongings without explanation."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “State the photography rules clearly and ask them to stop or seek permission.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “State the photography rules clearly and ask them to stop or seek permission.”."
+    },
+    {
+      "questionId": "c1-q096",
+      "order": 96,
+      "categoryId": "culture",
+      "prompt": "A cultural exhibit has one contributor whose view differs from many others. How should the exhibit avoid overclaiming?",
+      "supportVi": "Triển lãm có một người đóng góp với quan điểm khác nhiều người. Làm sao tránh khái quát quá mức?",
+      "options": [
+        "Identify it as one perspective and include a broader range of voices.",
+        "Present it as the definitive community position.",
+        "Remove all disagreement to make the exhibit coherent.",
+        "Use anonymous quotes without context."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Identify it as one perspective and include a broader range of voices.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Identify it as one perspective and include a broader range of voices.”."
+    },
+    {
+      "questionId": "c1-q097",
+      "order": 97,
+      "categoryId": "culture",
+      "prompt": "A tradition is criticized for excluding some participants. What is a useful first question?",
+      "supportVi": "Một truyền thống bị phê bình vì loại trừ một số người. Câu hỏi đầu tiên hữu ích là gì?",
+      "options": [
+        "How can the criticism be dismissed most quickly?",
+        "Which side has the oldest written record?",
+        "How can attendance be increased without changes?",
+        "Who is affected, how do they describe the impact, and what alternatives do they propose?"
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Who is affected, how do they describe the impact, and what alternatives do they propose?”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Who is affected, how do they describe the impact, and what alternatives do they propose?”."
+    },
+    {
+      "questionId": "c1-q098",
+      "order": 98,
+      "categoryId": "culture",
+      "prompt": "A festival attracts international visitors and risks becoming staged only for tourists. What should organizers consider?",
+      "supportVi": "Lễ hội hút khách quốc tế và có nguy cơ chỉ được dàn dựng cho du khách. Ban tổ chức nên cân nhắc gì?",
+      "options": [
+        "How to remove local participation for consistency.",
+        "How to maximize publicity regardless of impact.",
+        "Community priorities, cultural meaning, consent, and who benefits economically.",
+        "Whether visitors prefer shorter performances."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Community priorities, cultural meaning, consent, and who benefits economically.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Community priorities, cultural meaning, consent, and who benefits economically.”."
+    },
+    {
+      "questionId": "c1-q099",
+      "order": 99,
+      "categoryId": "culture",
+      "prompt": "An article compares customs using a single “modernity” scale. What is the methodological problem?",
+      "supportVi": "Bài viết so sánh phong tục theo một thang “hiện đại” duy nhất. Vấn đề phương pháp là gì?",
+      "options": [
+        "The article needs more adjectives, not a better framework.",
+        "The scale may impose a culturally biased standard and flatten distinct values.",
+        "Every custom can be ranked objectively with one number.",
+        "A single scale guarantees neutral comparison."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “The scale may impose a culturally biased standard and flatten distinct values.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “The scale may impose a culturally biased standard and flatten distinct values.”."
+    },
+    {
+      "questionId": "c1-q100",
+      "order": 100,
+      "categoryId": "culture",
+      "prompt": "A community debates whether a historic practice should continue. What is the most respectful reporting approach?",
+      "supportVi": "Cộng đồng tranh luận có nên duy trì tập tục lịch sử. Cách đưa tin tôn trọng nhất là gì?",
+      "options": [
+        "Represent internal debate accurately and let participants explain their reasoning.",
+        "Choose one spokesperson and imply consensus.",
+        "Frame the debate as a conflict between tradition and progress only.",
+        "Treat criticism as evidence of cultural disloyalty."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Represent internal debate accurately and let participants explain their reasoning.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Represent internal debate accurately and let participants explain their reasoning.”."
+    },
+    {
+      "questionId": "c1-q101",
+      "order": 101,
+      "categoryId": "daily",
+      "prompt": "A household’s expenses rose, but the family cannot identify why. What is a useful first step?",
+      "supportVi": "Chi tiêu gia đình tăng nhưng không rõ nguyên nhân. Bước đầu hữu ích là gì?",
+      "options": [
+        "Cut every discretionary purchase without reviewing data.",
+        "Assume inflation explains all of the increase.",
+        "Borrow to cover the gap before investigating.",
+        "Compare recent spending by category with prior periods and check unusual charges."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Compare recent spending by category with prior periods and check unusual charges.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Compare recent spending by category with prior periods and check unusual charges.”."
+    },
+    {
+      "questionId": "c1-q102",
+      "order": 102,
+      "categoryId": "daily",
+      "prompt": "You have several commitments and an urgent new request. How do you decide whether to accept?",
+      "supportVi": "Bạn có nhiều cam kết và yêu cầu khẩn mới. Làm sao quyết định có nhận không?",
+      "options": [
+        "Reject it without finding out what is involved.",
+        "Add it to the schedule without changing anything else.",
+        "Assess urgency, impact, capacity, and what would need to be displaced.",
+        "Agree immediately to avoid disappointing anyone."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Assess urgency, impact, capacity, and what would need to be displaced.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Assess urgency, impact, capacity, and what would need to be displaced.”."
+    },
+    {
+      "questionId": "c1-q103",
+      "order": 103,
+      "categoryId": "daily",
+      "prompt": "A delivery is repeatedly left in an unsafe location. What is the most effective response?",
+      "supportVi": "Hàng giao nhiều lần bị để ở nơi không an toàn. Phản ứng hiệu quả nhất là gì?",
+      "options": [
+        "Cancel all deliveries without contacting the provider.",
+        "Update delivery instructions and contact the provider with clear examples.",
+        "Post the address and complaints publicly.",
+        "Assume the driver will eventually infer the problem."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “Update delivery instructions and contact the provider with clear examples.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Update delivery instructions and contact the provider with clear examples.”."
+    },
+    {
+      "questionId": "c1-q104",
+      "order": 104,
+      "categoryId": "daily",
+      "prompt": "You and a housemate disagree about how clean a shared space should be. What can make the discussion productive?",
+      "supportVi": "Bạn và bạn cùng nhà bất đồng mức sạch của khu vực chung. Điều gì giúp trao đổi hiệu quả?",
+      "options": [
+        "Agree on observable standards and a fair schedule rather than vague expectations.",
+        "Tell them their habits are objectively unacceptable.",
+        "Stop using the shared space without explanation.",
+        "Wait until frustration builds and then list old complaints."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Agree on observable standards and a fair schedule rather than vague expectations.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Agree on observable standards and a fair schedule rather than vague expectations.”."
+    },
+    {
+      "questionId": "c1-q105",
+      "order": 105,
+      "categoryId": "daily",
+      "prompt": "A calendar is crowded, yet important personal tasks are repeatedly postponed. What adjustment may help?",
+      "supportVi": "Lịch kín nhưng việc cá nhân quan trọng liên tục bị hoãn. Điều chỉnh nào có thể giúp?",
+      "options": [
+        "Schedule every spare minute without breaks.",
+        "Treat personal priorities as optional indefinitely.",
+        "Add reminders without changing the workload.",
+        "Protect realistic time for priorities and review whether other commitments can move."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Protect realistic time for priorities and review whether other commitments can move.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Protect realistic time for priorities and review whether other commitments can move.”."
+    },
+    {
+      "questionId": "c1-q106",
+      "order": 106,
+      "categoryId": "daily",
+      "prompt": "A subscription renewed at a higher price than expected. What should you review?",
+      "supportVi": "Dịch vụ đăng ký tự gia hạn với giá cao hơn dự kiến. Bạn nên xem lại gì?",
+      "options": [
+        "Whether the provider’s logo has changed.",
+        "If other customers enjoy the service.",
+        "The renewal notice, terms, billing history, and cancellation options.",
+        "Only the original sign-up page."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “The renewal notice, terms, billing history, and cancellation options.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “The renewal notice, terms, billing history, and cancellation options.”."
+    },
+    {
+      "questionId": "c1-q107",
+      "order": 107,
+      "categoryId": "daily",
+      "prompt": "You must make an important purchase but feel pressured by a limited-time offer. What is prudent?",
+      "supportVi": "Bạn phải mua món quan trọng nhưng bị thúc ép bởi ưu đãi giới hạn thời gian. Cách thận trọng là gì?",
+      "options": [
+        "Choose the most expensive model to avoid regret.",
+        "Compare needs, total cost, alternatives, and return terms before committing.",
+        "Buy immediately so the offer cannot expire.",
+        "Assume urgency means the offer is valuable."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most appropriate response is “Compare needs, total cost, alternatives, and return terms before committing.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Compare needs, total cost, alternatives, and return terms before committing.”."
+    },
+    {
+      "questionId": "c1-q108",
+      "order": 108,
+      "categoryId": "daily",
+      "prompt": "A neighbour complains about noise, but you believe it is within permitted hours. What is constructive?",
+      "supportVi": "Hàng xóm phàn nàn tiếng ồn dù bạn nghĩ vẫn trong giờ cho phép. Cách xử lý xây dựng là gì?",
+      "options": [
+        "Check the rules and discuss practical adjustments without dismissing their experience.",
+        "Tell them the rules mean their concern is irrelevant.",
+        "Escalate the dispute before checking the facts.",
+        "Make more noise to demonstrate compliance."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most appropriate response is “Check the rules and discuss practical adjustments without dismissing their experience.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Check the rules and discuss practical adjustments without dismissing their experience.”."
+    },
+    {
+      "questionId": "c1-q109",
+      "order": 109,
+      "categoryId": "daily",
+      "prompt": "Your routine is disrupted by an unexpected family responsibility. What helps you adapt?",
+      "supportVi": "Trách nhiệm gia đình bất ngờ làm đảo lộn lịch trình. Điều gì giúp bạn thích nghi?",
+      "options": [
+        "Try to maintain every commitment regardless of capacity.",
+        "Abandon all routines permanently.",
+        "Hide the disruption and miss deadlines silently.",
+        "Reprioritize essential tasks and communicate realistic changes to others."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most appropriate response is “Reprioritize essential tasks and communicate realistic changes to others.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Reprioritize essential tasks and communicate realistic changes to others.”."
+    },
+    {
+      "questionId": "c1-q110",
+      "order": 110,
+      "categoryId": "daily",
+      "prompt": "You are deciding whether to repair an older appliance that works intermittently. What information matters?",
+      "supportVi": "Bạn cân nhắc sửa thiết bị cũ hoạt động chập chờn. Thông tin nào quan trọng?",
+      "options": [
+        "The colour of a replacement model.",
+        "Whether a neighbour bought a new appliance.",
+        "Safety, repair diagnosis, likely lifespan, efficiency, cost, and replacement options.",
+        "Only how long you have owned it."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most appropriate response is “Safety, repair diagnosis, likely lifespan, efficiency, cost, and replacement options.”.",
+      "explanationVi": "Phản hồi phù hợp nhất là “Safety, repair diagnosis, likely lifespan, efficiency, cost, and replacement options.”."
+    }
+  ]
+}
