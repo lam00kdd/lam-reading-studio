@@ -1,0 +1,1829 @@
+{
+  "quizSchemaVersion": "1.0.0",
+  "pack": {
+    "packId": "en-cefr-b2-quiz-core",
+    "packVersion": "1.0.0",
+    "title": "English CEFR B2 · Core Quiz",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languageId": "en",
+  "supportLanguageId": "vi",
+  "framework": {
+    "frameworkId": "CEFR",
+    "levelId": "B2",
+    "label": "CEFR · B2"
+  },
+  "categories": [
+    {
+      "id": "greetings",
+      "name": "Greetings & introductions"
+    },
+    {
+      "id": "family",
+      "name": "Family & friends"
+    },
+    {
+      "id": "school",
+      "name": "School & learning"
+    },
+    {
+      "id": "food",
+      "name": "Food & cooking"
+    },
+    {
+      "id": "places",
+      "name": "Places & directions"
+    },
+    {
+      "id": "health",
+      "name": "Health & wellbeing"
+    },
+    {
+      "id": "nature",
+      "name": "Nature & environment"
+    },
+    {
+      "id": "work",
+      "name": "Work & community"
+    },
+    {
+      "id": "technology",
+      "name": "Technology"
+    },
+    {
+      "id": "culture",
+      "name": "Culture & traditions"
+    },
+    {
+      "id": "daily",
+      "name": "Daily life"
+    }
+  ],
+  "quizzes": [
+    {
+      "questionId": "b2-q001",
+      "order": 1,
+      "categoryId": "greetings",
+      "prompt": "During a tense meeting, a colleague challenges your proposal. What is the most constructive response?",
+      "supportVi": "Trong cuộc họp căng thẳng, đồng nghiệp phản đối đề xuất của bạn. Cách đáp mang tính xây dựng nhất là gì?",
+      "options": [
+        "I will ignore your comments from now on.",
+        "Could you explain which part concerns you most? I’d like to address it.",
+        "That is obviously a pointless objection.",
+        "You should have agreed before the meeting."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Could you explain which part concerns you most? I’d like to address it.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Could you explain which part concerns you most? I’d like to address it.”."
+    },
+    {
+      "questionId": "b2-q002",
+      "order": 2,
+      "categoryId": "greetings",
+      "prompt": "A client says they are “not entirely convinced” by the plan. What does this most likely mean?",
+      "supportVi": "Khách hàng nói họ “chưa hoàn toàn bị thuyết phục” bởi kế hoạch. Điều này nhiều khả năng có nghĩa gì?",
+      "options": [
+        "They refuse to discuss the plan again.",
+        "They have forgotten what the plan is.",
+        "They still have reservations and may need more evidence.",
+        "They have approved every detail."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “They still have reservations and may need more evidence.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “They still have reservations and may need more evidence.”."
+    },
+    {
+      "questionId": "b2-q003",
+      "order": 3,
+      "categoryId": "greetings",
+      "prompt": "You want to disagree diplomatically with a senior colleague. Which opening is best?",
+      "supportVi": "Bạn muốn lịch sự bày tỏ bất đồng với đồng nghiệp cấp cao. Câu mở đầu nào phù hợp nhất?",
+      "options": [
+        "You are completely wrong about this.",
+        "That idea makes no sense at all.",
+        "I don’t care what you think.",
+        "I see your point, although I wonder whether we should also consider…"
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “I see your point, although I wonder whether we should also consider…”.",
+      "explanationVi": "Đáp án phù hợp nhất là “I see your point, although I wonder whether we should also consider…”."
+    },
+    {
+      "questionId": "b2-q004",
+      "order": 4,
+      "categoryId": "greetings",
+      "prompt": "A host introduces you to a researcher whose work you admire. What is an appropriate response?",
+      "supportVi": "Chủ nhà giới thiệu bạn với một nhà nghiên cứu mà bạn ngưỡng mộ. Câu đáp nào phù hợp?",
+      "options": [
+        "It’s a pleasure to meet you; I’ve read your recent work on urban design.",
+        "I know all your research already, so this is unnecessary.",
+        "You must tell me everything you know right now.",
+        "I have never met an important person before."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “It’s a pleasure to meet you; I’ve read your recent work on urban design.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “It’s a pleasure to meet you; I’ve read your recent work on urban design.”."
+    },
+    {
+      "questionId": "b2-q005",
+      "order": 5,
+      "categoryId": "greetings",
+      "prompt": "Someone says, “I may have misunderstood what you meant.” What should you do?",
+      "supportVi": "Ai đó nói có thể họ đã hiểu nhầm ý bạn. Bạn nên làm gì?",
+      "options": [
+        "Repeat the same sentence louder.",
+        "Clarify your meaning calmly and invite them to ask questions.",
+        "Tell them they should have listened more carefully.",
+        "Change the subject without explanation."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Clarify your meaning calmly and invite them to ask questions.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Clarify your meaning calmly and invite them to ask questions.”."
+    },
+    {
+      "questionId": "b2-q006",
+      "order": 6,
+      "categoryId": "greetings",
+      "prompt": "You need to end a networking conversation because another appointment is starting. What sounds professional?",
+      "supportVi": "Bạn cần kết thúc cuộc trò chuyện kết nối công việc vì sắp đến cuộc hẹn khác. Câu nào chuyên nghiệp?",
+      "options": [
+        "I’m bored, so I’ll go now.",
+        "We should never speak again.",
+        "I’ve enjoyed speaking with you. I’m afraid I need to get to my next meeting.",
+        "You have talked long enough; I’m leaving."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “I’ve enjoyed speaking with you. I’m afraid I need to get to my next meeting.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “I’ve enjoyed speaking with you. I’m afraid I need to get to my next meeting.”."
+    },
+    {
+      "questionId": "b2-q007",
+      "order": 7,
+      "categoryId": "greetings",
+      "prompt": "A speaker asks whether you have questions, but one point remains unclear. What is the clearest reply?",
+      "supportVi": "Diễn giả hỏi bạn có câu hỏi không, nhưng còn một điểm chưa rõ. Câu đáp nào rõ nhất?",
+      "options": [
+        "Why didn’t you make the whole presentation simpler?",
+        "I did not understand anything you said.",
+        "Can you repeat the entire presentation?",
+        "Could you clarify how the second stage will be evaluated?"
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Could you clarify how the second stage will be evaluated?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Could you clarify how the second stage will be evaluated?”."
+    },
+    {
+      "questionId": "b2-q008",
+      "order": 8,
+      "categoryId": "greetings",
+      "prompt": "Your team has reached a decision after a long discussion. How can you summarize it?",
+      "supportVi": "Nhóm bạn đã thống nhất sau cuộc thảo luận dài. Bạn có thể tóm tắt thế nào?",
+      "options": [
+        "So, we’ll test the smaller version first and review the results next Friday.",
+        "Nobody has any ideas, so I will decide everything.",
+        "We discussed several things and that is all.",
+        "Let’s forget the conversation and start over."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “So, we’ll test the smaller version first and review the results next Friday.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “So, we’ll test the smaller version first and review the results next Friday.”."
+    },
+    {
+      "questionId": "b2-q009",
+      "order": 9,
+      "categoryId": "greetings",
+      "prompt": "A colleague thanks you for covering their shift at short notice. Which response is warm but professional?",
+      "supportVi": "Đồng nghiệp cảm ơn bạn đã đổi ca gấp. Câu trả lời nào thân thiện mà vẫn chuyên nghiệp?",
+      "options": [
+        "I will only help you if you pay me.",
+        "You’re welcome. I’m glad we could work it out.",
+        "You owe me a large favor now.",
+        "It was nothing, and you should not mention it."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “You’re welcome. I’m glad we could work it out.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “You’re welcome. I’m glad we could work it out.”."
+    },
+    {
+      "questionId": "b2-q010",
+      "order": 10,
+      "categoryId": "greetings",
+      "prompt": "You are unsure whether a phrase in an email sounds too direct. What is a tactful alternative to “Send me the report today”?",
+      "supportVi": "Bạn không chắc câu trong email có quá trực tiếp không. Cách nói khéo léo hơn cho “Gửi báo cáo cho tôi hôm nay” là gì?",
+      "options": [
+        "Why have you not sent the report yet?",
+        "The report is yours to send whenever you want.",
+        "Would you be able to send me the report by the end of today?",
+        "You must send the report immediately."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Would you be able to send me the report by the end of today?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Would you be able to send me the report by the end of today?”."
+    },
+    {
+      "questionId": "b2-q011",
+      "order": 11,
+      "categoryId": "family",
+      "prompt": "Your friend has been rejected from a job they really wanted. What is the most supportive response?",
+      "supportVi": "Bạn của bạn bị từ chối công việc họ rất mong muốn. Cách đáp nào thể hiện sự hỗ trợ tốt nhất?",
+      "options": [
+        "You should stop applying for jobs.",
+        "At least you did not have to move.",
+        "I knew you would not get it.",
+        "I’m sorry; would you like to talk about it or take your mind off it?"
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “I’m sorry; would you like to talk about it or take your mind off it?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “I’m sorry; would you like to talk about it or take your mind off it?”."
+    },
+    {
+      "questionId": "b2-q012",
+      "order": 12,
+      "categoryId": "family",
+      "prompt": "Your adult sibling wants advice but has not asked you to solve the problem. What should you do first?",
+      "supportVi": "Anh chị em trưởng thành muốn xin lời khuyên nhưng chưa nhờ bạn giải quyết thay. Bạn nên làm gì trước?",
+      "options": [
+        "Ask what kind of support would be most helpful to them.",
+        "Make the decision for them straight away.",
+        "Tell the whole family before listening.",
+        "Explain why their feelings are unreasonable."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Ask what kind of support would be most helpful to them.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Ask what kind of support would be most helpful to them.”."
+    },
+    {
+      "questionId": "b2-q013",
+      "order": 13,
+      "categoryId": "family",
+      "prompt": "A relative has been caring for an ill parent and seems exhausted. What is a practical offer?",
+      "supportVi": "Người thân chăm sóc cha mẹ bị bệnh và có vẻ kiệt sức. Lời đề nghị thiết thực nào phù hợp?",
+      "options": [
+        "Try not to think about it anymore.",
+        "I can stay with them on Saturday if you’d like a few hours to rest.",
+        "You should manage better without asking for help.",
+        "I will tell you what you have been doing wrong."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “I can stay with them on Saturday if you’d like a few hours to rest.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “I can stay with them on Saturday if you’d like a few hours to rest.”."
+    },
+    {
+      "questionId": "b2-q014",
+      "order": 14,
+      "categoryId": "family",
+      "prompt": "Two friends disagree about a shared trip budget. What would help them reach a fair decision?",
+      "supportVi": "Hai người bạn bất đồng về ngân sách chuyến đi chung. Điều gì giúp họ đi đến quyết định công bằng?",
+      "options": [
+        "Book first and discuss the price afterward.",
+        "Avoid discussing money until the trip ends.",
+        "Compare each person’s limits and agree on costs before booking.",
+        "Let the person with more money choose everything."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Compare each person’s limits and agree on costs before booking.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Compare each person’s limits and agree on costs before booking.”."
+    },
+    {
+      "questionId": "b2-q015",
+      "order": 15,
+      "categoryId": "family",
+      "prompt": "Your friend cancels plans repeatedly because of work. What is the most balanced response?",
+      "supportVi": "Bạn của bạn nhiều lần hủy kế hoạch vì công việc. Cách phản hồi cân bằng nhất là gì?",
+      "options": [
+        "You clearly do not value our friendship.",
+        "I will cancel every plan from now on.",
+        "Your job is not important, so stop doing it.",
+        "I understand work is busy, but can we choose a time you can realistically keep?"
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “I understand work is busy, but can we choose a time you can realistically keep?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “I understand work is busy, but can we choose a time you can realistically keep?”."
+    },
+    {
+      "questionId": "b2-q016",
+      "order": 16,
+      "categoryId": "family",
+      "prompt": "A family member shares a personal difficulty with you. How can you show respect for their trust?",
+      "supportVi": "Người thân chia sẻ khó khăn cá nhân với bạn. Làm sao thể hiện sự tôn trọng niềm tin của họ?",
+      "options": [
+        "Keep it confidential unless they agree to involve someone else.",
+        "Share it with relatives so they can judge the situation.",
+        "Post an anonymous version online.",
+        "Bring it up as a joke at dinner."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Keep it confidential unless they agree to involve someone else.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Keep it confidential unless they agree to involve someone else.”."
+    },
+    {
+      "questionId": "b2-q017",
+      "order": 17,
+      "categoryId": "family",
+      "prompt": "Your cousin is considering moving abroad and asks for your opinion. What is the most helpful approach?",
+      "supportVi": "Anh chị em họ đang cân nhắc chuyển ra nước ngoài và xin ý kiến. Cách hỗ trợ nào hữu ích nhất?",
+      "options": [
+        "Choose a city for them without asking.",
+        "Discuss the possible benefits and challenges, then let them decide.",
+        "Tell them to move because you prefer that country.",
+        "Insist that moving is always a mistake."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Discuss the possible benefits and challenges, then let them decide.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Discuss the possible benefits and challenges, then let them decide.”."
+    },
+    {
+      "questionId": "b2-q018",
+      "order": 18,
+      "categoryId": "family",
+      "prompt": "You have promised to help a friend move, but an urgent work task appears. What should you do?",
+      "supportVi": "Bạn đã hứa giúp bạn chuyển nhà nhưng công việc khẩn cấp xuất hiện. Bạn nên làm gì?",
+      "options": [
+        "Pretend you never made the promise.",
+        "Tell them the move is not your responsibility.",
+        "Contact them promptly, explain the situation, and offer a realistic alternative.",
+        "Do not show up and wait for them to ask."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Contact them promptly, explain the situation, and offer a realistic alternative.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Contact them promptly, explain the situation, and offer a realistic alternative.”."
+    },
+    {
+      "questionId": "b2-q019",
+      "order": 19,
+      "categoryId": "family",
+      "prompt": "A friend’s success makes you feel envious. What is a mature way to handle it?",
+      "supportVi": "Thành công của bạn khiến bạn ghen tị. Cách xử lý trưởng thành là gì?",
+      "options": [
+        "Undermine their achievement in front of others.",
+        "Avoid them until their success fades.",
+        "Claim that their success was only luck.",
+        "Congratulate them sincerely and reflect privately on your own goals."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Congratulate them sincerely and reflect privately on your own goals.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Congratulate them sincerely and reflect privately on your own goals.”."
+    },
+    {
+      "questionId": "b2-q020",
+      "order": 20,
+      "categoryId": "family",
+      "prompt": "Your parents and partner disagree about a holiday tradition. What could reduce tension?",
+      "supportVi": "Cha mẹ và bạn đời bất đồng về một truyền thống ngày lễ. Điều gì có thể giảm căng thẳng?",
+      "options": [
+        "Listen to what the tradition means to each side and look for a compromise.",
+        "Ask one side to stop caring about it.",
+        "Cancel every family gathering permanently.",
+        "Decide that the loudest person wins."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Listen to what the tradition means to each side and look for a compromise.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Listen to what the tradition means to each side and look for a compromise.”."
+    },
+    {
+      "questionId": "b2-q021",
+      "order": 21,
+      "categoryId": "school",
+      "prompt": "A student understands a theory but struggles to apply it to new problems. What should they practise?",
+      "supportVi": "Học sinh hiểu lý thuyết nhưng khó áp dụng vào bài mới. Nên luyện tập điều gì?",
+      "options": [
+        "Copying completed answers without reviewing them.",
+        "Using the concept in varied examples and explaining each step.",
+        "Memorizing the title of the chapter repeatedly.",
+        "Skipping all unfamiliar questions."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Using the concept in varied examples and explaining each step.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Using the concept in varied examples and explaining each step.”."
+    },
+    {
+      "questionId": "b2-q022",
+      "order": 22,
+      "categoryId": "school",
+      "prompt": "You receive feedback that your essay is well researched but lacks a clear argument. What is the best revision?",
+      "supportVi": "Bạn nhận phản hồi bài luận có nghiên cứu tốt nhưng thiếu lập luận rõ. Cách sửa nào tốt nhất?",
+      "options": [
+        "Remove the introduction and conclusion.",
+        "Replace the evidence with personal opinions.",
+        "State a focused claim and connect each section of evidence to it.",
+        "Add more quotations without changing the structure."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “State a focused claim and connect each section of evidence to it.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “State a focused claim and connect each section of evidence to it.”."
+    },
+    {
+      "questionId": "b2-q023",
+      "order": 23,
+      "categoryId": "school",
+      "prompt": "A group project is falling behind because responsibilities are unclear. What should the team do?",
+      "supportVi": "Bài tập nhóm chậm tiến độ vì trách nhiệm chưa rõ. Nhóm nên làm gì?",
+      "options": [
+        "Wait until someone takes control naturally.",
+        "Give everyone the same task and hope for the best.",
+        "Blame the quietest member.",
+        "Assign specific tasks, owners, and deadlines, then check progress."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Assign specific tasks, owners, and deadlines, then check progress.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Assign specific tasks, owners, and deadlines, then check progress.”."
+    },
+    {
+      "questionId": "b2-q024",
+      "order": 24,
+      "categoryId": "school",
+      "prompt": "A source supports your topic but is several decades old. How should you use it?",
+      "supportVi": "Một nguồn phù hợp chủ đề nhưng đã cũ vài thập kỷ. Bạn nên sử dụng thế nào?",
+      "options": [
+        "Check whether its claims remain relevant and compare them with recent evidence.",
+        "Treat its age as proof that it is more reliable.",
+        "Use it without checking when the field has changed.",
+        "Reject it automatically without reading it."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Check whether its claims remain relevant and compare them with recent evidence.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Check whether its claims remain relevant and compare them with recent evidence.”."
+    },
+    {
+      "questionId": "b2-q025",
+      "order": 25,
+      "categoryId": "school",
+      "prompt": "You disagree with a published interpretation of a novel. What makes your response academically strong?",
+      "supportVi": "Bạn không đồng ý với một cách diễn giải tiểu thuyết đã xuất bản. Điều gì làm phản hồi có cơ sở học thuật?",
+      "options": [
+        "Criticize the reader instead of the argument.",
+        "Present textual evidence and explain why it supports another interpretation.",
+        "Say the author’s view is foolish.",
+        "Repeat your preference without examples."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Present textual evidence and explain why it supports another interpretation.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Present textual evidence and explain why it supports another interpretation.”."
+    },
+    {
+      "questionId": "b2-q026",
+      "order": 26,
+      "categoryId": "school",
+      "prompt": "Your instructor says your presentation contains too much detail for the time available. What should you do?",
+      "supportVi": "Giảng viên nói bài thuyết trình có quá nhiều chi tiết so với thời lượng. Bạn nên làm gì?",
+      "options": [
+        "Remove the main conclusion first.",
+        "Add extra slides to make the talk shorter.",
+        "Prioritize the central findings and move supporting detail to backup material.",
+        "Speak as quickly as possible to include everything."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Prioritize the central findings and move supporting detail to backup material.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Prioritize the central findings and move supporting detail to backup material.”."
+    },
+    {
+      "questionId": "b2-q027",
+      "order": 27,
+      "categoryId": "school",
+      "prompt": "During a seminar, a classmate makes a claim without evidence. What is the most constructive question?",
+      "supportVi": "Trong hội thảo, bạn học đưa ra nhận định không có bằng chứng. Câu hỏi xây dựng nhất là gì?",
+      "options": [
+        "Why are you making things up again?",
+        "Can we ignore all evidence today?",
+        "Who else has repeated that opinion?",
+        "What evidence would help us assess that claim?"
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “What evidence would help us assess that claim?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “What evidence would help us assess that claim?”."
+    },
+    {
+      "questionId": "b2-q028",
+      "order": 28,
+      "categoryId": "school",
+      "prompt": "You have two assignments due close together and limited time. Which strategy is most effective?",
+      "supportVi": "Bạn có hai bài tập sát hạn và ít thời gian. Chiến lược nào hiệu quả nhất?",
+      "options": [
+        "Break both into tasks, estimate effort, and schedule the highest-risk work early.",
+        "Work only on the easier assignment until the last evening.",
+        "Wait for motivation before beginning either task.",
+        "Spend the time redesigning your study planner."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Break both into tasks, estimate effort, and schedule the highest-risk work early.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Break both into tasks, estimate effort, and schedule the highest-risk work early.”."
+    },
+    {
+      "questionId": "b2-q029",
+      "order": 29,
+      "categoryId": "school",
+      "prompt": "A research result contradicts your original hypothesis. What should you do?",
+      "supportVi": "Kết quả nghiên cứu mâu thuẫn với giả thuyết ban đầu. Bạn nên làm gì?",
+      "options": [
+        "Assume the data must be wrong without checking.",
+        "Report the result accurately and consider what it suggests about the hypothesis.",
+        "Change the result so it matches your expectation.",
+        "Hide the finding from the final report."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Report the result accurately and consider what it suggests about the hypothesis.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Report the result accurately and consider what it suggests about the hypothesis.”."
+    },
+    {
+      "questionId": "b2-q030",
+      "order": 30,
+      "categoryId": "school",
+      "prompt": "You are preparing for an exam that tests reasoning, not just recall. What revision method fits best?",
+      "supportVi": "Bạn ôn thi có kiểm tra khả năng lập luận chứ không chỉ ghi nhớ. Cách ôn nào phù hợp?",
+      "options": [
+        "Memorize every sentence in the textbook.",
+        "Study only the examples already solved in class.",
+        "Practise unfamiliar questions and explain why each answer follows.",
+        "Reread notes without testing your understanding."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Practise unfamiliar questions and explain why each answer follows.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Practise unfamiliar questions and explain why each answer follows.”."
+    },
+    {
+      "questionId": "b2-q031",
+      "order": 31,
+      "categoryId": "food",
+      "prompt": "A guest says they avoid dairy but does not mention an allergy. What should you do before cooking?",
+      "supportVi": "Khách nói họ tránh sữa nhưng không nhắc dị ứng. Bạn nên làm gì trước khi nấu?",
+      "options": [
+        "Assume a small amount will be acceptable.",
+        "Serve the dish and explain afterward.",
+        "Remove the label and make no changes.",
+        "Ask whether they avoid all dairy and check ingredients carefully."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Ask whether they avoid all dairy and check ingredients carefully.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Ask whether they avoid all dairy and check ingredients carefully.”."
+    },
+    {
+      "questionId": "b2-q032",
+      "order": 32,
+      "categoryId": "food",
+      "prompt": "A recipe serves four, but six people are coming. What is the most reliable adjustment?",
+      "supportVi": "Công thức dành cho bốn người nhưng có sáu khách. Cách điều chỉnh đáng tin cậy nhất là gì?",
+      "options": [
+        "Scale the ingredients proportionally and check cooking time as needed.",
+        "Add exactly two extra minutes to every step.",
+        "Double only the spices and leave the rest unchanged.",
+        "Use less food so everyone takes smaller portions."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Scale the ingredients proportionally and check cooking time as needed.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Scale the ingredients proportionally and check cooking time as needed.”."
+    },
+    {
+      "questionId": "b2-q033",
+      "order": 33,
+      "categoryId": "food",
+      "prompt": "The sauce tastes too acidic after adding tomatoes. What could balance it without hiding the flavor?",
+      "supportVi": "Nước sốt quá chua sau khi thêm cà chua. Làm gì để cân bằng mà không lấn át hương vị?",
+      "options": [
+        "Add salt repeatedly without tasting.",
+        "Add a small amount of sweetness or fat, tasting as you go.",
+        "Add a large amount of vinegar.",
+        "Boil it until all the sauce disappears."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Add a small amount of sweetness or fat, tasting as you go.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Add a small amount of sweetness or fat, tasting as you go.”."
+    },
+    {
+      "questionId": "b2-q034",
+      "order": 34,
+      "categoryId": "food",
+      "prompt": "A restaurant menu marks a dish as vegetarian, but the server is unsure about the stock. What is the sensible choice?",
+      "supportVi": "Thực đơn ghi món chay nhưng nhân viên không chắc về nước dùng. Lựa chọn hợp lý là gì?",
+      "options": [
+        "Remove the garnish and call it vegetarian.",
+        "Suggest the guest ignore the uncertainty.",
+        "Ask the kitchen to confirm the ingredients before recommending it.",
+        "Assure the guest that it must be vegetarian."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Ask the kitchen to confirm the ingredients before recommending it.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Ask the kitchen to confirm the ingredients before recommending it.”."
+    },
+    {
+      "questionId": "b2-q035",
+      "order": 35,
+      "categoryId": "food",
+      "prompt": "You are comparing two food labels. One lists sugar among the first ingredients. What can you infer?",
+      "supportVi": "Bạn so sánh hai nhãn thực phẩm. Một nhãn liệt kê đường trong các thành phần đầu. Có thể suy ra gì?",
+      "options": [
+        "The product contains no added sugar.",
+        "The product is necessarily healthier than the other.",
+        "The ingredient order has no meaning.",
+        "Sugar makes up a relatively substantial share of that product."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Sugar makes up a relatively substantial share of that product.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Sugar makes up a relatively substantial share of that product.”."
+    },
+    {
+      "questionId": "b2-q036",
+      "order": 36,
+      "categoryId": "food",
+      "prompt": "A loaf is slightly stale but has no signs of spoilage. How can you use it well?",
+      "supportVi": "Ổ bánh hơi cũ nhưng không có dấu hiệu hỏng. Cách tận dụng phù hợp là gì?",
+      "options": [
+        "Toast it or use it in a dish that benefits from firmer bread.",
+        "Serve it as fresh bread without mentioning its texture.",
+        "Soak it in water and return it to the bag.",
+        "Discard it solely because it is not soft."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Toast it or use it in a dish that benefits from firmer bread.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Toast it or use it in a dish that benefits from firmer bread.”."
+    },
+    {
+      "questionId": "b2-q037",
+      "order": 37,
+      "categoryId": "food",
+      "prompt": "You are hosting dinner for people with different spice preferences. What is a thoughtful solution?",
+      "supportVi": "Bạn tổ chức bữa tối cho người thích độ cay khác nhau. Giải pháp chu đáo là gì?",
+      "options": [
+        "Avoid seasoning any food at all.",
+        "Keep the main dish moderate and offer hot sauce separately.",
+        "Make every dish extremely spicy.",
+        "Ask guests to bring their own dinner."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Keep the main dish moderate and offer hot sauce separately.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Keep the main dish moderate and offer hot sauce separately.”."
+    },
+    {
+      "questionId": "b2-q038",
+      "order": 38,
+      "categoryId": "food",
+      "prompt": "A cake is browned outside but still wet in the centre. What is the likely next step?",
+      "supportVi": "Bánh đã vàng bên ngoài nhưng giữa còn ướt. Bước tiếp theo hợp lý là gì?",
+      "options": [
+        "Cut it into pieces inside the oven.",
+        "Add cold water to the baking tin.",
+        "Cover it loosely and continue baking while checking the centre.",
+        "Raise the oven temperature sharply and remove it now."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Cover it loosely and continue baking while checking the centre.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Cover it loosely and continue baking while checking the centre.”."
+    },
+    {
+      "questionId": "b2-q039",
+      "order": 39,
+      "categoryId": "food",
+      "prompt": "A café wants to reduce food waste while maintaining menu quality. Which measure is most practical?",
+      "supportVi": "Quán cà phê muốn giảm lãng phí mà vẫn giữ chất lượng thực đơn. Biện pháp nào thiết thực nhất?",
+      "options": [
+        "Prepare the same large amount every day.",
+        "Hide unsold food from the inventory.",
+        "Remove all fresh items from the menu.",
+        "Track leftovers and adjust preparation quantities to demand."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Track leftovers and adjust preparation quantities to demand.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Track leftovers and adjust preparation quantities to demand.”."
+    },
+    {
+      "questionId": "b2-q040",
+      "order": 40,
+      "categoryId": "food",
+      "prompt": "A soup tastes flat even though it is adequately salted. What should you try next?",
+      "supportVi": "Súp nhạt vị dù đã đủ muối. Bạn nên thử gì tiếp theo?",
+      "options": [
+        "Add a little acid or aromatic ingredient and taste again.",
+        "Add a large amount of sugar immediately.",
+        "Dilute it with water until the flavor disappears.",
+        "Boil it longer without tasting."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Add a little acid or aromatic ingredient and taste again.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Add a little acid or aromatic ingredient and taste again.”."
+    },
+    {
+      "questionId": "b2-q041",
+      "order": 41,
+      "categoryId": "places",
+      "prompt": "A train announcement says your service terminates early because of a signal failure. What should you check first?",
+      "supportVi": "Thông báo tàu của bạn kết thúc sớm do lỗi tín hiệu. Bạn nên kiểm tra gì trước?",
+      "options": [
+        "The destination of a different train line.",
+        "Official onward travel options and whether replacement transport is available.",
+        "A random travel blog from last year.",
+        "Whether the station café is open tomorrow."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Official onward travel options and whether replacement transport is available.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Official onward travel options and whether replacement transport is available.”."
+    },
+    {
+      "questionId": "b2-q042",
+      "order": 42,
+      "categoryId": "places",
+      "prompt": "A hotel room overlooks a busy street, although your booking requested a quiet room. What is a reasonable request?",
+      "supportVi": "Phòng khách sạn nhìn ra đường đông dù bạn đã yêu cầu phòng yên tĩnh. Yêu cầu nào hợp lý?",
+      "options": [
+        "Move into another room without informing staff.",
+        "Insist that the hotel close the street.",
+        "Ask politely whether a quieter room is available and explain the booking note.",
+        "Demand a free upgrade before checking availability."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Ask politely whether a quieter room is available and explain the booking note.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Ask politely whether a quieter room is available and explain the booking note.”."
+    },
+    {
+      "questionId": "b2-q043",
+      "order": 43,
+      "categoryId": "places",
+      "prompt": "A map shows a pedestrian path that is currently closed for repairs. What should you do?",
+      "supportVi": "Bản đồ hiển thị lối đi bộ đang đóng để sửa chữa. Bạn nên làm gì?",
+      "options": [
+        "Walk around the barrier if the path looks clear.",
+        "Ignore the signs because the map is newer.",
+        "Ask a stranger to move the barrier.",
+        "Follow the signed diversion rather than entering the closed area."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Follow the signed diversion rather than entering the closed area.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Follow the signed diversion rather than entering the closed area.”."
+    },
+    {
+      "questionId": "b2-q044",
+      "order": 44,
+      "categoryId": "places",
+      "prompt": "You have a 35-minute connection at a large station and your first train is delayed. What information matters most?",
+      "supportVi": "Bạn chỉ có 35 phút đổi tàu ở ga lớn và chuyến đầu bị trễ. Thông tin nào quan trọng nhất?",
+      "options": [
+        "The updated arrival time, platform, and minimum connection route.",
+        "The station’s opening year.",
+        "The number of shops near the entrance.",
+        "The weather forecast for next week."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “The updated arrival time, platform, and minimum connection route.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “The updated arrival time, platform, and minimum connection route.”."
+    },
+    {
+      "questionId": "b2-q045",
+      "order": 45,
+      "categoryId": "places",
+      "prompt": "A visitor asks for the “quickest” route, but one option is poorly lit at night. What should you mention?",
+      "supportVi": "Khách hỏi đường “nhanh nhất”, nhưng một tuyến thiếu ánh sáng ban đêm. Bạn nên đề cập gì?",
+      "options": [
+        "Send them toward the closed construction site.",
+        "Explain the time difference and recommend the safer well-lit route.",
+        "Give only the shortcut and omit the risk.",
+        "Tell them all routes are equally safe."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Explain the time difference and recommend the safer well-lit route.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Explain the time difference and recommend the safer well-lit route.”."
+    },
+    {
+      "questionId": "b2-q046",
+      "order": 46,
+      "categoryId": "places",
+      "prompt": "Your apartment building’s lift is out of service, and a delivery is too heavy to carry upstairs alone. What is sensible?",
+      "supportVi": "Thang máy chung cư hỏng, hàng giao quá nặng để tự mang lên. Cách xử lý hợp lý là gì?",
+      "options": [
+        "Leave it blocking the fire exit.",
+        "Ask the driver to use the lift anyway.",
+        "Ask the delivery company about assistance or rescheduling safely.",
+        "Attempt to lift it alone regardless of the weight."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Ask the delivery company about assistance or rescheduling safely.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Ask the delivery company about assistance or rescheduling safely.”."
+    },
+    {
+      "questionId": "b2-q047",
+      "order": 47,
+      "categoryId": "places",
+      "prompt": "A museum ticket is timed, but the queue is longer than expected. What should you do?",
+      "supportVi": "Vé bảo tàng có giờ vào cửa nhưng hàng chờ dài hơn dự kiến. Bạn nên làm gì?",
+      "options": [
+        "Leave the queue and enter through a staff door.",
+        "Change the ticket time yourself.",
+        "Assume the ticket guarantees immediate entry.",
+        "Ask staff whether the timed entry will still be honoured or needs adjustment."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Ask staff whether the timed entry will still be honoured or needs adjustment.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Ask staff whether the timed entry will still be honoured or needs adjustment.”."
+    },
+    {
+      "questionId": "b2-q048",
+      "order": 48,
+      "categoryId": "places",
+      "prompt": "The road to your destination is closed after flooding. Which alternative is safest?",
+      "supportVi": "Đường đến nơi bạn cần đi bị đóng sau ngập lụt. Phương án nào an toàn nhất?",
+      "options": [
+        "Use an official detour and check current local travel updates.",
+        "Drive through shallow-looking floodwater.",
+        "Follow another car through the closure.",
+        "Walk along the flooded road edge."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Use an official detour and check current local travel updates.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Use an official detour and check current local travel updates.”."
+    },
+    {
+      "questionId": "b2-q049",
+      "order": 49,
+      "categoryId": "places",
+      "prompt": "You are arranging a public event in a new venue. What should you verify during the site visit?",
+      "supportVi": "Bạn tổ chức sự kiện công cộng ở địa điểm mới. Nên kiểm tra gì khi khảo sát?",
+      "options": [
+        "The staff’s personal opinions about your topic.",
+        "Access, capacity, exits, facilities, and the event’s technical requirements.",
+        "Only the colour of the walls.",
+        "Whether the venue looks busy on social media."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Access, capacity, exits, facilities, and the event’s technical requirements.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Access, capacity, exits, facilities, and the event’s technical requirements.”."
+    },
+    {
+      "questionId": "b2-q050",
+      "order": 50,
+      "categoryId": "places",
+      "prompt": "A city centre has several transport options, but you need reliable access for a wheelchair user. What should guide your choice?",
+      "supportVi": "Trung tâm thành phố có nhiều phương tiện, nhưng cần lối tiếp cận tin cậy cho người dùng xe lăn. Điều gì nên quyết định?",
+      "options": [
+        "The cheapest option even if access is unknown.",
+        "A scenic route with stairs at each station.",
+        "Confirmed step-free access throughout the route, including transfers.",
+        "The route with the fewest words on the map."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Confirmed step-free access throughout the route, including transfers.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Confirmed step-free access throughout the route, including transfers.”."
+    },
+    {
+      "questionId": "b2-q051",
+      "order": 51,
+      "categoryId": "health",
+      "prompt": "You have had a persistent cough for several weeks and it is getting worse. What is the appropriate step?",
+      "supportVi": "Bạn bị ho kéo dài vài tuần và đang nặng hơn. Bước phù hợp là gì?",
+      "options": [
+        "Take someone else’s prescription medicine.",
+        "Ignore it because all coughs resolve quickly.",
+        "Stop drinking water until it improves.",
+        "Arrange medical advice from a qualified health professional."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Arrange medical advice from a qualified health professional.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Arrange medical advice from a qualified health professional.”."
+    },
+    {
+      "questionId": "b2-q052",
+      "order": 52,
+      "categoryId": "health",
+      "prompt": "A fitness app recommends a demanding plan that leaves you exhausted each day. What adjustment is sensible?",
+      "supportVi": "Ứng dụng thể dục đề xuất lịch nặng khiến bạn kiệt sức mỗi ngày. Điều chỉnh nào hợp lý?",
+      "options": [
+        "Reduce the intensity, include recovery, and seek professional guidance if needed.",
+        "Increase the daily target to adapt faster.",
+        "Skip sleep so you can complete every session.",
+        "Assume exhaustion proves the plan is working."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Reduce the intensity, include recovery, and seek professional guidance if needed.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Reduce the intensity, include recovery, and seek professional guidance if needed.”."
+    },
+    {
+      "questionId": "b2-q053",
+      "order": 53,
+      "categoryId": "health",
+      "prompt": "A coworker tells you they feel overwhelmed but does not want to discuss details. How can you respond supportively?",
+      "supportVi": "Đồng nghiệp nói họ quá tải nhưng không muốn kể chi tiết. Bạn nên hỗ trợ thế nào?",
+      "options": [
+        "Say that everyone is overwhelmed, so it does not matter.",
+        "Offer practical help and let them choose whether to talk later.",
+        "Ask repeatedly until they explain everything.",
+        "Tell others so they can intervene without asking."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Offer practical help and let them choose whether to talk later.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Offer practical help and let them choose whether to talk later.”."
+    },
+    {
+      "questionId": "b2-q054",
+      "order": 54,
+      "categoryId": "health",
+      "prompt": "You notice a medication label differs from the instructions you remember. What should you do?",
+      "supportVi": "Bạn thấy nhãn thuốc khác với hướng dẫn mình nhớ. Nên làm gì?",
+      "options": [
+        "Take both versions to be safe.",
+        "Ignore the label and guess the dose.",
+        "Check with a pharmacist or prescriber before changing how you take it.",
+        "Choose the older instruction because it sounds familiar."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Check with a pharmacist or prescriber before changing how you take it.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Check with a pharmacist or prescriber before changing how you take it.”."
+    },
+    {
+      "questionId": "b2-q055",
+      "order": 55,
+      "categoryId": "health",
+      "prompt": "A friend is recovering from an injury and feels discouraged by slow progress. What is a considerate response?",
+      "supportVi": "Bạn đang hồi phục chấn thương và nản vì tiến triển chậm. Phản hồi nào chu đáo?",
+      "options": [
+        "Promise that they will be fully recovered tomorrow.",
+        "Compare their progress with someone else’s.",
+        "Tell them to stop all treatment.",
+        "Acknowledge the frustration and encourage them to follow their care plan."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Acknowledge the frustration and encourage them to follow their care plan.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Acknowledge the frustration and encourage them to follow their care plan.”."
+    },
+    {
+      "questionId": "b2-q056",
+      "order": 56,
+      "categoryId": "health",
+      "prompt": "You are planning a workplace wellness programme. Which approach is most likely to be inclusive?",
+      "supportVi": "Bạn lập chương trình chăm sóc sức khỏe nơi làm việc. Cách nào có tính bao trùm?",
+      "options": [
+        "Offer varied activities and invite feedback without pressuring participation.",
+        "Require everyone to join the same intense exercise.",
+        "Focus only on employees who already exercise.",
+        "Collect personal health details publicly."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Offer varied activities and invite feedback without pressuring participation.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Offer varied activities and invite feedback without pressuring participation.”."
+    },
+    {
+      "questionId": "b2-q057",
+      "order": 57,
+      "categoryId": "health",
+      "prompt": "After several nights of poor sleep, you are struggling to concentrate. What is a reasonable first change?",
+      "supportVi": "Sau vài đêm ngủ kém, bạn khó tập trung. Thay đổi ban đầu nào hợp lý?",
+      "options": [
+        "Stop all physical activity permanently.",
+        "Review sleep habits and seek medical advice if the problem persists.",
+        "Drink increasing amounts of caffeine late at night.",
+        "Work longer to overcome tiredness."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Review sleep habits and seek medical advice if the problem persists.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Review sleep habits and seek medical advice if the problem persists.”."
+    },
+    {
+      "questionId": "b2-q058",
+      "order": 58,
+      "categoryId": "health",
+      "prompt": "A colleague appears distressed after receiving difficult news. What should you avoid?",
+      "supportVi": "Đồng nghiệp có vẻ đau khổ sau khi nhận tin khó khăn. Bạn nên tránh điều gì?",
+      "options": [
+        "Listening without trying to judge their reaction.",
+        "Checking whether they want someone trusted contacted.",
+        "Pressuring them to explain personal details in front of others.",
+        "Offering a quiet space and asking what support they prefer."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Pressuring them to explain personal details in front of others.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Pressuring them to explain personal details in front of others.”."
+    },
+    {
+      "questionId": "b2-q059",
+      "order": 59,
+      "categoryId": "health",
+      "prompt": "Your team wants to reduce stress during a busy period. Which change addresses the cause most directly?",
+      "supportVi": "Nhóm muốn giảm căng thẳng vào giai đoạn bận. Thay đổi nào giải quyết nguyên nhân trực tiếp nhất?",
+      "options": [
+        "Add a motivational poster and leave workloads unchanged.",
+        "Schedule extra meetings every evening.",
+        "Tell staff to stop mentioning deadlines.",
+        "Review workloads and priorities with the people responsible for them."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Review workloads and priorities with the people responsible for them.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Review workloads and priorities with the people responsible for them.”."
+    },
+    {
+      "questionId": "b2-q060",
+      "order": 60,
+      "categoryId": "health",
+      "prompt": "A public health message is confusing several readers. What makes a revision more effective?",
+      "supportVi": "Thông điệp sức khỏe cộng đồng gây khó hiểu cho nhiều người. Sửa thế nào hiệu quả hơn?",
+      "options": [
+        "Use plain language, explain key actions, and test it with the intended audience.",
+        "Add more technical terms to sound authoritative.",
+        "Make the text longer without changing its wording.",
+        "Remove the action steps and keep only a slogan."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Use plain language, explain key actions, and test it with the intended audience.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Use plain language, explain key actions, and test it with the intended audience.”."
+    },
+    {
+      "questionId": "b2-q061",
+      "order": 61,
+      "categoryId": "nature",
+      "prompt": "A town’s recycling rate has fallen despite adding more bins. What should planners investigate first?",
+      "supportVi": "Tỷ lệ tái chế của thị trấn giảm dù đã thêm thùng. Nhà quy hoạch nên tìm hiểu gì trước?",
+      "options": [
+        "Whether people prefer having fewer choices.",
+        "Whether residents understand the rules and can access convenient collection.",
+        "Whether the bins are a fashionable colour.",
+        "How to remove all recycling information."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Whether residents understand the rules and can access convenient collection.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Whether residents understand the rules and can access convenient collection.”."
+    },
+    {
+      "questionId": "b2-q062",
+      "order": 62,
+      "categoryId": "nature",
+      "prompt": "A report says average temperatures rose, but one unusually cold week occurred. What is the best interpretation?",
+      "supportVi": "Báo cáo nói nhiệt độ trung bình tăng nhưng có một tuần lạnh bất thường. Cách diễn giải tốt nhất là gì?",
+      "options": [
+        "Averages cannot be used in climate research.",
+        "The report must describe only one location.",
+        "A short cold period does not by itself disprove a longer-term warming trend.",
+        "One cold week proves the averages are false."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “A short cold period does not by itself disprove a longer-term warming trend.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “A short cold period does not by itself disprove a longer-term warming trend.”."
+    },
+    {
+      "questionId": "b2-q063",
+      "order": 63,
+      "categoryId": "nature",
+      "prompt": "A new road would shorten commutes but cross a wetland. What should decision-makers consider?",
+      "supportVi": "Đường mới rút ngắn thời gian đi lại nhưng băng qua vùng đất ngập nước. Người quyết định cần cân nhắc gì?",
+      "options": [
+        "Only the construction cost.",
+        "Whether the wetland looks attractive from the road.",
+        "How quickly the project can avoid public review.",
+        "Transport benefits alongside habitat, flood protection, and alternative routes."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Transport benefits alongside habitat, flood protection, and alternative routes.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Transport benefits alongside habitat, flood protection, and alternative routes.”."
+    },
+    {
+      "questionId": "b2-q064",
+      "order": 64,
+      "categoryId": "nature",
+      "prompt": "A neighbourhood wants to reduce summer heat without high energy use. Which measure is promising?",
+      "supportVi": "Khu dân cư muốn giảm nóng mùa hè mà không tiêu thụ nhiều năng lượng. Biện pháp nào triển vọng?",
+      "options": [
+        "Increase shade with trees and reflective surfaces where appropriate.",
+        "Remove street trees to improve airflow everywhere.",
+        "Run outdoor heaters throughout the day.",
+        "Replace parks with dark paving."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Increase shade with trees and reflective surfaces where appropriate.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Increase shade with trees and reflective surfaces where appropriate.”."
+    },
+    {
+      "questionId": "b2-q065",
+      "order": 65,
+      "categoryId": "nature",
+      "prompt": "A fish population declines after a factory expands upstream. What should a careful investigation do?",
+      "supportVi": "Số lượng cá giảm sau khi nhà máy mở rộng ở thượng nguồn. Điều tra cẩn thận nên làm gì?",
+      "options": [
+        "Move fish to an unrelated lake immediately.",
+        "Measure water quality and examine other possible causes over time.",
+        "Assume the factory is responsible without collecting evidence.",
+        "Ignore the timing because it is inconvenient."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Measure water quality and examine other possible causes over time.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Measure water quality and examine other possible causes over time.”."
+    },
+    {
+      "questionId": "b2-q066",
+      "order": 66,
+      "categoryId": "nature",
+      "prompt": "A household wants to lower water use without sacrificing basic hygiene. What is a practical option?",
+      "supportVi": "Một gia đình muốn giảm dùng nước mà không ảnh hưởng vệ sinh cơ bản. Lựa chọn thiết thực là gì?",
+      "options": [
+        "Buy bottled water instead of fixing pipes.",
+        "Run the dishwasher half empty more often.",
+        "Repair leaks and install efficient fixtures while tracking use.",
+        "Stop washing hands to reduce consumption."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Repair leaks and install efficient fixtures while tracking use.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Repair leaks and install efficient fixtures while tracking use.”."
+    },
+    {
+      "questionId": "b2-q067",
+      "order": 67,
+      "categoryId": "nature",
+      "prompt": "A forest fire risk is high and strong winds are forecast. What should residents prioritize?",
+      "supportVi": "Nguy cơ cháy rừng cao và dự báo gió mạnh. Cư dân cần ưu tiên điều gì?",
+      "options": [
+        "Wait for visible flames before planning.",
+        "Drive into the forest to check conditions.",
+        "Ignore evacuation routes to avoid inconvenience.",
+        "Follow official alerts and prepare to leave if authorities advise evacuation."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Follow official alerts and prepare to leave if authorities advise evacuation.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Follow official alerts and prepare to leave if authorities advise evacuation.”."
+    },
+    {
+      "questionId": "b2-q068",
+      "order": 68,
+      "categoryId": "nature",
+      "prompt": "An environmental campaign claims one small action will “solve plastic pollution.” What is a more accurate message?",
+      "supportVi": "Chiến dịch môi trường tuyên bố một hành động nhỏ sẽ “giải quyết ô nhiễm nhựa”. Thông điệp chính xác hơn là gì?",
+      "options": [
+        "Individual choices help, while policy and industry changes are also needed.",
+        "Plastic pollution has already been solved everywhere.",
+        "Personal actions never make any difference.",
+        "Only one product is responsible for all plastic waste."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Individual choices help, while policy and industry changes are also needed.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Individual choices help, while policy and industry changes are also needed.”."
+    },
+    {
+      "questionId": "b2-q069",
+      "order": 69,
+      "categoryId": "nature",
+      "prompt": "A city is comparing electric buses with diesel buses. What is necessary for a fair comparison?",
+      "supportVi": "Thành phố so sánh xe buýt điện với xe diesel. Điều gì cần thiết để so sánh công bằng?",
+      "options": [
+        "Assume newer technology always has no environmental impact.",
+        "Consider lifecycle emissions, energy sources, cost, and operating conditions.",
+        "Compare only the purchase price.",
+        "Ignore where the electricity comes from."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Consider lifecycle emissions, energy sources, cost, and operating conditions.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Consider lifecycle emissions, energy sources, cost, and operating conditions.”."
+    },
+    {
+      "questionId": "b2-q070",
+      "order": 70,
+      "categoryId": "nature",
+      "prompt": "A river cleanup collected less waste this year, but fewer volunteers joined. What conclusion is justified?",
+      "supportVi": "Năm nay dọn sông thu được ít rác hơn nhưng ít tình nguyện viên tham gia. Kết luận nào có cơ sở?",
+      "options": [
+        "More waste was produced than ever before.",
+        "The cleanup caused the pollution.",
+        "The result alone cannot show whether pollution fell; participation also changed.",
+        "The river is definitely clean now."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “The result alone cannot show whether pollution fell; participation also changed.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “The result alone cannot show whether pollution fell; participation also changed.”."
+    },
+    {
+      "questionId": "b2-q071",
+      "order": 71,
+      "categoryId": "work",
+      "prompt": "A project deadline is at risk because a supplier has missed two milestones. What should the project lead do?",
+      "supportVi": "Dự án có nguy cơ trễ vì nhà cung cấp lỡ hai mốc. Trưởng dự án nên làm gì?",
+      "options": [
+        "Wait until the final deadline passes.",
+        "Blame the supplier publicly before checking details.",
+        "Remove all milestones from the schedule.",
+        "Confirm the impact, agree on recovery actions, and assess alternatives."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Confirm the impact, agree on recovery actions, and assess alternatives.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Confirm the impact, agree on recovery actions, and assess alternatives.”."
+    },
+    {
+      "questionId": "b2-q072",
+      "order": 72,
+      "categoryId": "work",
+      "prompt": "A customer is angry because a service failed, although the cause is not yet known. What is the best first response?",
+      "supportVi": "Khách hàng tức giận vì dịch vụ lỗi dù chưa rõ nguyên nhân. Phản hồi đầu tiên tốt nhất là gì?",
+      "options": [
+        "Acknowledge the disruption, gather details, and explain when you will update them.",
+        "Promise a full refund before checking the case.",
+        "Argue that the customer probably caused it.",
+        "End the conversation without recording the issue."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Acknowledge the disruption, gather details, and explain when you will update them.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Acknowledge the disruption, gather details, and explain when you will update them.”."
+    },
+    {
+      "questionId": "b2-q073",
+      "order": 73,
+      "categoryId": "work",
+      "prompt": "Your manager asks for an estimate, but key information is missing. What is most professional?",
+      "supportVi": "Quản lý xin ước tính nhưng thiếu thông tin quan trọng. Cách chuyên nghiệp nhất là gì?",
+      "options": [
+        "Choose a number that sounds impressive.",
+        "State the assumptions, give a provisional range, and identify what could change it.",
+        "Provide a precise figure with no explanation.",
+        "Refuse to estimate any part of the work."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “State the assumptions, give a provisional range, and identify what could change it.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “State the assumptions, give a provisional range, and identify what could change it.”."
+    },
+    {
+      "questionId": "b2-q074",
+      "order": 74,
+      "categoryId": "work",
+      "prompt": "Two departments are duplicating the same work because responsibilities overlap. What would help?",
+      "supportVi": "Hai phòng ban làm trùng công việc vì trách nhiệm chồng lấn. Điều gì sẽ giúp?",
+      "options": [
+        "Let the duplication continue until someone complains.",
+        "Ask each team to hide its work from the other.",
+        "Clarify ownership and agree on a shared handover process.",
+        "Create a third team to repeat both tasks."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Clarify ownership and agree on a shared handover process.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Clarify ownership and agree on a shared handover process.”."
+    },
+    {
+      "questionId": "b2-q075",
+      "order": 75,
+      "categoryId": "work",
+      "prompt": "You discover an error in a report already sent to a client. What should you do?",
+      "supportVi": "Bạn phát hiện lỗi trong báo cáo đã gửi khách hàng. Bạn nên làm gì?",
+      "options": [
+        "Wait to see whether the client notices.",
+        "Delete your copy and say nothing.",
+        "Change future figures without documenting the correction.",
+        "Verify the error, notify the client promptly, and send a corrected version."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Verify the error, notify the client promptly, and send a corrected version.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Verify the error, notify the client promptly, and send a corrected version.”."
+    },
+    {
+      "questionId": "b2-q076",
+      "order": 76,
+      "categoryId": "work",
+      "prompt": "A meeting regularly overruns and ends without decisions. What change is most useful?",
+      "supportVi": "Cuộc họp thường kéo dài và kết thúc không có quyết định. Thay đổi nào hữu ích?",
+      "options": [
+        "Set an agenda, assign decision owners, and record actions with deadlines.",
+        "Invite more people to increase discussion.",
+        "Remove the agenda so the meeting feels flexible.",
+        "Schedule the same meeting for twice as long."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Set an agenda, assign decision owners, and record actions with deadlines.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Set an agenda, assign decision owners, and record actions with deadlines.”."
+    },
+    {
+      "questionId": "b2-q077",
+      "order": 77,
+      "categoryId": "work",
+      "prompt": "A high-performing employee has begun missing deadlines after their role expanded. What should the manager explore?",
+      "supportVi": "Nhân viên hiệu quả cao bắt đầu trễ hạn sau khi vai trò mở rộng. Quản lý nên tìm hiểu gì?",
+      "options": [
+        "Whether deadlines should be removed for everyone.",
+        "Whether priorities, workload, or support need adjustment.",
+        "Whether the employee should be publicly criticized.",
+        "How to assign more work immediately."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Whether priorities, workload, or support need adjustment.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Whether priorities, workload, or support need adjustment.”."
+    },
+    {
+      "questionId": "b2-q078",
+      "order": 78,
+      "categoryId": "work",
+      "prompt": "A community group has limited funds and several worthwhile proposals. How should it choose?",
+      "supportVi": "Nhóm cộng đồng có ngân sách hạn chế và nhiều đề xuất tốt. Nên chọn thế nào?",
+      "options": [
+        "Split the money equally without considering outcomes.",
+        "Choose only the proposal with the best slogan.",
+        "Use agreed criteria such as impact, feasibility, cost, and community need.",
+        "Fund whichever proposal is presented last."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Use agreed criteria such as impact, feasibility, cost, and community need.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Use agreed criteria such as impact, feasibility, cost, and community need.”."
+    },
+    {
+      "questionId": "b2-q079",
+      "order": 79,
+      "categoryId": "work",
+      "prompt": "A colleague asks you to approve work you have not reviewed. What is the responsible reply?",
+      "supportVi": "Đồng nghiệp nhờ bạn duyệt công việc chưa xem xét. Câu trả lời có trách nhiệm là gì?",
+      "options": [
+        "Approved; I trust that everything is correct.",
+        "Send it under my name without reading it.",
+        "Tell the client it has been reviewed already.",
+        "I can review it by tomorrow, but I can’t approve it before checking."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “I can review it by tomorrow, but I can’t approve it before checking.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “I can review it by tomorrow, but I can’t approve it before checking.”."
+    },
+    {
+      "questionId": "b2-q080",
+      "order": 80,
+      "categoryId": "work",
+      "prompt": "A team’s new process saves time but increases errors. What should the team measure next?",
+      "supportVi": "Quy trình mới tiết kiệm thời gian nhưng tăng lỗi. Nhóm nên đo gì tiếp theo?",
+      "options": [
+        "Both cycle time and error rates, then compare the overall impact.",
+        "Only the time saved by the fastest employee.",
+        "The number of meetings about the process.",
+        "Whether the process is popular on launch day."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Both cycle time and error rates, then compare the overall impact.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Both cycle time and error rates, then compare the overall impact.”."
+    },
+    {
+      "questionId": "b2-q081",
+      "order": 81,
+      "categoryId": "technology",
+      "prompt": "A software update fixes a security flaw but may interrupt a critical task. What is the best approach?",
+      "supportVi": "Bản cập nhật phần mềm vá lỗ hổng nhưng có thể gián đoạn công việc quan trọng. Cách tốt nhất là gì?",
+      "options": [
+        "Disable security notifications permanently.",
+        "Plan a prompt update with a tested backup and an appropriate maintenance window.",
+        "Ignore the update indefinitely.",
+        "Install it during the most critical operation without preparation."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Plan a prompt update with a tested backup and an appropriate maintenance window.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Plan a prompt update with a tested backup and an appropriate maintenance window.”."
+    },
+    {
+      "questionId": "b2-q082",
+      "order": 82,
+      "categoryId": "technology",
+      "prompt": "You receive a convincing message from your bank asking you to verify a password through a link. What should you do?",
+      "supportVi": "Bạn nhận tin nhắn có vẻ đáng tin từ ngân hàng yêu cầu xác minh mật khẩu qua liên kết. Nên làm gì?",
+      "options": [
+        "Forward the link to coworkers to test it.",
+        "Enter partial password details and wait.",
+        "Contact the bank through its official app or known number, not the link.",
+        "Reply with your password to confirm your identity."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Contact the bank through its official app or known number, not the link.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Contact the bank through its official app or known number, not the link.”."
+    },
+    {
+      "questionId": "b2-q083",
+      "order": 83,
+      "categoryId": "technology",
+      "prompt": "A team is choosing between storing files locally and using a cloud service. What should inform the decision?",
+      "supportVi": "Nhóm chọn lưu tệp cục bộ hay dùng dịch vụ đám mây. Điều gì nên định hướng quyết định?",
+      "options": [
+        "Which option has the most attractive icon.",
+        "Assume cloud storage removes the need for backups.",
+        "Choose the newest service without checking its terms.",
+        "Security, access needs, backup, compliance, cost, and connectivity."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Security, access needs, backup, compliance, cost, and connectivity.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Security, access needs, backup, compliance, cost, and connectivity.”."
+    },
+    {
+      "questionId": "b2-q084",
+      "order": 84,
+      "categoryId": "technology",
+      "prompt": "An AI tool produces a confident answer with no sources. How should you treat it?",
+      "supportVi": "Công cụ AI đưa ra câu trả lời chắc chắn nhưng không có nguồn. Bạn nên xử lý thế nào?",
+      "options": [
+        "Verify important claims against reliable sources before relying on them.",
+        "Treat confident wording as proof of accuracy.",
+        "Share it immediately because it sounds detailed.",
+        "Assume it is correct if the answer is long."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Verify important claims against reliable sources before relying on them.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Verify important claims against reliable sources before relying on them.”."
+    },
+    {
+      "questionId": "b2-q085",
+      "order": 85,
+      "categoryId": "technology",
+      "prompt": "Your laptop slows down after installing an unfamiliar browser extension. What is a sensible first response?",
+      "supportVi": "Laptop chậm sau khi cài tiện ích trình duyệt lạ. Phản ứng ban đầu hợp lý là gì?",
+      "options": [
+        "Ignore it and grant more permissions.",
+        "Review and disable the extension, then check whether performance improves.",
+        "Install several more extensions to investigate.",
+        "Share account passwords with the extension developer."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Review and disable the extension, then check whether performance improves.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Review and disable the extension, then check whether performance improves.”."
+    },
+    {
+      "questionId": "b2-q086",
+      "order": 86,
+      "categoryId": "technology",
+      "prompt": "A company wants to collect location data for a feature. What should it explain clearly?",
+      "supportVi": "Công ty muốn thu thập dữ liệu vị trí cho một tính năng. Cần giải thích rõ điều gì?",
+      "options": [
+        "Only the name of the feature.",
+        "Nothing, if the feature is convenient.",
+        "Why it is needed, how it is used, how long it is kept, and how users can control it.",
+        "That all location data is harmless by definition."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Why it is needed, how it is used, how long it is kept, and how users can control it.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Why it is needed, how it is used, how long it is kept, and how users can control it.”."
+    },
+    {
+      "questionId": "b2-q087",
+      "order": 87,
+      "categoryId": "technology",
+      "prompt": "A backup is stored on the same device as the original files. What is the main weakness?",
+      "supportVi": "Bản sao lưu nằm trên cùng thiết bị với tệp gốc. Điểm yếu chính là gì?",
+      "options": [
+        "It will always use too much electricity.",
+        "It prevents files from being opened.",
+        "It makes the original files read-only.",
+        "One device failure or attack could affect both copies."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “One device failure or attack could affect both copies.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “One device failure or attack could affect both copies.”."
+    },
+    {
+      "questionId": "b2-q088",
+      "order": 88,
+      "categoryId": "technology",
+      "prompt": "A video call is choppy even though the computer is new. What should you check?",
+      "supportVi": "Cuộc gọi video bị giật dù máy mới. Bạn nên kiểm tra gì?",
+      "options": [
+        "Network stability, bandwidth use, and background applications.",
+        "The computer’s colour theme first.",
+        "Whether the keyboard is wireless.",
+        "The age of the monitor alone."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Network stability, bandwidth use, and background applications.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Network stability, bandwidth use, and background applications.”."
+    },
+    {
+      "questionId": "b2-q089",
+      "order": 89,
+      "categoryId": "technology",
+      "prompt": "A team is considering automating a repetitive process. What should happen before deployment?",
+      "supportVi": "Nhóm cân nhắc tự động hóa quy trình lặp lại. Cần làm gì trước khi triển khai?",
+      "options": [
+        "Remove human review from all high-impact decisions.",
+        "Map the process, test exceptions, and define how failures will be handled.",
+        "Automate every step before documenting it.",
+        "Assume the current process has no exceptions."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Map the process, test exceptions, and define how failures will be handled.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Map the process, test exceptions, and define how failures will be handled.”."
+    },
+    {
+      "questionId": "b2-q090",
+      "order": 90,
+      "categoryId": "technology",
+      "prompt": "A website asks for broad access to your contacts although the feature only needs one address. What is prudent?",
+      "supportVi": "Trang web xin quyền truy cập toàn bộ danh bạ dù tính năng chỉ cần một địa chỉ. Cách thận trọng là gì?",
+      "options": [
+        "Upload your entire address book manually.",
+        "Assume permissions cannot be changed later.",
+        "Limit access where possible and question why broader access is required.",
+        "Grant every permission to avoid delay."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Limit access where possible and question why broader access is required.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Limit access where possible and question why broader access is required.”."
+    },
+    {
+      "questionId": "b2-q091",
+      "order": 91,
+      "categoryId": "culture",
+      "prompt": "You are invited to a ceremony whose customs you do not know. How can you prepare respectfully?",
+      "supportVi": "Bạn được mời dự nghi lễ có phong tục chưa biết. Làm sao chuẩn bị tôn trọng?",
+      "options": [
+        "Assume customs are identical everywhere.",
+        "Make jokes about practices you do not understand.",
+        "Ignore the host’s explanation.",
+        "Ask the host about expectations and follow their guidance without treating it as exotic."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Ask the host about expectations and follow their guidance without treating it as exotic.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Ask the host about expectations and follow their guidance without treating it as exotic.”."
+    },
+    {
+      "questionId": "b2-q092",
+      "order": 92,
+      "categoryId": "culture",
+      "prompt": "A colleague explains that a holiday is important to their family. What is a thoughtful response?",
+      "supportVi": "Đồng nghiệp nói ngày lễ rất quan trọng với gia đình họ. Phản hồi nào chu đáo?",
+      "options": [
+        "Ask what they value about it and listen without making assumptions.",
+        "Tell them your tradition is more meaningful.",
+        "Ask them to prove that the holiday matters.",
+        "Change the topic to avoid learning anything."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Ask what they value about it and listen without making assumptions.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Ask what they value about it and listen without making assumptions.”."
+    },
+    {
+      "questionId": "b2-q093",
+      "order": 93,
+      "categoryId": "culture",
+      "prompt": "You are writing about a community different from your own. Which method reduces stereotyping?",
+      "supportVi": "Bạn viết về cộng đồng khác với mình. Cách nào giảm định kiến?",
+      "options": [
+        "Use outdated labels because they are familiar.",
+        "Use varied credible sources and distinguish individual experiences from broad claims.",
+        "Describe the group as if every member were the same.",
+        "Rely on a single dramatic anecdote."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Use varied credible sources and distinguish individual experiences from broad claims.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Use varied credible sources and distinguish individual experiences from broad claims.”."
+    },
+    {
+      "questionId": "b2-q094",
+      "order": 94,
+      "categoryId": "culture",
+      "prompt": "At a formal dinner, you accidentally make a cultural mistake. What should you do?",
+      "supportVi": "Trong bữa tối trang trọng, bạn vô tình phạm sai sót văn hóa. Nên làm gì?",
+      "options": [
+        "Make the same mistake again to prove confidence.",
+        "Demand that others explain everything immediately.",
+        "Acknowledge it briefly, apologize if appropriate, and follow the host’s guidance.",
+        "Insist that your intention means nobody can be offended."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Acknowledge it briefly, apologize if appropriate, and follow the host’s guidance.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Acknowledge it briefly, apologize if appropriate, and follow the host’s guidance.”."
+    },
+    {
+      "questionId": "b2-q095",
+      "order": 95,
+      "categoryId": "culture",
+      "prompt": "A festival is attracting more visitors but residents report disruption. What is a balanced response?",
+      "supportVi": "Lễ hội thu hút thêm khách nhưng cư dân báo bị ảnh hưởng. Phản ứng cân bằng là gì?",
+      "options": [
+        "Ignore residents because visitors spend money.",
+        "Cancel the festival without discussion.",
+        "Promote the event more heavily before reviewing concerns.",
+        "Consult residents and organizers to manage impacts while preserving the event."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Consult residents and organizers to manage impacts while preserving the event.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Consult residents and organizers to manage impacts while preserving the event.”."
+    },
+    {
+      "questionId": "b2-q096",
+      "order": 96,
+      "categoryId": "culture",
+      "prompt": "A translation of a proverb sounds confusing in another language. What is the best solution?",
+      "supportVi": "Bản dịch tục ngữ nghe khó hiểu ở ngôn ngữ khác. Giải pháp tốt nhất là gì?",
+      "options": [
+        "Explain its meaning and use an equivalent expression if one fits.",
+        "Translate each word literally regardless of meaning.",
+        "Replace it with an unrelated joke.",
+        "Claim that the proverb has no cultural context."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Explain its meaning and use an equivalent expression if one fits.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Explain its meaning and use an equivalent expression if one fits.”."
+    },
+    {
+      "questionId": "b2-q097",
+      "order": 97,
+      "categoryId": "culture",
+      "prompt": "You are planning a public display that represents several cultures. What should you do?",
+      "supportVi": "Bạn tổ chức triển lãm công cộng đại diện cho nhiều nền văn hóa. Nên làm gì?",
+      "options": [
+        "Mix traditions together without explaining them.",
+        "Consult people with relevant knowledge and credit the sources of materials.",
+        "Select items based on appearance alone.",
+        "Assume one advisor can represent everyone."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Consult people with relevant knowledge and credit the sources of materials.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Consult people with relevant knowledge and credit the sources of materials.”."
+    },
+    {
+      "questionId": "b2-q098",
+      "order": 98,
+      "categoryId": "culture",
+      "prompt": "A visitor asks you to compare two cultures as if one were superior. What is a fair reply?",
+      "supportVi": "Khách yêu cầu so sánh hai nền văn hóa như thể một bên ưu việt hơn. Trả lời công bằng là gì?",
+      "options": [
+        "The comparison is easy if you use one custom.",
+        "The smaller culture has less value.",
+        "They differ in history and values; superiority depends on a biased criterion.",
+        "One culture is obviously more advanced in every way."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “They differ in history and values; superiority depends on a biased criterion.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “They differ in history and values; superiority depends on a biased criterion.”."
+    },
+    {
+      "questionId": "b2-q099",
+      "order": 99,
+      "categoryId": "culture",
+      "prompt": "A traditional practice is debated within the community itself. How should an article describe it?",
+      "supportVi": "Một tập tục truyền thống đang được tranh luận ngay trong cộng đồng. Bài viết nên mô tả thế nào?",
+      "options": [
+        "Choose the loudest view as the only authentic one.",
+        "Describe disagreement as disrespect by definition.",
+        "Omit the debate to keep the story simple.",
+        "Present differing views and avoid suggesting the community has one opinion."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Present differing views and avoid suggesting the community has one opinion.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Present differing views and avoid suggesting the community has one opinion.”."
+    },
+    {
+      "questionId": "b2-q100",
+      "order": 100,
+      "categoryId": "culture",
+      "prompt": "You visit a home where shoes are removed at the entrance, but you are unsure what to do. What is appropriate?",
+      "supportVi": "Bạn đến nhà nơi khách cởi giày ở cửa nhưng không chắc. Hành động phù hợp là gì?",
+      "options": [
+        "Observe the host or politely ask what they prefer.",
+        "Walk through the home before anyone notices.",
+        "Tell the host their custom is inconvenient.",
+        "Keep your shoes on and change the subject."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Observe the host or politely ask what they prefer.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Observe the host or politely ask what they prefer.”."
+    },
+    {
+      "questionId": "b2-q101",
+      "order": 101,
+      "categoryId": "daily",
+      "prompt": "You have an appointment across town during rush hour and cannot afford to be late. What is the best plan?",
+      "supportVi": "Bạn có cuộc hẹn ở bên kia thành phố vào giờ cao điểm và không thể đến muộn. Kế hoạch tốt nhất là gì?",
+      "options": [
+        "Arrive exactly at the appointment time with no contingency.",
+        "Check current travel options, allow a buffer, and update the other person if delays arise.",
+        "Leave at the usual time without checking conditions.",
+        "Assume the fastest route yesterday will be fastest today."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Check current travel options, allow a buffer, and update the other person if delays arise.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Check current travel options, allow a buffer, and update the other person if delays arise.”."
+    },
+    {
+      "questionId": "b2-q102",
+      "order": 102,
+      "categoryId": "daily",
+      "prompt": "A household budget shows spending has risen, but income has not changed. What should you do first?",
+      "supportVi": "Ngân sách gia đình cho thấy chi tiêu tăng nhưng thu nhập không đổi. Nên làm gì trước?",
+      "options": [
+        "Borrow money before reviewing the figures.",
+        "Assume the bank made an error.",
+        "Review recent categories and identify where the increase occurred.",
+        "Cancel every essential expense immediately."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Review recent categories and identify where the increase occurred.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Review recent categories and identify where the increase occurred.”."
+    },
+    {
+      "questionId": "b2-q103",
+      "order": 103,
+      "categoryId": "daily",
+      "prompt": "You are invited to two events at the same time, both hosted by close friends. What is considerate?",
+      "supportVi": "Bạn được mời hai sự kiện cùng giờ, đều do bạn thân tổ chức. Cách cư xử chu đáo là gì?",
+      "options": [
+        "Promise to attend both for the whole evening.",
+        "Choose one and never inform the other friend.",
+        "Wait until the day and decide without replying.",
+        "Explain the conflict early and discuss whether a brief visit is realistic."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Explain the conflict early and discuss whether a brief visit is realistic.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Explain the conflict early and discuss whether a brief visit is realistic.”."
+    },
+    {
+      "questionId": "b2-q104",
+      "order": 104,
+      "categoryId": "daily",
+      "prompt": "A package is marked delivered, but it is not at your door. What is a sensible next step?",
+      "supportVi": "Gói hàng ghi đã giao nhưng không có trước cửa. Bước tiếp theo hợp lý là gì?",
+      "options": [
+        "Check safe places and neighbours, then contact the carrier with the tracking details.",
+        "Accuse the first neighbour you see.",
+        "Order a replacement before checking the delivery record.",
+        "Post your address and tracking number publicly."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Check safe places and neighbours, then contact the carrier with the tracking details.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Check safe places and neighbours, then contact the carrier with the tracking details.”."
+    },
+    {
+      "questionId": "b2-q105",
+      "order": 105,
+      "categoryId": "daily",
+      "prompt": "You have several chores but feel too tired to do them all tonight. How can you prioritize?",
+      "supportVi": "Bạn có nhiều việc nhà nhưng quá mệt để làm hết tối nay. Nên ưu tiên thế nào?",
+      "options": [
+        "Start all tasks at once and complete none.",
+        "Handle essential or time-sensitive tasks and reschedule the rest realistically.",
+        "Stay up until every minor task is finished.",
+        "Ignore urgent tasks and reorganize a drawer."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Handle essential or time-sensitive tasks and reschedule the rest realistically.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Handle essential or time-sensitive tasks and reschedule the rest realistically.”."
+    },
+    {
+      "questionId": "b2-q106",
+      "order": 106,
+      "categoryId": "daily",
+      "prompt": "A family meal must accommodate different schedules and dietary needs. What helps most?",
+      "supportVi": "Bữa ăn gia đình cần phù hợp lịch trình và chế độ ăn khác nhau. Điều gì hữu ích nhất?",
+      "options": [
+        "Make a menu without checking any restrictions.",
+        "Ask one person to skip the meal.",
+        "Ask about constraints in advance and choose a flexible time and menu.",
+        "Assume everyone can eat the same food at the same time."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Ask about constraints in advance and choose a flexible time and menu.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Ask about constraints in advance and choose a flexible time and menu.”."
+    },
+    {
+      "questionId": "b2-q107",
+      "order": 107,
+      "categoryId": "daily",
+      "prompt": "Your weekly plan keeps failing because unexpected tasks appear. What adjustment is useful?",
+      "supportVi": "Kế hoạch tuần liên tục thất bại vì việc bất ngờ. Điều chỉnh nào hữu ích?",
+      "options": [
+        "Schedule every minute with no breaks.",
+        "Add more tasks to compensate for delays.",
+        "Stop making plans of any kind.",
+        "Leave flexible time and review priorities as the week changes."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Leave flexible time and review priorities as the week changes.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Leave flexible time and review priorities as the week changes.”."
+    },
+    {
+      "questionId": "b2-q108",
+      "order": 108,
+      "categoryId": "daily",
+      "prompt": "You notice a subscription charge you do not recognize. What should you do?",
+      "supportVi": "Bạn thấy khoản phí đăng ký không nhận ra. Nên làm gì?",
+      "options": [
+        "Review account records and contact the provider or bank through official channels.",
+        "Share your card details in a public forum.",
+        "Ignore it for several months.",
+        "Click the first refund link in an unsolicited message."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Review account records and contact the provider or bank through official channels.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Review account records and contact the provider or bank through official channels.”."
+    },
+    {
+      "questionId": "b2-q109",
+      "order": 109,
+      "categoryId": "daily",
+      "prompt": "A neighbour’s renovation is noisy during the day, but you do not know the allowed hours. What is a reasonable response?",
+      "supportVi": "Nhà hàng xóm sửa chữa ồn ban ngày nhưng bạn không biết giờ được phép. Phản ứng hợp lý là gì?",
+      "options": [
+        "Make noise late at night in return.",
+        "Check local rules and speak politely with the neighbour about the schedule.",
+        "Threaten them before checking any facts.",
+        "Assume all daytime work is illegal."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Check local rules and speak politely with the neighbour about the schedule.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Check local rules and speak politely with the neighbour about the schedule.”."
+    },
+    {
+      "questionId": "b2-q110",
+      "order": 110,
+      "categoryId": "daily",
+      "prompt": "You have to choose between repairing an appliance and replacing it. What information should guide you?",
+      "supportVi": "Bạn phải chọn sửa hay thay thiết bị. Thông tin nào nên định hướng?",
+      "options": [
+        "The original purchase price alone.",
+        "Which option is easiest to decide without inspection.",
+        "Repair cost, reliability, safety, efficiency, and the appliance’s remaining life.",
+        "Only the colour of the newer model."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Repair cost, reliability, safety, efficiency, and the appliance’s remaining life.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Repair cost, reliability, safety, efficiency, and the appliance’s remaining life.”."
+    }
+  ]
+}
