@@ -2,7 +2,7 @@
   "quizSchemaVersion": "1.0.0",
   "pack": {
     "packId": "en-cefr-a1-quiz-core",
-    "packVersion": "1.0.0",
+    "packVersion": "1.1.0",
     "title": "English CEFR A1 · Core Quiz",
     "provenance": {
       "sourceType": "original"
@@ -78,8 +78,8 @@
         "The bus is late."
       ],
       "correctIndex": 0,
-      "explanation": "Review the question and compare the meaning of each option.",
-      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+      "explanation": "“Hello” is a greeting used when you meet someone.",
+      "explanationVi": "“Hello” là lời chào khi bạn gặp ai đó."
     },
     {
       "questionId": "a1-q02",
@@ -94,8 +94,8 @@
         "Your nephew"
       ],
       "correctIndex": 1,
-      "explanation": "Review the question and compare the meaning of each option.",
-      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+      "explanation": "Your mother's brother is your uncle.",
+      "explanationVi": "Anh hoặc em trai của mẹ bạn là cậu hoặc bác."
     },
     {
       "questionId": "a1-q03",
@@ -110,8 +110,8 @@
         "A spoon"
       ],
       "correctIndex": 0,
-      "explanation": "Review the question and compare the meaning of each option.",
-      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+      "explanation": "A pencil is used for writing.",
+      "explanationVi": "Bút chì được dùng để viết."
     },
     {
       "questionId": "a1-q04",
@@ -126,8 +126,8 @@
         "Rice"
       ],
       "correctIndex": 2,
-      "explanation": "Review the question and compare the meaning of each option.",
-      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+      "explanation": "An apple is a fruit.",
+      "explanationVi": "Táo là một loại trái cây."
     },
     {
       "questionId": "a1-q05",
@@ -142,8 +142,8 @@
         "At a clinic"
       ],
       "correctIndex": 0,
-      "explanation": "Review the question and compare the meaning of each option.",
-      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+      "explanation": "A library lends books to readers.",
+      "explanationVi": "Thư viện cho người đọc mượn sách."
     },
     {
       "questionId": "a1-q06",
@@ -158,8 +158,8 @@
         "Behind the mountain"
       ],
       "correctIndex": 1,
-      "explanation": "Review the question and compare the meaning of each option.",
-      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+      "explanation": "“Next to” means beside.",
+      "explanationVi": "“Next to” có nghĩa là ở cạnh."
     },
     {
       "questionId": "a1-q07",
@@ -174,8 +174,8 @@
         "Juice box only"
       ],
       "correctIndex": 0,
-      "explanation": "Review the question and compare the meaning of each option.",
-      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+      "explanation": "Water is a good drink after exercise.",
+      "explanationVi": "Nước là đồ uống phù hợp sau khi tập thể dục."
     },
     {
       "questionId": "a1-q08",
@@ -190,8 +190,8 @@
         "A pillow"
       ],
       "correctIndex": 0,
-      "explanation": "Review the question and compare the meaning of each option.",
-      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+      "explanation": "Plants need water and sunlight to grow.",
+      "explanationVi": "Cây cần nước và ánh sáng mặt trời để phát triển."
     },
     {
       "questionId": "a1-q09",
@@ -206,8 +206,8 @@
         "A painter"
       ],
       "correctIndex": 1,
-      "explanation": "Review the question and compare the meaning of each option.",
-      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+      "explanation": "A doctor helps people who are sick.",
+      "explanationVi": "Bác sĩ giúp người bị bệnh."
     },
     {
       "questionId": "a1-q10",
@@ -222,8 +222,8 @@
         "A shoe"
       ],
       "correctIndex": 0,
-      "explanation": "Review the question and compare the meaning of each option.",
-      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+      "explanation": "A phone lets you call a friend.",
+      "explanationVi": "Điện thoại giúp bạn gọi cho bạn bè."
     },
     {
       "questionId": "a1-q11",
@@ -238,8 +238,8 @@
         "Clean the road"
       ],
       "correctIndex": 0,
-      "explanation": "Review the question and compare the meaning of each option.",
-      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+      "explanation": "People often celebrate together at a birthday party.",
+      "explanationVi": "Mọi người thường cùng nhau ăn mừng trong tiệc sinh nhật."
     },
     {
       "questionId": "a1-q12",
@@ -254,8 +254,1576 @@
         "Every morning"
       ],
       "correctIndex": 2,
-      "explanation": "Review the question and compare the meaning of each option.",
-      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+      "explanation": "“Tomorrow” refers to the day after today.",
+      "explanationVi": "“Tomorrow” chỉ ngày sau hôm nay."
+    },
+    {
+      "questionId": "a1-q013",
+      "order": 13,
+      "categoryId": "greetings",
+      "prompt": "What can you say when you meet a new classmate?",
+      "supportVi": "Bạn có thể nói gì khi gặp bạn cùng lớp mới?",
+      "options": [
+        "Nice to meet you.",
+        "I am hungry.",
+        "The window is open.",
+        "It is seven o’clock."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Nice to meet you.”.",
+      "explanationVi": "Câu này là lời chào thân thiện khi lần đầu gặp."
+    },
+    {
+      "questionId": "a1-q014",
+      "order": 14,
+      "categoryId": "greetings",
+      "prompt": "How do you politely ask for a person's name?",
+      "supportVi": "Cách lịch sự để hỏi tên một người là gì?",
+      "options": [
+        "Where is my bag?",
+        "What is your name?",
+        "How many books?",
+        "When is dinner?"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “What is your name?”.",
+      "explanationVi": "Câu này hỏi tên của một người."
+    },
+    {
+      "questionId": "a1-q015",
+      "order": 15,
+      "categoryId": "greetings",
+      "prompt": "Someone says, “How are you?” What is a good answer?",
+      "supportVi": "Ai đó hỏi “How are you?” Câu trả lời phù hợp là gì?",
+      "options": [
+        "It is under the chair.",
+        "I have two pencils.",
+        "I am fine, thank you.",
+        "The shop is closed."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “I am fine, thank you.”.",
+      "explanationVi": "Câu này trả lời lời hỏi thăm sức khỏe."
+    },
+    {
+      "questionId": "a1-q016",
+      "order": 16,
+      "categoryId": "greetings",
+      "prompt": "What can you say before you go to sleep?",
+      "supportVi": "Bạn có thể nói gì trước khi đi ngủ?",
+      "options": [
+        "Good afternoon.",
+        "See you at breakfast.",
+        "Welcome to class.",
+        "Good night."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Good night.”.",
+      "explanationVi": "“Good night” thường được nói trước khi đi ngủ."
+    },
+    {
+      "questionId": "a1-q017",
+      "order": 17,
+      "categoryId": "greetings",
+      "prompt": "Which phrase introduces yourself?",
+      "supportVi": "Cụm nào dùng để tự giới thiệu?",
+      "options": [
+        "My name is Lin.",
+        "Turn left here.",
+        "The soup is hot.",
+        "She has a red bag."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “My name is Lin.”.",
+      "explanationVi": "Câu này cho biết tên của người nói."
+    },
+    {
+      "questionId": "a1-q018",
+      "order": 18,
+      "categoryId": "greetings",
+      "prompt": "Your friend says, “Thank you.” What can you reply?",
+      "supportVi": "Bạn của bạn nói “Thank you.” Bạn có thể đáp lại thế nào?",
+      "options": [
+        "Good morning.",
+        "You’re welcome.",
+        "I’m twelve.",
+        "It’s a pencil."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “You’re welcome.”.",
+      "explanationVi": "“You’re welcome” là lời đáp lịch sự cho lời cảm ơn."
+    },
+    {
+      "questionId": "a1-q019",
+      "order": 19,
+      "categoryId": "greetings",
+      "prompt": "Which question asks where a person comes from?",
+      "supportVi": "Câu nào hỏi một người đến từ đâu?",
+      "options": [
+        "What time is lunch?",
+        "Who is your teacher?",
+        "Where are you from?",
+        "How much is this?"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “Where are you from?”.",
+      "explanationVi": "Câu này hỏi quê quán hoặc nơi một người đến."
+    },
+    {
+      "questionId": "a1-q020",
+      "order": 20,
+      "categoryId": "greetings",
+      "prompt": "What can you say when you leave your friend?",
+      "supportVi": "Bạn có thể nói gì khi tạm biệt bạn?",
+      "options": [
+        "Please open the book.",
+        "I like this sandwich.",
+        "The room is large.",
+        "Goodbye. See you tomorrow."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Goodbye. See you tomorrow.”.",
+      "explanationVi": "Đây là những lời tạm biệt."
+    },
+    {
+      "questionId": "a1-q021",
+      "order": 21,
+      "categoryId": "greetings",
+      "prompt": "Which greeting is suitable at 8 a.m.?",
+      "supportVi": "Lời chào nào phù hợp vào lúc 8 giờ sáng?",
+      "options": [
+        "Good morning.",
+        "Good night.",
+        "Good evening yesterday.",
+        "See you last week."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Good morning.”.",
+      "explanationVi": "Buổi sáng dùng lời chào “Good morning”."
+    },
+    {
+      "questionId": "a1-q022",
+      "order": 22,
+      "categoryId": "family",
+      "prompt": "Your father's sister is your…",
+      "supportVi": "Chị hoặc em gái của bố bạn là…",
+      "options": [
+        "nephew",
+        "aunt",
+        "grandson",
+        "brother"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “aunt”.",
+      "explanationVi": "Chị hoặc em gái của bố là aunt."
+    },
+    {
+      "questionId": "a1-q023",
+      "order": 23,
+      "categoryId": "family",
+      "prompt": "Your parents' son is your…",
+      "supportVi": "Con trai của bố mẹ bạn là…",
+      "options": [
+        "uncle",
+        "grandmother",
+        "brother",
+        "niece"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “brother”.",
+      "explanationVi": "Con trai của bố mẹ bạn là anh hoặc em trai."
+    },
+    {
+      "questionId": "a1-q024",
+      "order": 24,
+      "categoryId": "family",
+      "prompt": "Your mother's mother is your…",
+      "supportVi": "Mẹ của mẹ bạn là…",
+      "options": [
+        "cousin",
+        "daughter",
+        "aunt",
+        "grandmother"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “grandmother”.",
+      "explanationVi": "Mẹ của mẹ bạn là bà ngoại."
+    },
+    {
+      "questionId": "a1-q025",
+      "order": 25,
+      "categoryId": "family",
+      "prompt": "Your brother's daughter is your…",
+      "supportVi": "Con gái của anh hoặc em trai bạn là…",
+      "options": [
+        "niece",
+        "nephew",
+        "uncle",
+        "grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “niece”.",
+      "explanationVi": "Con gái của anh hoặc em trai bạn là cháu gái."
+    },
+    {
+      "questionId": "a1-q026",
+      "order": 26,
+      "categoryId": "family",
+      "prompt": "Two children with the same parents are…",
+      "supportVi": "Hai đứa trẻ có cùng bố mẹ là…",
+      "options": [
+        "neighbors",
+        "siblings",
+        "drivers",
+        "customers"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “siblings”.",
+      "explanationVi": "Những người con có cùng bố mẹ là anh chị em ruột."
+    },
+    {
+      "questionId": "a1-q027",
+      "order": 27,
+      "categoryId": "family",
+      "prompt": "What do you call your mother's father?",
+      "supportVi": "Bạn gọi bố của mẹ mình là gì?",
+      "options": [
+        "cousin",
+        "son",
+        "grandfather",
+        "brother"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “grandfather”.",
+      "explanationVi": "Bố của mẹ bạn là ông ngoại."
+    },
+    {
+      "questionId": "a1-q028",
+      "order": 28,
+      "categoryId": "family",
+      "prompt": "Your father's brother is your…",
+      "supportVi": "Anh hoặc em trai của bố bạn là…",
+      "options": [
+        "aunt",
+        "niece",
+        "granddaughter",
+        "uncle"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “uncle”.",
+      "explanationVi": "Anh hoặc em trai của bố bạn là bác hoặc chú."
+    },
+    {
+      "questionId": "a1-q029",
+      "order": 29,
+      "categoryId": "family",
+      "prompt": "A person who lives next door to your family is a…",
+      "supportVi": "Người sống ở nhà bên cạnh gia đình bạn là…",
+      "options": [
+        "neighbor",
+        "grandparent",
+        "classmate",
+        "doctor"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “neighbor”.",
+      "explanationVi": "Neighbor là người sống gần nhà bạn."
+    },
+    {
+      "questionId": "a1-q030",
+      "order": 30,
+      "categoryId": "family",
+      "prompt": "Who is your sister's son?",
+      "supportVi": "Con trai của chị hoặc em gái bạn là ai?",
+      "options": [
+        "your aunt",
+        "your nephew",
+        "your grandmother",
+        "your cousin"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “your nephew”.",
+      "explanationVi": "Con trai của chị hoặc em gái bạn là cháu trai."
+    },
+    {
+      "questionId": "a1-q031",
+      "order": 31,
+      "categoryId": "school",
+      "prompt": "Where do you keep books for class?",
+      "supportVi": "Bạn để sách đi học ở đâu?",
+      "options": [
+        "In a refrigerator.",
+        "In a bathtub.",
+        "In a schoolbag.",
+        "On a stove."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “In a schoolbag.”.",
+      "explanationVi": "Cặp sách dùng để mang sách đến lớp."
+    },
+    {
+      "questionId": "a1-q032",
+      "order": 32,
+      "categoryId": "school",
+      "prompt": "Which day comes after Monday?",
+      "supportVi": "Ngày nào đến sau thứ Hai?",
+      "options": [
+        "Saturday",
+        "Sunday",
+        "Friday",
+        "Tuesday"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Tuesday”.",
+      "explanationVi": "Tuesday (thứ Ba) đến sau Monday (thứ Hai)."
+    },
+    {
+      "questionId": "a1-q033",
+      "order": 33,
+      "categoryId": "school",
+      "prompt": "What do you use to cut paper?",
+      "supportVi": "Bạn dùng gì để cắt giấy?",
+      "options": [
+        "Scissors",
+        "A pillow",
+        "A spoon",
+        "A cup"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Scissors”.",
+      "explanationVi": "Kéo được dùng để cắt giấy."
+    },
+    {
+      "questionId": "a1-q034",
+      "order": 34,
+      "categoryId": "school",
+      "prompt": "Who teaches students in a classroom?",
+      "supportVi": "Ai dạy học sinh trong lớp?",
+      "options": [
+        "A baker",
+        "A teacher",
+        "A pilot",
+        "A farmer"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “A teacher”.",
+      "explanationVi": "Teacher là giáo viên, người dạy học sinh."
+    },
+    {
+      "questionId": "a1-q035",
+      "order": 35,
+      "categoryId": "school",
+      "prompt": "Where do students read books at school?",
+      "supportVi": "Học sinh đọc sách ở đâu trong trường?",
+      "options": [
+        "In the garage.",
+        "At the bus stop.",
+        "In the library.",
+        "In the kitchen."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “In the library.”.",
+      "explanationVi": "Học sinh đọc sách ở thư viện trường."
+    },
+    {
+      "questionId": "a1-q036",
+      "order": 36,
+      "categoryId": "school",
+      "prompt": "What do you write on in your notebook?",
+      "supportVi": "Bạn viết lên gì trong vở?",
+      "options": [
+        "A shoe",
+        "A plate",
+        "A window",
+        "A page"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “A page”.",
+      "explanationVi": "Vở có các trang để viết."
+    },
+    {
+      "questionId": "a1-q037",
+      "order": 37,
+      "categoryId": "school",
+      "prompt": "Which subject uses numbers and counting?",
+      "supportVi": "Môn học nào sử dụng số và phép đếm?",
+      "options": [
+        "Math",
+        "Music",
+        "Art",
+        "History"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Math”.",
+      "explanationVi": "Môn Toán sử dụng số và phép đếm."
+    },
+    {
+      "questionId": "a1-q038",
+      "order": 38,
+      "categoryId": "school",
+      "prompt": "What do you do when the lesson begins?",
+      "supportVi": "Bạn làm gì khi tiết học bắt đầu?",
+      "options": [
+        "Cook dinner.",
+        "Listen to the teacher.",
+        "Wash the car.",
+        "Go to the airport."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Listen to the teacher.”.",
+      "explanationVi": "Học sinh lắng nghe khi giáo viên bắt đầu bài học."
+    },
+    {
+      "questionId": "a1-q039",
+      "order": 39,
+      "categoryId": "school",
+      "prompt": "Where can you see words the teacher writes for the class?",
+      "supportVi": "Bạn có thể nhìn thấy từ giáo viên viết cho cả lớp ở đâu?",
+      "options": [
+        "In the sink.",
+        "Under the bed.",
+        "On the board.",
+        "Inside a shoe."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “On the board.”.",
+      "explanationVi": "Giáo viên viết nội dung bài học lên bảng."
+    },
+    {
+      "questionId": "a1-q040",
+      "order": 40,
+      "categoryId": "food",
+      "prompt": "Which drink is made from oranges?",
+      "supportVi": "Đồ uống nào được làm từ cam?",
+      "options": [
+        "Rice",
+        "Cheese",
+        "Bread",
+        "Orange juice"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Orange juice”.",
+      "explanationVi": "Nước cam được làm từ quả cam."
+    },
+    {
+      "questionId": "a1-q041",
+      "order": 41,
+      "categoryId": "food",
+      "prompt": "What do you need to eat soup?",
+      "supportVi": "Bạn cần gì để ăn súp?",
+      "options": [
+        "A spoon",
+        "A ruler",
+        "A key",
+        "A shoe"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “A spoon”.",
+      "explanationVi": "Thìa giúp bạn ăn súp."
+    },
+    {
+      "questionId": "a1-q042",
+      "order": 42,
+      "categoryId": "food",
+      "prompt": "Which food is usually baked and used for sandwiches?",
+      "supportVi": "Món nào thường được nướng và dùng làm bánh mì kẹp?",
+      "options": [
+        "Milk",
+        "Bread",
+        "An apple",
+        "A carrot"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Bread”.",
+      "explanationVi": "Bánh mì thường được dùng để làm sandwich."
+    },
+    {
+      "questionId": "a1-q043",
+      "order": 43,
+      "categoryId": "food",
+      "prompt": "Which one is a vegetable?",
+      "supportVi": "Món nào là rau củ?",
+      "options": [
+        "A banana",
+        "A cake",
+        "A carrot",
+        "Yogurt"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “A carrot”.",
+      "explanationVi": "Cà rốt là một loại rau củ."
+    },
+    {
+      "questionId": "a1-q044",
+      "order": 44,
+      "categoryId": "food",
+      "prompt": "What do you drink when you are thirsty?",
+      "supportVi": "Bạn uống gì khi khát?",
+      "options": [
+        "A plate",
+        "A napkin",
+        "A fork",
+        "Water"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Water”.",
+      "explanationVi": "Nước là đồ uống khi bạn khát."
+    },
+    {
+      "questionId": "a1-q045",
+      "order": 45,
+      "categoryId": "food",
+      "prompt": "Which food is sweet and often eaten at a birthday party?",
+      "supportVi": "Món nào ngọt và thường được ăn trong tiệc sinh nhật?",
+      "options": [
+        "Cake",
+        "Rice",
+        "Soup",
+        "Lettuce"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Cake”.",
+      "explanationVi": "Bánh kem là món ngọt thường có trong tiệc sinh nhật."
+    },
+    {
+      "questionId": "a1-q046",
+      "order": 46,
+      "categoryId": "food",
+      "prompt": "What do you use to drink tea?",
+      "supportVi": "Bạn dùng gì để uống trà?",
+      "options": [
+        "A pencil",
+        "A cup",
+        "A plate",
+        "A basket"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “A cup”.",
+      "explanationVi": "Trà thường được rót vào cốc."
+    },
+    {
+      "questionId": "a1-q047",
+      "order": 47,
+      "categoryId": "food",
+      "prompt": "Which meal do people often eat in the morning?",
+      "supportVi": "Mọi người thường ăn bữa nào vào buổi sáng?",
+      "options": [
+        "Dinner",
+        "A midnight snack",
+        "Breakfast",
+        "Dessert only"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “Breakfast”.",
+      "explanationVi": "Breakfast là bữa ăn buổi sáng."
+    },
+    {
+      "questionId": "a1-q048",
+      "order": 48,
+      "categoryId": "food",
+      "prompt": "Which item is cold and often added to a drink?",
+      "supportVi": "Vật gì lạnh và thường được cho vào đồ uống?",
+      "options": [
+        "Flour",
+        "Pepper",
+        "Bread",
+        "Ice"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Ice”.",
+      "explanationVi": "Đá làm đồ uống lạnh."
+    },
+    {
+      "questionId": "a1-q049",
+      "order": 49,
+      "categoryId": "places",
+      "prompt": "Where do you wait for a train?",
+      "supportVi": "Bạn chờ tàu ở đâu?",
+      "options": [
+        "At a station",
+        "At a bakery",
+        "At a classroom",
+        "At a garden"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “At a station”.",
+      "explanationVi": "Mọi người chờ tàu ở nhà ga."
+    },
+    {
+      "questionId": "a1-q050",
+      "order": 50,
+      "categoryId": "places",
+      "prompt": "Where can you buy medicine?",
+      "supportVi": "Bạn có thể mua thuốc ở đâu?",
+      "options": [
+        "At a playground",
+        "At a pharmacy",
+        "At a museum",
+        "At a bus"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “At a pharmacy”.",
+      "explanationVi": "Pharmacy là hiệu thuốc, nơi bán thuốc."
+    },
+    {
+      "questionId": "a1-q051",
+      "order": 51,
+      "categoryId": "places",
+      "prompt": "The bank is across from the café. Where is it?",
+      "supportVi": "Ngân hàng ở đối diện quán cà phê. Nó ở đâu?",
+      "options": [
+        "Inside the café.",
+        "Behind the bank.",
+        "On the other side of the street.",
+        "Under the table."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “On the other side of the street.”.",
+      "explanationVi": "“Across from” nghĩa là ở phía đối diện."
+    },
+    {
+      "questionId": "a1-q052",
+      "order": 52,
+      "categoryId": "places",
+      "prompt": "Where can you see old objects and paintings?",
+      "supportVi": "Bạn có thể xem đồ vật cổ và tranh ở đâu?",
+      "options": [
+        "At a supermarket",
+        "At a clinic",
+        "At a station",
+        "At a museum"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “At a museum”.",
+      "explanationVi": "Bảo tàng trưng bày nghệ thuật và hiện vật lịch sử."
+    },
+    {
+      "questionId": "a1-q053",
+      "order": 53,
+      "categoryId": "places",
+      "prompt": "Which place has trees and grass for people to walk?",
+      "supportVi": "Nơi nào có cây và cỏ để mọi người đi dạo?",
+      "options": [
+        "A park",
+        "A kitchen",
+        "A classroom",
+        "A pharmacy"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “A park”.",
+      "explanationVi": "Công viên là nơi xanh công cộng để đi dạo."
+    },
+    {
+      "questionId": "a1-q054",
+      "order": 54,
+      "categoryId": "places",
+      "prompt": "You want to buy bread. Where should you go?",
+      "supportVi": "Bạn muốn mua bánh mì. Bạn nên đi đâu?",
+      "options": [
+        "To a library",
+        "To a bakery",
+        "To a hospital",
+        "To a cinema"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “To a bakery”.",
+      "explanationVi": "Bakery là tiệm bánh, nơi làm và bán bánh mì."
+    },
+    {
+      "questionId": "a1-q055",
+      "order": 55,
+      "categoryId": "places",
+      "prompt": "The restroom is on your left. Which way do you go?",
+      "supportVi": "Nhà vệ sinh ở bên trái. Bạn đi hướng nào?",
+      "options": [
+        "Turn right.",
+        "Go straight forever.",
+        "Turn left.",
+        "Go upstairs to the roof."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “Turn left.”.",
+      "explanationVi": "Nếu địa điểm ở bên trái, bạn rẽ trái."
+    },
+    {
+      "questionId": "a1-q056",
+      "order": 56,
+      "categoryId": "places",
+      "prompt": "Where do doctors help patients?",
+      "supportVi": "Bác sĩ giúp bệnh nhân ở đâu?",
+      "options": [
+        "At a library",
+        "At a market",
+        "At a station",
+        "At a hospital"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “At a hospital”.",
+      "explanationVi": "Bác sĩ chăm sóc bệnh nhân ở bệnh viện hoặc phòng khám."
+    },
+    {
+      "questionId": "a1-q057",
+      "order": 57,
+      "categoryId": "health",
+      "prompt": "What should you do if you have a headache?",
+      "supportVi": "Bạn nên làm gì nếu bị đau đầu?",
+      "options": [
+        "Tell an adult and rest.",
+        "Run in the street.",
+        "Drink paint.",
+        "Eat a pencil."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Tell an adult and rest.”.",
+      "explanationVi": "Hãy báo người lớn đáng tin cậy và nghỉ ngơi khi đau đầu."
+    },
+    {
+      "questionId": "a1-q058",
+      "order": 58,
+      "categoryId": "health",
+      "prompt": "Which habit helps keep your teeth clean?",
+      "supportVi": "Thói quen nào giúp giữ răng sạch?",
+      "options": [
+        "Wear your shoes.",
+        "Brush your teeth.",
+        "Watch television.",
+        "Close the window."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Brush your teeth.”.",
+      "explanationVi": "Đánh răng giúp giữ răng sạch."
+    },
+    {
+      "questionId": "a1-q059",
+      "order": 59,
+      "categoryId": "health",
+      "prompt": "What should you do before eating?",
+      "supportVi": "Bạn nên làm gì trước khi ăn?",
+      "options": [
+        "Put on a hat.",
+        "Open a book.",
+        "Wash your hands.",
+        "Call the bus."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “Wash your hands.”.",
+      "explanationVi": "Rửa tay trước khi ăn giúp tay sạch."
+    },
+    {
+      "questionId": "a1-q060",
+      "order": 60,
+      "categoryId": "health",
+      "prompt": "You feel hot and tired. What can you do?",
+      "supportVi": "Bạn thấy nóng và mệt. Bạn có thể làm gì?",
+      "options": [
+        "Run under the sun.",
+        "Wear a heavy coat.",
+        "Skip all water.",
+        "Rest and drink water."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Rest and drink water.”.",
+      "explanationVi": "Nghỉ ngơi và uống nước có thể giúp khi thấy nóng và mệt."
+    },
+    {
+      "questionId": "a1-q061",
+      "order": 61,
+      "categoryId": "health",
+      "prompt": "Which food can be part of a healthy lunch?",
+      "supportVi": "Món nào có thể là một phần của bữa trưa lành mạnh?",
+      "options": [
+        "Vegetables",
+        "Candy only",
+        "Paper",
+        "Soap"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Vegetables”.",
+      "explanationVi": "Rau củ có thể là một phần của bữa ăn lành mạnh."
+    },
+    {
+      "questionId": "a1-q062",
+      "order": 62,
+      "categoryId": "health",
+      "prompt": "What should you do when you sneeze?",
+      "supportVi": "Bạn nên làm gì khi hắt hơi?",
+      "options": [
+        "Shout at a friend.",
+        "Cover your mouth and nose.",
+        "Touch everyone's food.",
+        "Run into the road."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Cover your mouth and nose.”.",
+      "explanationVi": "Che miệng và mũi giúp hạn chế giọt bắn lan ra."
+    },
+    {
+      "questionId": "a1-q063",
+      "order": 63,
+      "categoryId": "health",
+      "prompt": "Who can help if you feel sick at school?",
+      "supportVi": "Ai có thể giúp bạn nếu bạn thấy bệnh ở trường?",
+      "options": [
+        "A shop window",
+        "A toy",
+        "A teacher or school nurse",
+        "A bus stop"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “A teacher or school nurse”.",
+      "explanationVi": "Giáo viên hoặc y tá trường có thể giúp bạn được chăm sóc."
+    },
+    {
+      "questionId": "a1-q064",
+      "order": 64,
+      "categoryId": "health",
+      "prompt": "What is a good way to stay active?",
+      "supportVi": "Cách tốt để vận động là gì?",
+      "options": [
+        "Sit all day without moving.",
+        "Skip every meal.",
+        "Stay awake all night.",
+        "Take a walk."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Take a walk.”.",
+      "explanationVi": "Đi bộ là cách vận động đơn giản."
+    },
+    {
+      "questionId": "a1-q065",
+      "order": 65,
+      "categoryId": "health",
+      "prompt": "Which item can protect your head when you ride a bike?",
+      "supportVi": "Vật gì có thể bảo vệ đầu khi bạn đi xe đạp?",
+      "options": [
+        "A helmet",
+        "A scarf",
+        "A spoon",
+        "A notebook"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “A helmet”.",
+      "explanationVi": "Mũ bảo hiểm giúp bảo vệ đầu khi đi xe đạp."
+    },
+    {
+      "questionId": "a1-q066",
+      "order": 66,
+      "categoryId": "nature",
+      "prompt": "Which season is usually the coldest?",
+      "supportVi": "Mùa nào thường lạnh nhất?",
+      "options": [
+        "Summer",
+        "Winter",
+        "Spring",
+        "Autumn"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Winter”.",
+      "explanationVi": "Winter (mùa đông) thường là mùa lạnh nhất."
+    },
+    {
+      "questionId": "a1-q067",
+      "order": 67,
+      "categoryId": "nature",
+      "prompt": "Where do fish live?",
+      "supportVi": "Cá sống ở đâu?",
+      "options": [
+        "In a tree",
+        "On a roof",
+        "In water",
+        "In a classroom"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “In water”.",
+      "explanationVi": "Cá sống dưới nước."
+    },
+    {
+      "questionId": "a1-q068",
+      "order": 68,
+      "categoryId": "nature",
+      "prompt": "What do bees make?",
+      "supportVi": "Ong tạo ra gì?",
+      "options": [
+        "Paper",
+        "Milk",
+        "Glass",
+        "Honey"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Honey”.",
+      "explanationVi": "Ong tạo ra mật ong."
+    },
+    {
+      "questionId": "a1-q069",
+      "order": 69,
+      "categoryId": "nature",
+      "prompt": "What is the weather like when water falls from clouds?",
+      "supportVi": "Thời tiết thế nào khi nước rơi từ mây xuống?",
+      "options": [
+        "It is raining.",
+        "It is snowing indoors.",
+        "It is windy underground.",
+        "It is sunny at night."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “It is raining.”.",
+      "explanationVi": "Mưa là nước rơi từ mây xuống."
+    },
+    {
+      "questionId": "a1-q070",
+      "order": 70,
+      "categoryId": "nature",
+      "prompt": "Which animal can fly and has feathers?",
+      "supportVi": "Con vật nào có thể bay và có lông vũ?",
+      "options": [
+        "A fish",
+        "A bird",
+        "A cow",
+        "A rabbit"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “A bird”.",
+      "explanationVi": "Chim có lông vũ và nhiều loài chim biết bay."
+    },
+    {
+      "questionId": "a1-q071",
+      "order": 71,
+      "categoryId": "nature",
+      "prompt": "What is a very large area of salty water called?",
+      "supportVi": "Vùng nước mặn rất rộng được gọi là gì?",
+      "options": [
+        "A hill",
+        "A forest",
+        "An ocean",
+        "A street"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “An ocean”.",
+      "explanationVi": "Đại dương là vùng nước mặn rất rộng."
+    },
+    {
+      "questionId": "a1-q072",
+      "order": 72,
+      "categoryId": "nature",
+      "prompt": "Which object gives us light during the day?",
+      "supportVi": "Vật thể nào chiếu sáng vào ban ngày?",
+      "options": [
+        "A shoe",
+        "A spoon",
+        "A pillow",
+        "The sun"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “The sun”.",
+      "explanationVi": "Mặt trời chiếu sáng Trái Đất vào ban ngày."
+    },
+    {
+      "questionId": "a1-q073",
+      "order": 73,
+      "categoryId": "nature",
+      "prompt": "What can go in a paper recycling bin?",
+      "supportVi": "Vật gì có thể bỏ vào thùng tái chế giấy?",
+      "options": [
+        "A clean paper box",
+        "Fresh soup",
+        "A wet towel",
+        "A glass cup"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “A clean paper box”.",
+      "explanationVi": "Hộp giấy sạch có thể bỏ vào thùng tái chế giấy."
+    },
+    {
+      "questionId": "a1-q074",
+      "order": 74,
+      "categoryId": "nature",
+      "prompt": "What can grow into a tree?",
+      "supportVi": "Vật gì có thể phát triển thành cây?",
+      "options": [
+        "A stone",
+        "A seed",
+        "A plastic bag",
+        "A spoon"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “A seed”.",
+      "explanationVi": "Hạt giống có thể nảy mầm và phát triển thành cây."
+    },
+    {
+      "questionId": "a1-q075",
+      "order": 75,
+      "categoryId": "work",
+      "prompt": "Who delivers letters to people's homes?",
+      "supportVi": "Ai đưa thư đến nhà mọi người?",
+      "options": [
+        "A dentist",
+        "A cook",
+        "A mail carrier",
+        "A pilot"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “A mail carrier”.",
+      "explanationVi": "Nhân viên đưa thư chuyển thư và bưu kiện."
+    },
+    {
+      "questionId": "a1-q076",
+      "order": 76,
+      "categoryId": "work",
+      "prompt": "Who cooks food in a restaurant?",
+      "supportVi": "Ai nấu ăn trong nhà hàng?",
+      "options": [
+        "A farmer",
+        "A nurse",
+        "A driver",
+        "A chef"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “A chef”.",
+      "explanationVi": "Đầu bếp chuẩn bị món ăn trong nhà hàng."
+    },
+    {
+      "questionId": "a1-q077",
+      "order": 77,
+      "categoryId": "work",
+      "prompt": "Who helps put out fires?",
+      "supportVi": "Ai giúp dập lửa?",
+      "options": [
+        "A firefighter",
+        "A painter",
+        "A singer",
+        "A librarian"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “A firefighter”.",
+      "explanationVi": "Lính cứu hỏa giúp dập lửa và giữ an toàn cho mọi người."
+    },
+    {
+      "questionId": "a1-q078",
+      "order": 78,
+      "categoryId": "work",
+      "prompt": "Who grows crops on a farm?",
+      "supportVi": "Ai trồng cây lương thực ở trang trại?",
+      "options": [
+        "A dentist",
+        "A farmer",
+        "A pilot",
+        "A tailor"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “A farmer”.",
+      "explanationVi": "Nông dân trồng cây và có thể chăm sóc vật nuôi."
+    },
+    {
+      "questionId": "a1-q079",
+      "order": 79,
+      "categoryId": "work",
+      "prompt": "Who cuts and styles people's hair?",
+      "supportVi": "Ai cắt và tạo kiểu tóc cho mọi người?",
+      "options": [
+        "A mechanic",
+        "A teacher",
+        "A hairdresser",
+        "A waiter"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “A hairdresser”.",
+      "explanationVi": "Thợ làm tóc cắt và tạo kiểu tóc."
+    },
+    {
+      "questionId": "a1-q080",
+      "order": 80,
+      "categoryId": "work",
+      "prompt": "Who fixes a car when it has a problem?",
+      "supportVi": "Ai sửa xe khi xe gặp vấn đề?",
+      "options": [
+        "A baker",
+        "A nurse",
+        "A photographer",
+        "A mechanic"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “A mechanic”.",
+      "explanationVi": "Thợ máy sửa ô tô và các loại máy móc."
+    },
+    {
+      "questionId": "a1-q081",
+      "order": 81,
+      "categoryId": "work",
+      "prompt": "Who brings food to your table at a restaurant?",
+      "supportVi": "Ai mang thức ăn đến bàn của bạn ở nhà hàng?",
+      "options": [
+        "A waiter",
+        "A farmer",
+        "A dentist",
+        "A postman"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “A waiter”.",
+      "explanationVi": "Nhân viên phục vụ mang món ăn cho khách."
+    },
+    {
+      "questionId": "a1-q082",
+      "order": 82,
+      "categoryId": "work",
+      "prompt": "Who helps people learn to read and write?",
+      "supportVi": "Ai giúp mọi người học đọc và viết?",
+      "options": [
+        "A driver",
+        "A teacher",
+        "A cook",
+        "A builder"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “A teacher”.",
+      "explanationVi": "Giáo viên giúp học sinh học đọc và viết."
+    },
+    {
+      "questionId": "a1-q083",
+      "order": 83,
+      "categoryId": "work",
+      "prompt": "Who checks and cleans people's teeth?",
+      "supportVi": "Ai kiểm tra và làm sạch răng cho mọi người?",
+      "options": [
+        "A pilot",
+        "A farmer",
+        "A dentist",
+        "A baker"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “A dentist”.",
+      "explanationVi": "Nha sĩ chăm sóc và kiểm tra răng."
+    },
+    {
+      "questionId": "a1-q084",
+      "order": 84,
+      "categoryId": "technology",
+      "prompt": "Which device can take a photo?",
+      "supportVi": "Thiết bị nào có thể chụp ảnh?",
+      "options": [
+        "A pillow",
+        "A plate",
+        "A shoe",
+        "A camera"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “A camera”.",
+      "explanationVi": "Camera được dùng để chụp ảnh."
+    },
+    {
+      "questionId": "a1-q085",
+      "order": 85,
+      "categoryId": "technology",
+      "prompt": "What do you use to type on a computer?",
+      "supportVi": "Bạn dùng gì để gõ trên máy tính?",
+      "options": [
+        "A keyboard",
+        "A fork",
+        "A towel",
+        "A ball"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “A keyboard”.",
+      "explanationVi": "Bạn gõ chữ bằng bàn phím."
+    },
+    {
+      "questionId": "a1-q086",
+      "order": 86,
+      "categoryId": "technology",
+      "prompt": "Which device helps you hear phone sound privately?",
+      "supportVi": "Thiết bị nào giúp bạn nghe âm thanh điện thoại riêng tư?",
+      "options": [
+        "A ruler",
+        "Headphones",
+        "A cup",
+        "A blanket"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Headphones”.",
+      "explanationVi": "Tai nghe giúp bạn nghe mà không phát âm thanh ra ngoài."
+    },
+    {
+      "questionId": "a1-q087",
+      "order": 87,
+      "categoryId": "technology",
+      "prompt": "What can you click to open another page?",
+      "supportVi": "Bạn có thể nhấp vào gì để mở trang khác?",
+      "options": [
+        "A sandwich",
+        "A shoe",
+        "A link",
+        "A curtain"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “A link”.",
+      "explanationVi": "Liên kết có thể đưa bạn đến một trang khác."
+    },
+    {
+      "questionId": "a1-q088",
+      "order": 88,
+      "categoryId": "technology",
+      "prompt": "Which device can show a map and make calls?",
+      "supportVi": "Thiết bị nào có thể hiển thị bản đồ và gọi điện?",
+      "options": [
+        "A toaster",
+        "A notebook",
+        "A lamp",
+        "A smartphone"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “A smartphone”.",
+      "explanationVi": "Điện thoại thông minh có thể gọi điện và hiển thị bản đồ."
+    },
+    {
+      "questionId": "a1-q089",
+      "order": 89,
+      "categoryId": "technology",
+      "prompt": "What should you do with your password?",
+      "supportVi": "Bạn nên làm gì với mật khẩu?",
+      "options": [
+        "Keep it private.",
+        "Write it on a public wall.",
+        "Tell everyone online.",
+        "Put it on a bus seat."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Keep it private.”.",
+      "explanationVi": "Mật khẩu nên được giữ riêng tư để bảo vệ tài khoản."
+    },
+    {
+      "questionId": "a1-q090",
+      "order": 90,
+      "categoryId": "technology",
+      "prompt": "Which button often turns a device on?",
+      "supportVi": "Nút nào thường dùng để bật thiết bị?",
+      "options": [
+        "The lunch button",
+        "The power button",
+        "The paper button",
+        "The shoe button"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “The power button”.",
+      "explanationVi": "Nút nguồn dùng để bật hoặc tắt nhiều thiết bị."
+    },
+    {
+      "questionId": "a1-q091",
+      "order": 91,
+      "categoryId": "technology",
+      "prompt": "What can you use to save a computer file?",
+      "supportVi": "Bạn có thể dùng gì để lưu tệp máy tính?",
+      "options": [
+        "A spoon",
+        "A hat",
+        "A storage drive",
+        "A plate"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “A storage drive”.",
+      "explanationVi": "Ổ lưu trữ có thể giữ các tệp kỹ thuật số."
+    },
+    {
+      "questionId": "a1-q092",
+      "order": 92,
+      "categoryId": "technology",
+      "prompt": "Which machine can print words on paper?",
+      "supportVi": "Máy nào có thể in chữ lên giấy?",
+      "options": [
+        "A fridge",
+        "A fan",
+        "A clock",
+        "A printer"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “A printer”.",
+      "explanationVi": "Máy in đưa chữ và hình ảnh lên giấy."
+    },
+    {
+      "questionId": "a1-q093",
+      "order": 93,
+      "categoryId": "culture",
+      "prompt": "What do you say when someone gives you a gift?",
+      "supportVi": "Bạn nói gì khi ai đó tặng quà?",
+      "options": [
+        "Thank you.",
+        "Turn right.",
+        "I am cold.",
+        "Where is the bus?"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Thank you.”.",
+      "explanationVi": "“Thank you” là cách lịch sự để bày tỏ sự cảm kích."
+    },
+    {
+      "questionId": "a1-q094",
+      "order": 94,
+      "categoryId": "culture",
+      "prompt": "What do people often sing at a birthday party?",
+      "supportVi": "Mọi người thường hát gì trong tiệc sinh nhật?",
+      "options": [
+        "The weather report",
+        "Happy Birthday",
+        "A shopping list",
+        "A classroom rule"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Happy Birthday”.",
+      "explanationVi": "Mọi người thường hát “Happy Birthday” trong tiệc sinh nhật."
+    },
+    {
+      "questionId": "a1-q095",
+      "order": 95,
+      "categoryId": "culture",
+      "prompt": "What can people give someone on a holiday?",
+      "supportVi": "Mọi người có thể tặng ai đó gì vào ngày lễ?",
+      "options": [
+        "A traffic light",
+        "A school desk",
+        "A card",
+        "A bus ticket only"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “A card”.",
+      "explanationVi": "Thiệp chúc mừng là món quà phổ biến vào ngày lễ."
+    },
+    {
+      "questionId": "a1-q096",
+      "order": 96,
+      "categoryId": "culture",
+      "prompt": "How can you show respect when you meet an older person?",
+      "supportVi": "Bạn có thể thể hiện sự tôn trọng thế nào khi gặp người lớn tuổi?",
+      "options": [
+        "Push past them.",
+        "Shout at them.",
+        "Take their things.",
+        "Greet them politely."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Greet them politely.”.",
+      "explanationVi": "Lời chào lịch sự thể hiện sự tôn trọng."
+    },
+    {
+      "questionId": "a1-q097",
+      "order": 97,
+      "categoryId": "culture",
+      "prompt": "What do families often share at a celebration?",
+      "supportVi": "Gia đình thường cùng chia sẻ gì trong dịp sum họp?",
+      "options": [
+        "A special meal",
+        "A notebook",
+        "A pair of shoes",
+        "A bus map"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “A special meal”.",
+      "explanationVi": "Gia đình thường cùng ăn một bữa đặc biệt trong dịp sum họp."
+    },
+    {
+      "questionId": "a1-q098",
+      "order": 98,
+      "categoryId": "culture",
+      "prompt": "Which activity is common at a festival?",
+      "supportVi": "Hoạt động nào phổ biến trong lễ hội?",
+      "options": [
+        "Taking a spelling test",
+        "Watching a parade",
+        "Cleaning a classroom alone",
+        "Waiting for a dentist"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Watching a parade”.",
+      "explanationVi": "Mọi người có thể xem diễu hành trong lễ hội."
+    },
+    {
+      "questionId": "a1-q099",
+      "order": 99,
+      "categoryId": "culture",
+      "prompt": "What can you say to wish someone well on a holiday?",
+      "supportVi": "Bạn có thể nói gì để chúc ai đó vào ngày lễ?",
+      "options": [
+        "Close the blue door.",
+        "I lost my pencil.",
+        "Have a wonderful holiday!",
+        "The soup is on the table."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “Have a wonderful holiday!”.",
+      "explanationVi": "Đây là lời chúc thân thiện vào ngày lễ."
+    },
+    {
+      "questionId": "a1-q100",
+      "order": 100,
+      "categoryId": "culture",
+      "prompt": "What do you do when you visit a friend's home?",
+      "supportVi": "Bạn làm gì khi đến thăm nhà bạn?",
+      "options": [
+        "Move all the furniture.",
+        "Turn off every light.",
+        "Take food without asking.",
+        "Say hello to the family."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Say hello to the family.”.",
+      "explanationVi": "Chào hỏi gia đình là phép lịch sự khi đến thăm nhà."
+    },
+    {
+      "questionId": "a1-q101",
+      "order": 101,
+      "categoryId": "culture",
+      "prompt": "How can people show that they are listening to a speaker?",
+      "supportVi": "Mọi người có thể thể hiện đang lắng nghe người nói thế nào?",
+      "options": [
+        "Look at the speaker.",
+        "Talk loudly over them.",
+        "Walk away and shout.",
+        "Play music in the room."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Look at the speaker.”.",
+      "explanationVi": "Nhìn về phía người nói thể hiện sự chú ý."
+    },
+    {
+      "questionId": "a1-q102",
+      "order": 102,
+      "categoryId": "daily",
+      "prompt": "What do you usually do after you wake up?",
+      "supportVi": "Bạn thường làm gì sau khi thức dậy?",
+      "options": [
+        "Go to sleep for the night.",
+        "Get out of bed.",
+        "Close the school.",
+        "Eat dinner at midnight."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Get out of bed.”.",
+      "explanationVi": "Mọi người thường ra khỏi giường sau khi thức dậy."
+    },
+    {
+      "questionId": "a1-q103",
+      "order": 103,
+      "categoryId": "daily",
+      "prompt": "What do you do before going to bed?",
+      "supportVi": "Bạn làm gì trước khi đi ngủ?",
+      "options": [
+        "Eat breakfast.",
+        "Go to school.",
+        "Brush your teeth.",
+        "Open the shop."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “Brush your teeth.”.",
+      "explanationVi": "Nhiều người đánh răng trước khi đi ngủ."
+    },
+    {
+      "questionId": "a1-q104",
+      "order": 104,
+      "categoryId": "daily",
+      "prompt": "At 7 a.m., it is usually…",
+      "supportVi": "Vào lúc 7 giờ sáng, thường là…",
+      "options": [
+        "midnight",
+        "evening",
+        "late night",
+        "morning"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “morning”.",
+      "explanationVi": "7 giờ sáng là buổi sáng."
+    },
+    {
+      "questionId": "a1-q105",
+      "order": 105,
+      "categoryId": "daily",
+      "prompt": "What do you wear when it is cold outside?",
+      "supportVi": "Bạn mặc gì khi bên ngoài trời lạnh?",
+      "options": [
+        "A warm coat",
+        "A swimsuit",
+        "Sandals only",
+        "A paper hat"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “A warm coat”.",
+      "explanationVi": "Áo khoác ấm giúp giữ ấm khi trời lạnh."
+    },
+    {
+      "questionId": "a1-q106",
+      "order": 106,
+      "categoryId": "daily",
+      "prompt": "What do you do when you are hungry at lunchtime?",
+      "supportVi": "Bạn làm gì khi đói vào giờ ăn trưa?",
+      "options": [
+        "Take a shower.",
+        "Eat lunch.",
+        "Go to bed.",
+        "Read the bus stop."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Eat lunch.”.",
+      "explanationVi": "Mọi người ăn trưa khi đói vào giờ ăn trưa."
+    },
+    {
+      "questionId": "a1-q107",
+      "order": 107,
+      "categoryId": "daily",
+      "prompt": "Which item helps you know the time?",
+      "supportVi": "Vật nào giúp bạn biết giờ?",
+      "options": [
+        "A pillow",
+        "A plate",
+        "A clock",
+        "A shoe"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “A clock”.",
+      "explanationVi": "Đồng hồ cho biết thời gian."
+    },
+    {
+      "questionId": "a1-q108",
+      "order": 108,
+      "categoryId": "daily",
+      "prompt": "What do you take to school on a rainy day?",
+      "supportVi": "Bạn mang gì khi đi học vào ngày mưa?",
+      "options": [
+        "A frying pan",
+        "A toothbrush only",
+        "A birthday cake",
+        "An umbrella"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “An umbrella”.",
+      "explanationVi": "Ô giúp bạn không bị ướt khi trời mưa."
+    },
+    {
+      "questionId": "a1-q109",
+      "order": 109,
+      "categoryId": "daily",
+      "prompt": "What do you do after you finish dinner?",
+      "supportVi": "Bạn thường làm gì sau khi ăn tối xong?",
+      "options": [
+        "Clear the table.",
+        "Wake up for school.",
+        "Buy a morning ticket.",
+        "Put on a swimsuit to sleep."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Clear the table.”.",
+      "explanationVi": "Mọi người có thể dọn bàn sau bữa tối."
+    },
+    {
+      "questionId": "a1-q110",
+      "order": 110,
+      "categoryId": "daily",
+      "prompt": "What do you use to wash your face?",
+      "supportVi": "Bạn dùng gì để rửa mặt?",
+      "options": [
+        "A notebook",
+        "Water",
+        "A shoe",
+        "A pencil"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Water”.",
+      "explanationVi": "Nước được dùng để rửa mặt."
     }
   ]
 }
