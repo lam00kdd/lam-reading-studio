@@ -639,7 +639,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Qualify the claim and explain how the sample limits generalization.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Qualify the claim and explain how the sample limits generalization.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Qualify the claim and explain how the sample limits generalization.”.",
+      "optionIpa": [
+        "prɪˈzɛnt ðə ˈfaɪndɪŋ æz ˌjunəˈvɝsəli əˈplɪkəbəl",
+        "rɪˈmuv ðə ˈmɛθədz ˈsɛkʃən soʊ ˈridərz ˈfoʊkəs ɑn ðə kənˈkluːʒən",
+        "trit ˈsæmpəl saɪz æz ɪˈrɛləvənt tə ɪnˌtɝprɪˈteɪʃən",
+        "ˈkwɑləˌfaɪ ðə kleɪm ænd ɪkˈspleɪn haʊ ðə ˈsæmpəl ˈlɪməts ˌdʒɛnərəlaɪˈzeɪʃən"
+      ],
+      "optionTranslationsVi": [
+        "Trình bày phát hiện như thể nó áp dụng phổ quát.",
+        "Bỏ phần phương pháp để người đọc tập trung vào kết luận.",
+        "Coi cỡ mẫu là không liên quan đến việc diễn giải.",
+        "Nêu giới hạn của khẳng định và giải thích mẫu nghiên cứu hạn chế khả năng khái quát hóa ra sao."
+      ]
     },
     {
       "questionId": "c1-q022",
@@ -655,7 +667,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Apply the principle to a new case and justify each decision.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Apply the principle to a new case and justify each decision.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Apply the principle to a new case and justify each decision.”.",
+      "optionIpa": [
+        "juz ðə ˈmɛθəd wɛnˈɛvər ə ˈkwɛstʃən kənˈteɪnz fəˈmɪljər wɝdz",
+        "ˈmɛməˌraɪz ðə ˈtitʃərz ɪɡˈzækt ˌɛkspləˈneɪʃən",
+        "əˈplaɪ ðə ˈprɪnsəpəl tə ə nu keɪs ænd ˈdʒʌstəˌfaɪ itʃ dɪˈsɪʒən",
+        "rɪˈpit ði əˈrɪdʒənəl ɪɡˈzæmpəl frəm ˈmɛməri"
+      ],
+      "optionTranslationsVi": [
+        "Dùng phương pháp bất cứ khi nào câu hỏi có từ ngữ quen thuộc.",
+        "Học thuộc nguyên văn lời giải thích của giáo viên.",
+        "Áp dụng nguyên lý vào trường hợp mới và biện minh cho từng quyết định.",
+        "Lặp lại ví dụ ban đầu từ trí nhớ."
+      ]
     },
     {
       "questionId": "c1-q023",
@@ -671,7 +695,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “Assess whether it affects the claim and address it transparently either way.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Assess whether it affects the claim and address it transparently either way.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Assess whether it affects the claim and address it transparently either way.”.",
+      "optionIpa": [
+        "rɪˈmuv ðə rɪˈvjuərz ˈkɑmɛnt frəm ðə ˈrɛkərd",
+        "əˈsɛs ˈwɛðər ɪt əˈfɛkts ðə kleɪm ænd əˈdrɛs ɪt trænsˈpɛrəntli ˈiðər weɪ",
+        "dɪsˈmɪs ɪt bɪˈkɔz ðə rɪˈvjuər ɪz nɑt ði ˈɔθər",
+        "ˌriˈraɪt ðə kənˈkluːʒən wɪˈðaʊt ˈtʃɛkɪŋ ði ˈɪʃu"
+      ],
+      "optionTranslationsVi": [
+        "Xóa nhận xét của người phản biện khỏi hồ sơ.",
+        "Đánh giá xem nhận xét có ảnh hưởng đến khẳng định không, rồi minh bạch giải quyết dù theo hướng nào.",
+        "Bỏ qua vì người phản biện không phải tác giả.",
+        "Viết lại kết luận mà không kiểm tra vấn đề."
+      ]
     },
     {
       "questionId": "c1-q024",
@@ -687,7 +723,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Their methods, populations, measures, and uncertainty.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Their methods, populations, measures, and uncertainty.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Their methods, populations, measures, and uncertainty.”.",
+      "optionIpa": [
+        "ðɛr ˈmɛθədz ˌpɑpjəˈleɪʃənz ˈmɛʒərz ænd ʌnˈsɝtənti",
+        "wɪtʃ æbˈstrækt əˈɡriz wɪð jʊr prɪˈfɝd kənˈkluːʒən",
+        "wɪtʃ ˈstʌdi hæz ðə mɔr ˈkɑnfədənt ˈtaɪtəl",
+        "ðə ˌpʌblɪˈkeɪʃən deɪt əˈloʊn rɪˈɡɑrdləs əv dɪˈzaɪn"
+      ],
+      "optionTranslationsVi": [
+        "Phương pháp, đối tượng nghiên cứu, cách đo lường và mức độ bất định của chúng.",
+        "Phần tóm tắt nào đồng ý với kết luận bạn thích.",
+        "Nghiên cứu nào có tiêu đề tự tin hơn.",
+        "Chỉ xem ngày xuất bản, bất kể thiết kế nghiên cứu."
+      ]
     },
     {
       "questionId": "c1-q025",
@@ -703,7 +751,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Use brief individual reflection and invite contributions without forcing disclosure.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Use brief individual reflection and invite contributions without forcing disclosure.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Use brief individual reflection and invite contributions without forcing disclosure.”.",
+      "optionIpa": [
+        "kɔl ɑn kwaɪət ˈstudənts rɪˈpitɪdli ənˈtɪl ðeɪ kəmˈplaɪ",
+        "ɛnd ðə dɪˈskʌʃən ænd æsk ðə ˈkɑnfədənt ˈstudənts tə ˈsʌməˌraɪz",
+        "əˈlaʊ ˌɪntərˈrʌpʃənz tə kip ði ˈɛnərdʒi haɪ",
+        "juz brif ˌɪndəˈvɪdʒuəl ˌriflɛkʃən ænd ɪnˈvaɪt ˌkɑntrəˈbjuʃənz wɪˈðaʊt ˈfɔrsɪŋ dɪsˈkloʊʒər"
+      ],
+      "optionTranslationsVi": [
+        "Liên tục gọi những học sinh ít nói cho đến khi các em làm theo.",
+        "Kết thúc thảo luận và nhờ những học sinh tự tin tóm tắt.",
+        "Cho phép ngắt lời để giữ không khí sôi nổi.",
+        "Dành ít phút suy ngẫm cá nhân rồi mời đóng góp, không ép buộc tiết lộ."
+      ]
     },
     {
       "questionId": "c1-q026",
@@ -719,7 +779,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Explain how each piece of evidence supports or complicates the central claim.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Explain how each piece of evidence supports or complicates the central claim.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Explain how each piece of evidence supports or complicates the central claim.”.",
+      "optionIpa": [
+        "rɪˈpleɪs əˈnæləsɪs wɪð ə ˈlɔŋɡər ˌbaɪbliˈɑɡrəfi",
+        "rɪˈmuv ðə kleɪm ænd lɛt ˌkwoʊˈteɪʃənz spik fər ðəmˈsɛlvz",
+        "ɪkˈspleɪn haʊ itʃ pis əv ˈɛvədəns səˈpɔrts ɔr ˈkɑmpləˌkeɪts ðə ˈsɛntrəl kleɪm",
+        "æd mɔr ˌkwoʊˈteɪʃənz frəm ðə seɪm sɔrs"
+      ],
+      "optionTranslationsVi": [
+        "Thay phần phân tích bằng danh mục tài liệu dài hơn.",
+        "Bỏ luận điểm và để trích dẫn tự nói lên tất cả.",
+        "Giải thích từng bằng chứng hỗ trợ hoặc làm phức tạp luận điểm trung tâm như thế nào.",
+        "Thêm nhiều trích dẫn hơn từ cùng một nguồn."
+      ]
     },
     {
       "questionId": "c1-q027",
@@ -735,7 +807,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “Revise the hypothesis or explain the evidence that would distinguish alternatives.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Revise the hypothesis or explain the evidence that would distinguish alternatives.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Revise the hypothesis or explain the evidence that would distinguish alternatives.”.",
+      "optionIpa": [
+        "kleɪm ðæt ˌkɑntrəˈdɪktəri ˈɛvədəns ɪz ˌɔtəˈmætɪkli flɔd",
+        "rɪˈvaɪz ðə haɪˈpɑθəsɪs ɔr ɪkˈspleɪn ði ˈɛvədəns ðæt wʊd dɪˈstɪŋɡwɪʃ ɔlˈtɝnətɪvz",
+        "ɪkˈsklud ðə rɪˈzʌlts æz ɪnˈkʌnvinjənt",
+        "əˈdʒʌst ðə ˈdeɪtə ənˈtɪl ɪt fɪts ðə prɪˈdɪkʃən"
+      ],
+      "optionTranslationsVi": [
+        "Khẳng định bằng chứng trái ngược chắc chắn có sai sót.",
+        "Điều chỉnh giả thuyết hoặc nêu bằng chứng nào giúp phân biệt các khả năng thay thế.",
+        "Loại bỏ kết quả vì bất tiện.",
+        "Chỉnh dữ liệu cho khớp với dự đoán."
+      ]
     },
     {
       "questionId": "c1-q028",
@@ -751,7 +835,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Agree on criteria, review drafts early, and give specific actionable feedback.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Agree on criteria, review drafts early, and give specific actionable feedback.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Agree on criteria, review drafts early, and give specific actionable feedback.”.",
+      "optionIpa": [
+        "əˈɡri ɑn kraɪˈtɪriə rɪˈvju dræfts ˈɝli ænd ɡɪv spəˈsɪfɪk ˈækʃənəbəl ˈfidˌbæk",
+        "weɪt ənˈtɪl səbˈmɪʃən tə aɪˈdɛntəˌfaɪ ˈwiknəsɪz",
+        "lɛt ðə ˈstrɔŋɡəst ˈstudənt rɪˈpleɪs ˈɛvriˌwʌn ɛlsɪz wɝk",
+        "loʊər ðə ˈstændərd wɪˈðaʊt dɪˈskʌsɪŋ ɪt"
+      ],
+      "optionTranslationsVi": [
+        "Thống nhất tiêu chí, xem bản nháp sớm và đưa phản hồi cụ thể, có thể thực hiện.",
+        "Đợi đến lúc nộp bài mới chỉ ra điểm yếu.",
+        "Để học sinh giỏi nhất thay thế toàn bộ phần việc của người khác.",
+        "Hạ tiêu chuẩn mà không thảo luận."
+      ]
     },
     {
       "questionId": "c1-q029",
@@ -767,7 +863,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Whether the framing creates a false dilemma and excludes other explanations.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Whether the framing creates a false dilemma and excludes other explanations.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Whether the framing creates a false dilemma and excludes other explanations.”.",
+      "optionIpa": [
+        "wɪtʃ ˌɛkspləˈneɪʃən ɪz mɔr ˈmɛmərəbəl",
+        "ˈwɛðər ðə क्लæs kæn əˈvɔɪd ɪɡˈzæmənɪŋ ði ˈɛvədəns",
+        "ˈwɛðər boʊθ ˌɛkspləˈneɪʃənz kæn bi ækˈsɛptɪd æz aɪˈdɛntɪkəl",
+        "ˈwɛðər ðə ˈfreɪmɪŋ kriˈeɪts ə fɔls dɪˈlɛmə ænd ɪkˈskludz ˈʌðər ˌɛkspləˈneɪʃənz"
+      ],
+      "optionTranslationsVi": [
+        "Lời giải thích nào dễ nhớ hơn.",
+        "Liệu cả lớp có thể tránh xem xét bằng chứng không.",
+        "Liệu có thể chấp nhận hai lời giải thích như thể chúng giống hệt nhau không.",
+        "Cách đặt vấn đề có tạo ra lựa chọn giả và loại trừ những lời giải thích khác không."
+      ]
     },
     {
       "questionId": "c1-q030",
@@ -783,7 +891,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Use retrieval practice across topics and revisit errors after spaced intervals.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Use retrieval practice across topics and revisit errors after spaced intervals.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Use retrieval practice across topics and revisit errors after spaced intervals.”.",
+      "optionIpa": [
+        "ˈstʌdi ˈoʊnli ðə ˈnuəst ˈtɑpɪk bɪˈkɔz ɪt filz ˈɝdʒənt",
+        "ˈhaɪˌlaɪt ˈɛvri ˈsɛntəns ɪn ðə ˈtɛkstˌbʊk",
+        "juz rɪˈtrivəl ˈpræktɪs əˈkrɔs ˈtɑpɪks ænd rɪˈvɪzɪt ˈɛrərz ˈæftər speɪst ˈɪntərvəlz",
+        "rid ɔl noʊts wʌns wɪˈðaʊt ˈtɛstɪŋ rɪˈkɔl"
+      ],
+      "optionTranslationsVi": [
+        "Chỉ học chủ đề mới nhất vì thấy cấp bách.",
+        "Tô sáng mọi câu trong sách giáo khoa.",
+        "Luyện nhớ lại kiến thức ở nhiều chủ đề và xem lại lỗi sau những khoảng cách thời gian.",
+        "Đọc toàn bộ ghi chú một lần mà không tự kiểm tra trí nhớ."
+      ]
     },
     {
       "questionId": "c1-q031",
