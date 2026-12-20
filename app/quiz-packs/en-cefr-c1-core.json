@@ -2879,7 +2879,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Compare recent spending by category with prior periods and check unusual charges.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Compare recent spending by category with prior periods and check unusual charges.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Compare recent spending by category with prior periods and check unusual charges.”.",
+      "optionIpa": [
+        "kʌt ˈɛvri dɪˈskrɛʃəˌnɛri ˈpɝtʃəs wɪˈðaʊt rɪˈvjuɪŋ ˈdeɪtə",
+        "əˈsum ɪnˈfleɪʃən ɪkˈspleɪnz ɔl əv ði ˈɪnkris",
+        "ˈbɑroʊ tə kʌvər ðə ɡæp bɪˈfɔr ɪnˈvɛstəˌɡeɪtɪŋ",
+        "kəmˈpɛr ˈrisənt ˈspɛndɪŋ baɪ ˈkætəˌɡɔri wɪð ˈpraɪər ˈpɪriədz ænd tʃɛk ʌnˈjuʒuəl ˈtʃɑrdʒɪz"
+      ],
+      "optionTranslationsVi": [
+        "Cắt mọi khoản mua sắm tùy ý mà không xem dữ liệu.",
+        "Cho rằng lạm phát giải thích toàn bộ mức tăng.",
+        "Vay tiền bù khoảng thiếu trước khi tìm hiểu.",
+        "So sánh chi tiêu gần đây theo danh mục với các kỳ trước và kiểm tra khoản phí bất thường."
+      ]
     },
     {
       "questionId": "c1-q102",
@@ -2895,7 +2907,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Assess urgency, impact, capacity, and what would need to be displaced.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Assess urgency, impact, capacity, and what would need to be displaced.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Assess urgency, impact, capacity, and what would need to be displaced.”.",
+      "optionIpa": [
+        "rɪˈdʒɛkt ɪt wɪˈðaʊt ˈfaɪndɪŋ aʊt wʌt ɪz ɪnˈvɑlvd",
+        "æd ɪt tə ðə ˈskɛdʒuəl wɪˈðaʊt ˈtʃeɪndʒɪŋ ˈɛniˌθɪŋ ɛls",
+        "əˈsɛs ˈɝdʒənsi ˈɪmpækt kəˈpæsəti ænd wʌt wʊd nid tə bi dɪsˈpleɪst",
+        "əˈɡri ɪˈmidiətli tə əˈvɔɪd ˌdɪsəˈpɔɪntɪŋ ˈɛniˌwʌn"
+      ],
+      "optionTranslationsVi": [
+        "Bác bỏ mà không tìm hiểu nội dung liên quan.",
+        "Thêm vào lịch trình mà không thay đổi điều gì khác.",
+        "Đánh giá mức độ khẩn cấp, tác động, năng lực và việc nào cần thay thế.",
+        "Đồng ý ngay để tránh làm ai thất vọng."
+      ]
     },
     {
       "questionId": "c1-q103",
@@ -2911,7 +2935,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “Update delivery instructions and contact the provider with clear examples.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Update delivery instructions and contact the provider with clear examples.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Update delivery instructions and contact the provider with clear examples.”.",
+      "optionIpa": [
+        "ˈkænsəl ɔl dɪˈlɪvəriz wɪˈðaʊt ˈkɑntæktɪŋ ðə prəˈvaɪdər",
+        "ˈʌpˌdeɪt dɪˈlɪvəri ɪnˈstrʌkʃənz ænd ˈkɑntækt ðə prəˈvaɪdər wɪð klɪr ɪɡˈzæmpəlz",
+        "poʊst ði əˈdrɛs ænd kəmˈpleɪnts ˈpʌblɪkli",
+        "əˈsum ðə ˈdraɪvər wɪl ɪˈvɛnʧuəli ɪnˈfɝ ðə ˈprɑbləm"
+      ],
+      "optionTranslationsVi": [
+        "Hủy mọi lần giao hàng mà không liên hệ nhà cung cấp.",
+        "Cập nhật hướng dẫn giao hàng và liên hệ nhà cung cấp bằng ví dụ rõ ràng.",
+        "Công khai địa chỉ và lời phàn nàn.",
+        "Cho rằng tài xế rồi sẽ tự hiểu vấn đề."
+      ]
     },
     {
       "questionId": "c1-q104",
@@ -2927,7 +2963,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Agree on observable standards and a fair schedule rather than vague expectations.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Agree on observable standards and a fair schedule rather than vague expectations.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Agree on observable standards and a fair schedule rather than vague expectations.”.",
+      "optionIpa": [
+        "əˈɡri ɑn əbˈzɝvəbəl ˈstændərdz ænd ə fɛr ˈskɛdʒuəl ˈræðər ðæn veɪɡ ˌɛkspɛkˈteɪʃənz",
+        "tɛl ðɛm ðɛr ˈhæbɪts ɑr əbˈdʒɛktɪvli ˌʌnəkˈsɛptəbəl",
+        "stɑp ˈjuzɪŋ ðə ʃɛrd speɪs wɪˈðaʊt ˌɛkspləˈneɪʃən",
+        "weɪt ənˈtɪl frʌˈstreɪʃən bɪldz ænd ðɛn lɪst oʊld kəmˈpleɪnts"
+      ],
+      "optionTranslationsVi": [
+        "Thống nhất tiêu chuẩn có thể quan sát và lịch trình công bằng thay vì kỳ vọng mơ hồ.",
+        "Nói thói quen của họ không thể chấp nhận một cách khách quan.",
+        "Ngừng dùng không gian chung mà không giải thích.",
+        "Đợi đến khi bực bội tích tụ rồi kể ra những lời phàn nàn cũ."
+      ]
     },
     {
       "questionId": "c1-q105",
@@ -2943,7 +2991,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Protect realistic time for priorities and review whether other commitments can move.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Protect realistic time for priorities and review whether other commitments can move.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Protect realistic time for priorities and review whether other commitments can move.”.",
+      "optionIpa": [
+        "ˈskɛdʒuəl ˈɛvri spɛr ˈmɪnɪt wɪˈðaʊt breɪks",
+        "trit ˈpɝsənəl praɪˈɔrətiz æz ˈɑpʃənəl ɪnˈdɛfənətli",
+        "æd rɪˈmaɪndərz wɪˈðaʊt ˈtʃeɪndʒɪŋ ðə ˈwɝkˌloʊd",
+        "prəˈtɛkt ˌriəˈlɪstɪk taɪm fər praɪˈɔrətiz ænd rɪˈvju ˈwɛðər ˈʌðər kəˈmɪtmənts kæn muv"
+      ],
+      "optionTranslationsVi": [
+        "Xếp kín mọi phút rảnh mà không nghỉ.",
+        "Coi ưu tiên cá nhân là tùy ý vô thời hạn.",
+        "Thêm lời nhắc mà không thay đổi khối lượng công việc.",
+        "Dành thời gian thực tế cho các ưu tiên và xem liệu có thể dời cam kết khác không."
+      ]
     },
     {
       "questionId": "c1-q106",
@@ -2959,7 +3019,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “The renewal notice, terms, billing history, and cancellation options.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “The renewal notice, terms, billing history, and cancellation options.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “The renewal notice, terms, billing history, and cancellation options.”.",
+      "optionIpa": [
+        "ˈwɛðər ðə prəˈvaɪdərz ˈloʊɡoʊ hæz tʃeɪndʒd",
+        "ɪf ˈʌðər ˈkʌstəmərz ɪnˈdʒɔɪ ðə ˈsɝvɪs",
+        "ðə rɪˈnuəl ˈnoʊtɪs tɝmz ˈbɪlɪŋ ˈhɪstəri ænd ˌkænsəˈleɪʃən ˈɑpʃənz",
+        "ˈoʊnli ði əˈrɪdʒənəl ˈsaɪnˌʌp peɪdʒ"
+      ],
+      "optionTranslationsVi": [
+        "Logo của nhà cung cấp có thay đổi không.",
+        "Khách hàng khác có thích dịch vụ không.",
+        "Thông báo gia hạn, điều khoản, lịch sử thanh toán và lựa chọn hủy.",
+        "Chỉ trang đăng ký ban đầu."
+      ]
     },
     {
       "questionId": "c1-q107",
@@ -2975,7 +3047,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “Compare needs, total cost, alternatives, and return terms before committing.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Compare needs, total cost, alternatives, and return terms before committing.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Compare needs, total cost, alternatives, and return terms before committing.”.",
+      "optionIpa": [
+        "tʃuz ðə moʊst ɪkˈspɛnsɪv ˈmɑdəl tə əˈvɔɪd rɪˈɡrɛt",
+        "kəmˈpɛr nidz ˈtoʊtəl kɔst ɔlˈtɝnətɪvz ænd rɪˈtɝn tɝmz bɪˈfɔr kəˈmɪtɪŋ",
+        "baɪ ɪˈmidiətli soʊ ði ˈɔfər ˈkænɑt ɪkˈspaɪər",
+        "əˈsum ˈɝdʒənsi minz ði ˈɔfər ɪz ˈvæljuəbəl"
+      ],
+      "optionTranslationsVi": [
+        "Chọn mẫu đắt nhất để tránh hối tiếc.",
+        "So sánh nhu cầu, tổng chi phí, phương án khác và điều khoản trả hàng trước khi quyết định.",
+        "Mua ngay để ưu đãi không hết hạn.",
+        "Cho rằng sự cấp bách có nghĩa là ưu đãi có giá trị."
+      ]
     },
     {
       "questionId": "c1-q108",
@@ -2991,7 +3075,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Check the rules and discuss practical adjustments without dismissing their experience.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Check the rules and discuss practical adjustments without dismissing their experience.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Check the rules and discuss practical adjustments without dismissing their experience.”.",
+      "optionIpa": [
+        "tʃɛk ðə rulz ænd dɪˈskʌs ˈpræktɪkəl əˈdʒʌstmənts wɪˈðaʊt dɪsˈmɪsɪŋ ðɛr ɪkˈspɪriəns",
+        "tɛl ðɛm ðə rulz min ðɛr kənˈsɝn ɪz ɪˈrɛləvənt",
+        "ˈɛskəˌleɪt ðə dɪˈspjut bɪˈfɔr ˈtʃɛkɪŋ ðə fæks",
+        "meɪk mɔr nɔɪz tə ˈdɛmənˌstreɪt kəmˈplaɪəns"
+      ],
+      "optionTranslationsVi": [
+        "Kiểm tra quy định và trao đổi các điều chỉnh thực tế, không phủ nhận trải nghiệm của họ.",
+        "Nói quy định có nghĩa là mối lo của họ không liên quan.",
+        "Đẩy tranh chấp lên cấp cao trước khi xác minh sự việc.",
+        "Gây thêm tiếng ồn để chứng minh tuân thủ."
+      ]
     },
     {
       "questionId": "c1-q109",
@@ -3007,7 +3103,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Reprioritize essential tasks and communicate realistic changes to others.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Reprioritize essential tasks and communicate realistic changes to others.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Reprioritize essential tasks and communicate realistic changes to others.”.",
+      "optionIpa": [
+        "traɪ tə meɪnˈteɪn ˈɛvri kəˈmɪtmənt rɪˈɡɑrdləs əv kəˈpæsəti",
+        "əˈbændən ɔl ruˈtinz ˈpɝmənəntli",
+        "haɪd ðə ˌdɪsˈrʌpʃən ænd mɪs ˈdɛdˌlaɪnz ˈsaɪləntli",
+        "riˈpraɪəˌraɪtaɪz ɪˈsɛnʃəl tæsks ænd kəˈmjunəˌkeɪt ˌriəˈlɪstɪk ˈtʃeɪndʒɪz tə ˈʌðərz"
+      ],
+      "optionTranslationsVi": [
+        "Cố duy trì mọi cam kết bất kể năng lực.",
+        "Bỏ hẳn mọi thói quen mãi mãi.",
+        "Che giấu sự gián đoạn rồi âm thầm trễ hạn.",
+        "Sắp xếp lại thứ tự ưu tiên của việc thiết yếu và thông báo những thay đổi thực tế cho người khác."
+      ]
     },
     {
       "questionId": "c1-q110",
@@ -3023,7 +3131,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Safety, repair diagnosis, likely lifespan, efficiency, cost, and replacement options.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Safety, repair diagnosis, likely lifespan, efficiency, cost, and replacement options.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Safety, repair diagnosis, likely lifespan, efficiency, cost, and replacement options.”.",
+      "optionIpa": [
+        "ðə ˈkʌlər əv ə rɪˈpleɪsmənt ˈmɑdəl",
+        "ˈwɛðər ə ˈneɪbər bɔt ə nu əˈplaɪəns",
+        "ˈseɪfti rɪˈpɛr ˌdaɪəɡˈnoʊsɪs ˈlaɪkli ˈlaɪfˌspaɪn ɪˈfɪʃənsi kɔst ænd rɪˈpleɪsmənt ˈɑpʃənz",
+        "ˈoʊnli haʊ lɔŋ ju hæv oʊnd ɪt"
+      ],
+      "optionTranslationsVi": [
+        "Màu sắc của mẫu thay thế.",
+        "Hàng xóm có mua thiết bị mới không.",
+        "An toàn, chẩn đoán sửa chữa, tuổi thọ dự kiến, hiệu suất, chi phí và phương án thay thế.",
+        "Chỉ thời gian bạn đã sở hữu nó."
+      ]
     }
   ]
 }
