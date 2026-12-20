@@ -1,0 +1,3878 @@
+{
+  "schemaVersion": "1.0.0",
+  "pack": {
+    "packId": "ja-lam-foundation-l0",
+    "packVersion": "1.0.0",
+    "title": "LAM Foundation · L0 · 日本語 L0 はじめて",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languages": [
+    "ja",
+    "vi"
+  ],
+  "levelSystems": [
+    {
+      "levelSystemId": "LAM-FOUNDATION",
+      "languageId": "ja"
+    }
+  ],
+  "contents": [
+    {
+      "contentId": "ja-lam-foundation-l0-01",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "introductions-personal-info"
+      ],
+      "title": "ランの自己紹介",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-01-01",
+          "order": 1,
+          "text": "こんにちは。わたしはランです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "こんにちは。わたしはらんです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "konnichiwa. watashiwa ran desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Xin chào, mình là Lan.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-01-02",
+          "order": 2,
+          "text": "ハノイにすんでいます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "はのいにすんでいます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "hanoi nisundeimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình sống ở Hà Nội.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-01-03",
+          "order": 3,
+          "text": "えいごをべんきょうしています。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "えいごをべんきょうしています。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "eigowobenkyoushiteimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình đang học tiếng Anh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-02",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "introductions-personal-info"
+      ],
+      "title": "ナムの自己紹介",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-02-01",
+          "order": 1,
+          "text": "わたしのなまえはナムです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "わたしのなまえはなむです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "watashinonamaewa namu desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình tên là Nam.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-02-02",
+          "order": 2,
+          "text": "ダナンからきました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "だなんからきました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "danan karakimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình đến từ Đà Nẵng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-02-03",
+          "order": 3,
+          "text": "ほんをよむのがすきです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ほんをよむのがすきです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "honwoyomunogasukidesu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình thích đọc sách.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-03",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "introductions-personal-info"
+      ],
+      "title": "ホアの自己紹介",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-03-01",
+          "order": 1,
+          "text": "こんにちは。わたしはホアです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "こんにちは。わたしはほあです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "konnichiwa. watashiwa hoa desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chào bạn, mình là Hoa.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-03-02",
+          "order": 2,
+          "text": "がくせいです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "がくせいです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "gakuseidesu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình là học sinh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-03-03",
+          "order": 3,
+          "text": "はじめまして。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "はじめまして。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "hajimemashite.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Rất vui được gặp bạn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-04",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "family-and-age"
+      ],
+      "title": "わたしの姉",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-04-01",
+          "order": 1,
+          "text": "こちらはわたしの姉です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "こちらはわたしのあねです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "kochirahawatashino ane desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đây là chị gái mình.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-04-02",
+          "order": 2,
+          "text": "名前はマイです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "なまえはまいです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "namae wa mai desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chị tên là Mai.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-04-03",
+          "order": 3,
+          "text": "二十歳です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "はたちです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "hatachi desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chị hai mươi tuổi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-05",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "family-and-age"
+      ],
+      "title": "小さな家族",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-05-01",
+          "order": 1,
+          "text": "わたしには弟が一人います。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "わたしにはおとうとがひとりいます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "watashiniwa otouto ga hitori imasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình có một em trai.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-05-02",
+          "order": 2,
+          "text": "弟は十二歳です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "おとうとはじゅういっさいです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "otouto wa juuissai desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Em mười hai tuổi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-05-03",
+          "order": 3,
+          "text": "いっしょによくチェスをします。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "いっしょによくちぇすをします。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "isshoniyoku chesu woshimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai chị em thường chơi cờ cùng nhau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-06",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "family-and-age"
+      ],
+      "title": "おばあさんの誕生日",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-06-01",
+          "order": 1,
+          "text": "祖母は六十五歳です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "そぼはろくじゅうごさいです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "sobo wa rokujuugosai desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bà mình sáu mươi lăm tuổi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-06-02",
+          "order": 2,
+          "text": "今日は祖母の誕生日です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "こんにちはそぼのたんじょうびです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "konnichiwa sobo no tanjoubi desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay là sinh nhật bà.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-06-03",
+          "order": 3,
+          "text": "みんなでお茶を飲みます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "みんなでおちゃをのみます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "minnadeo cha o nomi masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cả nhà cùng uống trà.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-07",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "contact-details"
+      ],
+      "title": "わたしの電話番号",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-07-01",
+          "order": 1,
+          "text": "わたしはビンです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "わたしはびんです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "watashiwa bin desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình tên là Bình.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-07-02",
+          "order": 2,
+          "text": "電話番号の最後の二つの数字は二と八です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "でんわばんごうのさいごのふたつのすうじはふたとはちです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "denwabangou no saigo no futatsu no suuji wa futato hachi desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai số cuối của số điện thoại mình là 2 và 8.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-07-03",
+          "order": 3,
+          "text": "六時すぎに電話してください。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ろくときすぎにでんわしてください。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "roku toki sugini denwa shitekudasai.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bạn gọi cho mình sau sáu giờ nhé.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-08",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "contact-details"
+      ],
+      "title": "新しい住所",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-08-01",
+          "order": 1,
+          "text": "新しい住所になりました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "あたらしいじゅうしょになりました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "atarashii juusho ninarimashita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhà mình có địa chỉ mới.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-08-02",
+          "order": 2,
+          "text": "十二号の建物に住んでいます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "じゅうにごうのたてものにすんでいます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "juuni gou no tatemono ni sun deimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tòa nhà số 12.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-08-03",
+          "order": 3,
+          "text": "公園の近くです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "こうえんのちかくです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "kouen no chikaku desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhà ở gần công viên.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-09",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "contact-details"
+      ],
+      "title": "メモしてください",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-09-01",
+          "order": 1,
+          "text": "メールアドレスはこのカードにあります。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "めーるあどれすはこのかーどにあります。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "meeruadoresu hakono kaado niarimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Email của mình ở trên tấm thẻ này.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-09-02",
+          "order": 2,
+          "text": "ここに名前を書いてください。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ここになまえをかいてください。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "kokoni namae o kai tekudasai.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bạn ghi tên vào đây nhé.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-09-03",
+          "order": 3,
+          "text": "ありがとうございます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ありがとうございます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "arigatougozaimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cảm ơn bạn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-10",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "numbers-order-quantity"
+      ],
+      "title": "机の上の本",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-10-01",
+          "order": 1,
+          "text": "机の上に本が三冊あります。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "つくえのうえにほんがさんさつあります。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "tsukue no ueni hon ga sansatsu arimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Có ba quyển sách trên bàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-10-02",
+          "order": 2,
+          "text": "これは一冊目です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "これはいっさつめです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "korewa issatsume desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đây là quyển thứ nhất.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-10-03",
+          "order": 3,
+          "text": "鉛筆を二本持っています。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "えんぴつをにほんもっています。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "enpitsu o nihon motsu teimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình có hai cây bút chì.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-11",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "numbers-order-quantity"
+      ],
+      "title": "四つのコップ",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-11-01",
+          "order": 1,
+          "text": "コップが四つ必要です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "こっぷがよつひつようです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "koppu ga yotsu hitsuyou desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng ta cần bốn chiếc cốc.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-11-02",
+          "order": 2,
+          "text": "二つは青です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ふたつはあおです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "futatsu wa ao desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai chiếc màu xanh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-11-03",
+          "order": 3,
+          "text": "ほかの二つは白です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ほかのふたつはしろです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "hokano futatsu wa shiro desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai chiếc còn lại màu trắng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-12",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "numbers-order-quantity"
+      ],
+      "title": "二番目のバス",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-12-01",
+          "order": 1,
+          "text": "一番目のバスは満員です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "いちばんめのばすはまんいんです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "ichibanme no basu wa man'in desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chuyến xe thứ nhất đã đầy.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-12-02",
+          "order": 2,
+          "text": "二番目のバスが来ました。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "にばんめのばすがきました。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "nibanme no basu ga kima shita.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chuyến xe thứ hai vừa đến.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-12-03",
+          "order": 3,
+          "text": "いっしょに座れます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "いっしょにすわれます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "isshoni suware masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng ta có thể ngồi cùng nhau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-13",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "days-dates-months"
+      ],
+      "title": "六月の月曜日",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-13-01",
+          "order": 1,
+          "text": "今日は月曜日です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "こんにちはげつようびです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "konnichiwa getsuyoubi desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay là thứ Hai.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-13-02",
+          "order": 2,
+          "text": "六月十日です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ろくがつとうかです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "rokugatsu touka desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay là ngày mười tháng Sáu.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-13-03",
+          "order": 3,
+          "text": "今日は授業があります。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "こんにちはじゅぎょうがあります。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "konnichiwa jugyou gaarimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay mình có lớp học.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-14",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "days-dates-months"
+      ],
+      "title": "七月の誕生日",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-14-01",
+          "order": 1,
+          "text": "誕生日は七月です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "たんじょうびはしちがつです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "tanjoubi wa shichigatsu desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sinh nhật mình vào tháng Bảy.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-14-02",
+          "order": 2,
+          "text": "七月二十三日です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "しちがつにじゅうみっかです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "shichigatsu nijuu mikka desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đó là ngày hai mươi ba tháng Bảy.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-14-03",
+          "order": 3,
+          "text": "友だちに会います。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ともだちにあいます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "tomo dachini ai masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình sẽ gặp bạn bè.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-15",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "days-dates-months"
+      ],
+      "title": "新年の予定",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-15-01",
+          "order": 1,
+          "text": "今年は二〇二六年です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "こんねんはに〇にろくねんです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "konnen wa ni (maru) niroku nen desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Năm nay là năm 2026.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-15-02",
+          "order": 2,
+          "text": "来年は二〇二七年です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "らいねんはに〇にななねんです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "rainen wa ni (maru) ni nananen desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Năm sau là năm 2027.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-15-03",
+          "order": 3,
+          "text": "カレンダーを作ります。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "かれんだーをつくります。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "karendaa o tsukuri masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng mình sẽ làm một cuốn lịch.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-16",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "time-schedules"
+      ],
+      "title": "午前の授業",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-16-01",
+          "order": 1,
+          "text": "今は八時です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "いまははちときです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "ima wa hachi toki desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bây giờ là tám giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-16-02",
+          "order": 2,
+          "text": "授業は九時に始まります。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "じゅぎょうはくじにはじまります。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "jugyou wa kuji ni hajimari masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Lớp học bắt đầu lúc chín giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-16-03",
+          "order": 3,
+          "text": "歩いて学校へ行きます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "あるいてがっこうへいきます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "arui te gakkou e iki masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình đi bộ đến trường.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-17",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "time-schedules"
+      ],
+      "title": "四時に会いましょう",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-17-01",
+          "order": 1,
+          "text": "四時に会いましょう。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "よじにあいましょう。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "yoji ni ai mashou.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình gặp nhau lúc bốn giờ nhé.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-17-02",
+          "order": 2,
+          "text": "カフェは三時に開きます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "かふぇはさんじにひらきます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "kafe wa sanji ni hiraki masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Quán cà phê mở cửa lúc ba giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-17-03",
+          "order": 3,
+          "text": "早めに行きます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "はやめにいきます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "hayame ni iki masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình sẽ đến sớm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-18",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "time-schedules"
+      ],
+      "title": "夕方のバス",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-18-01",
+          "order": 1,
+          "text": "バスは六時半に出ます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ばすはろくじはんにでます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "basu wa roku jihan ni dema su.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Xe buýt rời bến lúc sáu giờ rưỡi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-18-02",
+          "order": 2,
+          "text": "仕事は六時に終わります。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "しごとはろくときにおわります。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "shigoto wa roku tokini owari masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình tan làm lúc sáu giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-18-03",
+          "order": 3,
+          "text": "このバスに間に合います。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "このばすにまにあいます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "kono basu ni maniai masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình kịp chuyến xe đó.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-19",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "home-classroom-tools"
+      ],
+      "title": "わたしの鉛筆",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-19-01",
+          "order": 1,
+          "text": "これはわたしの鉛筆です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "これはわたしのえんぴつです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "korehawatashino enpitsu desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đây là cây bút chì của mình.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-19-02",
+          "order": 2,
+          "text": "教室でこれを使って書きます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "きょうしつでこれをつかってかきます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "kyoushitsu dekoreo tsukatte kaki masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình dùng bút để viết trong lớp.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-19-03",
+          "order": 3,
+          "text": "かばんの中にあります。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "かばんのなかにあります。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "kabanno nakani arimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bút ở trong cặp.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-20",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "home-classroom-tools"
+      ],
+      "title": "家のコップ",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-20-01",
+          "order": 1,
+          "text": "コップは台所にあります。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "こっぷはだいどころにあります。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "koppu wa daidokoro niarimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chiếc cốc ở trong bếp.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-20-02",
+          "order": 2,
+          "text": "水を飲むときに使います。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "みずをのむときにつかいます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "mizu o nomu tokini tsukai masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình dùng cốc để uống nước.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-20-03",
+          "order": 3,
+          "text": "昼ごはんのあとで洗います。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ひるごはんのあとであらいます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "hiru gohannoatode arai masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau bữa trưa, mình rửa cốc.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-21",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "home-classroom-tools"
+      ],
+      "title": "小さなランプ",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-21-01",
+          "order": 1,
+          "text": "これは小さなランプです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "これはちいさならんぷです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "korewa chiisa na ranpu desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đây là chiếc đèn nhỏ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-21-02",
+          "order": 2,
+          "text": "ベッドのそばにあります。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "べっどのそばにあります。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "beddo nosobaniarimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đèn ở cạnh giường.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-21-03",
+          "order": 3,
+          "text": "本を読むときにつけます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ほんをよむときにつけます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "hon o yomu tokinitsukemasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình bật đèn để đọc sách.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-22",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "colors-size-position"
+      ],
+      "title": "青いコップ",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-22-01",
+          "order": 1,
+          "text": "小さいコップは青です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ちーさいこっぷはあおです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "chiisai koppu wa ao desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chiếc cốc nhỏ màu xanh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-22-02",
+          "order": 2,
+          "text": "テーブルの上にあります。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "てーぶるのうえにあります。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "teeburu no ueni arimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cốc ở trên bàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-22-03",
+          "order": 3,
+          "text": "赤いコップのほうが大きいです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "あかいこっぷのほうがおおきいです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "akai koppu nohouga ookii desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chiếc cốc đỏ lớn hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-23",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "colors-size-position"
+      ],
+      "title": "本はどこですか",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-23-01",
+          "order": 1,
+          "text": "本は椅子の下にあります。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ほんはいすのしたにあります。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "hon wa isu no shitani arimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Quyển sách ở dưới ghế.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-23-02",
+          "order": 2,
+          "text": "かばんは椅子のそばです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "かばんはいすのそばです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "kabanwa isu nosobadesu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chiếc cặp ở cạnh ghế.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-23-03",
+          "order": 3,
+          "text": "部屋はきれいです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "へやはきれいです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "heya hakireidesu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Căn phòng sạch sẽ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-24",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "colors-size-position"
+      ],
+      "title": "二枚のシャツ",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-24-01",
+          "order": 1,
+          "text": "シャツを二枚持っています。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "しゃつをにまいもっています。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "shatsu o nimai motsu teimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình có hai chiếc áo.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-24-02",
+          "order": 2,
+          "text": "一枚は白くて小さいです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "いちまいはしろくてちーさいです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "ichimai wa shiroku te chiisai desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một chiếc màu trắng và nhỏ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-24-03",
+          "order": 3,
+          "text": "もう一枚は黄色くて大きいです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "もういちまいはきいろくておおきいです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "mou ichimai wa kiiro kute ookii desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chiếc kia màu vàng và lớn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-25",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "places-directions-transport"
+      ],
+      "title": "図書館",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-25-01",
+          "order": 1,
+          "text": "図書館は学校の近くです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "としょかんはがっこうのちかくです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "toshokan wa gakkou no chikaku desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Thư viện ở gần trường mình.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-25-02",
+          "order": 2,
+          "text": "まっすぐ行って、左に曲がってください。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "まっすぐいって、ひだりにまがってください。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "massugu itte, hidari ni magatsu tekudasai.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bạn đi thẳng rồi rẽ trái.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-25-03",
+          "order": 3,
+          "text": "授業のあとで歩いて行きます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "じゅぎょうのあとであるいていきます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "jugyou noatode arui te iki masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình đi bộ đến đó sau giờ học.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-26",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "places-directions-transport"
+      ],
+      "title": "市場へ行きます",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-26-01",
+          "order": 1,
+          "text": "市場は通りの向こうです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "しじょうはとうりのむこうです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "shijou wa touri no mukou desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chợ ở bên kia đường.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-26-02",
+          "order": 2,
+          "text": "バスで行きます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ばすでいきます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "basu de iki masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình đi xe buýt đến đó.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-26-03",
+          "order": 3,
+          "text": "十分かかります。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "じゅうぶんかかります。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "juubun kakarimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chuyến đi mất mười phút.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-27",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "places-directions-transport"
+      ],
+      "title": "駅で",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-27-01",
+          "order": 1,
+          "text": "駅はこの道にあります。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "えきはこのみちにあります。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "eki hakono michi niarimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhà ga ở trên con đường này.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-27-02",
+          "order": 2,
+          "text": "バス停は駅の前です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ばすていはえきのまえです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "basu tei wa eki no mae desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trạm xe buýt ở phía trước nhà ga.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-27-03",
+          "order": 3,
+          "text": "いっしょに行きましょう。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "いっしょにいきましょう。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "isshoni iki mashou.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình cùng đi nhé.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-28",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "food-fruit-drinks"
+      ],
+      "title": "りんごと水",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-28-01",
+          "order": 1,
+          "text": "りんごを一つ食べます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "りんごをひとつたべます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "ringoo hitotsu tabe masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình ăn một quả táo.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-28-02",
+          "order": 2,
+          "text": "水を一杯飲みます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "みずをいっぱいのみます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "mizu o ippai nomi masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình uống một cốc nước.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-28-03",
+          "order": 3,
+          "text": "これが朝ごはんです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "これがあさごはんです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "korega asagohan desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đây là bữa sáng của mình.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-29",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "food-fruit-drinks"
+      ],
+      "title": "昼ごはんの果物",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-29-01",
+          "order": 1,
+          "text": "バナナとオレンジがあります。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ばななとおれんじがあります。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "banana to orenji gaarimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhà mình có chuối và cam.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-29-02",
+          "order": 2,
+          "text": "オレンジを一つ選びます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "おれんじをひとつえらびます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "orenji o hitotsu erabi masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình chọn một quả cam.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-29-03",
+          "order": 3,
+          "text": "甘いです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "あまいです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "amai desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cam ngọt.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-30",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "food-fruit-drinks"
+      ],
+      "title": "友だちとお茶",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-30-01",
+          "order": 1,
+          "text": "友だちが昼に来ます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ともだちがひるにきます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "tomo dachiga hiru ni kima su.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bạn mình đến vào buổi trưa.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-30-02",
+          "order": 2,
+          "text": "ご飯と野菜を食べます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ごめしとやさいをたべます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "go meshi to yasai o tabe masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng mình ăn cơm với rau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-30-03",
+          "order": 3,
+          "text": "それからお茶を飲みます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "それからおちゃをのみます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "sorekarao cha o nomi masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau đó, chúng mình uống trà.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-31",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "shopping-money-prices"
+      ],
+      "title": "果物屋で",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-31-01",
+          "order": 1,
+          "text": "りんごは一つ二ドルです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "りんごはひとつにどるです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "ringowa hitotsu ni doru desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Táo giá hai đô la một quả.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-31-02",
+          "order": 2,
+          "text": "三つ買います。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "みっつかいます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "mittsu kai masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình mua ba quả táo.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-31-03",
+          "order": 3,
+          "text": "お金をどうぞ。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "おきんをどうぞ。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "o kin wodouzo.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đây là tiền ạ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-32",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "shopping-money-prices"
+      ],
+      "title": "牛乳を一本",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-32-01",
+          "order": 1,
+          "text": "牛乳は三ドルです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ぎゅうにゅうはさんどるです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "gyuunyuu wa san doru desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chai sữa giá ba đô la.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-32-02",
+          "order": 2,
+          "text": "五ドル持っています。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ごどるもっています。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "go doru motsu teimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình có năm đô la.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-32-03",
+          "order": 3,
+          "text": "二ドルのおつりをもらいます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "にどるのおつりをもらいます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "ni doru nootsuriwomoraimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình được thối lại hai đô la.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-33",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "shopping-money-prices"
+      ],
+      "title": "小さなノート",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-33-01",
+          "order": 1,
+          "text": "このノートは四ドルです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "こののーとはしどるです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "kono nooto wa shi doru desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cuốn sổ này giá bốn đô la.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-33-02",
+          "order": 2,
+          "text": "一冊必要です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "いっさつひつようです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "issatsu hitsuyou desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình cần một cuốn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-33-03",
+          "order": 3,
+          "text": "レジで払います。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "れじではらいます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "reji de harai masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình trả tiền ở quầy.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-34",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "body-health-clinic"
+      ],
+      "title": "病院へ行きます",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-34-01",
+          "order": 1,
+          "text": "今日は頭が痛いです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "こんにちはあたまがいたいです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "konnichiwa atama ga itai desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay mình bị đau đầu.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-34-02",
+          "order": 2,
+          "text": "疲れています。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "つかれています。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "tsukare teimasu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình cảm thấy mệt.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-34-03",
+          "order": 3,
+          "text": "十時に医者に行きます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "とときにいしゃにいきます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "totoki ni isha ni iki masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mười giờ mình đi khám bác sĩ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-35",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "body-health-clinic"
+      ],
+      "title": "薬局で",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-35-01",
+          "order": 1,
+          "text": "マスクが一つ必要です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "ますくがひとつひつようです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "masuku ga hitotsu hitsuyou desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình cần một chiếc khẩu trang.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-35-02",
+          "order": 2,
+          "text": "薬局は診療所の近くです。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "やっきょくはしんりょうじょのちかくです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "yakkyoku wa shinryoujo no chikaku desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hiệu thuốc ở gần phòng khám.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-35-03",
+          "order": 3,
+          "text": "九時に開きます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "くじにひらきます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "kuji ni hiraki masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hiệu thuốc mở cửa lúc chín giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "ja-lam-foundation-l0-36",
+      "revision": 1,
+      "languageId": "ja",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "body-health-clinic"
+      ],
+      "title": "診察の予約",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "ja-lam-foundation-l0-36-01",
+          "order": 1,
+          "text": "予約は金曜日です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "よやくはきんようびです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "yoyaku wa kinyoubi desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình có lịch hẹn vào thứ Sáu.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-36-02",
+          "order": 2,
+          "text": "二時です。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "にじです。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "niji desu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Lịch hẹn lúc hai giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "ja-lam-foundation-l0-36-03",
+          "order": 3,
+          "text": "カレンダーに書きます。",
+          "annotations": [
+            {
+              "type": "furigana",
+              "notation": "Furigana · Hiragana",
+              "text": "かれんだーにかきます。",
+              "status": "unreviewed"
+            },
+            {
+              "type": "romaji",
+              "notation": "Romaji · Hepburn",
+              "text": "karendaa ni kaki masu.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình ghi vào lịch.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    }
+  ]
+}

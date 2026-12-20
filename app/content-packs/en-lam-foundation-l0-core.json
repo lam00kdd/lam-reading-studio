@@ -1,0 +1,3230 @@
+{
+  "schemaVersion": "1.0.0",
+  "pack": {
+    "packId": "en-lam-foundation-l0",
+    "packVersion": "1.0.0",
+    "title": "LAM Foundation · L0 · English L0 Starter",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languages": [
+    "en",
+    "vi"
+  ],
+  "levelSystems": [
+    {
+      "levelSystemId": "LAM-FOUNDATION",
+      "languageId": "en"
+    }
+  ],
+  "contents": [
+    {
+      "contentId": "en-lam-foundation-l0-01",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "introductions-personal-info"
+      ],
+      "title": "Meet Lan",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-01-01",
+          "order": 1,
+          "text": "Hello, I am Lan.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/həˈloʊ, ˈaɪ ˈæm læn./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Xin chào, mình là Lan.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-01-02",
+          "order": 2,
+          "text": "I live in Hanoi.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ lɪv ɪn hɑːˈnɔɪ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình sống ở Hà Nội.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-01-03",
+          "order": 3,
+          "text": "I am learning English.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈæm ˈlɝnɪŋ ˈɪŋɡlɪʃ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình đang học tiếng Anh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-02",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "introductions-personal-info"
+      ],
+      "title": "Meet Nam",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-02-01",
+          "order": 1,
+          "text": "My name is Nam.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈmaɪ ˈneɪm ˈɪz ˈnæm./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình tên là Nam.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-02-02",
+          "order": 2,
+          "text": "I am from Da Nang.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈæm ˈfɹʌm ˈdɑ nɑːŋ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình đến từ Đà Nẵng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-02-03",
+          "order": 3,
+          "text": "I like reading.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈlaɪk ˈɹidɪŋ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình thích đọc sách.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-03",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "introductions-personal-info"
+      ],
+      "title": "Meet Hoa",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-03-01",
+          "order": 1,
+          "text": "Hi, I am Hoa.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈhaɪ, ˈaɪ ˈæm hɔː./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chào bạn, mình là Hoa.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-03-02",
+          "order": 2,
+          "text": "I am a student.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈæm ə ˈstudənt./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình là học sinh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-03-03",
+          "order": 3,
+          "text": "Nice to meet you.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈnaɪs ˈtu ˈmit ˈju./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Rất vui được gặp bạn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-04",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "family-and-age"
+      ],
+      "title": "My Older Sister",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-04-01",
+          "order": 1,
+          "text": "This is my older sister.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈðɪs ˈɪz ˈmaɪ ˈoʊldɚ ˈsɪstɚ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đây là chị gái mình.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-04-02",
+          "order": 2,
+          "text": "Her name is Mai.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈhɝ ˈneɪm ˈɪz ˈmaɪ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chị tên là Mai.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-04-03",
+          "order": 3,
+          "text": "She is twenty years old.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈʃi ˈɪz ˈtwɛnti ˈjɪɹz ˈoʊld./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chị hai mươi tuổi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-05",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "family-and-age"
+      ],
+      "title": "A Young Family",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-05-01",
+          "order": 1,
+          "text": "I have one brother.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈhæv ˈwʌn ˈbɹʌðɚ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình có một em trai.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-05-02",
+          "order": 2,
+          "text": "He is twelve years old.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈhi ˈɪz ˈtwɛlv ˈjɪɹz ˈoʊld./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Em mười hai tuổi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-05-03",
+          "order": 3,
+          "text": "We play chess together.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈwi ˈpleɪ ˈtʃɛs təˈɡɛðɚ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai chị em thường chơi cờ cùng nhau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-06",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "family-and-age"
+      ],
+      "title": "Grandma’s Birthday",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-06-01",
+          "order": 1,
+          "text": "My grandmother is sixty-five.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈmaɪ ˈɡɹæˌndmʌðɚ ˈɪz ˈsɪksti ˈfaɪv./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bà mình sáu mươi lăm tuổi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-06-02",
+          "order": 2,
+          "text": "Today is her birthday.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/təˈdeɪ ˈɪz ˈhɝ ˈbɝˌθdeɪ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay là sinh nhật bà.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-06-03",
+          "order": 3,
+          "text": "We have tea together.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈwi ˈhæv ˈti təˈɡɛðɚ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cả nhà cùng uống trà.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-07",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "contact-details"
+      ],
+      "title": "My Phone Number",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-07-01",
+          "order": 1,
+          "text": "My name is Binh.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈmaɪ ˈneɪm ˈɪz bɪn./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình tên là Bình.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-07-02",
+          "order": 2,
+          "text": "My phone number ends with 2 and 8.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈmaɪ ˈfoʊn ˈnʌmbɚ ˈɛndz ˈwɪð ˈtu ənd ˈeɪt./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai số cuối của số điện thoại mình là 2 và 8.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-07-03",
+          "order": 3,
+          "text": "Please call me after six.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈpliz ˈkɔl ˈmi ˈæftɚ ˈsɪks./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bạn gọi cho mình sau sáu giờ nhé.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-08",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "contact-details"
+      ],
+      "title": "A New Address",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-08-01",
+          "order": 1,
+          "text": "We have a new address.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈwi ˈhæv ə ˈnu ˈæˌdɹɛs./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhà mình có địa chỉ mới.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-08-02",
+          "order": 2,
+          "text": "Our building is number 12.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaʊɚ ˈbɪldɪŋ ˈɪz ˈnʌmbɚ 12./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tòa nhà số 12.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-08-03",
+          "order": 3,
+          "text": "It is near the park.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈɪt ˈɪz ˈnɪɹ ðə ˈpɑɹk./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhà ở gần công viên.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-09",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "contact-details"
+      ],
+      "title": "Write It Down",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-09-01",
+          "order": 1,
+          "text": "My email is on this card.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈmaɪ iˈmeɪl ˈɪz ˈɑn ˈðɪs ˈkɑɹd./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Email của mình ở trên tấm thẻ này.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-09-02",
+          "order": 2,
+          "text": "Please write your name here.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈpliz ˈɹaɪt ˈjɔɹ ˈneɪm ˈhiɹ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bạn ghi tên vào đây nhé.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-09-03",
+          "order": 3,
+          "text": "Thank you.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈθæŋk ˈju./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cảm ơn bạn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-10",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "numbers-order-quantity"
+      ],
+      "title": "Books on the Desk",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-10-01",
+          "order": 1,
+          "text": "There are three books on the desk.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈðɛɹ ˈɑɹ ˈθɹi ˈbʊks ˈɑn ðə ˈdɛsk./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Có ba quyển sách trên bàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-10-02",
+          "order": 2,
+          "text": "This is the first book.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈðɪs ˈɪz ðə ˈfɝst ˈbʊk./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đây là quyển thứ nhất.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-10-03",
+          "order": 3,
+          "text": "I have two pencils.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈhæv ˈtu ˈpɛnsəlz./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình có hai cây bút chì.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-11",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "numbers-order-quantity"
+      ],
+      "title": "Four Cups",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-11-01",
+          "order": 1,
+          "text": "We need four cups.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈwi ˈnid ˈfɔɹ ˈkʌps./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng ta cần bốn chiếc cốc.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-11-02",
+          "order": 2,
+          "text": "Two cups are blue.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈtu ˈkʌps ˈɑɹ ˈblu./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai chiếc màu xanh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-11-03",
+          "order": 3,
+          "text": "The other two are white.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈʌðɚ ˈtu ˈɑɹ ˈwaɪt./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai chiếc còn lại màu trắng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-12",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "numbers-order-quantity"
+      ],
+      "title": "The Second Bus",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-12-01",
+          "order": 1,
+          "text": "The first bus is full.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈfɝst ˈbʌs ˈɪz ˈfʊl./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chuyến xe thứ nhất đã đầy.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-12-02",
+          "order": 2,
+          "text": "The second bus is here.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈsɛkənd ˈbʌs ˈɪz ˈhiɹ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chuyến xe thứ hai vừa đến.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-12-03",
+          "order": 3,
+          "text": "We can sit together.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈwi ˈkæn ˈsɪt təˈɡɛðɚ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng ta có thể ngồi cùng nhau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-13",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "days-dates-months"
+      ],
+      "title": "Monday in June",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-13-01",
+          "order": 1,
+          "text": "Today is Monday.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/təˈdeɪ ˈɪz ˈmʌndi./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay là thứ Hai.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-13-02",
+          "order": 2,
+          "text": "It is June tenth.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈɪt ˈɪz ˈdʒun ˈtɛnθ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay là ngày mười tháng Sáu.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-13-03",
+          "order": 3,
+          "text": "My class is today.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈmaɪ ˈklæs ˈɪz təˈdeɪ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay mình có lớp học.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-14",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "days-dates-months"
+      ],
+      "title": "A July Birthday",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-14-01",
+          "order": 1,
+          "text": "My birthday is in July.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈmaɪ ˈbɝˌθdeɪ ˈɪz ɪn ˌdʒuˈlaɪ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sinh nhật mình vào tháng Bảy.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-14-02",
+          "order": 2,
+          "text": "It is July twenty-third.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈɪt ˈɪz ˌdʒuˈlaɪ ˈtwɛnti ˈθɝd./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đó là ngày hai mươi ba tháng Bảy.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-14-03",
+          "order": 3,
+          "text": "I will see my friends.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈwɪl ˈsi ˈmaɪ ˈfɹɛndz./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình sẽ gặp bạn bè.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-15",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "days-dates-months"
+      ],
+      "title": "A New Year Plan",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-15-01",
+          "order": 1,
+          "text": "This year is twenty twenty-six.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈðɪs ˈjɪɹ ˈɪz ˈtwɛnti ˈtwɛnti ˈsɪks./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Năm nay là năm 2026.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-15-02",
+          "order": 2,
+          "text": "Next year is twenty twenty-seven.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈnɛkst ˈjɪɹ ˈɪz ˈtwɛnti ˈtwɛnti ˈsɛvən./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Năm sau là năm 2027.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-15-03",
+          "order": 3,
+          "text": "We will make a calendar.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈwi ˈwɪl ˈmeɪk ə ˈkæləndɚ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng mình sẽ làm một cuốn lịch.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-16",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "time-schedules"
+      ],
+      "title": "Morning Class",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-16-01",
+          "order": 1,
+          "text": "It is eight o’clock.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈɪt ˈɪz ˈeɪt ˈoʊ ˈklɑk./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bây giờ là tám giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-16-02",
+          "order": 2,
+          "text": "My class starts at nine.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈmaɪ ˈklæs ˈstɑɹts ˈæt ˈnaɪn./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Lớp học bắt đầu lúc chín giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-16-03",
+          "order": 3,
+          "text": "I walk to school.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈwɔk ˈtu ˈskul./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình đi bộ đến trường.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-17",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "time-schedules"
+      ],
+      "title": "Meet at Four",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-17-01",
+          "order": 1,
+          "text": "Let’s meet at four.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈlɛt ˈɛs ˈmit ˈæt ˈfɔɹ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình gặp nhau lúc bốn giờ nhé.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-17-02",
+          "order": 2,
+          "text": "The café opens at three.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə kəˈfeɪ ˈoʊpənz ˈæt ˈθɹi./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Quán cà phê mở cửa lúc ba giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-17-03",
+          "order": 3,
+          "text": "I will be there early.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈwɪl ˈbi ˈðɛɹ ˈɝli./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình sẽ đến sớm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-18",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "time-schedules"
+      ],
+      "title": "The Evening Bus",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-18-01",
+          "order": 1,
+          "text": "The bus leaves at six thirty.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈbʌs ˈlivz ˈæt ˈsɪks ˈθɝˌdi./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Xe buýt rời bến lúc sáu giờ rưỡi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-18-02",
+          "order": 2,
+          "text": "I finish work at six.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈfɪnɪʃ ˈwɝk ˈæt ˈsɪks./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình tan làm lúc sáu giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-18-03",
+          "order": 3,
+          "text": "I have time to catch it.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈhæv ˈtaɪm ˈtu ˈkætʃ ˈɪt./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình kịp chuyến xe đó.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-19",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "home-classroom-tools"
+      ],
+      "title": "My Pencil",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-19-01",
+          "order": 1,
+          "text": "This is my pencil.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈðɪs ˈɪz ˈmaɪ ˈpɛnsəl./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đây là cây bút chì của mình.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-19-02",
+          "order": 2,
+          "text": "I write with it in class.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈɹaɪt ˈwɪð ˈɪt ɪn ˈklæs./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình dùng bút để viết trong lớp.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-19-03",
+          "order": 3,
+          "text": "It is in my bag.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈɪt ˈɪz ɪn ˈmaɪ ˈbæɡ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bút ở trong cặp.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-20",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "home-classroom-tools"
+      ],
+      "title": "A Cup at Home",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-20-01",
+          "order": 1,
+          "text": "The cup is in the kitchen.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈkʌp ˈɪz ɪn ðə ˈkɪtʃən./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chiếc cốc ở trong bếp.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-20-02",
+          "order": 2,
+          "text": "I use it for water.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈjus ˈɪt ˈfɔɹ ˈwɔtɚ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình dùng cốc để uống nước.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-20-03",
+          "order": 3,
+          "text": "After lunch, I wash it.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈæftɚ ˈlʌntʃ, ˈaɪ ˈwɑʃ ˈɪt./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau bữa trưa, mình rửa cốc.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-21",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "home-classroom-tools"
+      ],
+      "title": "The Small Lamp",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-21-01",
+          "order": 1,
+          "text": "This is a small lamp.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈðɪs ˈɪz ə ˈsmɔl ˈlæmp./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đây là chiếc đèn nhỏ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-21-02",
+          "order": 2,
+          "text": "It is beside my bed.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈɪt ˈɪz bɪˈsaɪd ˈmaɪ ˈbɛd./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đèn ở cạnh giường.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-21-03",
+          "order": 3,
+          "text": "I turn it on to read.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈtɝn ˈɪt ˈɑn ˈtu ˈɹɛd./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình bật đèn để đọc sách.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-22",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "colors-size-position"
+      ],
+      "title": "The Blue Cup",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-22-01",
+          "order": 1,
+          "text": "The small cup is blue.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈsmɔl ˈkʌp ˈɪz ˈblu./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chiếc cốc nhỏ màu xanh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-22-02",
+          "order": 2,
+          "text": "It is on the table.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈɪt ˈɪz ˈɑn ðə ˈteɪbəl./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cốc ở trên bàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-22-03",
+          "order": 3,
+          "text": "The red cup is bigger.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈɹɛd ˈkʌp ˈɪz ˈbɪɡɚ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chiếc cốc đỏ lớn hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-23",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "colors-size-position"
+      ],
+      "title": "Where Is the Book?",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-23-01",
+          "order": 1,
+          "text": "The book is under the chair.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈbʊk ˈɪz ˈʌndɚ ðə ˈtʃɛɹ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Quyển sách ở dưới ghế.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-23-02",
+          "order": 2,
+          "text": "The bag is beside the chair.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈbæɡ ˈɪz bɪˈsaɪd ðə ˈtʃɛɹ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chiếc cặp ở cạnh ghế.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-23-03",
+          "order": 3,
+          "text": "The room is clean.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈɹum ˈɪz ˈklin./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Căn phòng sạch sẽ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-24",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "colors-size-position"
+      ],
+      "title": "Two T-Shirts",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-24-01",
+          "order": 1,
+          "text": "I have two T-shirts.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈhæv ˈtu ˈti ˈʃɝts./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình có hai chiếc áo.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-24-02",
+          "order": 2,
+          "text": "One is white and small.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈwʌn ˈɪz ˈwaɪt ənd ˈsmɔl./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một chiếc màu trắng và nhỏ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-24-03",
+          "order": 3,
+          "text": "The other is yellow and large.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈʌðɚ ˈɪz ˈjɛloʊ ənd ˈlɑɹdʒ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chiếc kia màu vàng và lớn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-25",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "places-directions-transport"
+      ],
+      "title": "The Library",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-25-01",
+          "order": 1,
+          "text": "The library is near my school.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈlaɪbɹɛˌɹi ˈɪz ˈnɪɹ ˈmaɪ ˈskul./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Thư viện ở gần trường mình.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-25-02",
+          "order": 2,
+          "text": "Go straight and turn left.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈɡoʊ ˈstɹeɪt ənd ˈtɝn ˈlɛft./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bạn đi thẳng rồi rẽ trái.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-25-03",
+          "order": 3,
+          "text": "I walk there after class.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈwɔk ˈðɛɹ ˈæftɚ ˈklæs./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình đi bộ đến đó sau giờ học.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-26",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "places-directions-transport"
+      ],
+      "title": "Going to the Market",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-26-01",
+          "order": 1,
+          "text": "The market is across the street.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈmɑɹkət ˈɪz əˈkɹɔs ðə ˈstɹit./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chợ ở bên kia đường.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-26-02",
+          "order": 2,
+          "text": "I take the bus there.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈteɪk ðə ˈbʌs ˈðɛɹ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình đi xe buýt đến đó.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-26-03",
+          "order": 3,
+          "text": "The ride takes ten minutes.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈɹaɪd ˈteɪks ˈtɛn ˈmɪnəts./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chuyến đi mất mười phút.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-27",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "places-directions-transport"
+      ],
+      "title": "At the Station",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-27-01",
+          "order": 1,
+          "text": "The station is on this road.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈsteɪʃən ˈɪz ˈɑn ˈðɪs ˈɹoʊd./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhà ga ở trên con đường này.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-27-02",
+          "order": 2,
+          "text": "The bus stop is in front of it.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈbʌs ˈstɑp ˈɪz ɪn ˈfɹʌnt ˈʌv ˈɪt./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trạm xe buýt ở phía trước nhà ga.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-27-03",
+          "order": 3,
+          "text": "Let’s go together.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈlɛt ˈɛs ˈɡoʊ təˈɡɛðɚ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình cùng đi nhé.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-28",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "food-fruit-drinks"
+      ],
+      "title": "An Apple and Water",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-28-01",
+          "order": 1,
+          "text": "I eat an apple.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈit ˈæn ˈæpəl./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình ăn một quả táo.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-28-02",
+          "order": 2,
+          "text": "I drink a glass of water.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈdɹɪŋk ə ˈɡlæs ˈʌv ˈwɔtɚ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình uống một cốc nước.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-28-03",
+          "order": 3,
+          "text": "This is my breakfast.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈðɪs ˈɪz ˈmaɪ ˈbɹɛkfəst./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đây là bữa sáng của mình.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-29",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "food-fruit-drinks"
+      ],
+      "title": "Fruit for Lunch",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-29-01",
+          "order": 1,
+          "text": "We have bananas and oranges.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈwi ˈhæv bəˈnænəz ənd ˈɔɹəndʒəz./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhà mình có chuối và cam.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-29-02",
+          "order": 2,
+          "text": "I choose an orange.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈtʃuz ˈæn ˈɔɹəndʒ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình chọn một quả cam.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-29-03",
+          "order": 3,
+          "text": "It is sweet.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈɪt ˈɪz ˈswit./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cam ngọt.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-30",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "food-fruit-drinks"
+      ],
+      "title": "Tea with a Friend",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-30-01",
+          "order": 1,
+          "text": "My friend comes at noon.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈmaɪ ˈfɹɛnd ˈkʌmz ˈæt ˈnun./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bạn mình đến vào buổi trưa.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-30-02",
+          "order": 2,
+          "text": "We eat rice and vegetables.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈwi ˈit ˈɹaɪs ənd ˈvɛdʒtəbəlz./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng mình ăn cơm với rau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-30-03",
+          "order": 3,
+          "text": "Then we drink tea.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈðɛn ˈwi ˈdɹɪŋk ˈti./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau đó, chúng mình uống trà.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-31",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "shopping-money-prices"
+      ],
+      "title": "At the Fruit Shop",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-31-01",
+          "order": 1,
+          "text": "These apples cost two dollars.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈðiz ˈæpəlz ˈkɑst ˈtu ˈdɑlɚz./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Táo giá hai đô la một quả.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-31-02",
+          "order": 2,
+          "text": "I buy three apples.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈbaɪ ˈθɹi ˈæpəlz./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình mua ba quả táo.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-31-03",
+          "order": 3,
+          "text": "Here is the money.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈhiɹ ˈɪz ðə ˈmʌni./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đây là tiền ạ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-32",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "shopping-money-prices"
+      ],
+      "title": "A Bottle of Milk",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-32-01",
+          "order": 1,
+          "text": "The milk costs three dollars.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈmɪlk ˈkɑsts ˈθɹi ˈdɑlɚz./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chai sữa giá ba đô la.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-32-02",
+          "order": 2,
+          "text": "I have five dollars.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈhæv ˈfaɪv ˈdɑlɚz./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình có năm đô la.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-32-03",
+          "order": 3,
+          "text": "I get two dollars back.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈɡɛt ˈtu ˈdɑlɚz ˈbæk./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình được thối lại hai đô la.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-33",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "shopping-money-prices"
+      ],
+      "title": "A Small Notebook",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-33-01",
+          "order": 1,
+          "text": "This notebook is four dollars.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈðɪs ˈnoʊˌtbʊk ˈɪz ˈfɔɹ ˈdɑlɚz./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cuốn sổ này giá bốn đô la.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-33-02",
+          "order": 2,
+          "text": "I need one notebook.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈnid ˈwʌn ˈnoʊˌtbʊk./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình cần một cuốn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-33-03",
+          "order": 3,
+          "text": "I pay at the counter.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈpeɪ ˈæt ðə ˈkaʊntɚ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình trả tiền ở quầy.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-34",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "body-health-clinic"
+      ],
+      "title": "A Doctor’s Visit",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-34-01",
+          "order": 1,
+          "text": "My head hurts today.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈmaɪ ˈhɛd ˈhɝts təˈdeɪ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay mình bị đau đầu.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-34-02",
+          "order": 2,
+          "text": "I feel tired.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈfil ˈtaɪɚd./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình cảm thấy mệt.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-34-03",
+          "order": 3,
+          "text": "I see a doctor at ten.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈsi ə ˈdɑktɚ ˈæt ˈtɛn./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mười giờ mình đi khám bác sĩ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-35",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "body-health-clinic"
+      ],
+      "title": "At the Pharmacy",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-35-01",
+          "order": 1,
+          "text": "I need a mask.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈnid ə ˈmæsk./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình cần một chiếc khẩu trang.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-35-02",
+          "order": 2,
+          "text": "The pharmacy is near the clinic.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ðə ˈfɑɹməsi ˈɪz ˈnɪɹ ðə ˈklɪnɪk./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hiệu thuốc ở gần phòng khám.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-35-03",
+          "order": 3,
+          "text": "It opens at nine.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈɪt ˈoʊpənz ˈæt ˈnaɪn./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hiệu thuốc mở cửa lúc chín giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "en-lam-foundation-l0-36",
+      "revision": 1,
+      "languageId": "en",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "body-health-clinic"
+      ],
+      "title": "An Appointment",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "en-lam-foundation-l0-36-01",
+          "order": 1,
+          "text": "My appointment is on Friday.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈmaɪ əˈpɔɪntmənt ˈɪz ˈɑn ˈfɹaɪdi./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình có lịch hẹn vào thứ Sáu.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-36-02",
+          "order": 2,
+          "text": "It is at two o’clock.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈɪt ˈɪz ˈæt ˈtu ˈoʊ ˈklɑk./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Lịch hẹn lúc hai giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "en-lam-foundation-l0-36-03",
+          "order": 3,
+          "text": "I write it on my calendar.",
+          "annotations": [
+            {
+              "type": "ipa",
+              "notation": "IPA · General American",
+              "text": "/ˈaɪ ˈɹaɪt ˈɪt ˈɑn ˈmaɪ ˈkæləndɚ./",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình ghi vào lịch.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    }
+  ]
+}

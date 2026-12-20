@@ -184,6 +184,38 @@
       "levelSystemId": "CEFR",
       "levelId": "C2",
       "file": "./en-cefr-c2-core.json"
+    },
+    {
+      "packId": "vi-lam-foundation-l0",
+      "title": "LAM Foundation L0 · Tiếng Việt",
+      "languageId": "vi",
+      "levelSystemId": "LAM-FOUNDATION",
+      "levelId": "L0",
+      "file": "./vi-lam-foundation-l0-core.json"
+    },
+    {
+      "packId": "en-lam-foundation-l0",
+      "title": "LAM Foundation L0 · English",
+      "languageId": "en",
+      "levelSystemId": "LAM-FOUNDATION",
+      "levelId": "L0",
+      "file": "./en-lam-foundation-l0-core.json"
+    },
+    {
+      "packId": "zh-hans-lam-foundation-l0",
+      "title": "LAM Foundation L0 · 中文简体",
+      "languageId": "zh-Hans",
+      "levelSystemId": "LAM-FOUNDATION",
+      "levelId": "L0",
+      "file": "./zh-hans-lam-foundation-l0-core.json"
+    },
+    {
+      "packId": "ja-lam-foundation-l0",
+      "title": "LAM Foundation L0 · 日本語",
+      "languageId": "ja",
+      "levelSystemId": "LAM-FOUNDATION",
+      "levelId": "L0",
+      "file": "./ja-lam-foundation-l0-core.json"
     }
   ]
 }

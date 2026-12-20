@@ -1,0 +1,3230 @@
+{
+  "schemaVersion": "1.0.0",
+  "pack": {
+    "packId": "zh-hans-lam-foundation-l0",
+    "packVersion": "1.0.0",
+    "title": "LAM Foundation · L0 · 中文简体 L0 入门",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languages": [
+    "zh-Hans",
+    "vi"
+  ],
+  "levelSystems": [
+    {
+      "levelSystemId": "LAM-FOUNDATION",
+      "languageId": "zh-Hans"
+    }
+  ],
+  "contents": [
+    {
+      "contentId": "zh-hans-lam-foundation-l0-01",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "introductions-personal-info"
+      ],
+      "title": "认识小兰",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-01-01",
+          "order": 1,
+          "text": "你好，我叫小兰。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "nǐ hǎo， wǒ jiào xiǎo lán。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Xin chào, mình là Lan.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-01-02",
+          "order": 2,
+          "text": "我住在河内。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ zhù zài hé nèi。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình sống ở Hà Nội.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-01-03",
+          "order": 3,
+          "text": "我在学英语。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ zài xué yīng yǔ。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình đang học tiếng Anh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-02",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "introductions-personal-info"
+      ],
+      "title": "认识小南",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-02-01",
+          "order": 1,
+          "text": "我叫小南。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ jiào xiǎo nán。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình tên là Nam.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-02-02",
+          "order": 2,
+          "text": "我来自岘港。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ lái zì xiàn gǎng。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình đến từ Đà Nẵng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-02-03",
+          "order": 3,
+          "text": "我喜欢看书。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ xǐ huān kàn shū。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình thích đọc sách.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-03",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "introductions-personal-info"
+      ],
+      "title": "认识小花",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-03-01",
+          "order": 1,
+          "text": "你好，我叫小花。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "nǐ hǎo， wǒ jiào xiǎo huā。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chào bạn, mình là Hoa.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-03-02",
+          "order": 2,
+          "text": "我是一名学生。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ shì yī míng xué shēng。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình là học sinh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-03-03",
+          "order": 3,
+          "text": "很高兴认识你。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "hěn gāo xìng rèn shí nǐ。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Rất vui được gặp bạn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-04",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "family-and-age"
+      ],
+      "title": "我的姐姐",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-04-01",
+          "order": 1,
+          "text": "这是我姐姐。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "zhè shì wǒ jiě jiě。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đây là chị gái mình.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-04-02",
+          "order": 2,
+          "text": "她叫小梅。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "tā jiào xiǎo méi。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chị tên là Mai.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-04-03",
+          "order": 3,
+          "text": "她二十岁。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "tā èr shí suì。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chị hai mươi tuổi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-05",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "family-and-age"
+      ],
+      "title": "小小的家庭",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-05-01",
+          "order": 1,
+          "text": "我有一个弟弟。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ yǒu yí gè dì di。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình có một em trai.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-05-02",
+          "order": 2,
+          "text": "他十二岁。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "tā shí èr suì。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Em mười hai tuổi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-05-03",
+          "order": 3,
+          "text": "我们常常一起下棋。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ men cháng cháng yì qǐ xià qí。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai chị em thường chơi cờ cùng nhau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-06",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "family-and-age"
+      ],
+      "title": "奶奶的生日",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-06-01",
+          "order": 1,
+          "text": "我奶奶六十五岁。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ nǎi nǎi liù shí wǔ suì。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bà mình sáu mươi lăm tuổi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-06-02",
+          "order": 2,
+          "text": "今天是她的生日。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "jīn tiān shì tā de shēng rì。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay là sinh nhật bà.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-06-03",
+          "order": 3,
+          "text": "我们一起喝茶。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ men yì qǐ hē chá。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cả nhà cùng uống trà.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-07",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "contact-details"
+      ],
+      "title": "我的电话号码",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-07-01",
+          "order": 1,
+          "text": "我叫小平。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ jiào xiǎo píng。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình tên là Bình.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-07-02",
+          "order": 2,
+          "text": "我的电话号码最后两位是二和八。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ de diàn huà hào mǎ zuì hòu liǎng wèi shì èr hé bā。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai số cuối của số điện thoại mình là 2 và 8.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-07-03",
+          "order": 3,
+          "text": "请六点以后给我打电话。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "qǐng liù diǎn yǐ hòu gěi wǒ dǎ diàn huà。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bạn gọi cho mình sau sáu giờ nhé.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-08",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "contact-details"
+      ],
+      "title": "新地址",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-08-01",
+          "order": 1,
+          "text": "我们有新地址了。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ men yǒu xīn dì zhǐ le。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhà mình có địa chỉ mới.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-08-02",
+          "order": 2,
+          "text": "我们住在十二号楼。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ men zhù zài shí èr hào lóu。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tòa nhà số 12.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-08-03",
+          "order": 3,
+          "text": "那里离公园很近。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "nà lǐ lí gōng yuán hěn jìn。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhà ở gần công viên.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-09",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-communication-people",
+        "contact-details"
+      ],
+      "title": "请写下来",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-09-01",
+          "order": 1,
+          "text": "我的邮箱在这张卡片上。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ de yóu xiāng zài zhè zhāng kǎ piàn shàng。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Email của mình ở trên tấm thẻ này.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-09-02",
+          "order": 2,
+          "text": "请把名字写在这里。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "qǐng bǎ míng zì xiě zài zhè lǐ。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bạn ghi tên vào đây nhé.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-09-03",
+          "order": 3,
+          "text": "谢谢。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "xiè xiè。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cảm ơn bạn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-10",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "numbers-order-quantity"
+      ],
+      "title": "桌上的书",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-10-01",
+          "order": 1,
+          "text": "桌上有三本书。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "zhuō shàng yǒu sān běn shū。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Có ba quyển sách trên bàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-10-02",
+          "order": 2,
+          "text": "这是第一本书。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "zhè shì dì yī běn shū。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đây là quyển thứ nhất.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-10-03",
+          "order": 3,
+          "text": "我有两支铅笔。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ yǒu liǎng zhī qiān bǐ。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình có hai cây bút chì.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-11",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "numbers-order-quantity"
+      ],
+      "title": "四个杯子",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-11-01",
+          "order": 1,
+          "text": "我们需要四个杯子。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ men xū yào sì gè bēi zi。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng ta cần bốn chiếc cốc.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-11-02",
+          "order": 2,
+          "text": "两个杯子是蓝色的。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "liǎng gè bēi zi shì lán sè de。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai chiếc màu xanh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-11-03",
+          "order": 3,
+          "text": "另外两个是白色的。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "lìng wài liǎng gè shì bái sè de。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai chiếc còn lại màu trắng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-12",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "numbers-order-quantity"
+      ],
+      "title": "第二班公共汽车",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-12-01",
+          "order": 1,
+          "text": "第一班公共汽车坐满了。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "dì yī bān gōng gòng qì chē zuò mǎn le。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chuyến xe thứ nhất đã đầy.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-12-02",
+          "order": 2,
+          "text": "第二班车来了。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "dì èr bān chē lái le。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chuyến xe thứ hai vừa đến.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-12-03",
+          "order": 3,
+          "text": "我们可以坐在一起。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ men kě yǐ zuò zài yì qǐ。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng ta có thể ngồi cùng nhau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-13",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "days-dates-months"
+      ],
+      "title": "六月的星期一",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-13-01",
+          "order": 1,
+          "text": "今天是星期一。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "jīn tiān shì xīng qī yī。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay là thứ Hai.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-13-02",
+          "order": 2,
+          "text": "今天是六月十日。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "jīn tiān shì liù yuè shí rì。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay là ngày mười tháng Sáu.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-13-03",
+          "order": 3,
+          "text": "我今天有课。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ jīn tiān yǒu kè。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay mình có lớp học.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-14",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "days-dates-months"
+      ],
+      "title": "七月的生日",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-14-01",
+          "order": 1,
+          "text": "我的生日在七月。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ de shēng rì zài qī yuè。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sinh nhật mình vào tháng Bảy.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-14-02",
+          "order": 2,
+          "text": "是七月二十三日。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "shì qī yuè èr shí sān rì。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đó là ngày hai mươi ba tháng Bảy.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-14-03",
+          "order": 3,
+          "text": "我要和朋友见面。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ yào hé péng yǒu jiàn miàn。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình sẽ gặp bạn bè.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-15",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "days-dates-months"
+      ],
+      "title": "新年计划",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-15-01",
+          "order": 1,
+          "text": "今年是二〇二六年。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "jīn nián shì èr líng èr liù nián。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Năm nay là năm 2026.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-15-02",
+          "order": 2,
+          "text": "明年是二〇二七年。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "míng nián shì èr líng èr qī nián。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Năm sau là năm 2027.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-15-03",
+          "order": 3,
+          "text": "我们要做一本日历。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ men yào zuò yī běn rì lì。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng mình sẽ làm một cuốn lịch.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-16",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "time-schedules"
+      ],
+      "title": "上午的课",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-16-01",
+          "order": 1,
+          "text": "现在八点。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "xiàn zài bā diǎn。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bây giờ là tám giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-16-02",
+          "order": 2,
+          "text": "九点开始上课。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "jiǔ diǎn kāi shǐ shàng kè。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Lớp học bắt đầu lúc chín giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-16-03",
+          "order": 3,
+          "text": "我走路去学校。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ zǒu lù qù xué xiào。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình đi bộ đến trường.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-17",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "time-schedules"
+      ],
+      "title": "四点见面",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-17-01",
+          "order": 1,
+          "text": "我们四点见面吧。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ men sì diǎn jiàn miàn ba。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình gặp nhau lúc bốn giờ nhé.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-17-02",
+          "order": 2,
+          "text": "咖啡馆三点开门。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "kā fēi guǎn sān diǎn kāi mén。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Quán cà phê mở cửa lúc ba giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-17-03",
+          "order": 3,
+          "text": "我会早点到。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ huì zǎo diǎn dào。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình sẽ đến sớm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-18",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-numbers-time",
+        "time-schedules"
+      ],
+      "title": "晚上的公共汽车",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-18-01",
+          "order": 1,
+          "text": "公共汽车六点半出发。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "gōng gòng qì chē liù diǎn bàn chū fā。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Xe buýt rời bến lúc sáu giờ rưỡi.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-18-02",
+          "order": 2,
+          "text": "我六点下班。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ liù diǎn xià bān。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình tan làm lúc sáu giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-18-03",
+          "order": 3,
+          "text": "我来得及坐这班车。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ lái de jí zuò zhè bān chē。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình kịp chuyến xe đó.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-19",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "home-classroom-tools"
+      ],
+      "title": "我的铅笔",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-19-01",
+          "order": 1,
+          "text": "这是我的铅笔。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "zhè shì wǒ de qiān bǐ。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đây là cây bút chì của mình.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-19-02",
+          "order": 2,
+          "text": "我在教室里用它写字。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ zài jiào shì lǐ yòng tā xiě zì。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình dùng bút để viết trong lớp.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-19-03",
+          "order": 3,
+          "text": "它在书包里。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "tā zài shū bāo lǐ。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bút ở trong cặp.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-20",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "home-classroom-tools"
+      ],
+      "title": "家里的杯子",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-20-01",
+          "order": 1,
+          "text": "杯子在厨房里。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "bēi zi zài chú fáng lǐ。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chiếc cốc ở trong bếp.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-20-02",
+          "order": 2,
+          "text": "我用它喝水。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ yòng tā hē shuǐ。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình dùng cốc để uống nước.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-20-03",
+          "order": 3,
+          "text": "午饭后，我把它洗干净。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǔ fàn hòu， wǒ bǎ tā xǐ gān jìng。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau bữa trưa, mình rửa cốc.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-21",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "home-classroom-tools"
+      ],
+      "title": "小台灯",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-21-01",
+          "order": 1,
+          "text": "这是一盏小台灯。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "zhè shì yī zhǎn xiǎo tái dēng。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đây là chiếc đèn nhỏ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-21-02",
+          "order": 2,
+          "text": "它在床边。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "tā zài chuáng biān。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đèn ở cạnh giường.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-21-03",
+          "order": 3,
+          "text": "我开灯看书。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ kāi dēng kàn shū。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình bật đèn để đọc sách.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-22",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "colors-size-position"
+      ],
+      "title": "蓝色的杯子",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-22-01",
+          "order": 1,
+          "text": "小杯子是蓝色的。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "xiǎo bēi zi shì lán sè de。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chiếc cốc nhỏ màu xanh.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-22-02",
+          "order": 2,
+          "text": "它在桌子上。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "tā zài zhuō zi shàng。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cốc ở trên bàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-22-03",
+          "order": 3,
+          "text": "红色的杯子更大。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "hóng sè de bēi zi gèng dà。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chiếc cốc đỏ lớn hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-23",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "colors-size-position"
+      ],
+      "title": "书在哪里？",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-23-01",
+          "order": 1,
+          "text": "书在椅子下面。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "shū zài yǐ zi xià miàn。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Quyển sách ở dưới ghế.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-23-02",
+          "order": 2,
+          "text": "书包在椅子旁边。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "shū bāo zài yǐ zi páng biān。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chiếc cặp ở cạnh ghế.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-23-03",
+          "order": 3,
+          "text": "房间很干净。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "fáng jiān hěn gān jìng。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Căn phòng sạch sẽ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-24",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "colors-size-position"
+      ],
+      "title": "两件衬衫",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-24-01",
+          "order": 1,
+          "text": "我有两件衬衫。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ yǒu liǎng jiàn chèn shān。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình có hai chiếc áo.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-24-02",
+          "order": 2,
+          "text": "一件是白色的小衬衫。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "yī jiàn shì bái sè de xiǎo chèn shān。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một chiếc màu trắng và nhỏ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-24-03",
+          "order": 3,
+          "text": "另一件是黄色的大衬衫。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "lìng yī jiàn shì huáng sè de dà chèn shān。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chiếc kia màu vàng và lớn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-25",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "places-directions-transport"
+      ],
+      "title": "图书馆",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-25-01",
+          "order": 1,
+          "text": "图书馆在学校附近。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "tú shū guǎn zài xué xiào fù jìn。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Thư viện ở gần trường mình.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-25-02",
+          "order": 2,
+          "text": "一直走，然后向左转。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "yì zhí zǒu， rán hòu xiàng zuǒ zhuǎn。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bạn đi thẳng rồi rẽ trái.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-25-03",
+          "order": 3,
+          "text": "我下课后走路去那里。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ xià kè hòu zǒu lù qù nà lǐ。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình đi bộ đến đó sau giờ học.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-26",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "places-directions-transport"
+      ],
+      "title": "去市场",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-26-01",
+          "order": 1,
+          "text": "市场在马路对面。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "shì chǎng zài mǎ lù duì miàn。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chợ ở bên kia đường.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-26-02",
+          "order": 2,
+          "text": "我坐公共汽车去那里。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ zuò gōng gòng qì chē qù nà lǐ。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình đi xe buýt đến đó.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-26-03",
+          "order": 3,
+          "text": "车程要十分钟。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "chē chéng yào shí fēn zhōng。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chuyến đi mất mười phút.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-27",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-things-places",
+        "places-directions-transport"
+      ],
+      "title": "在车站",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-27-01",
+          "order": 1,
+          "text": "车站在这条路上。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "chē zhàn zài zhè tiáo lù shàng。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhà ga ở trên con đường này.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-27-02",
+          "order": 2,
+          "text": "公共汽车站在车站前面。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "gōng gòng qì chē zhàn zài chē zhàn qián miàn。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trạm xe buýt ở phía trước nhà ga.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-27-03",
+          "order": 3,
+          "text": "我们一起走吧。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ men yì qǐ zǒu ba。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình cùng đi nhé.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-28",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "food-fruit-drinks"
+      ],
+      "title": "苹果和水",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-28-01",
+          "order": 1,
+          "text": "我吃一个苹果。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ chī yí gè píng guǒ。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình ăn một quả táo.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-28-02",
+          "order": 2,
+          "text": "我喝一杯水。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ hē yī bēi shuǐ。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình uống một cốc nước.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-28-03",
+          "order": 3,
+          "text": "这是我的早饭。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "zhè shì wǒ de zǎo fàn。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đây là bữa sáng của mình.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-29",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "food-fruit-drinks"
+      ],
+      "title": "午饭水果",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-29-01",
+          "order": 1,
+          "text": "我们有香蕉和橙子。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ men yǒu xiāng jiāo hé chéng zi。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhà mình có chuối và cam.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-29-02",
+          "order": 2,
+          "text": "我选一个橙子。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ xuǎn yí gè chéng zi。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình chọn một quả cam.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-29-03",
+          "order": 3,
+          "text": "它很甜。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "tā hěn tián。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cam ngọt.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-30",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "food-fruit-drinks"
+      ],
+      "title": "和朋友喝茶",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-30-01",
+          "order": 1,
+          "text": "朋友中午来我家。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "péng yǒu zhōng wǔ lái wǒ jiā。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bạn mình đến vào buổi trưa.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-30-02",
+          "order": 2,
+          "text": "我们吃米饭和蔬菜。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ men chī mǐ fàn hé shū cài。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng mình ăn cơm với rau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-30-03",
+          "order": 3,
+          "text": "然后一起喝茶。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "rán hòu yì qǐ hē chá。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau đó, chúng mình uống trà.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-31",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "shopping-money-prices"
+      ],
+      "title": "在水果店",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-31-01",
+          "order": 1,
+          "text": "苹果每个两美元。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "píng guǒ měi gè liǎng měi yuán。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Táo giá hai đô la một quả.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-31-02",
+          "order": 2,
+          "text": "我买三个苹果。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ mǎi sān gè píng guǒ。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình mua ba quả táo.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-31-03",
+          "order": 3,
+          "text": "给您钱。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "gěi nín qián。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đây là tiền ạ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-32",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "shopping-money-prices"
+      ],
+      "title": "一瓶牛奶",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-32-01",
+          "order": 1,
+          "text": "牛奶三美元一瓶。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "niú nǎi sān měi yuán yī píng。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chai sữa giá ba đô la.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-32-02",
+          "order": 2,
+          "text": "我有五美元。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ yǒu wǔ měi yuán。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình có năm đô la.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-32-03",
+          "order": 3,
+          "text": "找我两美元。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "zhǎo wǒ liǎng měi yuán。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình được thối lại hai đô la.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-33",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "shopping-money-prices"
+      ],
+      "title": "小笔记本",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-33-01",
+          "order": 1,
+          "text": "这个笔记本四美元。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "zhè ge bǐ jì běn sì měi yuán。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cuốn sổ này giá bốn đô la.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-33-02",
+          "order": 2,
+          "text": "我需要一本。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ xū yào yī běn。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình cần một cuốn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-33-03",
+          "order": 3,
+          "text": "我在柜台付款。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ zài guì tái fù kuǎn。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình trả tiền ở quầy.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-34",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "body-health-clinic"
+      ],
+      "title": "看医生",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-34-01",
+          "order": 1,
+          "text": "我今天头疼。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ jīn tiān tóu téng。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hôm nay mình bị đau đầu.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-34-02",
+          "order": 2,
+          "text": "我觉得很累。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ jué de hěn lèi。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình cảm thấy mệt.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-34-03",
+          "order": 3,
+          "text": "我十点去看医生。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ shí diǎn qù kàn yī shēng。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mười giờ mình đi khám bác sĩ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-35",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "body-health-clinic"
+      ],
+      "title": "在药店",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-35-01",
+          "order": 1,
+          "text": "我需要一个口罩。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ xū yào yí gè kǒu zhào。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình cần một chiếc khẩu trang.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-35-02",
+          "order": 2,
+          "text": "药店在诊所附近。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "yào diàn zài zhěn suǒ fù jìn。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hiệu thuốc ở gần phòng khám.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-35-03",
+          "order": 3,
+          "text": "药店九点开门。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "yào diàn jiǔ diǎn kāi mén。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hiệu thuốc mở cửa lúc chín giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-lam-foundation-l0-36",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "LAM-FOUNDATION",
+        "levelId": "L0",
+        "label": "LAM Foundation · L0"
+      },
+      "topicIds": [
+        "l0-everyday-needs",
+        "body-health-clinic"
+      ],
+      "title": "预约时间",
+      "description": "Bài đọc nền tảng ngắn; câu đơn, từ vựng quen thuộc và có bản dịch từng câu.",
+      "segments": [
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-36-01",
+          "order": 1,
+          "text": "我的预约在星期五。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ de yù yuē zài xīng qī wǔ。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình có lịch hẹn vào thứ Sáu.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-36-02",
+          "order": 2,
+          "text": "时间是两点。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "shí jiān shì liǎng diǎn。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Lịch hẹn lúc hai giờ.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-lam-foundation-l0-36-03",
+          "order": 3,
+          "text": "我把时间写在日历上。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "wǒ bǎ shí jiān xiě zài rì lì shàng。",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mình ghi vào lịch.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    }
+  ]
+}
