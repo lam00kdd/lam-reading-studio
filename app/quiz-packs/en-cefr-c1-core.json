@@ -359,7 +359,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “I’m happy to listen, but do you want ideas or simply a sounding board today?”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “I’m happy to listen, but do you want ideas or simply a sounding board today?”."
+      "explanationVi": "Phản hồi phù hợp nhất là “I’m happy to listen, but do you want ideas or simply a sounding board today?”.",
+      "optionIpa": [
+        "aɪl tɛl ˈʌðərz soʊ ðeɪ kæn pərˈsweɪd ju",
+        "aɪm ˈhæpi tə ˈlɪsən bət du ju wɑnt aɪˈdiəz ɔr ˈsɪmpli ə ˈsaʊndɪŋ ˈbɔrd təˈdeɪ",
+        "aɪ wɪl dɪˈsaɪd wʌt ju ʃʊd du frəm naʊ ɑn",
+        "ju ʃʊd stɑp ˈtɔkɪŋ əˈbaʊt ðɪs fərˈɛvər"
+      ],
+      "optionTranslationsVi": [
+        "Tôi sẽ kể cho người khác để họ có thể thuyết phục bạn.",
+        "Tôi sẵn lòng lắng nghe, nhưng hôm nay bạn muốn nghe ý tưởng hay chỉ cần người để tâm sự?",
+        "Từ giờ tôi sẽ quyết định bạn nên làm gì.",
+        "Bạn nên ngừng nói về chuyện này mãi mãi."
+      ]
     },
     {
       "questionId": "c1-q012",
@@ -375,7 +387,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Acknowledge your recollection may be incomplete and ask how they experienced it.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Acknowledge your recollection may be incomplete and ask how they experienced it.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Acknowledge your recollection may be incomplete and ask how they experienced it.”.",
+      "optionIpa": [
+        "ækˈnɑlɪdʒ jʊr ˌrɛkəˈlɛkʃən meɪ bi ˌɪnkəmˈplit ænd æsk haʊ ðeɪ ɪkˈspɪriənst ɪt",
+        "ɪnˈsɪst ðæt jʊr ˈmɛməri ɪz ˌɑbdʒɛktɪvli kəˈrɛkt",
+        "juz ðə ˌdɪsəˈɡrimənt tə ˌriˈoʊpən ˈɛvri pæst ˈkɑnflɪkt",
+        "əˈsum ðə ˈpɝsən hu ɪz ˈæŋɡriər mʌst bi mɪˈsteɪkən"
+      ],
+      "optionTranslationsVi": [
+        "Thừa nhận rằng ký ức của bạn có thể chưa đầy đủ và hỏi họ đã trải nghiệm sự việc như thế nào.",
+        "Khăng khăng rằng trí nhớ của bạn đúng một cách khách quan.",
+        "Dùng bất đồng này để khơi lại mọi mâu thuẫn trong quá khứ.",
+        "Cho rằng người đang giận hơn hẳn là người nhầm."
+      ]
     },
     {
       "questionId": "c1-q013",
@@ -391,7 +415,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Explore what they want independently of other people’s expectations.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Explore what they want independently of other people’s expectations.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Explore what they want independently of other people’s expectations.”.",
+      "optionIpa": [
+        "tɛl ðɛm wɪtʃ ˈsɪti ju wʊd tʃuz fər ðɛm",
+        "wɔrn ðɛm ðæt ˈɛni tʃɔɪs wɪl dɪsəˈpɔɪnt ðə ˈfæməli",
+        "meɪk ðə dɪˈsɪʒən bɪˈfɔr ðeɪ hæv taɪm tə rɪˈflɛkt",
+        "ɪkˈsplɔr wʌt ðeɪ wɑnt ˌɪndɪˈpɛndəntli əv ˈʌðər ˈpipəlz ˌɛkspɛkˈteɪʃənz"
+      ],
+      "optionTranslationsVi": [
+        "Bảo họ bạn sẽ chọn thành phố nào thay họ.",
+        "Cảnh báo rằng lựa chọn nào cũng sẽ làm gia đình thất vọng.",
+        "Ra quyết định trước khi họ có thời gian suy nghĩ.",
+        "Tìm hiểu điều họ thực sự muốn, tách khỏi kỳ vọng của người khác."
+      ]
     },
     {
       "questionId": "c1-q014",
@@ -407,7 +443,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Ask each to explain the value behind their view, then agree on a respectful adaptation.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Ask each to explain the value behind their view, then agree on a respectful adaptation.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Ask each to explain the value behind their view, then agree on a respectful adaptation.”.",
+      "optionIpa": [
+        "əˈvɔɪd ɔl ˈfæməli ˈkɑntækt ənˈtɪl ˈɛvriˌwʌn əˈɡriz",
+        "trit ðə ˈkʌstəm æz ˌʌnɪmˈpɔrtənt bɪˈkɔz ɪt ɪz oʊld",
+        "æsk itʃ tə ɪkˈspleɪn ðə ˈvælju bɪˈhaɪnd ðɛr vju ðɛn əˈɡri ɑn ə rɪˈspɛktfəl ˌædəpˈteɪʃən",
+        "dɪˈklɛr wʌn saɪdz ɪnˌtɝprɪˈteɪʃən ɔˈθɛntɪk ænd ði ˈʌðər ɪnˈvælɪd"
+      ],
+      "optionTranslationsVi": [
+        "Tránh liên lạc với gia đình cho đến khi mọi người đồng ý.",
+        "Coi phong tục ấy là không quan trọng vì nó đã cũ.",
+        "Đề nghị mỗi người giải thích giá trị đằng sau quan điểm của mình, rồi thống nhất cách điều chỉnh tôn trọng nhau.",
+        "Tuyên bố cách hiểu của một bên là chính thống, còn bên kia là không hợp lệ."
+      ]
     },
     {
       "questionId": "c1-q015",
@@ -423,7 +471,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “Clarify the immediate risk and seek appropriate help while limiting disclosure.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Clarify the immediate risk and seek appropriate help while limiting disclosure.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Clarify the immediate risk and seek appropriate help while limiting disclosure.”.",
+      "optionIpa": [
+        "ɪɡˈnɔr ðə rɪsk bɪˈkɔz ði ˌɪnfərˈmeɪʃən ɪz ˌkɑnfəˈdɛnʃəl",
+        "ˈklɛrəˌfaɪ ði ɪˈmidiət rɪsk ænd sik əˈproʊpriət hɛlp waɪl ˈlɪmətɪŋ dɪsˈkloʊʒər",
+        "ˈprɑmɪs ˈæbsəˌlut ˈsikrəsi rɪˈɡɑrdləs əv ˈdeɪndʒər",
+        "ʃɛr ðə ˈstɔri ˈwaɪdli tə əbˈteɪn əˈpɪnjənz"
+      ],
+      "optionTranslationsVi": [
+        "Bỏ qua nguy cơ vì thông tin đó là bí mật.",
+        "Làm rõ nguy cơ trước mắt và tìm sự trợ giúp phù hợp, đồng thời hạn chế tiết lộ thông tin.",
+        "Hứa giữ bí mật tuyệt đối bất kể nguy hiểm.",
+        "Chia sẻ rộng rãi câu chuyện để xin ý kiến."
+      ]
     },
     {
       "questionId": "c1-q016",
@@ -439,7 +499,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Celebrate their achievement while privately examining what change you want for yourself.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Celebrate their achievement while privately examining what change you want for yourself.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Celebrate their achievement while privately examining what change you want for yourself.”.",
+      "optionIpa": [
+        "ˈsɛləˌbreɪt ðɛr əˈtʃivmənt waɪl ˈpraɪvətli ɪɡˈzæmənɪŋ wʌt tʃeɪndʒ ju wɑnt fər jʊrˈsɛlf",
+        "səˈdʒɛst ðeɪ səkˈsidɪd ˈoʊnli θru kəˈnɛkʃənz",
+        "wɪðˈdroʊ əˈfɛkʃən ənˈtɪl ðeɪ ˈnoʊtɪs jʊr ˈɛnvi",
+        "prɪˈtɛnd tə bi ˈhæpi ænd ˈkrɪtɪˌsaɪz ðɛm ˈleɪtər"
+      ],
+      "optionTranslationsVi": [
+        "Chúc mừng thành tựu của họ, đồng thời riêng mình suy xét xem bạn muốn thay đổi điều gì.",
+        "Cho rằng họ thành công chỉ nhờ các mối quan hệ.",
+        "Rút lại tình cảm cho đến khi họ nhận ra bạn ghen tị.",
+        "Giả vờ vui mừng rồi chỉ trích họ sau đó."
+      ]
     },
     {
       "questionId": "c1-q017",
@@ -455,7 +527,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Explain that mediation requires listening to both accounts and set that condition.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Explain that mediation requires listening to both accounts and set that condition.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Explain that mediation requires listening to both accounts and set that condition.”.",
+      "optionIpa": [
+        "səˈpɔrt ðɛm ˌɔtəˈmætɪkli bɪˈkɔz ðeɪ ɑr ˈfæməli",
+        "kənˈfrʌnt ði ˈʌðər ˈpɝsən ɑn ðɛr bɪˈhæf",
+        "ˈprɑmɪs tə ˈmidiˌeɪt waɪl ˈkipɪŋ ði ˈʌðər ˈpɝsən ɪnˈɪnˌfɔrmd",
+        "ɪkˈspleɪn ðæt ˌmidiˈeɪʃən rɪˈkwaɪərz ˈlɪsənɪŋ tə boʊθ əˈkaʊnts ænd sɛt ðæt kənˈdɪʃən"
+      ],
+      "optionTranslationsVi": [
+        "Tự động đứng về phía họ vì họ là gia đình.",
+        "Đối chất với người kia thay mặt họ.",
+        "Hứa làm trung gian nhưng không cho người kia biết.",
+        "Giải thích rằng hòa giải đòi hỏi lắng nghe cả hai phía và đặt điều kiện đó."
+      ]
     },
     {
       "questionId": "c1-q018",
@@ -471,7 +555,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “I’m disappointed but understand; let’s find a lower-pressure time when you’re ready.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “I’m disappointed but understand; let’s find a lower-pressure time when you’re ready.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “I’m disappointed but understand; let’s find a lower-pressure time when you’re ready.”.",
+      "optionIpa": [
+        "aɪ wɪl ʃoʊ ʌp ˈɛniˌweɪ soʊ ju ˈkænɑt ˈkænsəl",
+        "jʊr ˈwɛlˌbiɪŋ ɪz ɪˈrɛləvənt tə ðə plæn",
+        "aɪm dɪsəˈpɔɪntɪd bət ˌʌndərˈstænd lɛts faɪnd ə ˈloʊər ˈprɛʃər taɪm wɛn jʊr ˈrɛdi",
+        "ju hæv ˈdæmɪdʒd aʊər ˈfrɛndˌʃɪp bɪˌɑnd rɪˈpɛr"
+      ],
+      "optionTranslationsVi": [
+        "Tôi vẫn sẽ đến để bạn không thể hủy kế hoạch.",
+        "Sức khỏe của bạn không liên quan đến kế hoạch.",
+        "Tôi hơi thất vọng nhưng hiểu; khi bạn sẵn sàng, ta tìm thời điểm ít áp lực hơn nhé.",
+        "Bạn đã làm hỏng tình bạn của chúng ta đến mức không thể cứu vãn."
+      ]
     },
     {
       "questionId": "c1-q019",
@@ -487,7 +583,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “Ask whether they want advice before offering it, and accept their answer.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Ask whether they want advice before offering it, and accept their answer.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Ask whether they want advice before offering it, and accept their answer.”.",
+      "optionIpa": [
+        "æsk əˈnʌðər ˈrɛlətɪv tə dɪˈlɪvər ði ædˈvaɪs ɪnˈstɛd",
+        "æsk ˈwɛðər ðeɪ wɑnt ædˈvaɪs bɪˈfɔr ˈɔfərɪŋ ɪt ænd ækˈsɛpt ðɛr ˈænsər",
+        "kənˈtɪnju ædˈvaɪzɪŋ bɪˈkɔz ɪkˈspɪriəns ˈɔlweɪz ˌoʊvərˈraɪdz kənˈsɛnt",
+        "stɑp ˈspikɪŋ tə ðɛm əˈbaʊt ˈɛniˌθɪŋ ɪmˈpɔrtənt"
+      ],
+      "optionTranslationsVi": [
+        "Nhờ một người thân khác truyền đạt lời khuyên thay.",
+        "Hỏi họ có muốn nghe lời khuyên trước khi đưa ra và chấp nhận câu trả lời của họ.",
+        "Tiếp tục khuyên vì kinh nghiệm luôn quan trọng hơn sự đồng thuận.",
+        "Ngừng nói với họ về mọi chuyện quan trọng."
+      ]
     },
     {
       "questionId": "c1-q020",
@@ -503,7 +611,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “List needs, capacity, time, and available support before assigning tasks.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “List needs, capacity, time, and available support before assigning tasks.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “List needs, capacity, time, and available support before assigning tasks.”.",
+      "optionIpa": [
+        "lɪst nidz kəˈpæsəti taɪm ænd əˈveɪləbəl səˈpɔrt bɪˈfɔr əˈsaɪnɪŋ tæsks",
+        "ɡɪv ðə moʊst wɝk tə huˈɛvər kəmˈpleɪnz list",
+        "əˈsum ˌʌnˈpeɪd kɛr hæz noʊ ˈmɛʒərəbəl ˈbɝdən",
+        "liv ði əˈreɪndʒmənt veɪɡ tə əˈvɔɪd ˈdɪskʌmfərt"
+      ],
+      "optionTranslationsVi": [
+        "Liệt kê nhu cầu, khả năng, thời gian và sự hỗ trợ sẵn có trước khi phân công.",
+        "Giao phần lớn công việc cho người ít phàn nàn nhất.",
+        "Cho rằng việc chăm sóc không lương không tạo ra gánh nặng có thể đo lường.",
+        "Để cách sắp xếp mơ hồ nhằm tránh cảm giác khó xử."
+      ]
     },
     {
       "questionId": "c1-q021",
