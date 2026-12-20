@@ -1,0 +1,1829 @@
+{
+  "quizSchemaVersion": "1.0.0",
+  "pack": {
+    "packId": "en-cefr-b1-quiz-core",
+    "packVersion": "1.0.0",
+    "title": "English CEFR B1 · Core Quiz",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languageId": "en",
+  "supportLanguageId": "vi",
+  "framework": {
+    "frameworkId": "CEFR",
+    "levelId": "B1",
+    "label": "CEFR · B1"
+  },
+  "categories": [
+    {
+      "id": "greetings",
+      "name": "Greetings & introductions"
+    },
+    {
+      "id": "family",
+      "name": "Family & friends"
+    },
+    {
+      "id": "school",
+      "name": "School & learning"
+    },
+    {
+      "id": "food",
+      "name": "Food & cooking"
+    },
+    {
+      "id": "places",
+      "name": "Places & directions"
+    },
+    {
+      "id": "health",
+      "name": "Health & wellbeing"
+    },
+    {
+      "id": "nature",
+      "name": "Nature & environment"
+    },
+    {
+      "id": "work",
+      "name": "Work & community"
+    },
+    {
+      "id": "technology",
+      "name": "Technology"
+    },
+    {
+      "id": "culture",
+      "name": "Culture & traditions"
+    },
+    {
+      "id": "daily",
+      "name": "Daily life"
+    }
+  ],
+  "quizzes": [
+    {
+      "questionId": "b1-q001",
+      "order": 1,
+      "categoryId": "greetings",
+      "prompt": "A colleague says, “I’m afraid I can’t attend the meeting.” Which reply sounds understanding?",
+      "supportVi": "Đồng nghiệp nói không thể dự họp. Câu đáp nào thể hiện sự cảm thông?",
+      "options": [
+        "That’s a shame. I hope everything is all right.",
+        "You must attend it last week.",
+        "The meeting has been to the station.",
+        "How much can you attend?"
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “That’s a shame. I hope everything is all right.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “That’s a shame. I hope everything is all right.”."
+    },
+    {
+      "questionId": "b1-q002",
+      "order": 2,
+      "categoryId": "greetings",
+      "prompt": "You have just been introduced to a new client. What is a professional response?",
+      "supportVi": "Bạn vừa được giới thiệu với khách hàng mới. Câu đáp chuyên nghiệp là gì?",
+      "options": [
+        "I was pleasure to meeting you.",
+        "It’s a pleasure to meet you.",
+        "You are meeting me yesterday.",
+        "Pleasure is more tall than me."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “It’s a pleasure to meet you.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “It’s a pleasure to meet you.”."
+    },
+    {
+      "questionId": "b1-q003",
+      "order": 3,
+      "categoryId": "greetings",
+      "prompt": "Your friend says, “I’ve got some exciting news!” What should you ask?",
+      "supportVi": "Bạn nói có tin vui. Bạn nên hỏi gì?",
+      "options": [
+        "How many news do you have?",
+        "Why did you news yesterday?",
+        "What’s happened? Tell me about it.",
+        "Where is the news eating?"
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “What’s happened? Tell me about it.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “What’s happened? Tell me about it.”."
+    },
+    {
+      "questionId": "b1-q004",
+      "order": 4,
+      "categoryId": "greetings",
+      "prompt": "You need to leave a conversation politely. Which phrase is suitable?",
+      "supportVi": "Bạn cần rời cuộc trò chuyện một cách lịch sự. Câu nào phù hợp?",
+      "options": [
+        "I leave you since yesterday.",
+        "You talk me to go now.",
+        "It is lovely to leave the sentence.",
+        "It was lovely talking to you. I should get going."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “It was lovely talking to you. I should get going.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “It was lovely talking to you. I should get going.”."
+    },
+    {
+      "questionId": "b1-q005",
+      "order": 5,
+      "categoryId": "greetings",
+      "prompt": "A visitor looks unsure about the building. How can you offer help?",
+      "supportVi": "Khách trông bối rối về tòa nhà. Bạn có thể đề nghị giúp thế nào?",
+      "options": [
+        "Can I help you find the right office?",
+        "Do I help you found the office yesterday?",
+        "How many offices can you help?",
+        "You must be the office."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Can I help you find the right office?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Can I help you find the right office?”."
+    },
+    {
+      "questionId": "b1-q006",
+      "order": 6,
+      "categoryId": "greetings",
+      "prompt": "Your teammate apologizes for sending a report late. What is a calm reply?",
+      "supportVi": "Đồng đội xin lỗi vì gửi báo cáo muộn. Câu đáp bình tĩnh là gì?",
+      "options": [
+        "You should let it last year.",
+        "That’s all right. Thanks for letting me know.",
+        "The report is across from the apology.",
+        "How often is your sorry?"
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “That’s all right. Thanks for letting me know.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “That’s all right. Thanks for letting me know.”."
+    },
+    {
+      "questionId": "b1-q007",
+      "order": 7,
+      "categoryId": "greetings",
+      "prompt": "Which question asks someone to clarify an opinion?",
+      "supportVi": "Câu nào yêu cầu ai đó làm rõ ý kiến?",
+      "options": [
+        "Could you mean what efficiency did?",
+        "How many opinions are explain?",
+        "Could you explain what you mean by “more efficient”?",
+        "Where is your opinion doing?"
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Could you explain what you mean by “more efficient”?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Could you explain what you mean by “more efficient”?”."
+    },
+    {
+      "questionId": "b1-q008",
+      "order": 8,
+      "categoryId": "greetings",
+      "prompt": "You want to suggest meeting another day. What could you say?",
+      "supportVi": "Bạn muốn đề nghị gặp vào ngày khác. Bạn có thể nói gì?",
+      "options": [
+        "Did Thursday worked instead yesterday?",
+        "Thursday is work you instead.",
+        "How much Thursday do we meet?",
+        "Would Thursday work for you instead?"
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Would Thursday work for you instead?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Would Thursday work for you instead?”."
+    },
+    {
+      "questionId": "b1-q009",
+      "order": 9,
+      "categoryId": "greetings",
+      "prompt": "A friend seems upset but has not explained why. What is a considerate question?",
+      "supportVi": "Bạn có vẻ buồn nhưng chưa nói lý do. Câu hỏi quan tâm là gì?",
+      "options": [
+        "You seem a little worried. Would you like to talk?",
+        "You are worry because I talked.",
+        "How many upset did you seem?",
+        "You should talk yesterday instead."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “You seem a little worried. Would you like to talk?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “You seem a little worried. Would you like to talk?”."
+    },
+    {
+      "questionId": "b1-q010",
+      "order": 10,
+      "categoryId": "greetings",
+      "prompt": "Which sentence reports what someone said earlier?",
+      "supportVi": "Câu nào thuật lại điều ai đó đã nói trước đó?",
+      "options": [
+        "She says she called me tomorrow.",
+        "She said she would call me after work.",
+        "She was say that she calls yesterday.",
+        "She has say she will called."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “She said she would call me after work.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “She said she would call me after work.”."
+    },
+    {
+      "questionId": "b1-q011",
+      "order": 11,
+      "categoryId": "family",
+      "prompt": "Your sister has been offered a job in another city. What is a supportive response?",
+      "supportVi": "Chị/em bạn được mời làm việc ở thành phố khác. Câu ủng hộ là gì?",
+      "options": [
+        "You must decide what I did.",
+        "Your job is more far than mine.",
+        "That’s a big opportunity. Have you decided what you want to do?",
+        "How many cities have you offered?"
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “That’s a big opportunity. Have you decided what you want to do?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “That’s a big opportunity. Have you decided what you want to do?”."
+    },
+    {
+      "questionId": "b1-q012",
+      "order": 12,
+      "categoryId": "family",
+      "prompt": "Which sentence describes something that began in the past and continues now?",
+      "supportVi": "Câu nào mô tả việc bắt đầu trong quá khứ và vẫn tiếp diễn?",
+      "options": [
+        "My grandparents live here last year.",
+        "My grandparents are live since thirty years.",
+        "My grandparents will lived here before.",
+        "My grandparents have lived here for thirty years."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “My grandparents have lived here for thirty years.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “My grandparents have lived here for thirty years.”."
+    },
+    {
+      "questionId": "b1-q013",
+      "order": 13,
+      "categoryId": "family",
+      "prompt": "Your cousin is getting married next month. What can you say?",
+      "supportVi": "Anh/chị/em họ sắp kết hôn tháng tới. Bạn có thể nói gì?",
+      "options": [
+        "Congratulations! I’m really happy for you both.",
+        "I’m sorry you are marrying yesterday.",
+        "How much wedding are you?",
+        "Your marriage should be a bus."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Congratulations! I’m really happy for you both.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Congratulations! I’m really happy for you both.”."
+    },
+    {
+      "questionId": "b1-q014",
+      "order": 14,
+      "categoryId": "family",
+      "prompt": "Your brother and you disagree about caring for a parent. What is a constructive first step?",
+      "supportVi": "Bạn và anh/em trai bất đồng về việc chăm sóc cha mẹ. Bước đầu tích cực là gì?",
+      "options": [
+        "Decide without telling anyone.",
+        "Listen to each other’s concerns and discuss the options.",
+        "Stop speaking to the whole family.",
+        "Assume the other person has no reason."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Listen to each other’s concerns and discuss the options.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Listen to each other’s concerns and discuss the options.”."
+    },
+    {
+      "questionId": "b1-q015",
+      "order": 15,
+      "categoryId": "family",
+      "prompt": "Which sentence compares personalities rather than appearance?",
+      "supportVi": "Câu nào so sánh tính cách thay vì ngoại hình?",
+      "options": [
+        "Nora is taller than her younger brother.",
+        "Her brother has a blue jacket.",
+        "Nora is more patient than her younger brother.",
+        "Nora lives closer to the station."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Nora is more patient than her younger brother.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Nora is more patient than her younger brother.”."
+    },
+    {
+      "questionId": "b1-q016",
+      "order": 16,
+      "categoryId": "family",
+      "prompt": "A family member has just moved house. Which question is natural?",
+      "supportVi": "Người thân vừa chuyển nhà. Câu hỏi nào tự nhiên?",
+      "options": [
+        "Did you settling already?",
+        "Are you settle last week?",
+        "How many settled are you?",
+        "Have you settled in yet?"
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Have you settled in yet?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Have you settled in yet?”."
+    },
+    {
+      "questionId": "b1-q017",
+      "order": 17,
+      "categoryId": "family",
+      "prompt": "Which phrase means to care for someone who needs help?",
+      "supportVi": "Cụm nào có nghĩa chăm sóc người cần giúp đỡ?",
+      "options": [
+        "look after",
+        "look up to the ceiling",
+        "look forward the street",
+        "look into a sandwich"
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “look after”.",
+      "explanationVi": "Đáp án phù hợp nhất là “look after”."
+    },
+    {
+      "questionId": "b1-q018",
+      "order": 18,
+      "categoryId": "family",
+      "prompt": "Your parents are visiting for the weekend, but you have work to finish. What is a reasonable plan?",
+      "supportVi": "Bố mẹ đến chơi cuối tuần nhưng bạn còn việc. Kế hoạch hợp lý là gì?",
+      "options": [
+        "Ignore them until the weekend is over.",
+        "Finish the urgent work early and plan time with them.",
+        "Promise to do everything at the same time.",
+        "Cancel all plans without explaining."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Finish the urgent work early and plan time with them.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Finish the urgent work early and plan time with them.”."
+    },
+    {
+      "questionId": "b1-q019",
+      "order": 19,
+      "categoryId": "family",
+      "prompt": "Which sentence describes a relative’s experience up to now?",
+      "supportVi": "Câu nào mô tả trải nghiệm của người thân tính đến hiện tại?",
+      "options": [
+        "My aunt travels to one country yesterday.",
+        "My aunt is travel each year ago.",
+        "My aunt has travelled to several countries.",
+        "My aunt had travel tomorrow."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “My aunt has travelled to several countries.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “My aunt has travelled to several countries.”."
+    },
+    {
+      "questionId": "b1-q020",
+      "order": 20,
+      "categoryId": "family",
+      "prompt": "Your friend has become a new parent and looks exhausted. What is a thoughtful offer?",
+      "supportVi": "Bạn vừa có con và trông mệt. Lời đề nghị chu đáo là gì?",
+      "options": [
+        "You should sleep at my office forever.",
+        "How many baby can you help?",
+        "I brought dinner next week yesterday.",
+        "Can I bring dinner over and give you a hand?"
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Can I bring dinner over and give you a hand?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Can I bring dinner over and give you a hand?”."
+    },
+    {
+      "questionId": "b1-q021",
+      "order": 21,
+      "categoryId": "school",
+      "prompt": "You are unlikely to finish a group project by Friday. What should you do?",
+      "supportVi": "Bạn khó hoàn tất dự án nhóm trước thứ Sáu. Bạn nên làm gì?",
+      "options": [
+        "Tell the group early and agree on a realistic plan.",
+        "Wait until Friday and say nothing.",
+        "Submit someone else’s work as your own.",
+        "Change the deadline without asking."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Tell the group early and agree on a realistic plan.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Tell the group early and agree on a realistic plan.”."
+    },
+    {
+      "questionId": "b1-q022",
+      "order": 22,
+      "categoryId": "school",
+      "prompt": "Which sentence describes a result of studying regularly?",
+      "supportVi": "Câu nào mô tả kết quả của việc học đều đặn?",
+      "options": [
+        "Although she reviewed her notes, she prepared because.",
+        "Because she reviewed her notes, she felt more prepared.",
+        "She reviewed her notes unless she felt prepared.",
+        "She prepared so that she reviewed last week."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Because she reviewed her notes, she felt more prepared.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Because she reviewed her notes, she felt more prepared.”."
+    },
+    {
+      "questionId": "b1-q023",
+      "order": 23,
+      "categoryId": "school",
+      "prompt": "A student says the instructions are unclear. What is the best response from a teacher?",
+      "supportVi": "Học sinh nói hướng dẫn chưa rõ. Giáo viên nên đáp gì?",
+      "options": [
+        "You should understand it yesterday.",
+        "How many instructions are you unclear?",
+        "Which part would you like me to explain again?",
+        "The answer is more unclear than you."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Which part would you like me to explain again?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Which part would you like me to explain again?”."
+    },
+    {
+      "questionId": "b1-q024",
+      "order": 24,
+      "categoryId": "school",
+      "prompt": "Which phrase means to submit work before the deadline?",
+      "supportVi": "Cụm nào có nghĩa nộp bài trước hạn?",
+      "options": [
+        "hand it out the homework",
+        "hand it over a deadline",
+        "hand it up the lesson",
+        "hand it in on time"
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “hand it in on time”.",
+      "explanationVi": "Đáp án phù hợp nhất là “hand it in on time”."
+    },
+    {
+      "questionId": "b1-q025",
+      "order": 25,
+      "categoryId": "school",
+      "prompt": "The first draft is good, but the conclusion is weak. What should the student do?",
+      "supportVi": "Bản nháp đầu tốt nhưng kết luận yếu. Học sinh nên làm gì?",
+      "options": [
+        "Revise the conclusion so it supports the main idea.",
+        "Delete the introduction because it is first.",
+        "Copy the conclusion from another student.",
+        "Add unrelated details to every paragraph."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Revise the conclusion so it supports the main idea.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Revise the conclusion so it supports the main idea.”."
+    },
+    {
+      "questionId": "b1-q026",
+      "order": 26,
+      "categoryId": "school",
+      "prompt": "Which sentence uses a conditional to describe a likely result?",
+      "supportVi": "Câu nào dùng điều kiện để nói kết quả có thể xảy ra?",
+      "options": [
+        "If we left yesterday, we arrive tomorrow.",
+        "If we leave now, we’ll arrive before the lecture starts.",
+        "If we will leave now, we arrived before.",
+        "If we leave, we would arrived yesterday."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “If we leave now, we’ll arrive before the lecture starts.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “If we leave now, we’ll arrive before the lecture starts.”."
+    },
+    {
+      "questionId": "b1-q027",
+      "order": 27,
+      "categoryId": "school",
+      "prompt": "A classmate has missed several lessons. What is a helpful offer?",
+      "supportVi": "Bạn cùng lớp nghỉ vài buổi. Lời đề nghị giúp đỡ nào phù hợp?",
+      "options": [
+        "You must miss the next lesson too.",
+        "I shared my notes tomorrow.",
+        "I can share my notes so you can catch up.",
+        "How many lessons are you missing?"
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “I can share my notes so you can catch up.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “I can share my notes so you can catch up.”."
+    },
+    {
+      "questionId": "b1-q028",
+      "order": 28,
+      "categoryId": "school",
+      "prompt": "Which sentence gives a balanced opinion about online classes?",
+      "supportVi": "Câu nào đưa ra ý kiến cân bằng về lớp học trực tuyến?",
+      "options": [
+        "They are convenient because harder focus.",
+        "They is convenient, but focus are.",
+        "They were convenient unless everyone will learn.",
+        "They are convenient, although it can be harder to stay focused."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “They are convenient, although it can be harder to stay focused.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “They are convenient, although it can be harder to stay focused.”."
+    },
+    {
+      "questionId": "b1-q029",
+      "order": 29,
+      "categoryId": "school",
+      "prompt": "You disagree with a classmate’s interpretation of a story. What is a respectful response?",
+      "supportVi": "Bạn không đồng ý với cách hiểu truyện của bạn. Câu đáp tôn trọng là gì?",
+      "options": [
+        "I see it differently because the final scene suggests another reason.",
+        "Your interpretation is stupid and wrong.",
+        "You must agree with my story.",
+        "I have disagreed you since tomorrow."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “I see it differently because the final scene suggests another reason.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “I see it differently because the final scene suggests another reason.”."
+    },
+    {
+      "questionId": "b1-q030",
+      "order": 30,
+      "categoryId": "school",
+      "prompt": "Which question asks about a course requirement?",
+      "supportVi": "Câu nào hỏi yêu cầu của khóa học?",
+      "options": [
+        "Did we expect the article next month?",
+        "Are we expected to read the article before class?",
+        "How many expect is a class?",
+        "Where was the requirement eating?"
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Are we expected to read the article before class?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Are we expected to read the article before class?”."
+    },
+    {
+      "questionId": "b1-q031",
+      "order": 31,
+      "categoryId": "food",
+      "prompt": "The menu says the dish contains nuts. Your guest has an allergy. What should you do?",
+      "supportVi": "Thực đơn ghi món có hạt. Khách bị dị ứng. Bạn nên làm gì?",
+      "options": [
+        "Remove the nuts and assume the food is safe.",
+        "Tell the guest the allergy is not serious.",
+        "Ask the staff to confirm the ingredients and choose a safe dish.",
+        "Order the dish without mentioning the allergy."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Ask the staff to confirm the ingredients and choose a safe dish.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Ask the staff to confirm the ingredients and choose a safe dish.”."
+    },
+    {
+      "questionId": "b1-q032",
+      "order": 32,
+      "categoryId": "food",
+      "prompt": "Which sentence describes a cooking action that happened before another past action?",
+      "supportVi": "Câu nào kể việc nấu ăn xảy ra trước một hành động quá khứ khác?",
+      "options": [
+        "I prepare the sauce after the guests will arrive.",
+        "I was prepared the sauce yesterday before.",
+        "I have prepare it when they arrived.",
+        "I had prepared the sauce before the guests arrived."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “I had prepared the sauce before the guests arrived.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “I had prepared the sauce before the guests arrived.”."
+    },
+    {
+      "questionId": "b1-q033",
+      "order": 33,
+      "categoryId": "food",
+      "prompt": "The café has run out of oat milk. What can the server say?",
+      "supportVi": "Quán hết sữa yến mạch. Nhân viên có thể nói gì?",
+      "options": [
+        "I’m afraid we’ve run out of oat milk. Would soy milk be all right?",
+        "We ran out tomorrow, so choose yesterday.",
+        "How many milk are you needing?",
+        "You should drink the menu instead."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “I’m afraid we’ve run out of oat milk. Would soy milk be all right?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “I’m afraid we’ve run out of oat milk. Would soy milk be all right?”."
+    },
+    {
+      "questionId": "b1-q034",
+      "order": 34,
+      "categoryId": "food",
+      "prompt": "Which phrase means that a meal is available for people who do not eat meat?",
+      "supportVi": "Cụm nào nghĩa là món ăn phù hợp với người không ăn thịt?",
+      "options": [
+        "a well-done receipt",
+        "a vegetarian option",
+        "a take-away table",
+        "a dairy chef"
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “a vegetarian option”.",
+      "explanationVi": "Đáp án phù hợp nhất là “a vegetarian option”."
+    },
+    {
+      "questionId": "b1-q035",
+      "order": 35,
+      "categoryId": "food",
+      "prompt": "You are comparing two recipes. One takes half the time. What can you say?",
+      "supportVi": "Bạn so sánh hai công thức; một công thức chỉ mất nửa thời gian. Bạn nói gì?",
+      "options": [
+        "This recipe is twice quick than it.",
+        "This recipe prepares more quickly twice time.",
+        "This recipe is twice as quick to prepare.",
+        "This recipe is the quicker from both."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “This recipe is twice as quick to prepare.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “This recipe is twice as quick to prepare.”."
+    },
+    {
+      "questionId": "b1-q036",
+      "order": 36,
+      "categoryId": "food",
+      "prompt": "You have already eaten, but the host offers dessert. What is polite?",
+      "supportVi": "Bạn đã ăn rồi nhưng chủ nhà mời tráng miệng. Câu nào lịch sự?",
+      "options": [
+        "I ate enough, but you must give it.",
+        "No dessert is delicious yesterday.",
+        "How much full do you have?",
+        "It looks delicious, but I’m full. Thank you."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “It looks delicious, but I’m full. Thank you.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “It looks delicious, but I’m full. Thank you.”."
+    },
+    {
+      "questionId": "b1-q037",
+      "order": 37,
+      "categoryId": "food",
+      "prompt": "Which instruction should come before putting a cake in the oven?",
+      "supportVi": "Hướng dẫn nào nên làm trước khi cho bánh vào lò?",
+      "options": [
+        "Preheat the oven to the required temperature.",
+        "Serve the cake to the guests.",
+        "Turn off the oven after baking.",
+        "Store the cake in the fridge overnight."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Preheat the oven to the required temperature.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Preheat the oven to the required temperature.”."
+    },
+    {
+      "questionId": "b1-q038",
+      "order": 38,
+      "categoryId": "food",
+      "prompt": "There are only a few vegetables left. Which sentence is correct?",
+      "supportVi": "Chỉ còn ít rau. Câu nào đúng?",
+      "options": [
+        "We should use it yesterday before they goes.",
+        "We should use them today before they go bad.",
+        "There is a little vegetables left.",
+        "We have much carrots and no."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “We should use them today before they go bad.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “We should use them today before they go bad.”."
+    },
+    {
+      "questionId": "b1-q039",
+      "order": 39,
+      "categoryId": "food",
+      "prompt": "The soup is bland. What would improve the flavor?",
+      "supportVi": "Súp nhạt. Điều gì giúp tăng hương vị?",
+      "options": [
+        "Add a few salt until it is full.",
+        "Freeze it before adding any flavor.",
+        "Add a little seasoning and taste it again.",
+        "Serve it before checking the taste."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Add a little seasoning and taste it again.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Add a little seasoning and taste it again.”."
+    },
+    {
+      "questionId": "b1-q040",
+      "order": 40,
+      "categoryId": "food",
+      "prompt": "Which question would help you check whether a dish is spicy?",
+      "supportVi": "Câu nào giúp bạn hỏi món ăn có cay không?",
+      "options": [
+        "How many spicy is this dish?",
+        "Is this dish contain a chilli?",
+        "How often does the dish spicy?",
+        "Does this dish contain much chilli?"
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Does this dish contain much chilli?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Does this dish contain much chilli?”."
+    },
+    {
+      "questionId": "b1-q041",
+      "order": 41,
+      "categoryId": "places",
+      "prompt": "You have a reservation, but the hotel cannot find your booking. What should you do?",
+      "supportVi": "Bạn có đặt phòng nhưng khách sạn không tìm thấy. Bạn nên làm gì?",
+      "options": [
+        "Show your confirmation email and ask them to check again.",
+        "Leave your luggage in the street.",
+        "Demand a room without giving details.",
+        "Assume you booked a different hotel."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Show your confirmation email and ask them to check again.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Show your confirmation email and ask them to check again.”."
+    },
+    {
+      "questionId": "b1-q042",
+      "order": 42,
+      "categoryId": "places",
+      "prompt": "The pharmacy is one block beyond the library. Where should you go?",
+      "supportVi": "Hiệu thuốc cách thư viện thêm một dãy phố. Bạn nên đi đâu?",
+      "options": [
+        "Stop before reaching the library.",
+        "Continue past the library for one block.",
+        "Go inside the library basement.",
+        "Return to the station you left."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Continue past the library for one block.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Continue past the library for one block.”."
+    },
+    {
+      "questionId": "b1-q043",
+      "order": 43,
+      "categoryId": "places",
+      "prompt": "A road sign says the bridge is closed. What is the safest choice?",
+      "supportVi": "Biển báo cầu đóng. Lựa chọn an toàn nhất là gì?",
+      "options": [
+        "Cross the bridge on foot anyway.",
+        "Move the barrier yourself.",
+        "Follow the signed detour.",
+        "Drive toward the closed lane."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Follow the signed detour.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Follow the signed detour.”."
+    },
+    {
+      "questionId": "b1-q044",
+      "order": 44,
+      "categoryId": "places",
+      "prompt": "Your train has been delayed by forty minutes. What can you check?",
+      "supportVi": "Tàu trễ 40 phút. Bạn có thể kiểm tra gì?",
+      "options": [
+        "The museum opening hours only.",
+        "The weather from last month.",
+        "A map of another country.",
+        "The station announcements and updated departure board."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “The station announcements and updated departure board.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “The station announcements and updated departure board.”."
+    },
+    {
+      "questionId": "b1-q045",
+      "order": 45,
+      "categoryId": "places",
+      "prompt": "The guest house is a short walk from the beach. What does this mean?",
+      "supportVi": "Nhà nghỉ cách bãi biển một quãng đi bộ ngắn. Nghĩa là gì?",
+      "options": [
+        "You can reach the beach on foot quite quickly.",
+        "The beach is inside the guest house.",
+        "You need to take a long flight.",
+        "The beach is closed for walking."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “You can reach the beach on foot quite quickly.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “You can reach the beach on foot quite quickly.”."
+    },
+    {
+      "questionId": "b1-q046",
+      "order": 46,
+      "categoryId": "places",
+      "prompt": "Which instruction explains how to get to the upper level?",
+      "supportVi": "Chỉ dẫn nào giải thích cách lên tầng trên?",
+      "options": [
+        "Take the stairs down to the basement.",
+        "Take the lift to the fourth floor.",
+        "Walk across the road to the station.",
+        "Turn around and leave the building."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Take the lift to the fourth floor.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Take the lift to the fourth floor.”."
+    },
+    {
+      "questionId": "b1-q047",
+      "order": 47,
+      "categoryId": "places",
+      "prompt": "You are giving directions to a visitor. Which phrase is clearest?",
+      "supportVi": "Bạn chỉ đường cho khách. Cụm nào rõ nhất?",
+      "options": [
+        "The post office is doing the left.",
+        "You are near the lights yesterday.",
+        "Go past the post office, then turn left at the lights.",
+        "How many turns can you go?"
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Go past the post office, then turn left at the lights.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Go past the post office, then turn left at the lights.”."
+    },
+    {
+      "questionId": "b1-q048",
+      "order": 48,
+      "categoryId": "places",
+      "prompt": "You need to send a tracked parcel. Where should you ask?",
+      "supportVi": "Bạn cần gửi bưu kiện có theo dõi. Bạn nên hỏi ở đâu?",
+      "options": [
+        "At a playground ticket gate.",
+        "At the library reading desk.",
+        "At a restaurant kitchen.",
+        "At the post office or a parcel service counter."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “At the post office or a parcel service counter.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “At the post office or a parcel service counter.”."
+    },
+    {
+      "questionId": "b1-q049",
+      "order": 49,
+      "categoryId": "places",
+      "prompt": "The bus stop is directly opposite the community centre. What is across the road?",
+      "supportVi": "Trạm xe buýt đối diện trung tâm cộng đồng. Bên kia đường là gì?",
+      "options": [
+        "The community centre.",
+        "The bus driver’s home.",
+        "The next town.",
+        "The underground station."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “The community centre.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “The community centre.”."
+    },
+    {
+      "questionId": "b1-q050",
+      "order": 50,
+      "categoryId": "places",
+      "prompt": "You are lost and your phone battery is nearly dead. What is a sensible plan?",
+      "supportVi": "Bạn bị lạc và điện thoại gần hết pin. Kế hoạch hợp lý là gì?",
+      "options": [
+        "Keep using the map until the phone switches off.",
+        "Ask staff at a nearby public place for directions.",
+        "Walk into an unfamiliar private building.",
+        "Ignore street names and continue randomly."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Ask staff at a nearby public place for directions.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Ask staff at a nearby public place for directions.”."
+    },
+    {
+      "questionId": "b1-q051",
+      "order": 51,
+      "categoryId": "health",
+      "prompt": "You have had a fever since last night and feel worse. What should you do?",
+      "supportVi": "Bạn sốt từ tối qua và thấy nặng hơn. Bạn nên làm gì?",
+      "options": [
+        "Take a friend’s medicine without asking.",
+        "Exercise outside until you feel better.",
+        "Tell a trusted adult and seek medical advice.",
+        "Ignore it because all fevers are harmless."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Tell a trusted adult and seek medical advice.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Tell a trusted adult and seek medical advice.”."
+    },
+    {
+      "questionId": "b1-q052",
+      "order": 52,
+      "categoryId": "health",
+      "prompt": "Which habit can reduce the spread of germs at work?",
+      "supportVi": "Thói quen nào có thể giảm lây lan vi khuẩn ở nơi làm việc?",
+      "options": [
+        "Share a used tissue with coworkers.",
+        "Cough into your hands and touch shared tools.",
+        "Avoid cleaning frequently used surfaces.",
+        "Wash your hands regularly, especially before eating."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Wash your hands regularly, especially before eating.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Wash your hands regularly, especially before eating.”."
+    },
+    {
+      "questionId": "b1-q053",
+      "order": 53,
+      "categoryId": "health",
+      "prompt": "You have been sleeping poorly before exams. What might help?",
+      "supportVi": "Bạn ngủ kém trước kỳ thi. Điều gì có thể giúp?",
+      "options": [
+        "Keep a regular bedtime and reduce screen use before sleep.",
+        "Study all night every night.",
+        "Drink energy drinks just before bed.",
+        "Skip rest until the exams are over."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Keep a regular bedtime and reduce screen use before sleep.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Keep a regular bedtime and reduce screen use before sleep.”."
+    },
+    {
+      "questionId": "b1-q054",
+      "order": 54,
+      "categoryId": "health",
+      "prompt": "You will cycle on a bright afternoon. How can you protect your eyes?",
+      "supportVi": "Bạn sẽ đạp xe chiều nắng. Bạn bảo vệ mắt thế nào?",
+      "options": [
+        "Wear a scarf over your eyes.",
+        "Wear suitable sunglasses and a helmet.",
+        "Look directly at the sun.",
+        "Cycle without any protective gear."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Wear suitable sunglasses and a helmet.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Wear suitable sunglasses and a helmet.”."
+    },
+    {
+      "questionId": "b1-q055",
+      "order": 55,
+      "categoryId": "health",
+      "prompt": "I’ve been seeing the dentist regularly for years. What does this tell us?",
+      "supportVi": "Tôi đi nha sĩ đều đặn nhiều năm. Câu này cho biết điều gì?",
+      "options": [
+        "The visits will begin next year.",
+        "The visits happened once yesterday.",
+        "The visits started in the past and continue regularly.",
+        "The speaker has never visited a dentist."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “The visits started in the past and continue regularly.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “The visits started in the past and continue regularly.”."
+    },
+    {
+      "questionId": "b1-q056",
+      "order": 56,
+      "categoryId": "health",
+      "prompt": "Which lunch is the most balanced?",
+      "supportVi": "Bữa trưa nào cân bằng nhất?",
+      "options": [
+        "A large bag of sweets and soda.",
+        "Only fried chips and no drink.",
+        "A cake with extra sugar.",
+        "Grilled fish, brown rice, and vegetables."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Grilled fish, brown rice, and vegetables.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Grilled fish, brown rice, and vegetables.”."
+    },
+    {
+      "questionId": "b1-q057",
+      "order": 57,
+      "categoryId": "health",
+      "prompt": "You feel light-headed during a run. What should you do first?",
+      "supportVi": "Bạn choáng trong lúc chạy. Trước tiên nên làm gì?",
+      "options": [
+        "Stop exercising, sit somewhere safe, and tell someone.",
+        "Run faster to finish quickly.",
+        "Take medicine you found on the ground.",
+        "Hide the symptom and keep running."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Stop exercising, sit somewhere safe, and tell someone.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Stop exercising, sit somewhere safe, and tell someone.”."
+    },
+    {
+      "questionId": "b1-q058",
+      "order": 58,
+      "categoryId": "health",
+      "prompt": "The label says to take one tablet after meals. What does “after meals” mean?",
+      "supportVi": "Nhãn ghi uống một viên sau bữa ăn. “After meals” nghĩa là gì?",
+      "options": [
+        "Take several tablets before breakfast.",
+        "Take it once you have finished eating.",
+        "Take it only when a friend takes theirs.",
+        "Take it at any time in any amount."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Take it once you have finished eating.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Take it once you have finished eating.”."
+    },
+    {
+      "questionId": "b1-q059",
+      "order": 59,
+      "categoryId": "health",
+      "prompt": "Which question asks when a symptom first began?",
+      "supportVi": "Câu nào hỏi triệu chứng bắt đầu khi nào?",
+      "options": [
+        "How many pain do you have?",
+        "How often is the pain beginning yesterday?",
+        "When did the pain first start?",
+        "Where much does it start?"
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “When did the pain first start?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “When did the pain first start?”."
+    },
+    {
+      "questionId": "b1-q060",
+      "order": 60,
+      "categoryId": "health",
+      "prompt": "You want to build a sustainable exercise habit. Which plan is most realistic?",
+      "supportVi": "Bạn muốn tạo thói quen vận động bền vững. Kế hoạch nào thực tế nhất?",
+      "options": [
+        "Exercise for several hours every day immediately.",
+        "Stop sleeping to make time for workouts.",
+        "Train hard only once and never again.",
+        "Start with short walks three times a week and increase gradually."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Start with short walks three times a week and increase gradually.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Start with short walks three times a week and increase gradually.”."
+    },
+    {
+      "questionId": "b1-q061",
+      "order": 61,
+      "categoryId": "nature",
+      "prompt": "The picnic was moved indoors because heavy rain was forecast. Why did the plan change?",
+      "supportVi": "Buổi dã ngoại chuyển vào trong vì dự báo mưa lớn. Vì sao kế hoạch đổi?",
+      "options": [
+        "The forecast suggested unsafe or uncomfortable outdoor weather.",
+        "The picnic had already ended next week.",
+        "The indoor room was a kind of rain.",
+        "The group wanted to swim in the forecast."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “The forecast suggested unsafe or uncomfortable outdoor weather.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “The forecast suggested unsafe or uncomfortable outdoor weather.”."
+    },
+    {
+      "questionId": "b1-q062",
+      "order": 62,
+      "categoryId": "nature",
+      "prompt": "Which choice is a practical way to reduce single-use plastic?",
+      "supportVi": "Lựa chọn nào giúp giảm nhựa dùng một lần?",
+      "options": [
+        "Use a new plastic bag for every item.",
+        "Carry a reusable bottle and shopping bag.",
+        "Throw bottles into a stream.",
+        "Buy disposable cups for daily use."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Carry a reusable bottle and shopping bag.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Carry a reusable bottle and shopping bag.”."
+    },
+    {
+      "questionId": "b1-q063",
+      "order": 63,
+      "categoryId": "nature",
+      "prompt": "This year’s spring was warmer than last year’s. Which year had cooler spring weather?",
+      "supportVi": "Mùa xuân năm nay ấm hơn năm ngoái. Năm nào mát hơn?",
+      "options": [
+        "This year.",
+        "Both years had identical temperatures.",
+        "Last year.",
+        "Next year, according to the comparison."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Last year.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Last year.”."
+    },
+    {
+      "questionId": "b1-q064",
+      "order": 64,
+      "categoryId": "nature",
+      "prompt": "You find a broken glass bottle on a walking path. What is the safest response?",
+      "supportVi": "Bạn thấy chai thủy tinh vỡ trên lối đi. Cách xử lý an toàn nhất là gì?",
+      "options": [
+        "Pick up the sharp pieces with bare hands.",
+        "Kick the glass into the grass.",
+        "Leave a child to clean it up.",
+        "Warn others and tell park staff rather than touching it."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Warn others and tell park staff rather than touching it.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Warn others and tell park staff rather than touching it.”."
+    },
+    {
+      "questionId": "b1-q065",
+      "order": 65,
+      "categoryId": "nature",
+      "prompt": "The town is planning to plant trees along the river. What is the likely purpose?",
+      "supportVi": "Thị trấn định trồng cây dọc bờ sông. Mục đích có thể là gì?",
+      "options": [
+        "To improve the area and help protect the riverbank.",
+        "To make the river disappear.",
+        "To stop all people from visiting town.",
+        "To increase plastic waste."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “To improve the area and help protect the riverbank.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “To improve the area and help protect the riverbank.”."
+    },
+    {
+      "questionId": "b1-q066",
+      "order": 66,
+      "categoryId": "nature",
+      "prompt": "A severe storm warning has been issued for tonight. What should residents do?",
+      "supportVi": "Có cảnh báo bão nghiêm trọng tối nay. Người dân nên làm gì?",
+      "options": [
+        "Stand outside to watch the storm closely.",
+        "Follow official safety guidance and stay in a safe place.",
+        "Drive through flooded roads.",
+        "Ignore every local announcement."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Follow official safety guidance and stay in a safe place.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Follow official safety guidance and stay in a safe place.”."
+    },
+    {
+      "questionId": "b1-q067",
+      "order": 67,
+      "categoryId": "nature",
+      "prompt": "Which animal is adapted to life in a cold Arctic environment?",
+      "supportVi": "Con vật nào thích nghi với môi trường Bắc Cực lạnh?",
+      "options": [
+        "A tropical reef fish.",
+        "A desert lizard.",
+        "A polar bear.",
+        "A rainforest frog."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “A polar bear.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “A polar bear.”."
+    },
+    {
+      "questionId": "b1-q068",
+      "order": 68,
+      "categoryId": "nature",
+      "prompt": "After the temperature rose, the pond’s ice became thinner. What may happen next?",
+      "supportVi": "Nhiệt độ tăng khiến băng ao mỏng hơn. Điều gì có thể xảy ra tiếp?",
+      "options": [
+        "The ice will turn into dry sand.",
+        "The pond will become a mountain.",
+        "The ice will grow thicker because it is warmer.",
+        "The ice may melt further."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “The ice may melt further.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “The ice may melt further.”."
+    },
+    {
+      "questionId": "b1-q069",
+      "order": 69,
+      "categoryId": "nature",
+      "prompt": "Which statement gives a reason for protecting wetlands?",
+      "supportVi": "Câu nào nêu lý do bảo vệ vùng đất ngập nước?",
+      "options": [
+        "They provide habitats for wildlife and help manage water.",
+        "They are useful because no animals live there.",
+        "They should be protected although they have no value.",
+        "They protect the environment so it is unnecessary."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “They provide habitats for wildlife and help manage water.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “They provide habitats for wildlife and help manage water.”."
+    },
+    {
+      "questionId": "b1-q070",
+      "order": 70,
+      "categoryId": "nature",
+      "prompt": "How can a household reduce water use without a major expense?",
+      "supportVi": "Gia đình có thể giảm dùng nước mà không tốn nhiều tiền thế nào?",
+      "options": [
+        "Leave the shower running while getting dressed.",
+        "Fix dripping taps and turn off water while brushing.",
+        "Wash one cup under a running tap for ten minutes.",
+        "Water the pavement every afternoon."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Fix dripping taps and turn off water while brushing.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Fix dripping taps and turn off water while brushing.”."
+    },
+    {
+      "questionId": "b1-q071",
+      "order": 71,
+      "categoryId": "work",
+      "prompt": "A hotel guest says their room key no longer works. What should the receptionist do?",
+      "supportVi": "Khách báo thẻ phòng không hoạt động. Lễ tân nên làm gì?",
+      "options": [
+        "Ask the guest to sleep in the lobby.",
+        "Blame the guest before checking anything.",
+        "Apologize, check the booking, and issue a working key.",
+        "Tell them to repair the lock themselves."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Apologize, check the booking, and issue a working key.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Apologize, check the booking, and issue a working key.”."
+    },
+    {
+      "questionId": "b1-q072",
+      "order": 72,
+      "categoryId": "work",
+      "prompt": "Which sentence describes an ongoing professional responsibility?",
+      "supportVi": "Câu nào mô tả trách nhiệm nghề nghiệp thường xuyên?",
+      "options": [
+        "She coordinated yesterday’s meeting.",
+        "She is coordinating this week’s event now.",
+        "She will coordinate the launch next month.",
+        "She coordinates the weekly team schedule."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “She coordinates the weekly team schedule.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “She coordinates the weekly team schedule.”."
+    },
+    {
+      "questionId": "b1-q073",
+      "order": 73,
+      "categoryId": "work",
+      "prompt": "A customer received the wrong item. What is the most helpful response?",
+      "supportVi": "Khách nhận nhầm hàng. Phản hồi hữu ích nhất là gì?",
+      "options": [
+        "I’m sorry about that. Let me arrange a replacement.",
+        "You probably ordered it wrong.",
+        "Keep it and do not contact us.",
+        "The correct item was sent next year."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “I’m sorry about that. Let me arrange a replacement.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “I’m sorry about that. Let me arrange a replacement.”."
+    },
+    {
+      "questionId": "b1-q074",
+      "order": 74,
+      "categoryId": "work",
+      "prompt": "Who would most likely prepare plans for a new office building?",
+      "supportVi": "Ai có khả năng lập bản thiết kế tòa nhà văn phòng mới?",
+      "options": [
+        "A receptionist.",
+        "An architect.",
+        "A chef.",
+        "A delivery driver."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “An architect.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “An architect.”."
+    },
+    {
+      "questionId": "b1-q075",
+      "order": 75,
+      "categoryId": "work",
+      "prompt": "You arrive at a shop after its posted closing time. What is most likely?",
+      "supportVi": "Bạn đến cửa hàng sau giờ đóng cửa niêm yết. Điều gì có thể xảy ra?",
+      "options": [
+        "The shop will open yesterday.",
+        "The staff are waiting inside the bus.",
+        "The shop has already closed for the day.",
+        "The closing time means it opens late."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “The shop has already closed for the day.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “The shop has already closed for the day.”."
+    },
+    {
+      "questionId": "b1-q076",
+      "order": 76,
+      "categoryId": "work",
+      "prompt": "You need a coworker to review a report by noon. How can you ask professionally?",
+      "supportVi": "Bạn cần đồng nghiệp xem báo cáo trước trưa. Cách nhờ chuyên nghiệp là gì?",
+      "options": [
+        "You review this report yesterday by noon.",
+        "How many review can you do?",
+        "I need you to report the noon.",
+        "Could you review this report by noon if you have time?"
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Could you review this report by noon if you have time?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Could you review this report by noon if you have time?”."
+    },
+    {
+      "questionId": "b1-q077",
+      "order": 77,
+      "categoryId": "work",
+      "prompt": "The courier was delayed by roadworks. What caused the delay?",
+      "supportVi": "Người giao hàng trễ vì sửa đường. Nguyên nhân là gì?",
+      "options": [
+        "Roadworks slowed the journey.",
+        "The parcel was a road.",
+        "The courier works at a bakery.",
+        "The delivery was early because of traffic."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Roadworks slowed the journey.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Roadworks slowed the journey.”."
+    },
+    {
+      "questionId": "b1-q078",
+      "order": 78,
+      "categoryId": "work",
+      "prompt": "Marta has completed her shift and handed over her tasks. What is true now?",
+      "supportVi": "Marta đã xong ca và bàn giao việc. Bây giờ điều gì đúng?",
+      "options": [
+        "She is starting the same shift tomorrow yesterday.",
+        "She has finished work for the shift.",
+        "She has not completed any task.",
+        "She will hand over before she arrived."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “She has finished work for the shift.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “She has finished work for the shift.”."
+    },
+    {
+      "questionId": "b1-q079",
+      "order": 79,
+      "categoryId": "work",
+      "prompt": "A customer needs a novel for a beginner English class. Who can recommend one?",
+      "supportVi": "Khách cần tiểu thuyết cho lớp tiếng Anh cơ bản. Ai có thể gợi ý?",
+      "options": [
+        "A mechanic.",
+        "A firefighter.",
+        "A bookseller or librarian.",
+        "A taxi passenger."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “A bookseller or librarian.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “A bookseller or librarian.”."
+    },
+    {
+      "questionId": "b1-q080",
+      "order": 80,
+      "categoryId": "work",
+      "prompt": "Why might a company provide staff with protective clothing?",
+      "supportVi": "Vì sao công ty có thể cấp quần áo bảo hộ?",
+      "options": [
+        "To make every task more dangerous.",
+        "To replace all safety training.",
+        "To identify customers by their hobbies.",
+        "To reduce risks linked to particular tasks."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “To reduce risks linked to particular tasks.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “To reduce risks linked to particular tasks.”."
+    },
+    {
+      "questionId": "b1-q081",
+      "order": 81,
+      "categoryId": "technology",
+      "prompt": "Your laptop battery is draining unusually quickly. What is a sensible first check?",
+      "supportVi": "Pin laptop hết nhanh bất thường. Bước kiểm tra đầu tiên hợp lý là gì?",
+      "options": [
+        "Check battery settings and close apps using a lot of power.",
+        "Put the laptop in a freezer.",
+        "Remove the screen while it is running.",
+        "Install every unknown battery tool."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Check battery settings and close apps using a lot of power.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Check battery settings and close apps using a lot of power.”."
+    },
+    {
+      "questionId": "b1-q082",
+      "order": 82,
+      "categoryId": "technology",
+      "prompt": "Which action best protects a personal account?",
+      "supportVi": "Hành động nào bảo vệ tài khoản cá nhân tốt nhất?",
+      "options": [
+        "Share the password with a public forum.",
+        "Use a unique password and enable two-step verification.",
+        "Use the same short password everywhere.",
+        "Save the password in an open message."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Use a unique password and enable two-step verification.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Use a unique password and enable two-step verification.”."
+    },
+    {
+      "questionId": "b1-q083",
+      "order": 83,
+      "categoryId": "technology",
+      "prompt": "I have been waiting for the video to upload for twenty minutes. What does this mean?",
+      "supportVi": "Tôi chờ video tải lên 20 phút. Điều này nghĩa là gì?",
+      "options": [
+        "The upload will begin next month.",
+        "The upload finished before it started.",
+        "The upload started earlier and is still in progress.",
+        "The video is being printed on paper."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “The upload started earlier and is still in progress.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “The upload started earlier and is still in progress.”."
+    },
+    {
+      "questionId": "b1-q084",
+      "order": 84,
+      "categoryId": "technology",
+      "prompt": "Which setup is needed for a clear video meeting?",
+      "supportVi": "Thiết lập nào cần thiết để họp video rõ ràng?",
+      "options": [
+        "A printer, a kettle, and a paper map.",
+        "A keyboard without a screen.",
+        "A phone with its battery removed.",
+        "A stable connection, a working camera, and a microphone."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “A stable connection, a working camera, and a microphone.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “A stable connection, a working camera, and a microphone.”."
+    },
+    {
+      "questionId": "b1-q085",
+      "order": 85,
+      "categoryId": "technology",
+      "prompt": "A website keeps showing an error message. What should you do before entering personal details again?",
+      "supportVi": "Trang web liên tục báo lỗi. Bạn nên làm gì trước khi nhập lại thông tin cá nhân?",
+      "options": [
+        "Check the address and use the site's official support guidance.",
+        "Enter your password into a pop-up from an unknown source.",
+        "Send your login code to a stranger.",
+        "Disable every security warning."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Check the address and use the site's official support guidance.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Check the address and use the site's official support guidance.”."
+    },
+    {
+      "questionId": "b1-q086",
+      "order": 86,
+      "categoryId": "technology",
+      "prompt": "What does it mean to back up a file?",
+      "supportVi": "Sao lưu tệp có nghĩa là gì?",
+      "options": [
+        "Delete the original and empty the trash.",
+        "Save another copy so it can be recovered if needed.",
+        "Print the file without saving it.",
+        "Rename the computer and remove the file."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Save another copy so it can be recovered if needed.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Save another copy so it can be recovered if needed.”."
+    },
+    {
+      "questionId": "b1-q087",
+      "order": 87,
+      "categoryId": "technology",
+      "prompt": "My new phone lasts longer than my old one on a single charge. What can we conclude?",
+      "supportVi": "Điện thoại mới dùng được lâu hơn máy cũ sau một lần sạc. Kết luận nào đúng?",
+      "options": [
+        "The old phone is newer.",
+        "Both phones have no batteries.",
+        "The new phone has better battery life in this comparison.",
+        "The new phone lasts less time."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “The new phone has better battery life in this comparison.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “The new phone has better battery life in this comparison.”."
+    },
+    {
+      "questionId": "b1-q088",
+      "order": 88,
+      "categoryId": "technology",
+      "prompt": "You receive an email asking for your bank password. What should you do?",
+      "supportVi": "Bạn nhận email hỏi mật khẩu ngân hàng. Bạn nên làm gì?",
+      "options": [
+        "Send the password to confirm your identity.",
+        "Forward the email to everyone in your contacts.",
+        "Click every link before checking the sender.",
+        "Do not reply; contact the bank through its official channel."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Do not reply; contact the bank through its official channel.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Do not reply; contact the bank through its official channel.”."
+    },
+    {
+      "questionId": "b1-q089",
+      "order": 89,
+      "categoryId": "technology",
+      "prompt": "What should you review before allowing an app to access your location?",
+      "supportVi": "Trước khi cho ứng dụng truy cập vị trí, bạn nên xem gì?",
+      "options": [
+        "Whether the access is needed for the app's purpose.",
+        "Whether the app has a colorful icon.",
+        "Whether strangers recommend sharing all data.",
+        "How many friends have the same phone."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Whether the access is needed for the app's purpose.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Whether the access is needed for the app's purpose.”."
+    },
+    {
+      "questionId": "b1-q090",
+      "order": 90,
+      "categoryId": "technology",
+      "prompt": "The printer is connected, but the document remains in the queue. What could you try?",
+      "supportVi": "Máy in đã kết nối nhưng tài liệu còn trong hàng đợi. Bạn có thể thử gì?",
+      "options": [
+        "Pour water into the paper tray.",
+        "Check the printer status and restart the print job.",
+        "Delete the computer's display.",
+        "Turn off the building's lights."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Check the printer status and restart the print job.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Check the printer status and restart the print job.”."
+    },
+    {
+      "questionId": "b1-q091",
+      "order": 91,
+      "categoryId": "culture",
+      "prompt": "A friend invites you to a wedding, but you cannot attend. What is a considerate reply?",
+      "supportVi": "Bạn được mời dự đám cưới nhưng không thể đi. Câu trả lời chu đáo là gì?",
+      "options": [
+        "I will attend yesterday after the wedding.",
+        "Your wedding is less important than mine.",
+        "Thank you for inviting me. I'm sorry I can't make it, and I wish you both well.",
+        "How many invite are you?"
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Thank you for inviting me. I'm sorry I can't make it, and I wish you both well.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Thank you for inviting me. I'm sorry I can't make it, and I wish you both well.”."
+    },
+    {
+      "questionId": "b1-q092",
+      "order": 92,
+      "categoryId": "culture",
+      "prompt": "At a formal dinner, you are unsure when to begin eating. What is polite?",
+      "supportVi": "Trong bữa tối trang trọng, bạn chưa biết lúc nào bắt đầu ăn. Cách nào lịch sự?",
+      "options": [
+        "Start before anyone is seated.",
+        "Move everyone else's plate.",
+        "Ask the host to eat faster.",
+        "Wait for the host or follow the other guests."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Wait for the host or follow the other guests.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Wait for the host or follow the other guests.”."
+    },
+    {
+      "questionId": "b1-q093",
+      "order": 93,
+      "categoryId": "culture",
+      "prompt": "Which sentence describes a cultural event you attended last year?",
+      "supportVi": "Câu nào kể sự kiện văn hóa bạn dự năm ngoái?",
+      "options": [
+        "We watched a traditional dance performance last spring.",
+        "We are watching it next year yesterday.",
+        "We watch it when we were children tomorrow.",
+        "We have watched it before the event began."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “We watched a traditional dance performance last spring.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “We watched a traditional dance performance last spring.”."
+    },
+    {
+      "questionId": "b1-q094",
+      "order": 94,
+      "categoryId": "culture",
+      "prompt": "You are visiting a place where visitors must remove their shoes. What should you do?",
+      "supportVi": "Bạn đến nơi yêu cầu khách cởi giày. Bạn nên làm gì?",
+      "options": [
+        "Keep your shoes on and ignore the sign.",
+        "Follow the custom and remove your shoes at the entrance.",
+        "Ask another visitor to hide your shoes.",
+        "Walk into the restricted area."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Follow the custom and remove your shoes at the entrance.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Follow the custom and remove your shoes at the entrance.”."
+    },
+    {
+      "questionId": "b1-q095",
+      "order": 95,
+      "categoryId": "culture",
+      "prompt": "What is an appropriate small gift when visiting someone's home?",
+      "supportVi": "Món quà nhỏ nào phù hợp khi đến thăm nhà ai đó?",
+      "options": [
+        "A used item you found outside.",
+        "A loud device that interrupts dinner.",
+        "Something thoughtful, such as flowers or a box of sweets.",
+        "An item the host has asked you not to bring."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Something thoughtful, such as flowers or a box of sweets.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Something thoughtful, such as flowers or a box of sweets.”."
+    },
+    {
+      "questionId": "b1-q096",
+      "order": 96,
+      "categoryId": "culture",
+      "prompt": "Which question respectfully asks about a tradition you do not know?",
+      "supportVi": "Câu nào lịch sự hỏi về truyền thống bạn chưa biết?",
+      "options": [
+        "Why is your custom strange?",
+        "How many tradition are you doing?",
+        "You must explain every custom now.",
+        "Would you mind telling me what this custom means?"
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Would you mind telling me what this custom means?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Would you mind telling me what this custom means?”."
+    },
+    {
+      "questionId": "b1-q097",
+      "order": 97,
+      "categoryId": "culture",
+      "prompt": "The ceremony starts at 10:00 and guests are asked to arrive early. When should you arrive?",
+      "supportVi": "Buổi lễ bắt đầu 10 giờ và khách được yêu cầu đến sớm. Bạn nên đến khi nào?",
+      "options": [
+        "A little before 10:00.",
+        "After the ceremony has finished.",
+        "At midnight the following day.",
+        "Only when the venue closes."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “A little before 10:00.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “A little before 10:00.”."
+    },
+    {
+      "questionId": "b1-q098",
+      "order": 98,
+      "categoryId": "culture",
+      "prompt": "What is a common way to remember a graduation day?",
+      "supportVi": "Cách phổ biến để ghi nhớ ngày tốt nghiệp là gì?",
+      "options": [
+        "Throw away every certificate.",
+        "Take photos with classmates and family.",
+        "Cancel the ceremony after it ends.",
+        "Hide the graduation clothes from everyone."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Take photos with classmates and family.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Take photos with classmates and family.”."
+    },
+    {
+      "questionId": "b1-q099",
+      "order": 99,
+      "categoryId": "culture",
+      "prompt": "Your host offers more food, but you are full. Which reply is polite?",
+      "supportVi": "Chủ nhà mời thêm thức ăn nhưng bạn đã no. Câu nào lịch sự?",
+      "options": [
+        "Give me more because I am full yesterday.",
+        "The food was a timetable.",
+        "Everything was delicious, but I couldn't eat another bite. Thank you.",
+        "How much full is the plate?"
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “Everything was delicious, but I couldn't eat another bite. Thank you.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Everything was delicious, but I couldn't eat another bite. Thank you.”."
+    },
+    {
+      "questionId": "b1-q100",
+      "order": 100,
+      "categoryId": "culture",
+      "prompt": "Which sentence describes a tradition that has continued for many years?",
+      "supportVi": "Câu nào mô tả truyền thống đã duy trì nhiều năm?",
+      "options": [
+        "Our community holds it last year tomorrow.",
+        "Our community is hold it since many years.",
+        "Our community will held it before.",
+        "Our community has held this spring festival for generations."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Our community has held this spring festival for generations.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Our community has held this spring festival for generations.”."
+    },
+    {
+      "questionId": "b1-q101",
+      "order": 101,
+      "categoryId": "daily",
+      "prompt": "You were cooking when the doorbell rang. What happened first?",
+      "supportVi": "Bạn đang nấu ăn thì chuông cửa reo. Việc nào xảy ra trước?",
+      "options": [
+        "You started cooking before the bell rang.",
+        "The bell rang after you had left town.",
+        "You cooked after the doorbell tomorrow.",
+        "The doorbell cooked before you."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “You started cooking before the bell rang.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “You started cooking before the bell rang.”."
+    },
+    {
+      "questionId": "b1-q102",
+      "order": 102,
+      "categoryId": "daily",
+      "prompt": "Your appointment begins at 2:30 and the office is across town. What is a sensible plan?",
+      "supportVi": "Cuộc hẹn lúc 2:30 ở bên kia thị trấn. Kế hoạch hợp lý là gì?",
+      "options": [
+        "Leave at 2:29 and hope for no traffic.",
+        "Leave early enough to allow for traffic.",
+        "Wait until the appointment has ended.",
+        "Go to the wrong office first."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Leave early enough to allow for traffic.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Leave early enough to allow for traffic.”."
+    },
+    {
+      "questionId": "b1-q103",
+      "order": 103,
+      "categoryId": "daily",
+      "prompt": "Which sentence describes a household task that is already completed?",
+      "supportVi": "Câu nào mô tả việc nhà đã hoàn thành?",
+      "options": [
+        "I am finish the laundry tomorrow.",
+        "I finish it before I will start yesterday.",
+        "I've just finished doing the laundry.",
+        "I had just finishing it now."
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “I've just finished doing the laundry.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “I've just finished doing the laundry.”."
+    },
+    {
+      "questionId": "b1-q104",
+      "order": 104,
+      "categoryId": "daily",
+      "prompt": "Your bus is delayed and you may miss a connection. What should you do?",
+      "supportVi": "Xe buýt trễ và bạn có thể lỡ chuyến nối. Bạn nên làm gì?",
+      "options": [
+        "Assume the connection will wait all day.",
+        "Walk along the bus lane.",
+        "Delete your travel details.",
+        "Check the next connection and inform anyone waiting for you."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Check the next connection and inform anyone waiting for you.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Check the next connection and inform anyone waiting for you.”."
+    },
+    {
+      "questionId": "b1-q105",
+      "order": 105,
+      "categoryId": "daily",
+      "prompt": "Which sentence describes an arrangement for this evening?",
+      "supportVi": "Câu nào mô tả cuộc hẹn đã sắp xếp cho tối nay?",
+      "options": [
+        "I'm meeting Jo at the library at seven.",
+        "I met Jo every evening tomorrow.",
+        "I was meet Jo after last week.",
+        "I have meet Jo yesterday."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “I'm meeting Jo at the library at seven.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “I'm meeting Jo at the library at seven.”."
+    },
+    {
+      "questionId": "b1-q106",
+      "order": 106,
+      "categoryId": "daily",
+      "prompt": "You have been working all day and feel exhausted. What would be helpful?",
+      "supportVi": "Bạn làm cả ngày và kiệt sức. Điều gì sẽ có ích?",
+      "options": [
+        "Add more tasks and skip dinner.",
+        "Take a break and get some rest tonight.",
+        "Stay awake until you feel worse.",
+        "Ignore every sign of tiredness."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “Take a break and get some rest tonight.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Take a break and get some rest tonight.”."
+    },
+    {
+      "questionId": "b1-q107",
+      "order": 107,
+      "categoryId": "daily",
+      "prompt": "Which question asks about frequency?",
+      "supportVi": "Câu nào hỏi về tần suất?",
+      "options": [
+        "How long did you travel yesterday?",
+        "How many travel are you?",
+        "How often do you travel for work?",
+        "When often is the office?"
+      ],
+      "correctIndex": 2,
+      "explanation": "The best answer is “How often do you travel for work?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “How often do you travel for work?”."
+    },
+    {
+      "questionId": "b1-q108",
+      "order": 108,
+      "categoryId": "daily",
+      "prompt": "You must leave at 7:30, and it is already 7:20. What should you prioritize?",
+      "supportVi": "Bạn phải đi lúc 7:30 nhưng hiện đã 7:20. Nên ưu tiên gì?",
+      "options": [
+        "Start a long conversation.",
+        "Begin cleaning every room.",
+        "Go back to sleep for an hour.",
+        "Finish getting ready and leave on time."
+      ],
+      "correctIndex": 3,
+      "explanation": "The best answer is “Finish getting ready and leave on time.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Finish getting ready and leave on time.”."
+    },
+    {
+      "questionId": "b1-q109",
+      "order": 109,
+      "categoryId": "daily",
+      "prompt": "How can you politely ask a housemate to wash the dishes?",
+      "supportVi": "Bạn có thể lịch sự nhờ bạn cùng nhà rửa bát thế nào?",
+      "options": [
+        "Would you mind washing the dishes tonight?",
+        "You would mind to washed it yesterday.",
+        "How many dishes do you mind?",
+        "I washed you the dishes tomorrow."
+      ],
+      "correctIndex": 0,
+      "explanation": "The best answer is “Would you mind washing the dishes tonight?”.",
+      "explanationVi": "Đáp án phù hợp nhất là “Would you mind washing the dishes tonight?”."
+    },
+    {
+      "questionId": "b1-q110",
+      "order": 110,
+      "categoryId": "daily",
+      "prompt": "You missed your regular train, so you checked the timetable and…",
+      "supportVi": "Bạn lỡ chuyến tàu quen, nên đã xem lịch và…",
+      "options": [
+        "catch the previous one tomorrow.",
+        "caught the next available one.",
+        "are caught it every yesterday.",
+        "will caught it an hour ago."
+      ],
+      "correctIndex": 1,
+      "explanation": "The best answer is “caught the next available one.”.",
+      "explanationVi": "Đáp án phù hợp nhất là “caught the next available one.”."
+    }
+  ]
+}
