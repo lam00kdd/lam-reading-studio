@@ -2879,7 +2879,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “Share relevant information, make assumptions explicit, and clarify decision rights.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Share relevant information, make assumptions explicit, and clarify decision rights.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Share relevant information, make assumptions explicit, and clarify decision rights.”.",
+      "optionIpa": [
+        "rɪˈzɑlv ʌnˈsɝtənti baɪ əˈsaɪnɪŋ bleɪm bɪˈfɔr ˈtʃɛkɪŋ ˈkɑntɛkst",
+        "ʃɛr ˈrɛləvənt ˌɪnfərˈmeɪʃən meɪk əˈsʌmpʃənz ɪkˈsplɪsɪt ænd ˈklɛrəˌfaɪ dɪˈsɪʒən raɪts",
+        "kənˈfjuz ən ɪnˈtɛnʃən wɪð ˈɛvədəns ðæt ði ˈaʊtˌkʌm wəz əˈtʃivd",
+        "əˈsum ə fəˈmɪljər ˈprɑsɛs ɪz fɛr bɪˈkɔz ɪt ɪz kənˈvinjənt"
+      ],
+      "optionTranslationsVi": [
+        "Giải quyết sự bất định bằng cách đổ lỗi trước khi kiểm tra bối cảnh.",
+        "Chia sẻ thông tin liên quan, nêu rõ giả định và làm sáng tỏ quyền quyết định.",
+        "Nhầm lẫn giữa ý định và bằng chứng cho thấy kết quả đã đạt được.",
+        "Cho rằng quy trình quen thuộc là công bằng vì nó thuận tiện."
+      ]
     },
     {
       "questionId": "c2-q102",
@@ -2895,7 +2907,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Total cost across the commitment, including renewal and cancellation terms.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Total cost across the commitment, including renewal and cancellation terms.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Total cost across the commitment, including renewal and cancellation terms.”.",
+      "optionIpa": [
+        "rɪˈzɑlv ʌnˈsɝtənti baɪ əˈsaɪnɪŋ bleɪm bɪˈfɔr ˈtʃɛkɪŋ ˈkɑntɛkst",
+        "kənˈfjuz ən ɪnˈtɛnʃən wɪð ˈɛvədəns ðæt ði ˈaʊtˌkʌm wəz əˈtʃivd",
+        "ˈtoʊtəl kɔst əˈkrɔs ðə kəˈmɪtmənt ɪnˈkludɪŋ rɪˈnuəl ænd ˌkænsəˈleɪʃən tɝmz",
+        "əˈsum ə fəˈmɪljər ˈprɑsɛs ɪz fɛr bɪˈkɔz ɪt ɪz kənˈvinjənt"
+      ],
+      "optionTranslationsVi": [
+        "Giải quyết sự bất định bằng cách đổ lỗi trước khi kiểm tra bối cảnh.",
+        "Nhầm lẫn giữa ý định và bằng chứng cho thấy kết quả đã đạt được.",
+        "Tổng chi phí trong suốt cam kết, gồm điều khoản gia hạn và hủy.",
+        "Cho rằng quy trình quen thuộc là công bằng vì nó thuận tiện."
+      ]
     },
     {
       "questionId": "c2-q103",
@@ -2911,7 +2935,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “Clarify consequences, deadlines, dependencies, and what can be renegotiated.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Clarify consequences, deadlines, dependencies, and what can be renegotiated.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Clarify consequences, deadlines, dependencies, and what can be renegotiated.”.",
+      "optionIpa": [
+        "rɪˈzɑlv ʌnˈsɝtənti baɪ əˈsaɪnɪŋ bleɪm bɪˈfɔr ˈtʃɛkɪŋ ˈkɑntɛkst",
+        "kənˈfjuz ən ɪnˈtɛnʃən wɪð ˈɛvədəns ðæt ði ˈaʊtˌkʌm wəz əˈtʃivd",
+        "əˈsum ə fəˈmɪljər ˈprɑsɛs ɪz fɛr bɪˈkɔz ɪt ɪz kənˈvinjənt",
+        "ˈklɛrəˌfaɪ ˈkɑnsəˌkwɛnsɪz ˈdɛdˌlaɪnz dɪˈpɛndənsiz ænd wʌt kæn bi ˌrinɪˈɡoʊʃiˌeɪtɪd"
+      ],
+      "optionTranslationsVi": [
+        "Giải quyết sự bất định bằng cách đổ lỗi trước khi kiểm tra bối cảnh.",
+        "Nhầm lẫn giữa ý định và bằng chứng cho thấy kết quả đã đạt được.",
+        "Cho rằng quy trình quen thuộc là công bằng vì nó thuận tiện.",
+        "Làm rõ hệ quả, thời hạn, sự phụ thuộc và những gì có thể thương lượng lại."
+      ]
     },
     {
       "questionId": "c2-q104",
@@ -2927,7 +2963,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “It is arithmetically balanced but not resilient to foreseeable variation.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “It is arithmetically balanced but not resilient to foreseeable variation.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “It is arithmetically balanced but not resilient to foreseeable variation.”.",
+      "optionIpa": [
+        "ɪt ɪz ˌærɪθˈmɛtɪkli ˈbælənst bət nɑt rɪˈzɪljənt tə fɔrˈsiəbəl ˌvɛriˈeɪʃən",
+        "kənˈfjuz ən ɪnˈtɛnʃən wɪð ˈɛvədəns ðæt ði ˈaʊtˌkʌm wəz əˈtʃivd",
+        "əˈsum ə fəˈmɪljər ˈprɑsɛs ɪz fɛr bɪˈkɔz ɪt ɪz kənˈvinjənt",
+        "rɪˈzɑlv ʌnˈsɝtənti baɪ əˈsaɪnɪŋ bleɪm bɪˈfɔr ˈtʃɛkɪŋ ˈkɑntɛkst"
+      ],
+      "optionTranslationsVi": [
+        "Cân bằng về mặt số học nhưng không chống chịu được biến động có thể dự đoán.",
+        "Nhầm lẫn giữa ý định và bằng chứng cho thấy kết quả đã đạt được.",
+        "Cho rằng quy trình quen thuộc là công bằng vì nó thuận tiện.",
+        "Giải quyết sự bất định bằng cách đổ lỗi trước khi kiểm tra bối cảnh."
+      ]
     },
     {
       "questionId": "c2-q105",
@@ -2943,7 +2991,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “Check the applicable rule, document the pattern, and raise it calmly with examples.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Check the applicable rule, document the pattern, and raise it calmly with examples.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Check the applicable rule, document the pattern, and raise it calmly with examples.”.",
+      "optionIpa": [
+        "kənˈfjuz ən ɪnˈtɛnʃən wɪð ˈɛvədəns ðæt ði ˈaʊtˌkʌm wəz əˈtʃivd",
+        "tʃɛk ði əˈplɪkəbəl rul ˈdɑkjəˌmɛnt ðə ˈpætərn ænd reɪz ɪt ˈkɑmli wɪð ɪɡˈzæmpəlz",
+        "əˈsum ə fəˈmɪljər ˈprɑsɛs ɪz fɛr bɪˈkɔz ɪt ɪz kənˈvinjənt",
+        "rɪˈzɑlv ʌnˈsɝtənti baɪ əˈsaɪnɪŋ bleɪm bɪˈfɔr ˈtʃɛkɪŋ ˈkɑntɛkst"
+      ],
+      "optionTranslationsVi": [
+        "Nhầm lẫn giữa ý định và bằng chứng cho thấy kết quả đã đạt được.",
+        "Kiểm tra quy định áp dụng, ghi lại diễn biến và bình tĩnh nêu vấn đề kèm ví dụ.",
+        "Cho rằng quy trình quen thuộc là công bằng vì nó thuận tiện.",
+        "Giải quyết sự bất định bằng cách đổ lỗi trước khi kiểm tra bối cảnh."
+      ]
     },
     {
       "questionId": "c2-q106",
@@ -2959,7 +3019,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Review the distribution of effort and redesign it with that person’s input.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Review the distribution of effort and redesign it with that person’s input.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Review the distribution of effort and redesign it with that person’s input.”.",
+      "optionIpa": [
+        "kənˈfjuz ən ɪnˈtɛnʃən wɪð ˈɛvədəns ðæt ði ˈaʊtˌkʌm wəz əˈtʃivd",
+        "əˈsum ə fəˈmɪljər ˈprɑsɛs ɪz fɛr bɪˈkɔz ɪt ɪz kənˈvinjənt",
+        "rɪˈvju ðə ˌdɪstrɪˈbjuʃən əv ˈɛfərt ænd ˌriˈdɪzaɪn ɪt wɪð ðæt ˈpɝsənz ˈɪnˌpʊt",
+        "rɪˈzɑlv ʌnˈsɝtənti baɪ əˈsaɪnɪŋ bleɪm bɪˈfɔr ˈtʃɛkɪŋ ˈkɑntɛkst"
+      ],
+      "optionTranslationsVi": [
+        "Nhầm lẫn giữa ý định và bằng chứng cho thấy kết quả đã đạt được.",
+        "Cho rằng quy trình quen thuộc là công bằng vì nó thuận tiện.",
+        "Xem xét phân bổ công sức và thiết kế lại với ý kiến đóng góp của người đó.",
+        "Giải quyết sự bất định bằng cách đổ lỗi trước khi kiểm tra bối cảnh."
+      ]
     },
     {
       "questionId": "c2-q107",
@@ -2975,7 +3047,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “Compare long-term need, total cost, alternatives, and reconsider after a pause.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Compare long-term need, total cost, alternatives, and reconsider after a pause.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Compare long-term need, total cost, alternatives, and reconsider after a pause.”.",
+      "optionIpa": [
+        "kənˈfjuz ən ɪnˈtɛnʃən wɪð ˈɛvədəns ðæt ði ˈaʊtˌkʌm wəz əˈtʃivd",
+        "əˈsum ə fəˈmɪljər ˈprɑsɛs ɪz fɛr bɪˈkɔz ɪt ɪz kənˈvinjənt",
+        "rɪˈzɑlv ʌnˈsɝtənti baɪ əˈsaɪnɪŋ bleɪm bɪˈfɔr ˈtʃɛkɪŋ ˈkɑntɛkst",
+        "kəmˈpɛr ˌlɔŋˈtɝm nid ˈtoʊtəl kɔst ɔlˈtɝnətɪvz ænd ˌrikənˈsɪdər ˈæftər ə pɔz"
+      ],
+      "optionTranslationsVi": [
+        "Nhầm lẫn giữa ý định và bằng chứng cho thấy kết quả đã đạt được.",
+        "Cho rằng quy trình quen thuộc là công bằng vì nó thuận tiện.",
+        "Giải quyết sự bất định bằng cách đổ lỗi trước khi kiểm tra bối cảnh.",
+        "So sánh nhu cầu dài hạn, tổng chi phí, phương án khác và cân nhắc lại sau khi tạm dừng."
+      ]
     },
     {
       "questionId": "c2-q108",
@@ -2991,7 +3075,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “Build slack, define minimum priorities, and identify backup support in advance.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Build slack, define minimum priorities, and identify backup support in advance.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Build slack, define minimum priorities, and identify backup support in advance.”.",
+      "optionIpa": [
+        "bɪld slæk dɪˈfaɪn ˈmɪnəməm praɪˈɔrətiz ænd aɪˈdɛntəˌfaɪ ˈbækʌp səˈpɔrt ɪn əˈdvæns",
+        "əˈsum ə fəˈmɪljər ˈprɑsɛs ɪz fɛr bɪˈkɔz ɪt ɪz kənˈvinjənt",
+        "rɪˈzɑlv ʌnˈsɝtənti baɪ əˈsaɪnɪŋ bleɪm bɪˈfɔr ˈtʃɛkɪŋ ˈkɑntɛkst",
+        "kənˈfjuz ən ɪnˈtɛnʃən wɪð ˈɛvədəns ðæt ði ˈaʊtˌkʌm wəz əˈtʃivd"
+      ],
+      "optionTranslationsVi": [
+        "Tạo khoảng dự phòng, xác định ưu tiên tối thiểu và tìm hỗ trợ thay thế từ trước.",
+        "Cho rằng quy trình quen thuộc là công bằng vì nó thuận tiện.",
+        "Giải quyết sự bất định bằng cách đổ lỗi trước khi kiểm tra bối cảnh.",
+        "Nhầm lẫn giữa ý định và bằng chứng cho thấy kết quả đã đạt được."
+      ]
     },
     {
       "questionId": "c2-q109",
@@ -3007,7 +3103,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “Focus on repair, prevention, and clear future expectations before assigning blame.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Focus on repair, prevention, and clear future expectations before assigning blame.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Focus on repair, prevention, and clear future expectations before assigning blame.”.",
+      "optionIpa": [
+        "əˈsum ə fəˈmɪljər ˈprɑsɛs ɪz fɛr bɪˈkɔz ɪt ɪz kənˈvinjənt",
+        "ˈfoʊkəs ɑn rɪˈpɛr prɪˈvɛnʃən ænd klɪr ˈfjutʃər ˌɛkspɛkˈteɪʃənz bɪˈfɔr əˈsaɪnɪŋ bleɪm",
+        "rɪˈzɑlv ʌnˈsɝtənti baɪ əˈsaɪnɪŋ bleɪm bɪˈfɔr ˈtʃɛkɪŋ ˈkɑntɛkst",
+        "kənˈfjuz ən ɪnˈtɛnʃən wɪð ˈɛvədəns ðæt ði ˈaʊtˌkʌm wəz əˈtʃivd"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng quy trình quen thuộc là công bằng vì nó thuận tiện.",
+        "Tập trung sửa chữa, phòng ngừa và làm rõ kỳ vọng trong tương lai trước khi quy lỗi.",
+        "Giải quyết sự bất định bằng cách đổ lỗi trước khi kiểm tra bối cảnh.",
+        "Nhầm lẫn giữa ý định và bằng chứng cho thấy kết quả đã đạt được."
+      ]
     },
     {
       "questionId": "c2-q110",
@@ -3023,7 +3131,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Schedule a modest recurring commitment and review what it displaces.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Schedule a modest recurring commitment and review what it displaces.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Schedule a modest recurring commitment and review what it displaces.”.",
+      "optionIpa": [
+        "əˈsum ə fəˈmɪljər ˈprɑsɛs ɪz fɛr bɪˈkɔz ɪt ɪz kənˈvinjənt",
+        "rɪˈzɑlv ʌnˈsɝtənti baɪ əˈsaɪnɪŋ bleɪm bɪˈfɔr ˈtʃɛkɪŋ ˈkɑntɛkst",
+        "ˈskɛdʒuəl ə ˈmɑdɪst rɪˈkɝɪŋ kəˈmɪtmənt ænd rɪˈvju wʌt ɪt dɪsˈpleɪsɪz",
+        "kənˈfjuz ən ɪnˈtɛnʃən wɪð ˈɛvədəns ðæt ði ˈaʊtˌkʌm wəz əˈtʃivd"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng quy trình quen thuộc là công bằng vì nó thuận tiện.",
+        "Giải quyết sự bất định bằng cách đổ lỗi trước khi kiểm tra bối cảnh.",
+        "Lên lịch một cam kết định kỳ vừa phải rồi xem xét nó lấn chỗ việc gì.",
+        "Nhầm lẫn giữa ý định và bằng chứng cho thấy kết quả đã đạt được."
+      ]
     }
   ]
 }
