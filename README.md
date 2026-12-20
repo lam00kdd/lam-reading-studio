@@ -30,6 +30,12 @@ Sau khi tải mã nguồn, app chạy cục bộ và không cần API, tài kho�
 
 Artifact công khai gồm HTML, CSS, JavaScript, các gói học liệu nền JSON trong `app/content-packs/` và ba logo watermark cần cho app; các hồ sơ QA, clip kiểm tra, tài liệu kiểm tra nội bộ và học liệu/prompt ngoài thư mục `app/` không được đóng gói.
 
+## Ngữ pháp
+
+- Trang **Ngữ pháp** có kho và schema riêng trong `app/grammar-packs/`; các file này không được nạp vào thư viện bài đọc LRP.
+- `manifest.json` liệt kê các gói ngữ pháp. Gói thử nghiệm hiện tại là English · CEFR A1, gồm 28 điểm ngữ pháp, tra cứu theo nhóm/từ khóa, ví dụ dịch Việt, tự luyện nhanh và lưu tiến độ cục bộ.
+- Khi thêm gói, đặt JSON vào `app/grammar-packs/`, thêm mục vào manifest và giữ `grammarSchemaVersion` tương thích với bộ nạp. Nội dung hiện ở trạng thái chưa rà soát chuyên môn.
+
 ## Học liệu nền
 
 - Các gói học liệu core nằm riêng trong `app/content-packs/`; `manifest.json` liệt kê các gói cần nạp. Các gói hiện có: English CEFR A1/A2/B1/B2/C1/C2, Chinese HSK 1/2/3/4/5/6, Japanese JLPT N1/N2/N3/N4/N5 và Vietnamese KNLTV-DNNN Bậc 1/2/3/4/5/6 và LAM Foundation L0 (English, 中文简体, 日本語, Tiếng Việt). `app/data.js` chỉ giữ hồ sơ ngôn ngữ, không chứa bài đọc mẫu song song.

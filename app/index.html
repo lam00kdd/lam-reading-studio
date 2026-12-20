@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#082A63">
   <title>LAM Reading Studio</title>
   <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./grammar.css?v=20261220-1">
 </head>
 <body>
   <div class="app-layout">
@@ -15,6 +16,7 @@
         <a class="nav-link active" href="#library" title="Thư viện bài đọc"><span class="nav-icon">▤</span><span class="nav-label">Thư viện</span></a>
         <a class="nav-link" href="#reader" title="Luyện đọc"><span class="nav-icon">◉</span><span class="nav-label">Luyện đọc</span></a>
         <a class="nav-link" href="#studio" title="Recording Studio"><span class="nav-icon">▣</span><span class="nav-label">Recording Studio</span></a>
+        <a class="nav-link" href="#grammar" title="Ngữ pháp"><span class="nav-icon">文</span><span class="nav-label">Ngữ pháp</span></a>
       </nav>
       <button id="sidebar-collapse" class="sidebar-collapse" type="button" aria-label="Thu gọn menu">‹ <span>Thu gọn menu</span></button>
     </aside>
@@ -36,6 +38,11 @@
       <div id="lesson-grid" class="lesson-grid"></div>
       <div class="imported-row"><div><span class="eyebrow">HỌC LIỆU CỦA BẠN</span><h3>Đã nhập cục bộ</h3></div><span id="imported-count" class="count">0 bài</span></div>
     </section>
+    <section id="grammar" class="grammar-section hidden" aria-live="polite">
+      <div class="grammar-heading"><div><p class="eyebrow">HỌC TẬP CÓ HỆ THỐNG</p><h2>Ngữ pháp</h2><p>Tra cứu nhanh hoặc học lần lượt các điểm ngữ pháp.</p></div><span id="grammar-pack-status" class="grammar-pack-status" role="status">Đang nạp học liệu…</span></div>
+      <div class="grammar-filters"><label>Ngôn ngữ<select id="grammar-language"></select></label><label>Chuẩn/cấp độ<select id="grammar-level"></select></label><label>Nhóm<select id="grammar-category"></select></label><label class="grammar-search">Tìm kiếm<input id="grammar-search" type="search" placeholder="Tên, cấu trúc hoặc từ khóa"></label></div>
+      <div class="grammar-workspace"><div class="grammar-results"><div class="grammar-results-heading"><h3>Danh sách điểm ngữ pháp</h3><span id="grammar-count"></span></div><div id="grammar-item-list" class="grammar-item-list"></div></div><article id="grammar-detail" class="grammar-detail"><div class="grammar-empty">Chọn một điểm ngữ pháp để xem giải thích và ví dụ.</div></article></div>
+    </section>
     <section id="reader" class="reader-section hidden" aria-live="polite"></section>
     <section id="studio" class="studio-section hidden" aria-live="polite"></section>
       </main>
@@ -46,6 +53,7 @@
   <dialog id="paste-json-dialog"><form method="dialog"><button class="dialog-close" id="paste-json-close" type="button" aria-label="Đóng">×</button><p class="eyebrow">NHẬP JSON TỪ CHATGPT</p><h2>Dán nội dung JSON</h2><p class="muted">Sao chép JSON ChatGPT trả về rồi dán vào đây. App sẽ kiểm tra và mở preview trước khi lưu.</p><textarea id="paste-json-input" rows="14" spellcheck="false" placeholder="Dán object LRP JSON tại đây"></textarea><div class="dialog-actions"><button class="button button-outline" id="paste-json-cancel" type="button">Hủy</button><button class="button button-primary" id="paste-json-validate" type="button">Kiểm tra và xem trước</button></div></form></dialog>
   <dialog id="lesson-edit-dialog"><form id="lesson-edit-form"><button class="dialog-close" id="lesson-edit-close" type="button" aria-label="Đóng">×</button><p class="eyebrow">HỌC LIỆU CỦA BẠN</p><h2 id="lesson-edit-heading">Chỉnh sửa bài đọc</h2><input id="lesson-edit-id" type="hidden"><label>Tiêu đề<input id="lesson-edit-title" required></label><label>Mô tả<input id="lesson-edit-description"></label><div class="edit-grid"><label>Hệ cấp độ<input id="lesson-edit-system"></label><label>Cấp độ<input id="lesson-edit-level"></label></div><label>Chủ đề (phân tách bằng dấu phẩy)<input id="lesson-edit-topics"></label><p class="muted">Nội dung từng segment. Khi sửa văn bản, bản dịch/chú giải hiện có vẫn được giữ ở cấp segment; hãy rà lại chúng sau khi sửa.</p><div id="lesson-edit-segments"></div><div class="dialog-actions"><button id="lesson-edit-cancel" class="button button-outline" type="button">Hủy</button><button class="button button-primary" type="submit">Lưu bản riêng</button></div></form></dialog>
   <dialog id="record-dialog"><form method="dialog"><button class="dialog-close" aria-label="Đóng">×</button><p class="eyebrow">BẢN GHI CỤC BỘ</p><h2 id="record-title">Bản xem trước</h2><video id="record-preview" controls playsinline></video><p id="record-meta" class="muted">Đang chờ video.</p><div class="dialog-actions"><button class="button button-outline" value="close">Đóng</button><button class="button button-primary" id="download-record" type="button" disabled>Tải bản ghi</button></div></form></dialog>
-  <script type="module" src="./app.js?v=20261219-2"></script>
+  <script type="module" src="./grammar.js?v=20261220-1"></script>
+  <script type="module" src="./app.js?v=20261220-1"></script>
 </body>
 </html>
