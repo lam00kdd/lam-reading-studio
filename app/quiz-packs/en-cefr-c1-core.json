@@ -1199,7 +1199,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Verify the full route and have a step-free alternative before travelling.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Verify the full route and have a step-free alternative before travelling.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Verify the full route and have a step-free alternative before travelling.”.",
+      "optionIpa": [
+        "əˈsum ðə ˈleɪbəl ˌɡærənˈtiz ˈɛvri ˈtrænsfər ɪz əˈveɪləbəl",
+        "juz ðə rut ænd əˈdrɛs ˈprɑbləmz ˈoʊnli ˈæftər bɪˈkʌmɪŋ ˈstrændɪd",
+        "əˈvɔɪd ˈtʃɛkɪŋ bɪˈkɔz ækˌsɛsəˈbɪləti ˈdeɪtə ˈtʃeɪndʒɪz",
+        "ˈvɛrəˌfaɪ ðə fʊl rut ænd hæv ə stɛpˈfri ɔlˈtɝnətɪv bɪˈfɔr ˈtrævəlɪŋ"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng nhãn bảo đảm mọi lần chuyển tuyến đều khả dụng.",
+        "Đi theo tuyến đó và chỉ xử lý vấn đề sau khi bị mắc kẹt.",
+        "Tránh kiểm tra vì dữ liệu tiếp cận thay đổi.",
+        "Xác minh toàn tuyến và chuẩn bị phương án không có bậc thang trước khi đi."
+      ]
     },
     {
       "questionId": "c1-q042",
@@ -1215,7 +1227,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Effects on safety, access, local trade, transit, and residents over time.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Effects on safety, access, local trade, transit, and residents over time.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Effects on safety, access, local trade, transit, and residents over time.”.",
+      "optionIpa": [
+        "ə ˈsɪŋɡəl ˈwikˌɛnd ˌɑbzərˈveɪʃən ɪn ɡʊd ˈwɛðər",
+        "ði əˈpɪnjənz əv ˈvɪzɪtərz əˈloʊn",
+        "ɪˈfɛkts ɑn ˈseɪfti ˈæksɛs ˈloʊkəl treɪd ˈtrænzɪt ænd ˈrɛzɪdənts ˈoʊvər taɪm",
+        "ˈoʊnli ðə ˈnʌmbər əv ˈsoʊʃəl ˈmidiə poʊsts səˈpɔrtɪŋ ɪt"
+      ],
+      "optionTranslationsVi": [
+        "Một lần quan sát vào cuối tuần trong thời tiết đẹp.",
+        "Chỉ ý kiến của khách tham quan.",
+        "Ảnh hưởng theo thời gian đến an toàn, khả năng tiếp cận, kinh doanh địa phương, giao thông công cộng và cư dân.",
+        "Chỉ số bài đăng mạng xã hội ủng hộ việc đó."
+      ]
     },
     {
       "questionId": "c1-q043",
@@ -1231,7 +1255,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “Offer directions using public streets and confirm the landmark safely.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Offer directions using public streets and confirm the landmark safely.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Offer directions using public streets and confirm the landmark safely.”.",
+      "optionIpa": [
+        "əˈsum ðə ˈlændˌmɑrk ɪz ˈoʊpən tə ˈɛvriˌwʌn",
+        "ˈɔfər dɪˈrɛkʃənz ˈjuzɪŋ ˈpʌblɪk strits ænd kənˈfɝm ðə ˈlændˌmɑrk ˈseɪfli",
+        "tɛl ðɛm tə ˈɛntər ðə ˈprɑpərti tə æsk fər hɛlp",
+        "ʃɛr ðɛr loʊˈkeɪʃən ˈpʌblɪkli tə faɪnd ˌvɑlənˈtɪrz"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng địa danh ấy mở cửa cho tất cả mọi người.",
+        "Chỉ đường qua các tuyến phố công cộng và xác nhận địa danh đó một cách an toàn.",
+        "Bảo họ vào khu đất đó để xin trợ giúp.",
+        "Công khai chia sẻ vị trí của họ để tìm tình nguyện viên."
+      ]
     },
     {
       "questionId": "c1-q044",
@@ -1247,7 +1283,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Follow official station announcements and signs, checking the train number.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Follow official station announcements and signs, checking the train number.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Follow official station announcements and signs, checking the train number.”.",
+      "optionIpa": [
+        "ˈfɑloʊ əˈfɪʃəl ˈsteɪʃən əˈnaʊnsmənts ænd saɪnz ˈtʃɛkɪŋ ðə treɪn ˈnʌmbər",
+        "ˈfɑloʊ ə kraʊd wɪˈðaʊt kənˈfɝmɪŋ ɪts ˌdɛstəˈneɪʃən",
+        "rɪˈmeɪn ɑn ði oʊld ˈplætfɔrm bɪˈkɔz ɪt wəz ˈprɪntɪd ˈɝliər",
+        "juz ən ʌnˈvɛrəˌfaɪd poʊst frəm ən əˈnɑnəməs əˈkaʊnt"
+      ],
+      "optionTranslationsVi": [
+        "Làm theo thông báo và biển chỉ dẫn chính thức tại ga, đồng thời kiểm tra số hiệu tàu.",
+        "Đi theo đám đông mà không xác nhận điểm đến.",
+        "Ở lại sân ga cũ vì thông tin đã được in trước đó.",
+        "Dùng bài đăng chưa xác minh từ tài khoản ẩn danh."
+      ]
     },
     {
       "questionId": "c1-q045",
@@ -1263,7 +1311,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Design options that meet housing needs while assessing heritage impact transparently.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Design options that meet housing needs while assessing heritage impact transparently.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Design options that meet housing needs while assessing heritage impact transparently.”.",
+      "optionIpa": [
+        "rɪˈmuv ɔl rɪˈstrɪkʃənz bɪˈfɔr kənˈsʌltɪŋ ˈrɛzɪdənts",
+        "prɪˈzɝv ˈɛvri ˈbɪldɪŋ rɪˈɡɑrdləs əv ˈseɪfti ɔr jus",
+        "bɪld ˌaʊtˈsaɪd ðə ˈdɪstrɪkt ænd ɪɡˈnɔr ˈloʊkəl dɪˈmænd",
+        "dɪˈzaɪn ˈɑpʃənz ðæt mit ˈhaʊzɪŋ nidz waɪl əˈsɛsɪŋ ˈhɛrɪtɪdʒ ˈɪmpækt trænsˈpɛrəntli"
+      ],
+      "optionTranslationsVi": [
+        "Gỡ bỏ mọi hạn chế trước khi tham khảo cư dân.",
+        "Giữ nguyên mọi tòa nhà bất kể mức độ an toàn hay công năng.",
+        "Xây bên ngoài khu vực và bỏ qua nhu cầu địa phương.",
+        "Thiết kế phương án đáp ứng nhu cầu nhà ở, đồng thời đánh giá minh bạch tác động đến di sản."
+      ]
     },
     {
       "questionId": "c1-q046",
@@ -1279,7 +1339,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Check current official guidance and use a safer alternative if conditions remain uncertain.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Check current official guidance and use a safer alternative if conditions remain uncertain.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Check current official guidance and use a safer alternative if conditions remain uncertain.”.",
+      "optionIpa": [
+        "draɪv ˈfæstər tə ˈmɪnəˌmaɪz ɪkˈspoʊʒər",
+        "muv ˈdɛbri ˈɪntu əˈnʌðər leɪn jʊrˈsɛlf",
+        "tʃɛk ˈkɝənt əˈfɪʃəl ˈɡaɪdəns ænd juz ə ˈseɪfər ɔlˈtɝnətɪv ɪf kənˈdɪʃənz rɪˈmeɪn ʌnˈsɝtən",
+        "trit ðə riˈoʊpənɪŋ ˈnoʊtɪs æz pruːf əv ˈpɝfɪkt kənˈdɪʃənz"
+      ],
+      "optionTranslationsVi": [
+        "Lái xe nhanh hơn để giảm thời gian tiếp xúc.",
+        "Tự chuyển mảnh vỡ sang làn đường khác.",
+        "Kiểm tra hướng dẫn chính thức mới nhất và chọn tuyến an toàn hơn nếu tình hình vẫn chưa rõ.",
+        "Coi thông báo mở lại đường là bằng chứng điều kiện hoàn hảo."
+      ]
     },
     {
       "questionId": "c1-q047",
@@ -1295,7 +1367,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “The full cost, cancellation terms, and what each fee covers before confirming.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “The full cost, cancellation terms, and what each fee covers before confirming.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “The full cost, cancellation terms, and what each fee covers before confirming.”.",
+      "optionIpa": [
+        "ðə hoʊˈtɛlz loʊˈkeɪʃən wɪˈðaʊt kənˈsɪdərɪŋ tɝmz",
+        "ðə fʊl kɔst ˌkænsəˈleɪʃən tɝmz ænd wʌt itʃ fi kʌvərz bɪˈfɔr kənˈfɝmɪŋ",
+        "ˈoʊnli ðə fɝst praɪs dɪˈspleɪd",
+        "ðə ˈnʌmbər əv ˈfoʊtəˌɡræfs ɑn ðə ˈlɪstɪŋ"
+      ],
+      "optionTranslationsVi": [
+        "Vị trí khách sạn mà không xét điều khoản.",
+        "Tổng chi phí, điều khoản hủy và phí bao gồm những gì trước khi xác nhận.",
+        "Chỉ mức giá đầu tiên được hiển thị.",
+        "Số lượng ảnh trong tin đăng."
+      ]
     },
     {
       "questionId": "c1-q048",
@@ -1311,7 +1395,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Assess transit, walking, cycling, and accessible routes with community input.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Assess transit, walking, cycling, and accessible routes with community input.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Assess transit, walking, cycling, and accessible routes with community input.”.",
+      "optionIpa": [
+        "əˈsɛs ˈtrænzɪt ˈwɔkɪŋ ˈsaɪklɪŋ ænd ækˈsɛsəbəl ruts wɪð kəˈmjunəti ˈɪnˌpʊt",
+        "bɪld mɔr ˈpɑrkɪŋ æz ði ˈoʊnli səˈluʃən",
+        "əˈsum ˌpɑpjəˈlɛrəti pruvz ˈɛvriˌwʌn kæn ˈæksɛs ɪt",
+        "rɪˈstrɪkt ˈɛntri tə ˈnɪrˌbaɪ ˈrɛzɪdənts"
+      ],
+      "optionTranslationsVi": [
+        "Đánh giá giao thông công cộng, đi bộ, đi xe đạp và tuyến đường tiếp cận được với ý kiến cộng đồng.",
+        "Chỉ xây thêm bãi đỗ xe.",
+        "Cho rằng mức độ phổ biến chứng minh mọi người đều có thể đến đó.",
+        "Hạn chế lối vào đối với cư dân gần đó."
+      ]
     },
     {
       "questionId": "c1-q049",
@@ -1327,7 +1423,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Current closures and local directions from responsible authorities.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Current closures and local directions from responsible authorities.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Current closures and local directions from responsible authorities.”.",
+      "optionIpa": [
+        "ˈwɛðər ðə rut wəz ˈʃɔrtəst læst mʌnθ",
+        "ði ɪˈvɛnts ˈædvərˌtaɪzɪŋ ˈskɛdʒuəl",
+        "ˈwɛðər ˈʌðər ˈjuzərz hæv ˈpoʊstɪd ˈfoʊtəˌɡræfs",
+        "ˈkɝənt ˈkloʊʒərz ænd ˈloʊkəl dɪˈrɛkʃənz frəm rɪˈspɑnsəbəl əˈθɔrətiz"
+      ],
+      "optionTranslationsVi": [
+        "Tuyến đường có ngắn nhất vào tháng trước hay không.",
+        "Lịch quảng cáo sự kiện.",
+        "Người dùng khác có đăng ảnh hay không.",
+        "Các đoạn đường hiện đóng và hướng dẫn địa phương từ cơ quan có trách nhiệm."
+      ]
     },
     {
       "questionId": "c1-q050",
@@ -1343,7 +1451,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “How tourism interacts with housing supply, local incomes, and other market forces.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “How tourism interacts with housing supply, local incomes, and other market forces.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “How tourism interacts with housing supply, local incomes, and other market forces.”.",
+      "optionIpa": [
+        "ɪf rɛnt ɪnˈkrisɪz kæn bi bleɪmd ɑn wʌn ɡrup əˈloʊn",
+        "haʊ tə ɪnˈkris ˈvɪzɪtərz wɪˈðaʊt ɪɡˈzæmənɪŋ ˈloʊkəl ɪˈfɛkts",
+        "haʊ ˈtʊrɪzəm ˌɪntərˈækts wɪð ˈhaʊzɪŋ səˈplaɪ ˈloʊkəl ˈɪnˌkʌmz ænd ˈʌðər ˈmɑrkət ˌfɔrsɪz",
+        "ˈwɛðər ˈvɪzɪtərz ɪnˈdʒɔɪ ðə kæmˈpeɪn ˈsloʊɡən"
+      ],
+      "optionTranslationsVi": [
+        "Liệu có thể đổ lỗi việc tăng tiền thuê nhà cho riêng một nhóm hay không.",
+        "Làm sao tăng lượng khách mà không xem xét ảnh hưởng đến địa phương.",
+        "Du lịch tương tác thế nào với nguồn cung nhà ở, thu nhập địa phương và các lực lượng thị trường khác.",
+        "Khách tham quan có thích khẩu hiệu chiến dịch không."
+      ]
     },
     {
       "questionId": "c1-q051",
