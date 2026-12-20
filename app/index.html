@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./grammar.css?v=20261220-1">
   <link rel="stylesheet" href="./vocabulary.css?v=20261220-1">
+  <link rel="stylesheet" href="./listening.css?v=20261220-1">
 </head>
 <body>
   <div class="app-layout">
@@ -19,6 +20,7 @@
         <a class="nav-link" href="#studio" title="Recording Studio"><span class="nav-icon">▣</span><span class="nav-label">Recording Studio</span></a>
         <a class="nav-link" href="#grammar" title="Ngữ pháp"><span class="nav-icon">文</span><span class="nav-label">Ngữ pháp</span></a>
         <a class="nav-link" href="#vocabulary" title="Từ vựng"><span class="nav-icon">A</span><span class="nav-label">Từ vựng</span></a>
+        <a class="nav-link" href="#listening" title="Luyện nghe"><span class="nav-icon">♫</span><span class="nav-label">Luyện nghe</span></a>
       </nav>
       <button id="sidebar-collapse" class="sidebar-collapse" type="button" aria-label="Thu gọn menu">‹ <span>Thu gọn menu</span></button>
     </aside>
@@ -50,6 +52,11 @@
       <div class="vocabulary-filters"><label>Ngôn ngữ<select id="vocabulary-language"></select></label><label>Chuẩn/cấp độ<select id="vocabulary-level"></select></label><label>Nhóm từ<select id="vocabulary-category"></select></label><label class="vocabulary-search">Tìm từ hoặc nghĩa<input id="vocabulary-search" type="search" placeholder="Ví dụ: morning, gia đình..."></label></div>
       <div class="vocabulary-workspace"><div class="vocabulary-results"><div class="vocabulary-results-heading"><h3>Danh sách từ</h3><span id="vocabulary-count"></span></div><div id="vocabulary-entry-list" class="vocabulary-entry-list"></div></div><article id="vocabulary-detail" class="vocabulary-detail"><div class="vocabulary-empty">Chọn một từ để xem nghĩa và ví dụ.</div></article></div>
     </section>
+    <section id="listening" class="listening-section hidden" aria-live="polite">
+      <div class="listening-heading"><div><p class="eyebrow">NGHE · HIỂU · LUYỆN TẬP</p><h2>Luyện nghe</h2><p>Luyện nghe theo chủ đề, tốc độ và cấp độ phù hợp.</p></div><span id="listening-pack-status" class="listening-pack-status" role="status">Đang nạp học liệu…</span></div>
+      <div class="listening-filters"><label>Ngôn ngữ<select id="listening-language"><option value="en">English</option></select></label><label>Chuẩn/cấp độ<select id="listening-level"></select></label><label>Chủ đề<select id="listening-category"></select></label><label class="listening-search">Tìm bài nghe<input id="listening-search" type="search" placeholder="Tiêu đề, chủ đề, từ khóa"></label></div>
+      <div class="listening-workspace"><div class="listening-results"><div class="listening-results-heading"><h3>Danh sách bài nghe</h3><span id="listening-count"></span></div><div id="listening-lesson-list" class="listening-lesson-list"></div></div><article id="listening-detail" class="listening-detail"><div class="listening-empty">Chọn một bài nghe để bắt đầu.</div></article></div>
+    </section>
     <section id="reader" class="reader-section hidden" aria-live="polite"></section>
     <section id="studio" class="studio-section hidden" aria-live="polite"></section>
       </main>
@@ -62,6 +69,7 @@
   <dialog id="record-dialog"><form method="dialog"><button class="dialog-close" aria-label="Đóng">×</button><p class="eyebrow">BẢN GHI CỤC BỘ</p><h2 id="record-title">Bản xem trước</h2><video id="record-preview" controls playsinline></video><p id="record-meta" class="muted">Đang chờ video.</p><div class="dialog-actions"><button class="button button-outline" value="close">Đóng</button><button class="button button-primary" id="download-record" type="button" disabled>Tải bản ghi</button></div></form></dialog>
   <script type="module" src="./grammar.js?v=20261220-2"></script>
   <script type="module" src="./vocabulary.js?v=20261220-1"></script>
+  <script type="module" src="./listening.js?v=20261220-1"></script>
   <script type="module" src="./app.js?v=20261220-1"></script>
 </body>
 </html>
