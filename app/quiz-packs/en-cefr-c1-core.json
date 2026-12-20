@@ -2319,7 +2319,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Investigate data representativeness, error impact, and mitigations before expanding use.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Investigate data representativeness, error impact, and mitigations before expanding use.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Investigate data representativeness, error impact, and mitigations before expanding use.”.",
+      "optionIpa": [
+        "rɪˈpɔrt ˈoʊnli ði ˈoʊvərˌɔl ˈævərɪdʒ skɔr",
+        "əˈsum ðə ˈsʌbˌɡrup rɪˈzʌlt ɪz ə stəˈtɪstɪkəl ˈnuisəns",
+        "rɪˈmuv ˈsʌbˌɡrup ˈmɑnɪtərɪŋ tə əˈvɔɪd ˌrɛpjəˈteɪʃənəl rɪsk",
+        "ɪnˈvɛstəˌɡeɪt ˈdeɪtə ˌrɛprɪzɛnˌtætɪvnəs ˈɛrər ˈɪmpækt ænd ˌmɪtəˈɡeɪʃənz bɪˈfɔr ɪkˈspændɪŋ jus"
+      ],
+      "optionTranslationsVi": [
+        "Chỉ báo cáo điểm trung bình tổng thể.",
+        "Cho rằng kết quả của nhóm nhỏ là nhiễu thống kê.",
+        "Bỏ theo dõi nhóm nhỏ để tránh rủi ro danh tiếng.",
+        "Trước khi mở rộng sử dụng, hãy kiểm tra tính đại diện dữ liệu, ảnh hưởng của lỗi và biện pháp giảm thiểu."
+      ]
     },
     {
       "questionId": "c1-q082",
@@ -2335,7 +2347,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Collect only what is necessary for a defined purpose and protect it appropriately.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Collect only what is necessary for a defined purpose and protect it appropriately.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Collect only what is necessary for a defined purpose and protect it appropriately.”.",
+      "optionIpa": [
+        "kəˈlɛkt ˈbrɔdli ænd lɛt ˈjuzərz dɪˈskʌvər ɪt ˈleɪtər",
+        "trit loʊ ˈstɔrɪdʒ kɔst æz kənˈsɛnt",
+        "kəˈlɛkt ˈoʊnli wʌt ɪz ˈnɛsəˌsɛri fər ə dɪˈfaɪnd ˈpɝpəs ænd prəˈtɛkt ɪt əˈprɑpriətli",
+        "kip ˈɛvriˌθɪŋ ɪn keɪs ɪt meɪ bi ˈjusfəl ˈsʌmˌdeɪ"
+      ],
+      "optionTranslationsVi": [
+        "Thu thập rộng rãi rồi để người dùng tự khám phá sau.",
+        "Coi chi phí lưu trữ thấp là sự đồng thuận.",
+        "Chỉ thu thập những gì cần thiết cho mục đích xác định và bảo vệ dữ liệu phù hợp.",
+        "Giữ lại mọi thứ phòng khi một ngày nào đó có ích."
+      ]
     },
     {
       "questionId": "c1-q083",
@@ -2351,7 +2375,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “Define human review and escalation paths proportionate to the harm of errors.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Define human review and escalation paths proportionate to the harm of errors.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Define human review and escalation paths proportionate to the harm of errors.”.",
+      "optionIpa": [
+        "dɪˈplɔɪ ˈbrɔdli bɪˈfɔr ˈmɑnɪtərɪŋ rɛr ˈfeɪljərz",
+        "dɪˈfaɪn ˈhjumən rɪˈvju ænd ˌɛskəˈleɪʃən pæðz prəˈpɔrʃənət tə ðə hɑrm əv ˈɛrərz",
+        "rɪˈmuv əˈpil ˈɑpʃənz tə meɪnˈteɪn ɪˈfɪʃənsi",
+        "dʒʌdʒ ˈseɪfti ˈoʊnli baɪ ˈævərɪdʒ ˈækjərəsi"
+      ],
+      "optionTranslationsVi": [
+        "Triển khai rộng trước khi theo dõi lỗi hiếm gặp.",
+        "Xác định quy trình con người rà soát và chuyển cấp tương xứng với mức độ tác hại do lỗi.",
+        "Bỏ quyền khiếu nại để duy trì hiệu quả.",
+        "Chỉ đánh giá an toàn bằng độ chính xác trung bình."
+      ]
     },
     {
       "questionId": "c1-q084",
@@ -2367,7 +2403,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Clear security documentation and independent evidence supporting the claim.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Clear security documentation and independent evidence supporting the claim.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Clear security documentation and independent evidence supporting the claim.”.",
+      "optionIpa": [
+        "klɪr sɪˈkjʊrəti ˌdɑkjəˌmɛnˈteɪʃən ænd ˌɪndɪˈpɛndənt ˈɛvədəns səˈpɔrtɪŋ ðə kleɪm",
+        "ə mɔr ˈkʌlərfəl ˈprɑdʌkt ˌdɛmənˈstreɪʃən",
+        "ə ˈvɝbəl əˈʃʊrəns frəm ðə seɪlz tim",
+        "ən ɪˈmidiət ˈkɑntrækt bɪˈfɔr ˈfɝðər ˈkwɛstʃənz"
+      ],
+      "optionTranslationsVi": [
+        "Tài liệu bảo mật rõ ràng và bằng chứng độc lập hỗ trợ tuyên bố.",
+        "Một buổi trình diễn sản phẩm nhiều màu sắc hơn.",
+        "Lời đảm bảo bằng miệng từ đội ngũ bán hàng.",
+        "Ký hợp đồng ngay trước khi hỏi thêm."
+      ]
     },
     {
       "questionId": "c1-q085",
@@ -2383,7 +2431,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Verify every citation and treat unsupported outputs as untrusted.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Verify every citation and treat unsupported outputs as untrusted.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Verify every citation and treat unsupported outputs as untrusted.”.",
+      "optionIpa": [
+        "əˈsum ˌsaɪˈteɪʃənz ɑr ril ɪf ˈfɔrmætɪd kəˈrɛktli",
+        "ˈpʌblɪʃ ðə məˈtɪriəl ænd lɛt ˈridərz ˈvɛrəˌfaɪ ɪt",
+        "rɪˈmuv ðə ˌbaɪbliˈɑɡrəfi bət kip ðə kleɪmz",
+        "ˈvɛrəˌfaɪ ˈɛvri saɪˈteɪʃən ænd trit ˌʌnsəˈpɔrtɪd ˈaʊtˌpʊts æz ˌʌnˈtrʌstɪd"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng trích dẫn là thật nếu được định dạng đúng.",
+        "Công bố nội dung rồi để độc giả tự kiểm chứng.",
+        "Bỏ danh mục tài liệu nhưng giữ nguyên các khẳng định.",
+        "Kiểm tra từng trích dẫn và coi đầu ra không có căn cứ là không đáng tin."
+      ]
     },
     {
       "questionId": "c1-q086",
@@ -2399,7 +2459,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Include accessibility impacts, affected users, root causes, and recovery measures.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Include accessibility impacts, affected users, root causes, and recovery measures.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Include accessibility impacts, affected users, root causes, and recovery measures.”.",
+      "optionIpa": [
+        "əˈsum ækˈsɛsəbəl ˈjuzərz kæn weɪt ˈlɔŋɡər",
+        "ɪkˈsklud ækˌsɛsəˈbɪləti frəm ˈtɛknɪkəl rɪˌlaɪəˈbɪləti",
+        "ɪnˈklud ækˌsɛsəˈbɪləti ˈɪmpækts əˈfɛktɪd ˈjuzərz rut ˈkɔzɪz ænd rɪˈkʌvəri ˈmɛʒərz",
+        "ˈmɛʒər ˈoʊnli ˈtoʊtəl ˈdaʊnˌtaɪm"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng người dùng cần hỗ trợ tiếp cận có thể chờ lâu hơn.",
+        "Loại khả năng tiếp cận khỏi độ tin cậy kỹ thuật.",
+        "Tính đến ảnh hưởng tiếp cận, người dùng bị tác động, nguyên nhân gốc và biện pháp khôi phục.",
+        "Chỉ đo tổng thời gian ngừng hoạt động."
+      ]
     },
     {
       "questionId": "c1-q087",
@@ -2415,7 +2487,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “A high-impact decision with ambiguous cases and no appeal mechanism.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “A high-impact decision with ambiguous cases and no appeal mechanism.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “A high-impact decision with ambiguous cases and no appeal mechanism.”.",
+      "optionIpa": [
+        "ə ˌkælkjəˈleɪʃən wɪð fɪkst rulz ænd ˌɪndɪˈpɛndənt tʃɛks",
+        "ə ˌhaɪˈɪmpækt dɪˈsɪʒən wɪð æmˈbɪɡjuəs ˈkeɪsɪz ænd noʊ əˈpil ˈmɛkəˌnɪzəm",
+        "ə rɪˈpɛtətɪv ˈfaɪlˌfɔrmæt kənˈvɝʒən wɪð ˈvæləˌdeɪtɪd ˈaʊtˌpʊts",
+        "ə ruˈtin rɪˈmaɪndər wɪð ə klɪr ˈɑptˌaʊt"
+      ],
+      "optionTranslationsVi": [
+        "Một phép tính với quy tắc cố định và bước kiểm tra độc lập.",
+        "Một quyết định ảnh hưởng lớn, trường hợp mơ hồ và không có cơ chế khiếu nại.",
+        "Chuyển đổi định dạng tệp lặp lại với đầu ra đã được xác thực.",
+        "Lời nhắc thường lệ có lựa chọn từ chối rõ ràng."
+      ]
     },
     {
       "questionId": "c1-q088",
@@ -2431,7 +2515,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Use layered plain language and explain choices at the point they arise.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Use layered plain language and explain choices at the point they arise.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Use layered plain language and explain choices at the point they arise.”.",
+      "optionIpa": [
+        "juz ˈleɪərd pleɪn ˈlæŋɡwɪdʒ ænd ɪkˈspleɪn ˈtʃɔɪsɪz æt ðə pɔɪnt ðeɪ əˈraɪz",
+        "meɪk ðə ˈnoʊtɪs ˈlɔŋɡər tə kʌvər ˈɛvri ˈliɡəl freɪz twaɪs",
+        "haɪd ðə kənˈtroʊlz bɪˈloʊ ʌnˈrɪleɪtɪd ˈsɛtɪŋz",
+        "trit ə klɪk æz pruːf əv ˌkɑmprɪˈhɛnʃən"
+      ],
+      "optionTranslationsVi": [
+        "Dùng ngôn ngữ đơn giản theo từng lớp và giải thích lựa chọn ngay tại thời điểm xuất hiện.",
+        "Viết thông báo dài hơn để lặp lại mọi cụm từ pháp lý hai lần.",
+        "Giấu các nút điều khiển bên dưới những cài đặt không liên quan.",
+        "Coi một cú nhấp là bằng chứng người dùng đã hiểu."
+      ]
     },
     {
       "questionId": "c1-q089",
@@ -2447,7 +2543,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Track deployment, identify exceptions, and verify the vulnerable surface is reduced.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Track deployment, identify exceptions, and verify the vulnerable surface is reduced.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Track deployment, identify exceptions, and verify the vulnerable surface is reduced.”.",
+      "optionIpa": [
+        "əˈsum ˌpʌblɪˈkeɪʃən minz ˌɪnstəˈleɪʃən",
+        "dɪsˈeɪbəl rɪˈpɔrtɪŋ tə əˈvɔɪd ˌɪnkəmˈplit ˈnʌmbərz",
+        "weɪt fər ən ˈɪnsədənt tə kənˈfɝm səkˈsɛs",
+        "træk dɪˈplɔɪmənt aɪˈdɛntəˌfaɪ ɪkˈsɛpʃənz ænd ˈvɛrəˌfaɪ ðə ˈvʌlnərəbəl ˈsɝfəs ɪz rɪˈdust"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng công bố có nghĩa là đã cài đặt.",
+        "Tắt báo cáo để tránh số liệu chưa đầy đủ.",
+        "Chờ sự cố xảy ra mới xác nhận thành công.",
+        "Theo dõi triển khai, xác định ngoại lệ và xác minh bề mặt dễ bị tấn công đã được thu hẹp."
+      ]
     },
     {
       "questionId": "c1-q090",
@@ -2463,7 +2571,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Show assumptions, ranges, and factors that could materially change the estimate.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Show assumptions, ranges, and factors that could materially change the estimate.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Show assumptions, ranges, and factors that could materially change the estimate.”.",
+      "optionIpa": [
+        "rɪˈmuv ðə ˈfɔrˌkæst ænd ɪts ˈkɑntɛkst ɪnˈtaɪərli",
+        "ˈleɪbəl ðə ˈvælju ˌɡærənˈtid",
+        "ʃoʊ əˈsʌmpʃənz reɪndʒɪz ænd ˈfæktərz ðæt kʊd ˈmætəriəli tʃeɪndʒ ði ˈɛstəˌmət",
+        "æd mɔr ˈdɛsəməl pleɪsɪz tə ˈsɪɡnəl ˈkɑnfədəns"
+      ],
+      "optionTranslationsVi": [
+        "Xóa hoàn toàn dự báo và bối cảnh của nó.",
+        "Gắn nhãn giá trị là chắc chắn.",
+        "Trình bày giả định, khoảng ước tính và các yếu tố có thể làm thay đổi đáng kể kết quả.",
+        "Thêm nhiều chữ số thập phân để tạo cảm giác chắc chắn."
+      ]
     },
     {
       "questionId": "c1-q091",
