@@ -29,12 +29,13 @@ jobs:
 
       - name: Prepare static site from app/
         run: |
-          mkdir -p _site/assets/watermarks _site/content-packs _site/grammar-packs _site/vocabulary-packs _site/listening-packs
-          cp app/index.html app/styles.css app/grammar.css app/grammar.js app/vocabulary.css app/vocabulary.js app/listening.css app/listening.js app/app.js app/data.js app/library-authoring.js app/lrp-validator.js app/recording-adapter.js app/paste-json.js app/base-library.js _site/
+          mkdir -p _site/assets/watermarks _site/content-packs _site/grammar-packs _site/vocabulary-packs _site/listening-packs _site/writing-packs
+          cp app/index.html app/styles.css app/grammar.css app/grammar.js app/vocabulary.css app/vocabulary.js app/listening.css app/listening.js app/writing.css app/writing.js app/app.js app/data.js app/library-authoring.js app/lrp-validator.js app/recording-adapter.js app/paste-json.js app/base-library.js _site/
           cp app/content-packs/*.json _site/content-packs/
           cp app/grammar-packs/*.json _site/grammar-packs/
           cp app/vocabulary-packs/*.json _site/vocabulary-packs/
           cp app/listening-packs/*.json _site/listening-packs/
+          cp app/writing-packs/*.json _site/writing-packs/
           cp app/assets/watermarks/*.png _site/assets/watermarks/
           touch _site/.nojekyll
 
