@@ -8,6 +8,14 @@
       "frameworkId": "CEFR",
       "levelId": "A1",
       "file": "./en-cefr-a1-core.json"
+    },
+    {
+      "packId": "en-cefr-a2-listening-core",
+      "title": "English CEFR A2 · Core Listening",
+      "languageId": "en",
+      "frameworkId": "CEFR",
+      "levelId": "A2",
+      "file": "./en-cefr-a2-core.json"
     }
   ]
 }
