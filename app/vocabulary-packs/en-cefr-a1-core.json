@@ -1,0 +1,912 @@
+{
+  "vocabularySchemaVersion": "1.0.0",
+  "pack": {
+    "packId": "en-cefr-a1-vocabulary-core",
+    "packVersion": "1.0.0",
+    "title": "English CEFR A1 · Core Vocabulary",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  "languageId": "en",
+  "translationLanguageId": "vi",
+  "framework": {
+    "frameworkId": "CEFR",
+    "frameworkVersion": "2001",
+    "levelId": "A1",
+    "label": "CEFR · A1"
+  },
+  "categories": [
+    {
+      "id": "greetings",
+      "name": "Chào hỏi và giao tiếp"
+    },
+    {
+      "id": "people-family",
+      "name": "Con người và gia đình"
+    },
+    {
+      "id": "time-routine",
+      "name": "Thời gian và sinh hoạt"
+    },
+    {
+      "id": "home-objects",
+      "name": "Nhà ở và đồ vật"
+    },
+    {
+      "id": "food-drink",
+      "name": "Đồ ăn và thức uống"
+    },
+    {
+      "id": "places-transport",
+      "name": "Địa điểm và phương tiện"
+    }
+  ],
+  "entries": [
+    {
+      "entryId": "en-a1-vocab-001",
+      "order": 1,
+      "categoryId": "greetings",
+      "term": "hello",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/həˈloʊ/"
+      },
+      "partOfSpeech": "interjection",
+      "meaningVi": "xin chào",
+      "example": {
+        "text": "Hello, Mia!",
+        "translationVi": "Chào Mia!"
+      },
+      "usageNote": "A common greeting.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-002",
+      "order": 2,
+      "categoryId": "greetings",
+      "term": "goodbye",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˌɡʊdˈbaɪ/"
+      },
+      "partOfSpeech": "interjection",
+      "meaningVi": "tạm biệt",
+      "example": {
+        "text": "Goodbye, see you tomorrow.",
+        "translationVi": "Tạm biệt, hẹn gặp bạn ngày mai."
+      },
+      "usageNote": "Used when leaving.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-003",
+      "order": 3,
+      "categoryId": "greetings",
+      "term": "please",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/pliːz/"
+      },
+      "partOfSpeech": "adverb",
+      "meaningVi": "làm ơn; vui lòng",
+      "example": {
+        "text": "Please open the door.",
+        "translationVi": "Làm ơn mở cửa."
+      },
+      "usageNote": "Makes a request more polite.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-004",
+      "order": 4,
+      "categoryId": "greetings",
+      "term": "thank you",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈθæŋk juː/"
+      },
+      "partOfSpeech": "phrase",
+      "meaningVi": "cảm ơn",
+      "example": {
+        "text": "Thank you for the water.",
+        "translationVi": "Cảm ơn bạn vì nước."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-005",
+      "order": 5,
+      "categoryId": "greetings",
+      "term": "sorry",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈsɑːri/"
+      },
+      "partOfSpeech": "adjective/interjection",
+      "meaningVi": "xin lỗi; tiếc",
+      "example": {
+        "text": "I'm sorry I'm late.",
+        "translationVi": "Tôi xin lỗi vì đến muộn."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-006",
+      "order": 6,
+      "categoryId": "greetings",
+      "term": "yes",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/jɛs/"
+      },
+      "partOfSpeech": "adverb",
+      "meaningVi": "vâng; có",
+      "example": {
+        "text": "Yes, I can help.",
+        "translationVi": "Vâng, tôi có thể giúp."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-007",
+      "order": 7,
+      "categoryId": "greetings",
+      "term": "no",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/noʊ/"
+      },
+      "partOfSpeech": "adverb",
+      "meaningVi": "không",
+      "example": {
+        "text": "No, the shop is closed.",
+        "translationVi": "Không, cửa hàng đóng cửa rồi."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-008",
+      "order": 8,
+      "categoryId": "greetings",
+      "term": "name",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/neɪm/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "tên",
+      "example": {
+        "text": "My name is Linh.",
+        "translationVi": "Tên tôi là Linh."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-009",
+      "order": 9,
+      "categoryId": "people-family",
+      "term": "person",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈpɝːsən/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "người",
+      "example": {
+        "text": "One person is at the bus stop.",
+        "translationVi": "Có một người ở trạm xe buýt."
+      },
+      "usageNote": "Plural: people.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-010",
+      "order": 10,
+      "categoryId": "people-family",
+      "term": "friend",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/frɛnd/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "bạn",
+      "example": {
+        "text": "My friend lives near the park.",
+        "translationVi": "Bạn tôi sống gần công viên."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-011",
+      "order": 11,
+      "categoryId": "people-family",
+      "term": "family",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈfæməli/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "gia đình",
+      "example": {
+        "text": "My family eats breakfast together.",
+        "translationVi": "Gia đình tôi ăn sáng cùng nhau."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-012",
+      "order": 12,
+      "categoryId": "people-family",
+      "term": "mother",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈmʌðɚ/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "mẹ",
+      "example": {
+        "text": "Her mother works at a school.",
+        "translationVi": "Mẹ cô ấy làm việc ở một trường học."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-013",
+      "order": 13,
+      "categoryId": "people-family",
+      "term": "father",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈfɑːðɚ/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "bố; cha",
+      "example": {
+        "text": "His father is at home.",
+        "translationVi": "Bố cậu ấy đang ở nhà."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-014",
+      "order": 14,
+      "categoryId": "people-family",
+      "term": "sister",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈsɪstɚ/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "chị; em gái",
+      "example": {
+        "text": "My sister likes apples.",
+        "translationVi": "Chị/em gái tôi thích táo."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-015",
+      "order": 15,
+      "categoryId": "people-family",
+      "term": "brother",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈbrʌðɚ/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "anh; em trai",
+      "example": {
+        "text": "My brother is my friend, too.",
+        "translationVi": "Anh/em trai tôi cũng là bạn tôi."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-016",
+      "order": 16,
+      "categoryId": "people-family",
+      "term": "child",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/tʃaɪld/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "trẻ em; con",
+      "example": {
+        "text": "The child is at school.",
+        "translationVi": "Đứa trẻ đang ở trường."
+      },
+      "usageNote": "Plural: children.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-017",
+      "order": 17,
+      "categoryId": "time-routine",
+      "term": "morning",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈmɔːrnɪŋ/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "buổi sáng",
+      "example": {
+        "text": "I drink water in the morning.",
+        "translationVi": "Tôi uống nước vào buổi sáng."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-018",
+      "order": 18,
+      "categoryId": "time-routine",
+      "term": "afternoon",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˌæftɚˈnuːn/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "buổi chiều",
+      "example": {
+        "text": "We go to the park in the afternoon.",
+        "translationVi": "Chúng tôi đi công viên vào buổi chiều."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-019",
+      "order": 19,
+      "categoryId": "time-routine",
+      "term": "evening",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈiːvnɪŋ/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "buổi tối",
+      "example": {
+        "text": "She reads in the evening.",
+        "translationVi": "Cô ấy đọc sách vào buổi tối."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-020",
+      "order": 20,
+      "categoryId": "time-routine",
+      "term": "today",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/təˈdeɪ/"
+      },
+      "partOfSpeech": "adverb/noun",
+      "meaningVi": "hôm nay",
+      "example": {
+        "text": "Today is a busy day.",
+        "translationVi": "Hôm nay là một ngày bận rộn."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-021",
+      "order": 21,
+      "categoryId": "time-routine",
+      "term": "tomorrow",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/təˈmɑːroʊ/"
+      },
+      "partOfSpeech": "adverb/noun",
+      "meaningVi": "ngày mai",
+      "example": {
+        "text": "The shop opens tomorrow.",
+        "translationVi": "Cửa hàng mở cửa ngày mai."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-022",
+      "order": 22,
+      "categoryId": "time-routine",
+      "term": "day",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/deɪ/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "ngày",
+      "example": {
+        "text": "Have a nice day!",
+        "translationVi": "Chúc bạn một ngày vui vẻ!"
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-023",
+      "order": 23,
+      "categoryId": "time-routine",
+      "term": "week",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/wiːk/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "tuần",
+      "example": {
+        "text": "We visit Grandma every week.",
+        "translationVi": "Chúng tôi thăm bà mỗi tuần."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-024",
+      "order": 24,
+      "categoryId": "time-routine",
+      "term": "wake up",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/weɪk ʌp/"
+      },
+      "partOfSpeech": "phrasal verb",
+      "meaningVi": "thức dậy",
+      "example": {
+        "text": "I wake up at six.",
+        "translationVi": "Tôi thức dậy lúc sáu giờ."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-025",
+      "order": 25,
+      "categoryId": "home-objects",
+      "term": "home",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/hoʊm/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà; tổ ấm",
+      "example": {
+        "text": "We go home after school.",
+        "translationVi": "Chúng tôi về nhà sau giờ học."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-026",
+      "order": 26,
+      "categoryId": "home-objects",
+      "term": "room",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ruːm/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng",
+      "example": {
+        "text": "My room has a big window.",
+        "translationVi": "Phòng tôi có một cửa sổ lớn."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-027",
+      "order": 27,
+      "categoryId": "home-objects",
+      "term": "door",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/dɔːr/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "cửa ra vào",
+      "example": {
+        "text": "Please close the door.",
+        "translationVi": "Làm ơn đóng cửa."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-028",
+      "order": 28,
+      "categoryId": "home-objects",
+      "term": "window",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈwɪndoʊ/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "cửa sổ",
+      "example": {
+        "text": "The window is open.",
+        "translationVi": "Cửa sổ đang mở."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-029",
+      "order": 29,
+      "categoryId": "home-objects",
+      "term": "table",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈteɪbəl/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "bàn",
+      "example": {
+        "text": "The bread is on the table.",
+        "translationVi": "Bánh mì ở trên bàn."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-030",
+      "order": 30,
+      "categoryId": "home-objects",
+      "term": "chair",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/tʃɛr/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "ghế",
+      "example": {
+        "text": "There are four chairs in the room.",
+        "translationVi": "Có bốn chiếc ghế trong phòng."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-031",
+      "order": 31,
+      "categoryId": "home-objects",
+      "term": "bed",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/bɛd/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "giường",
+      "example": {
+        "text": "The cat is on my bed.",
+        "translationVi": "Con mèo ở trên giường tôi."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-032",
+      "order": 32,
+      "categoryId": "home-objects",
+      "term": "key",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/kiː/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "chìa khóa",
+      "example": {
+        "text": "I have the key to our home.",
+        "translationVi": "Tôi có chìa khóa nhà."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-033",
+      "order": 33,
+      "categoryId": "food-drink",
+      "term": "water",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈwɔːtɚ/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "nước",
+      "example": {
+        "text": "Would you like some water?",
+        "translationVi": "Bạn có muốn uống chút nước không?"
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-034",
+      "order": 34,
+      "categoryId": "food-drink",
+      "term": "bread",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/brɛd/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "bánh mì",
+      "example": {
+        "text": "We eat bread for breakfast.",
+        "translationVi": "Chúng tôi ăn bánh mì vào bữa sáng."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-035",
+      "order": 35,
+      "categoryId": "food-drink",
+      "term": "rice",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/raɪs/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "cơm; gạo",
+      "example": {
+        "text": "I eat rice with vegetables.",
+        "translationVi": "Tôi ăn cơm với rau."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-036",
+      "order": 36,
+      "categoryId": "food-drink",
+      "term": "apple",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈæpəl/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "quả táo",
+      "example": {
+        "text": "She has a red apple.",
+        "translationVi": "Cô ấy có một quả táo đỏ."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-037",
+      "order": 37,
+      "categoryId": "food-drink",
+      "term": "banana",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/bəˈnænə/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "quả chuối",
+      "example": {
+        "text": "He eats a banana after lunch.",
+        "translationVi": "Cậu ấy ăn một quả chuối sau bữa trưa."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-038",
+      "order": 38,
+      "categoryId": "food-drink",
+      "term": "milk",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/mɪlk/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "sữa",
+      "example": {
+        "text": "The child drinks milk.",
+        "translationVi": "Đứa trẻ uống sữa."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-039",
+      "order": 39,
+      "categoryId": "food-drink",
+      "term": "breakfast",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈbrɛkfəst/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "bữa sáng",
+      "example": {
+        "text": "Breakfast is ready.",
+        "translationVi": "Bữa sáng sẵn sàng rồi."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-040",
+      "order": 40,
+      "categoryId": "food-drink",
+      "term": "lunch",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/lʌntʃ/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "bữa trưa",
+      "example": {
+        "text": "We have lunch at school.",
+        "translationVi": "Chúng tôi ăn trưa ở trường."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-041",
+      "order": 41,
+      "categoryId": "places-transport",
+      "term": "school",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/skuːl/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "trường học",
+      "example": {
+        "text": "The students walk to school.",
+        "translationVi": "Học sinh đi bộ đến trường."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-042",
+      "order": 42,
+      "categoryId": "places-transport",
+      "term": "shop",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ʃɑːp/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "cửa hàng",
+      "example": {
+        "text": "The shop sells fruit.",
+        "translationVi": "Cửa hàng bán trái cây."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-043",
+      "order": 43,
+      "categoryId": "places-transport",
+      "term": "market",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈmɑːrkɪt/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "chợ",
+      "example": {
+        "text": "My mother goes to the market.",
+        "translationVi": "Mẹ tôi đi chợ."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-044",
+      "order": 44,
+      "categoryId": "places-transport",
+      "term": "park",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/pɑːrk/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "công viên",
+      "example": {
+        "text": "We play in the park.",
+        "translationVi": "Chúng tôi chơi trong công viên."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-045",
+      "order": 45,
+      "categoryId": "places-transport",
+      "term": "station",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈsteɪʃən/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà ga; trạm",
+      "example": {
+        "text": "The train is at the station.",
+        "translationVi": "Tàu đang ở nhà ga."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-046",
+      "order": 46,
+      "categoryId": "places-transport",
+      "term": "bus",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/bʌs/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "xe buýt",
+      "example": {
+        "text": "I take the bus to school.",
+        "translationVi": "Tôi đi xe buýt đến trường."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-047",
+      "order": 47,
+      "categoryId": "places-transport",
+      "term": "train",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/treɪn/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "tàu hỏa",
+      "example": {
+        "text": "They travel by train.",
+        "translationVi": "Họ đi du lịch bằng tàu hỏa."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a1-vocab-048",
+      "order": 48,
+      "categoryId": "places-transport",
+      "term": "street",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/striːt/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "đường phố",
+      "example": {
+        "text": "Our school is on this street.",
+        "translationVi": "Trường chúng tôi ở trên con phố này."
+      },
+      "usageNote": "",
+      "reviewStatus": "unreviewed"
+    }
+  ]
+}
