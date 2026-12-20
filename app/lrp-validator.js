@@ -59,18 +59,24 @@ export function validatePack(pack) {
 
 export function normalizeLevelMetadata(languageId, levelSystemId, levelId) {
   const systemByLanguage = {en:'CEFR','zh-Hans':'HSK',ja:'JLPT',vi:'KNLTV-DNNN'};
-  const canonicalSystem = systemByLanguage[languageId] || levelSystemId || 'Custom';
-  let canonicalId = String(levelId ?? '').trim().replace(/\s+/g, ' ');
-  if (languageId === 'en') {
-    canonicalId = canonicalId.replace(/^CEFR\s*[·:–-]?\s*/i, '').toUpperCase();
+  const explicitSystem = String(levelSystemId ?? '').trim();
+  const preserveFoundation = explicitSystem === 'LAM-FOUNDATION';
+  const canonicalSystem = preserveFoundation
+    ? explicitSystem
+    : (systemByLanguage[languageId] || explicitSystem || 'Custom');
+  let canonicalId = String(levelId ?? '').trim().replace(/\\s+/g, ' ');
+  if (preserveFoundation) {
+    // Keep the pack's L0 identifier as declared, across all four languages.
+  } else if (languageId === 'en') {
+    canonicalId = canonicalId.replace(/^CEFR\\s*[·:–-]?\\s*/i, '').toUpperCase();
   } else if (languageId === 'zh-Hans') {
-    const match = canonicalId.match(/^(?:HSK\s*)?([1-6])$/i);
+    const match = canonicalId.match(/^(?:HSK\\s*)?([1-6])$/i);
     if (match) canonicalId = `HSK ${match[1]}`;
   } else if (languageId === 'ja') {
-    const match = canonicalId.match(/^(?:JLPT\s*)?N?([1-5])$/i);
+    const match = canonicalId.match(/^(?:JLPT\\s*)?N?([1-5])$/i);
     if (match) canonicalId = `N${match[1]}`;
   } else if (languageId === 'vi') {
-    canonicalId = canonicalId.replace(/^LAM-VI-READING\s*[·:–-]\s*/i, '').replace(/^Bậc\s*/i, '').replace(/^L(?=\d)/i, '');
+    canonicalId = canonicalId.replace(/^LAM-VI-READING\\s*[·:–-]\\s*/i, '').replace(/^Bậc\\s*/i, '').replace(/^L(?=\\d)/i, '');
     const match = canonicalId.match(/^([1-6])$/);
     if (match) canonicalId = `Bậc ${match[1]}`;
   }
