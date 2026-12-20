@@ -1,0 +1,1829 @@
+{
+  "quizSchemaVersion": "1.0.0",
+  "pack": {
+    "packId": "en-cefr-a2-quiz-core",
+    "packVersion": "1.0.0",
+    "title": "English CEFR A2 · Core Quiz",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languageId": "en",
+  "supportLanguageId": "vi",
+  "framework": {
+    "frameworkId": "CEFR",
+    "levelId": "A2",
+    "label": "CEFR · A2"
+  },
+  "categories": [
+    {
+      "id": "greetings",
+      "name": "Greetings & introductions"
+    },
+    {
+      "id": "family",
+      "name": "Family & friends"
+    },
+    {
+      "id": "school",
+      "name": "School & learning"
+    },
+    {
+      "id": "food",
+      "name": "Food & cooking"
+    },
+    {
+      "id": "places",
+      "name": "Places & directions"
+    },
+    {
+      "id": "health",
+      "name": "Health & wellbeing"
+    },
+    {
+      "id": "nature",
+      "name": "Nature & environment"
+    },
+    {
+      "id": "work",
+      "name": "Work & community"
+    },
+    {
+      "id": "technology",
+      "name": "Technology"
+    },
+    {
+      "id": "culture",
+      "name": "Culture & traditions"
+    },
+    {
+      "id": "daily",
+      "name": "Daily life"
+    }
+  ],
+  "quizzes": [
+    {
+      "questionId": "a2-q001",
+      "order": 1,
+      "categoryId": "greetings",
+      "prompt": "A friend invites you to a film. What is a friendly reply?",
+      "supportVi": "Bạn mời bạn đi xem phim. Câu đáp thân thiện là gì?",
+      "options": [
+        "That sounds fun. What time?",
+        "I went there next month.",
+        "How many fun is it?",
+        "It is behind the bank."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “That sounds fun. What time?”.",
+      "explanationVi": "Đáp án đúng là “That sounds fun. What time?”."
+    },
+    {
+      "questionId": "a2-q002",
+      "order": 2,
+      "categoryId": "greetings",
+      "prompt": "You arrive late for class. What should you say?",
+      "supportVi": "Bạn đến lớp muộn. Bạn nên nói gì?",
+      "options": [
+        "I am late tomorrow.",
+        "I'm sorry I'm late.",
+        "The class is more late.",
+        "I late because yesterday."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “I'm sorry I'm late.”.",
+      "explanationVi": "Đáp án đúng là “I'm sorry I'm late.”."
+    },
+    {
+      "questionId": "a2-q003",
+      "order": 3,
+      "categoryId": "greetings",
+      "prompt": "Which question asks about someone's occupation?",
+      "supportVi": "Câu nào hỏi về nghề nghiệp của ai đó?",
+      "options": [
+        "Where do you do?",
+        "How many do you work?",
+        "What do you do?",
+        "What are your job do?"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “What do you do?”.",
+      "explanationVi": "Đáp án đúng là “What do you do?”."
+    },
+    {
+      "questionId": "a2-q004",
+      "order": 4,
+      "categoryId": "greetings",
+      "prompt": "Your host offers you tea. You want some. What do you say?",
+      "supportVi": "Chủ nhà mời trà và bạn muốn uống. Bạn nói gì?",
+      "options": [
+        "No, I drank it tomorrow.",
+        "I am tea very much.",
+        "Could you tea yesterday?",
+        "Yes, please. That would be lovely."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Yes, please. That would be lovely.”.",
+      "explanationVi": "Đáp án đúng là “Yes, please. That would be lovely.”."
+    },
+    {
+      "questionId": "a2-q005",
+      "order": 5,
+      "categoryId": "greetings",
+      "prompt": "How can you ask someone to speak more slowly?",
+      "supportVi": "Bạn có thể nhờ ai đó nói chậm hơn thế nào?",
+      "options": [
+        "Could you speak more slowly, please?",
+        "You spoke slow yesterday.",
+        "How many slowly are you?",
+        "I can speak you yesterday."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Could you speak more slowly, please?”.",
+      "explanationVi": "Đáp án đúng là “Could you speak more slowly, please?”."
+    },
+    {
+      "questionId": "a2-q006",
+      "order": 6,
+      "categoryId": "greetings",
+      "prompt": "A colleague says, “Have a nice weekend!” What can you reply?",
+      "supportVi": "Đồng nghiệp nói “Chúc cuối tuần vui vẻ!” Bạn có thể đáp gì?",
+      "options": [
+        "I had a weekend next week.",
+        "Thanks, you too!",
+        "It is two weekends.",
+        "Where is your nice?"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Thanks, you too!”.",
+      "explanationVi": "Đáp án đúng là “Thanks, you too!”."
+    },
+    {
+      "questionId": "a2-q007",
+      "order": 7,
+      "categoryId": "greetings",
+      "prompt": "Which sentence describes what you are doing now?",
+      "supportVi": "Câu nào mô tả việc bạn đang làm bây giờ?",
+      "options": [
+        "I waited every day now.",
+        "I will waiting yesterday.",
+        "I'm waiting for my friend.",
+        "I wait last night."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “I'm waiting for my friend.”.",
+      "explanationVi": "Đáp án đúng là “I'm waiting for my friend.”."
+    },
+    {
+      "questionId": "a2-q008",
+      "order": 8,
+      "categoryId": "greetings",
+      "prompt": "You want to invite your neighbor for coffee. What is polite?",
+      "supportVi": "Bạn muốn mời hàng xóm uống cà phê. Câu nào lịch sự?",
+      "options": [
+        "You have coffee with us yesterday.",
+        "How much coffee are you?",
+        "I invited you tomorrow ago.",
+        "Would you like to have coffee with us?"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Would you like to have coffee with us?”.",
+      "explanationVi": "Đáp án đúng là “Would you like to have coffee with us?”."
+    },
+    {
+      "questionId": "a2-q009",
+      "order": 9,
+      "categoryId": "greetings",
+      "prompt": "You did not hear the address. What can you ask?",
+      "supportVi": "Bạn không nghe rõ địa chỉ. Bạn có thể hỏi gì?",
+      "options": [
+        "Could you repeat the address, please?",
+        "Did you address tomorrow?",
+        "How many address is it?",
+        "I repeat it last week."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Could you repeat the address, please?”.",
+      "explanationVi": "Đáp án đúng là “Could you repeat the address, please?”."
+    },
+    {
+      "questionId": "a2-q010",
+      "order": 10,
+      "categoryId": "greetings",
+      "prompt": "Which phrase is a polite way to disagree?",
+      "supportVi": "Cụm nào lịch sự để bày tỏ ý kiến khác?",
+      "options": [
+        "You are wrong yesterday.",
+        "I see your point, but I think differently.",
+        "I don't listen your point.",
+        "You must think my way."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “I see your point, but I think differently.”.",
+      "explanationVi": "Đáp án đúng là “I see your point, but I think differently.”."
+    },
+    {
+      "questionId": "a2-q011",
+      "order": 11,
+      "categoryId": "family",
+      "prompt": "Your uncle's son is your…",
+      "supportVi": "Con trai của chú/bác/cậu bạn là…",
+      "options": [
+        "nephew",
+        "grandson",
+        "cousin",
+        "stepfather"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “cousin”.",
+      "explanationVi": "Đáp án đúng là “cousin”."
+    },
+    {
+      "questionId": "a2-q012",
+      "order": 12,
+      "categoryId": "family",
+      "prompt": "Your sister is two years younger than you. Who is older?",
+      "supportVi": "Em/chị gái bạn ít hơn bạn hai tuổi. Ai lớn tuổi hơn?",
+      "options": [
+        "Your sister is older.",
+        "You are the same age.",
+        "Your parents are younger.",
+        "You are older."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “You are older.”.",
+      "explanationVi": "Đáp án đúng là “You are older.”."
+    },
+    {
+      "questionId": "a2-q013",
+      "order": 13,
+      "categoryId": "family",
+      "prompt": "Which sentence describes a family habit?",
+      "supportVi": "Câu nào mô tả thói quen gia đình?",
+      "options": [
+        "We often have lunch with Grandma on Sundays.",
+        "We had lunch there yesterday.",
+        "We are eating there now.",
+        "We will eat there next week."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “We often have lunch with Grandma on Sundays.”.",
+      "explanationVi": "Đáp án đúng là “We often have lunch with Grandma on Sundays.”."
+    },
+    {
+      "questionId": "a2-q014",
+      "order": 14,
+      "categoryId": "family",
+      "prompt": "Your parents are celebrating their wedding anniversary. What can you say?",
+      "supportVi": "Bố mẹ kỷ niệm ngày cưới. Bạn có thể nói gì?",
+      "options": [
+        "I hope your bus is late.",
+        "Congratulations! I hope you have a lovely day.",
+        "You should close the window.",
+        "How many anniversary are you?"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Congratulations! I hope you have a lovely day.”.",
+      "explanationVi": "Đáp án đúng là “Congratulations! I hope you have a lovely day.”."
+    },
+    {
+      "questionId": "a2-q015",
+      "order": 15,
+      "categoryId": "family",
+      "prompt": "Which sentence says that a family member is visiting now?",
+      "supportVi": "Câu nào nói người thân đang đến thăm?",
+      "options": [
+        "My aunt stayed last summer.",
+        "My aunt stays every year.",
+        "My aunt is staying with us this week.",
+        "My aunt will stay next month."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “My aunt is staying with us this week.”.",
+      "explanationVi": "Đáp án đúng là “My aunt is staying with us this week.”."
+    },
+    {
+      "questionId": "a2-q016",
+      "order": 16,
+      "categoryId": "family",
+      "prompt": "You and your cousin have different opinions. What can you do?",
+      "supportVi": "Bạn và anh/chị/em họ có ý kiến khác nhau. Bạn có thể làm gì?",
+      "options": [
+        "Shout until one person leaves.",
+        "Hide all the family photos.",
+        "Never speak to anyone again.",
+        "Listen to each other and talk calmly."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Listen to each other and talk calmly.”.",
+      "explanationVi": "Đáp án đúng là “Listen to each other and talk calmly.”."
+    },
+    {
+      "questionId": "a2-q017",
+      "order": 17,
+      "categoryId": "family",
+      "prompt": "Your brother has a daughter. She is your…",
+      "supportVi": "Anh/em trai bạn có con gái. Bé là…",
+      "options": [
+        "niece",
+        "aunt",
+        "grandmother",
+        "stepmother"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “niece”.",
+      "explanationVi": "Đáp án đúng là “niece”."
+    },
+    {
+      "questionId": "a2-q018",
+      "order": 18,
+      "categoryId": "family",
+      "prompt": "Which question asks about a relative's recent move?",
+      "supportVi": "Câu nào hỏi về việc chuyển nhà gần đây của người thân?",
+      "options": [
+        "Did your grandparents move next year?",
+        "Have your grandparents moved to a new home?",
+        "Are your grandparents move yesterday?",
+        "How much home have they?"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Have your grandparents moved to a new home?”.",
+      "explanationVi": "Đáp án đúng là “Have your grandparents moved to a new home?”."
+    },
+    {
+      "questionId": "a2-q019",
+      "order": 19,
+      "categoryId": "family",
+      "prompt": "Your cousin is the same age as you. You are…",
+      "supportVi": "Anh/chị/em họ bằng tuổi bạn. Hai người…",
+      "options": [
+        "older than each other",
+        "younger than each other",
+        "the same age",
+        "the tallest last year"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “the same age”.",
+      "explanationVi": "Đáp án đúng là “the same age”."
+    },
+    {
+      "questionId": "a2-q020",
+      "order": 20,
+      "categoryId": "family",
+      "prompt": "Your sister looks worried about an exam. What is a supportive thing to say?",
+      "supportVi": "Em/chị gái lo lắng về bài kiểm tra. Câu động viên phù hợp là gì?",
+      "options": [
+        "You should stop trying forever.",
+        "The exam is under the sofa.",
+        "I forgot your family yesterday.",
+        "You have studied hard. I'm sure you can do it."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “You have studied hard. I'm sure you can do it.”.",
+      "explanationVi": "Đáp án đúng là “You have studied hard. I'm sure you can do it.”."
+    },
+    {
+      "questionId": "a2-q021",
+      "order": 21,
+      "categoryId": "school",
+      "prompt": "You need more time to finish a project. What can you ask your teacher?",
+      "supportVi": "Bạn cần thêm thời gian hoàn thành dự án. Bạn có thể hỏi gì?",
+      "options": [
+        "Could I hand it in tomorrow, please?",
+        "I handed it in next week.",
+        "How many time is project?",
+        "I am finish it yesterday."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Could I hand it in tomorrow, please?”.",
+      "explanationVi": "Đáp án đúng là “Could I hand it in tomorrow, please?”."
+    },
+    {
+      "questionId": "a2-q022",
+      "order": 22,
+      "categoryId": "school",
+      "prompt": "The library closes at five, so we…",
+      "supportVi": "Thư viện đóng cửa lúc năm giờ, vì vậy chúng ta…",
+      "options": [
+        "returned books next month.",
+        "should return the books before then.",
+        "are return yesterday.",
+        "must to library closes."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “should return the books before then.”.",
+      "explanationVi": "Đáp án đúng là “should return the books before then.”."
+    },
+    {
+      "questionId": "a2-q023",
+      "order": 23,
+      "categoryId": "school",
+      "prompt": "Which sentence describes a test you took yesterday?",
+      "supportVi": "Câu nào kể bài kiểm tra bạn đã làm hôm qua?",
+      "options": [
+        "I am answering them now.",
+        "I answer them every week.",
+        "I answered all the questions.",
+        "I will answered tomorrow."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “I answered all the questions.”.",
+      "explanationVi": "Đáp án đúng là “I answered all the questions.”."
+    },
+    {
+      "questionId": "a2-q024",
+      "order": 24,
+      "categoryId": "school",
+      "prompt": "English is easier for Mia than math. Which subject is harder for her?",
+      "supportVi": "Tiếng Anh dễ hơn Toán với Mia. Môn nào khó hơn với cô ấy?",
+      "options": [
+        "English is harder.",
+        "Both are the easiest.",
+        "Neither subject is difficult yesterday.",
+        "Math is harder."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Math is harder.”.",
+      "explanationVi": "Đáp án đúng là “Math is harder.”."
+    },
+    {
+      "questionId": "a2-q025",
+      "order": 25,
+      "categoryId": "school",
+      "prompt": "You forgot your notebook. What can you ask a classmate?",
+      "supportVi": "Bạn quên vở. Bạn có thể nhờ bạn cùng lớp thế nào?",
+      "options": [
+        "Could I look at your notes after class?",
+        "I looked them next Friday.",
+        "How much notes are you?",
+        "You must my notebook."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Could I look at your notes after class?”.",
+      "explanationVi": "Đáp án đúng là “Could I look at your notes after class?”."
+    },
+    {
+      "questionId": "a2-q026",
+      "order": 26,
+      "categoryId": "school",
+      "prompt": "Which phrase means a student is making good progress?",
+      "supportVi": "Cụm nào có nghĩa học sinh đang tiến bộ tốt?",
+      "options": [
+        "She gets better yesterday.",
+        "She's getting better at writing.",
+        "She is the best yesterday only.",
+        "She better writing last week."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “She's getting better at writing.”.",
+      "explanationVi": "Đáp án đúng là “She's getting better at writing.”."
+    },
+    {
+      "questionId": "a2-q027",
+      "order": 27,
+      "categoryId": "school",
+      "prompt": "The assignment is due on Monday. When is the latest day to submit it?",
+      "supportVi": "Bài tập hạn nộp thứ Hai. Ngày muộn nhất để nộp là ngày nào?",
+      "options": [
+        "The previous Friday only",
+        "Tuesday after the deadline",
+        "Monday",
+        "Next month"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “Monday”.",
+      "explanationVi": "Đáp án đúng là “Monday”."
+    },
+    {
+      "questionId": "a2-q028",
+      "order": 28,
+      "categoryId": "school",
+      "prompt": "Which sentence gives useful study advice?",
+      "supportVi": "Câu nào đưa ra lời khuyên học tập hữu ích?",
+      "options": [
+        "You should to sleep in class.",
+        "You mustn't review anything.",
+        "You studied breaks tomorrow.",
+        "You should take short breaks while studying."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “You should take short breaks while studying.”.",
+      "explanationVi": "Đáp án đúng là “You should take short breaks while studying.”."
+    },
+    {
+      "questionId": "a2-q029",
+      "order": 29,
+      "categoryId": "school",
+      "prompt": "The classroom projector isn't working. What can you tell the teacher?",
+      "supportVi": "Máy chiếu trong lớp không hoạt động. Bạn có thể báo gì?",
+      "options": [
+        "The projector doesn't seem to be working.",
+        "The projector worked next week.",
+        "There are projector yesterday.",
+        "How many is the projector?"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “The projector doesn't seem to be working.”.",
+      "explanationVi": "Đáp án đúng là “The projector doesn't seem to be working.”."
+    },
+    {
+      "questionId": "a2-q030",
+      "order": 30,
+      "categoryId": "school",
+      "prompt": "Which question asks a classmate about a current assignment?",
+      "supportVi": "Câu nào hỏi bạn cùng lớp về bài tập hiện tại?",
+      "options": [
+        "What did you work on tomorrow?",
+        "What are you working on?",
+        "How many are you working?",
+        "Where do you worked?"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “What are you working on?”.",
+      "explanationVi": "Đáp án đúng là “What are you working on?”."
+    },
+    {
+      "questionId": "a2-q031",
+      "order": 31,
+      "categoryId": "food",
+      "prompt": "There are only two eggs left. What could you say?",
+      "supportVi": "Chỉ còn hai quả trứng. Bạn có thể nói gì?",
+      "options": [
+        "We need much more egg.",
+        "There is a few eggs.",
+        "We need to buy some more eggs.",
+        "We need any egg yesterday."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “We need to buy some more eggs.”.",
+      "explanationVi": "Đáp án đúng là “We need to buy some more eggs.”."
+    },
+    {
+      "questionId": "a2-q032",
+      "order": 32,
+      "categoryId": "food",
+      "prompt": "You would like to order soup. Which request is polite?",
+      "supportVi": "Bạn muốn gọi súp. Yêu cầu nào lịch sự?",
+      "options": [
+        "I have soup yesterday tomorrow.",
+        "How many soup costs?",
+        "You must bring soup to me.",
+        "Could I have the vegetable soup, please?"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Could I have the vegetable soup, please?”.",
+      "explanationVi": "Đáp án đúng là “Could I have the vegetable soup, please?”."
+    },
+    {
+      "questionId": "a2-q033",
+      "order": 33,
+      "categoryId": "food",
+      "prompt": "Which sentence describes what you cooked last weekend?",
+      "supportVi": "Câu nào kể món bạn nấu cuối tuần trước?",
+      "options": [
+        "I made pasta for my family.",
+        "I make pasta right now.",
+        "I am making it next month.",
+        "I will made it yesterday."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “I made pasta for my family.”.",
+      "explanationVi": "Đáp án đúng là “I made pasta for my family.”."
+    },
+    {
+      "questionId": "a2-q034",
+      "order": 34,
+      "categoryId": "food",
+      "prompt": "This meal is healthier than the fried meal. Which meal is healthier?",
+      "supportVi": "Bữa ăn này lành mạnh hơn bữa chiên. Bữa nào lành mạnh hơn?",
+      "options": [
+        "The fried meal.",
+        "This meal.",
+        "Both are less healthy.",
+        "Neither meal was food."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “This meal.”.",
+      "explanationVi": "Đáp án đúng là “This meal.”."
+    },
+    {
+      "questionId": "a2-q035",
+      "order": 35,
+      "categoryId": "food",
+      "prompt": "How much rice do we need? Which answer fits?",
+      "supportVi": "Cần bao nhiêu gạo? Câu trả lời nào phù hợp?",
+      "options": [
+        "Two rice.",
+        "Many rice.",
+        "About two cups.",
+        "A few rices."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “About two cups.”.",
+      "explanationVi": "Đáp án đúng là “About two cups.”."
+    },
+    {
+      "questionId": "a2-q036",
+      "order": 36,
+      "categoryId": "food",
+      "prompt": "You don't want another piece of cake. What can you say?",
+      "supportVi": "Bạn không muốn ăn thêm bánh. Bạn có thể nói gì?",
+      "options": [
+        "Yes, I am enough yesterday.",
+        "The cake has many.",
+        "I don't need a piece of table.",
+        "No, thanks. I've had enough."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “No, thanks. I've had enough.”.",
+      "explanationVi": "Đáp án đúng là “No, thanks. I've had enough.”."
+    },
+    {
+      "questionId": "a2-q037",
+      "order": 37,
+      "categoryId": "food",
+      "prompt": "Which step usually comes before you cook vegetables?",
+      "supportVi": "Bước nào thường làm trước khi nấu rau?",
+      "options": [
+        "Wash and cut them.",
+        "Serve them after dinner.",
+        "Put them away after eating.",
+        "Turn off the lights next week."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Wash and cut them.”.",
+      "explanationVi": "Đáp án đúng là “Wash and cut them.”."
+    },
+    {
+      "questionId": "a2-q038",
+      "order": 38,
+      "categoryId": "food",
+      "prompt": "We have some bread but no cheese. What is true?",
+      "supportVi": "Chúng ta có bánh mì nhưng không có phô mai. Điều nào đúng?",
+      "options": [
+        "We have any bread and many cheese.",
+        "We can make sandwiches, but we need cheese.",
+        "We have much breads.",
+        "We don't have some bread."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “We can make sandwiches, but we need cheese.”.",
+      "explanationVi": "Đáp án đúng là “We can make sandwiches, but we need cheese.”."
+    },
+    {
+      "questionId": "a2-q039",
+      "order": 39,
+      "categoryId": "food",
+      "prompt": "The tea is too hot. What should you do?",
+      "supportVi": "Trà quá nóng. Bạn nên làm gì?",
+      "options": [
+        "Drink it quickly right now.",
+        "Add more boiling water.",
+        "Wait a few minutes for it to cool.",
+        "Put the cup in the oven."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “Wait a few minutes for it to cool.”.",
+      "explanationVi": "Đáp án đúng là “Wait a few minutes for it to cool.”."
+    },
+    {
+      "questionId": "a2-q040",
+      "order": 40,
+      "categoryId": "food",
+      "prompt": "Which question asks about the cost of two coffees?",
+      "supportVi": "Câu nào hỏi giá hai ly cà phê?",
+      "options": [
+        "How many money are they?",
+        "How long do they cost?",
+        "How often is the price?",
+        "How much are the two coffees?"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “How much are the two coffees?”.",
+      "explanationVi": "Đáp án đúng là “How much are the two coffees?”."
+    },
+    {
+      "questionId": "a2-q041",
+      "order": 41,
+      "categoryId": "places",
+      "prompt": "Could you tell me how to get to the post office? What is the speaker asking for?",
+      "supportVi": "Người nói đang hỏi điều gì?",
+      "options": [
+        "Directions to the post office.",
+        "The post office's opening song.",
+        "A job at the post office.",
+        "The price of a letter."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Directions to the post office.”.",
+      "explanationVi": "Đáp án đúng là “Directions to the post office.”."
+    },
+    {
+      "questionId": "a2-q042",
+      "order": 42,
+      "categoryId": "places",
+      "prompt": "The café is next to the bank, and the bank is opposite the library. Where is the café?",
+      "supportVi": "Quán cà phê cạnh ngân hàng, ngân hàng đối diện thư viện. Quán ở đâu?",
+      "options": [
+        "Inside the library.",
+        "Beside the bank.",
+        "Behind the station.",
+        "Under the bank."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Beside the bank.”.",
+      "explanationVi": "Đáp án đúng là “Beside the bank.”."
+    },
+    {
+      "questionId": "a2-q043",
+      "order": 43,
+      "categoryId": "places",
+      "prompt": "A sign says “Keep off the grass.” What should you do?",
+      "supportVi": "Biển ghi “Keep off the grass.” Bạn nên làm gì?",
+      "options": [
+        "Sit in the middle of the grass.",
+        "Pick all the flowers.",
+        "Walk on the path, not on the grass.",
+        "Park your car on the lawn."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “Walk on the path, not on the grass.”.",
+      "explanationVi": "Đáp án đúng là “Walk on the path, not on the grass.”."
+    },
+    {
+      "questionId": "a2-q044",
+      "order": 44,
+      "categoryId": "places",
+      "prompt": "The train was cancelled. What might passengers do?",
+      "supportVi": "Tàu bị hủy. Hành khách có thể làm gì?",
+      "options": [
+        "Get on the cancelled train.",
+        "Drive the station home.",
+        "Wait on the railway track.",
+        "Ask about another train or a refund."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Ask about another train or a refund.”.",
+      "explanationVi": "Đáp án đúng là “Ask about another train or a refund.”."
+    },
+    {
+      "questionId": "a2-q045",
+      "order": 45,
+      "categoryId": "places",
+      "prompt": "The museum is opposite the town hall. Where is the town hall?",
+      "supportVi": "Bảo tàng đối diện tòa thị chính. Tòa thị chính ở đâu?",
+      "options": [
+        "Across from the museum.",
+        "Inside the museum.",
+        "Behind the ticket desk.",
+        "Between two train seats."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Across from the museum.”.",
+      "explanationVi": "Đáp án đúng là “Across from the museum.”."
+    },
+    {
+      "questionId": "a2-q046",
+      "order": 46,
+      "categoryId": "places",
+      "prompt": "You want to reach the third floor. Which instruction is best?",
+      "supportVi": "Bạn muốn đến tầng ba. Chỉ dẫn nào phù hợp?",
+      "options": [
+        "Take the lift to the basement.",
+        "Take the lift to the third floor.",
+        "Turn left at the bus stop.",
+        "Cross the river by car."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Take the lift to the third floor.”.",
+      "explanationVi": "Đáp án đúng là “Take the lift to the third floor.”."
+    },
+    {
+      "questionId": "a2-q047",
+      "order": 47,
+      "categoryId": "places",
+      "prompt": "Which sentence tells someone to continue past a place?",
+      "supportVi": "Câu nào bảo ai đó đi tiếp qua một địa điểm?",
+      "options": [
+        "Walk under the bank yesterday.",
+        "The bank walks past you.",
+        "Walk past the bank and turn left.",
+        "Turn the bank into a street."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “Walk past the bank and turn left.”.",
+      "explanationVi": "Đáp án đúng là “Walk past the bank and turn left.”."
+    },
+    {
+      "questionId": "a2-q048",
+      "order": 48,
+      "categoryId": "places",
+      "prompt": "Where should you go to post a parcel?",
+      "supportVi": "Bạn nên đến đâu để gửi bưu kiện?",
+      "options": [
+        "The swimming pool.",
+        "The theatre stage.",
+        "The school playground.",
+        "The post office."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “The post office.”.",
+      "explanationVi": "Đáp án đúng là “The post office.”."
+    },
+    {
+      "questionId": "a2-q049",
+      "order": 49,
+      "categoryId": "places",
+      "prompt": "The bus stop is between the bakery and the pharmacy. What is beside it?",
+      "supportVi": "Trạm xe buýt nằm giữa tiệm bánh và hiệu thuốc. Nơi nào ở cạnh trạm?",
+      "options": [
+        "The bakery and the pharmacy.",
+        "The airport and the beach.",
+        "The library and the cinema.",
+        "The hospital and the museum."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “The bakery and the pharmacy.”.",
+      "explanationVi": "Đáp án đúng là “The bakery and the pharmacy.”."
+    },
+    {
+      "questionId": "a2-q050",
+      "order": 50,
+      "categoryId": "places",
+      "prompt": "You are lost in a new town. What is a sensible first step?",
+      "supportVi": "Bạn bị lạc ở thị trấn mới. Bước đầu hợp lý là gì?",
+      "options": [
+        "Walk into a closed building.",
+        "Ask a local person or check a map.",
+        "Follow a stranger without asking.",
+        "Ignore street signs."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Ask a local person or check a map.”.",
+      "explanationVi": "Đáp án đúng là “Ask a local person or check a map.”."
+    },
+    {
+      "questionId": "a2-q051",
+      "order": 51,
+      "categoryId": "health",
+      "prompt": "I've had a sore throat since yesterday. What could I do?",
+      "supportVi": "Tôi đau họng từ hôm qua. Tôi có thể làm gì?",
+      "options": [
+        "Shout loudly for an hour.",
+        "Take a stranger's medicine.",
+        "Rest and ask an adult for advice.",
+        "Stop drinking water."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “Rest and ask an adult for advice.”.",
+      "explanationVi": "Đáp án đúng là “Rest and ask an adult for advice.”."
+    },
+    {
+      "questionId": "a2-q052",
+      "order": 52,
+      "categoryId": "health",
+      "prompt": "Which habit is best before preparing food?",
+      "supportVi": "Thói quen nào tốt nhất trước khi chuẩn bị thức ăn?",
+      "options": [
+        "Touch your face repeatedly.",
+        "Use a dirty towel.",
+        "Wear your outdoor shoes on the counter.",
+        "Wash your hands with soap."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Wash your hands with soap.”.",
+      "explanationVi": "Đáp án đúng là “Wash your hands with soap.”."
+    },
+    {
+      "questionId": "a2-q053",
+      "order": 53,
+      "categoryId": "health",
+      "prompt": "You feel tired every morning because you sleep late. What should you try?",
+      "supportVi": "Bạn mệt mỗi sáng vì ngủ muộn. Bạn nên thử gì?",
+      "options": [
+        "Go to bed earlier and keep a routine.",
+        "Stay up even later.",
+        "Skip breakfast every day.",
+        "Drink coffee all night."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Go to bed earlier and keep a routine.”.",
+      "explanationVi": "Đáp án đúng là “Go to bed earlier and keep a routine.”."
+    },
+    {
+      "questionId": "a2-q054",
+      "order": 54,
+      "categoryId": "health",
+      "prompt": "What should you wear to protect your eyes on a sunny day?",
+      "supportVi": "Bạn nên đeo gì để bảo vệ mắt ngày nắng?",
+      "options": [
+        "A scarf",
+        "Sunglasses",
+        "A helmet for swimming",
+        "A pair of gloves"
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Sunglasses”.",
+      "explanationVi": "Đáp án đúng là “Sunglasses”."
+    },
+    {
+      "questionId": "a2-q055",
+      "order": 55,
+      "categoryId": "health",
+      "prompt": "Tom visits the dentist twice a year. How often does he go?",
+      "supportVi": "Tom đi nha sĩ hai lần mỗi năm. Cậu ấy đi thường xuyên thế nào?",
+      "options": [
+        "Every two days.",
+        "Once each decade.",
+        "Every six months.",
+        "Every morning."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “Every six months.”.",
+      "explanationVi": "Đáp án đúng là “Every six months.”."
+    },
+    {
+      "questionId": "a2-q056",
+      "order": 56,
+      "categoryId": "health",
+      "prompt": "Which meal is a balanced choice?",
+      "supportVi": "Bữa ăn nào cân bằng hơn?",
+      "options": [
+        "Only sweets and soda.",
+        "Only a large cake.",
+        "Chips for every meal.",
+        "Fish, rice, and vegetables."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Fish, rice, and vegetables.”.",
+      "explanationVi": "Đáp án đúng là “Fish, rice, and vegetables.”."
+    },
+    {
+      "questionId": "a2-q057",
+      "order": 57,
+      "categoryId": "health",
+      "prompt": "You feel dizzy after running. What is a safe response?",
+      "supportVi": "Bạn chóng mặt sau khi chạy. Phản ứng an toàn là gì?",
+      "options": [
+        "Stop, sit somewhere cool, and tell someone.",
+        "Keep running faster.",
+        "Take unknown pills.",
+        "Hide it and climb a ladder."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Stop, sit somewhere cool, and tell someone.”.",
+      "explanationVi": "Đáp án đúng là “Stop, sit somewhere cool, and tell someone.”."
+    },
+    {
+      "questionId": "a2-q058",
+      "order": 58,
+      "categoryId": "health",
+      "prompt": "The nurse said, “Take this medicine after food.” When should you take it?",
+      "supportVi": "Y tá dặn uống thuốc sau khi ăn. Bạn nên uống khi nào?",
+      "options": [
+        "Before every meal without checking.",
+        "After you have eaten.",
+        "Only when a friend asks.",
+        "At any time, in any amount."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “After you have eaten.”.",
+      "explanationVi": "Đáp án đúng là “After you have eaten.”."
+    },
+    {
+      "questionId": "a2-q059",
+      "order": 59,
+      "categoryId": "health",
+      "prompt": "Which question asks about the length of an illness?",
+      "supportVi": "Câu nào hỏi bệnh kéo dài bao lâu?",
+      "options": [
+        "How often cough is you?",
+        "How many ill are you?",
+        "How long have you had the cough?",
+        "What time are you sick?"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “How long have you had the cough?”.",
+      "explanationVi": "Đáp án đúng là “How long have you had the cough?”."
+    },
+    {
+      "questionId": "a2-q060",
+      "order": 60,
+      "categoryId": "health",
+      "prompt": "You want to exercise more. Which plan is realistic?",
+      "supportVi": "Bạn muốn vận động nhiều hơn. Kế hoạch nào thực tế?",
+      "options": [
+        "Run all night every day.",
+        "Stop sleeping to exercise.",
+        "Lift heavy objects without help.",
+        "Take a 20-minute walk several times a week."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Take a 20-minute walk several times a week.”.",
+      "explanationVi": "Đáp án đúng là “Take a 20-minute walk several times a week.”."
+    },
+    {
+      "questionId": "a2-q061",
+      "order": 61,
+      "categoryId": "nature",
+      "prompt": "We stayed indoors because it was raining. Why did we stay inside?",
+      "supportVi": "Chúng tôi ở trong nhà vì trời mưa. Tại sao chúng tôi ở trong nhà?",
+      "options": [
+        "Because it was raining.",
+        "Because the sun was too bright.",
+        "Because the room was outside.",
+        "Because it was a holiday next month."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Because it was raining.”.",
+      "explanationVi": "Đáp án đúng là “Because it was raining.”."
+    },
+    {
+      "questionId": "a2-q062",
+      "order": 62,
+      "categoryId": "nature",
+      "prompt": "Which action can reduce waste?",
+      "supportVi": "Hành động nào có thể giảm rác thải?",
+      "options": [
+        "Use a new bag for every item.",
+        "Reuse a shopping bag.",
+        "Throw bottles into a river.",
+        "Leave rubbish in the park."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Reuse a shopping bag.”.",
+      "explanationVi": "Đáp án đúng là “Reuse a shopping bag.”."
+    },
+    {
+      "questionId": "a2-q063",
+      "order": 63,
+      "categoryId": "nature",
+      "prompt": "Today's temperature is lower than yesterday's. Which day was warmer?",
+      "supportVi": "Nhiệt độ hôm nay thấp hơn hôm qua. Ngày nào ấm hơn?",
+      "options": [
+        "Today.",
+        "Both are equally warm.",
+        "Yesterday.",
+        "Tomorrow was yesterday."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “Yesterday.”.",
+      "explanationVi": "Đáp án đúng là “Yesterday.”."
+    },
+    {
+      "questionId": "a2-q064",
+      "order": 64,
+      "categoryId": "nature",
+      "prompt": "You see a plastic bottle on the beach. What should you do if it is safe?",
+      "supportVi": "Bạn thấy chai nhựa trên bãi biển. Nếu an toàn, bạn nên làm gì?",
+      "options": [
+        "Throw it into the sea.",
+        "Hide it under the sand.",
+        "Break it into small pieces.",
+        "Put it in a recycling bin."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Put it in a recycling bin.”.",
+      "explanationVi": "Đáp án đúng là “Put it in a recycling bin.”."
+    },
+    {
+      "questionId": "a2-q065",
+      "order": 65,
+      "categoryId": "nature",
+      "prompt": "Our class is going to plant trees next week. When will they plant them?",
+      "supportVi": "Lớp sẽ trồng cây vào tuần tới. Khi nào lớp sẽ trồng?",
+      "options": [
+        "Next week.",
+        "Last week.",
+        "Every minute today.",
+        "Yesterday morning."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Next week.”.",
+      "explanationVi": "Đáp án đúng là “Next week.”."
+    },
+    {
+      "questionId": "a2-q066",
+      "order": 66,
+      "categoryId": "nature",
+      "prompt": "A strong storm is expected tonight. What should a family do?",
+      "supportVi": "Tối nay dự báo có bão lớn. Gia đình nên làm gì?",
+      "options": [
+        "Go swimming in the sea.",
+        "Stay indoors and follow local warnings.",
+        "Stand beneath a tall tree.",
+        "Ignore all weather information."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Stay indoors and follow local warnings.”.",
+      "explanationVi": "Đáp án đúng là “Stay indoors and follow local warnings.”."
+    },
+    {
+      "questionId": "a2-q067",
+      "order": 67,
+      "categoryId": "nature",
+      "prompt": "Which animal is more likely to live in a rainforest?",
+      "supportVi": "Con vật nào có khả năng sống trong rừng mưa nhiệt đới hơn?",
+      "options": [
+        "A polar bear.",
+        "A penguin in the desert.",
+        "A monkey.",
+        "A camel in the ocean."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “A monkey.”.",
+      "explanationVi": "Đáp án đúng là “A monkey.”."
+    },
+    {
+      "questionId": "a2-q068",
+      "order": 68,
+      "categoryId": "nature",
+      "prompt": "The snow melted when the weather became warmer. What happened to the snow?",
+      "supportVi": "Tuyết tan khi trời ấm hơn. Điều gì đã xảy ra?",
+      "options": [
+        "It became a stone.",
+        "It turned into a tree.",
+        "It changed into a bird.",
+        "It changed into water."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “It changed into water.”.",
+      "explanationVi": "Đáp án đúng là “It changed into water.”."
+    },
+    {
+      "questionId": "a2-q069",
+      "order": 69,
+      "categoryId": "nature",
+      "prompt": "Which sentence explains why people recycle paper?",
+      "supportVi": "Câu nào giải thích vì sao mọi người tái chế giấy?",
+      "options": [
+        "They recycle it because it saves resources.",
+        "They recycle it although it is a sandwich.",
+        "They recycle it so they are a tree.",
+        "They recycle it but the paper is hungry."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “They recycle it because it saves resources.”.",
+      "explanationVi": "Đáp án đúng là “They recycle it because it saves resources.”."
+    },
+    {
+      "questionId": "a2-q070",
+      "order": 70,
+      "categoryId": "nature",
+      "prompt": "What can you do to save water at home?",
+      "supportVi": "Bạn có thể làm gì để tiết kiệm nước ở nhà?",
+      "options": [
+        "Leave the tap running all day.",
+        "Turn off the tap while brushing your teeth.",
+        "Wash one cup under a waterfall.",
+        "Fill the bathtub for every small task."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Turn off the tap while brushing your teeth.”.",
+      "explanationVi": "Đáp án đúng là “Turn off the tap while brushing your teeth.”."
+    },
+    {
+      "questionId": "a2-q071",
+      "order": 71,
+      "categoryId": "work",
+      "prompt": "What does a hotel receptionist usually do?",
+      "supportVi": "Lễ tân khách sạn thường làm gì?",
+      "options": [
+        "Repairs roads outside the city.",
+        "Grows vegetables on a farm.",
+        "Welcomes guests and gives them information.",
+        "Teaches science at school."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “Welcomes guests and gives them information.”.",
+      "explanationVi": "Đáp án đúng là “Welcomes guests and gives them information.”."
+    },
+    {
+      "questionId": "a2-q072",
+      "order": 72,
+      "categoryId": "work",
+      "prompt": "Which sentence describes a regular work schedule?",
+      "supportVi": "Câu nào mô tả lịch làm việc thường xuyên?",
+      "options": [
+        "She worked late last night.",
+        "She is working at the moment.",
+        "She will work next summer.",
+        "She works from Monday to Friday."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “She works from Monday to Friday.”.",
+      "explanationVi": "Đáp án đúng là “She works from Monday to Friday.”."
+    },
+    {
+      "questionId": "a2-q073",
+      "order": 73,
+      "categoryId": "work",
+      "prompt": "A customer cannot find an item. How can you help?",
+      "supportVi": "Khách không tìm được món hàng. Bạn có thể giúp thế nào?",
+      "options": [
+        "I'll show you where it is.",
+        "You should leave the shop.",
+        "I hid it yesterday.",
+        "How much are you?"
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “I'll show you where it is.”.",
+      "explanationVi": "Đáp án đúng là “I'll show you where it is.”."
+    },
+    {
+      "questionId": "a2-q074",
+      "order": 74,
+      "categoryId": "work",
+      "prompt": "Who designs buildings and plans how rooms fit together?",
+      "supportVi": "Ai thiết kế tòa nhà và bố trí các phòng?",
+      "options": [
+        "A waiter.",
+        "An architect.",
+        "A gardener.",
+        "A taxi passenger."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “An architect.”.",
+      "explanationVi": "Đáp án đúng là “An architect.”."
+    },
+    {
+      "questionId": "a2-q075",
+      "order": 75,
+      "categoryId": "work",
+      "prompt": "The shop closes at six, and it is half past six. What is likely?",
+      "supportVi": "Cửa hàng đóng lúc sáu giờ, hiện là sáu rưỡi. Điều gì có thể xảy ra?",
+      "options": [
+        "The shop opened tomorrow.",
+        "The shop is closing yesterday.",
+        "The shop is closed now.",
+        "The shop is inside the bus."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “The shop is closed now.”.",
+      "explanationVi": "Đáp án đúng là “The shop is closed now.”."
+    },
+    {
+      "questionId": "a2-q076",
+      "order": 76,
+      "categoryId": "work",
+      "prompt": "How can you politely ask a coworker to carry a box?",
+      "supportVi": "Bạn có thể lịch sự nhờ đồng nghiệp mang hộ thùng thế nào?",
+      "options": [
+        "You carry it yesterday for me.",
+        "Carry it or I am a box.",
+        "How many carry should I?",
+        "Could you help me carry this box, please?"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Could you help me carry this box, please?”.",
+      "explanationVi": "Đáp án đúng là “Could you help me carry this box, please?”."
+    },
+    {
+      "questionId": "a2-q077",
+      "order": 77,
+      "categoryId": "work",
+      "prompt": "A delivery driver is late because of traffic. Why is the driver late?",
+      "supportVi": "Tài xế giao hàng đến muộn vì giao thông. Vì sao tài xế muộn?",
+      "options": [
+        "There is a lot of traffic.",
+        "The parcel is a teacher.",
+        "The road is delicious.",
+        "The customer is a bus."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “There is a lot of traffic.”.",
+      "explanationVi": "Đáp án đúng là “There is a lot of traffic.”."
+    },
+    {
+      "questionId": "a2-q078",
+      "order": 78,
+      "categoryId": "work",
+      "prompt": "Sam finished his shift an hour ago. Is he working now?",
+      "supportVi": "Sam kết thúc ca một giờ trước. Bây giờ cậu ấy có đang làm không?",
+      "options": [
+        "Yes, he is finish tomorrow.",
+        "No, he finished his shift.",
+        "Yes, he starts yesterday.",
+        "No, he will working now."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “No, he finished his shift.”.",
+      "explanationVi": "Đáp án đúng là “No, he finished his shift.”."
+    },
+    {
+      "questionId": "a2-q079",
+      "order": 79,
+      "categoryId": "work",
+      "prompt": "Who helps customers choose and buy books?",
+      "supportVi": "Ai giúp khách chọn và mua sách?",
+      "options": [
+        "A mechanic.",
+        "A firefighter.",
+        "A bookseller.",
+        "A dentist."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “A bookseller.”.",
+      "explanationVi": "Đáp án đúng là “A bookseller.”."
+    },
+    {
+      "questionId": "a2-q080",
+      "order": 80,
+      "categoryId": "work",
+      "prompt": "Why do some workers wear uniforms?",
+      "supportVi": "Vì sao một số nhân viên mặc đồng phục?",
+      "options": [
+        "To make the office larger.",
+        "Because every day is a holiday.",
+        "So they don't need to speak.",
+        "So customers can recognize their role."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “So customers can recognize their role.”.",
+      "explanationVi": "Đáp án đúng là “So customers can recognize their role.”."
+    },
+    {
+      "questionId": "a2-q081",
+      "order": 81,
+      "categoryId": "technology",
+      "prompt": "Your laptop battery is almost empty. What should you do?",
+      "supportVi": "Pin laptop gần hết. Bạn nên làm gì?",
+      "options": [
+        "Connect it to its charger.",
+        "Put it in the washing machine.",
+        "Leave it in the rain.",
+        "Take out the keyboard."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Connect it to its charger.”.",
+      "explanationVi": "Đáp án đúng là “Connect it to its charger.”."
+    },
+    {
+      "questionId": "a2-q082",
+      "order": 82,
+      "categoryId": "technology",
+      "prompt": "Which advice is safest online?",
+      "supportVi": "Lời khuyên nào an toàn nhất trên mạng?",
+      "options": [
+        "Post your password in a public chat.",
+        "Don't share your password with other people.",
+        "Open every unknown file.",
+        "Send your address to every stranger."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Don't share your password with other people.”.",
+      "explanationVi": "Đáp án đúng là “Don't share your password with other people.”."
+    },
+    {
+      "questionId": "a2-q083",
+      "order": 83,
+      "categoryId": "technology",
+      "prompt": "I sent the message ten minutes ago. When did I send it?",
+      "supportVi": "Tôi gửi tin nhắn mười phút trước. Tôi gửi khi nào?",
+      "options": [
+        "Tomorrow morning.",
+        "Every day next year.",
+        "Ten minutes ago.",
+        "At the moment."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “Ten minutes ago.”.",
+      "explanationVi": "Đáp án đúng là “Ten minutes ago.”."
+    },
+    {
+      "questionId": "a2-q084",
+      "order": 84,
+      "categoryId": "technology",
+      "prompt": "What do you need for a video call?",
+      "supportVi": "Bạn cần gì để gọi video?",
+      "options": [
+        "A toaster and a plate.",
+        "A paper map only.",
+        "A pair of shoes.",
+        "A device with a camera and internet."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “A device with a camera and internet.”.",
+      "explanationVi": "Đáp án đúng là “A device with a camera and internet.”."
+    },
+    {
+      "questionId": "a2-q085",
+      "order": 85,
+      "categoryId": "technology",
+      "prompt": "A website is not opening. What could you check?",
+      "supportVi": "Trang web không mở. Bạn có thể kiểm tra gì?",
+      "options": [
+        "Your internet connection.",
+        "The color of your shoes.",
+        "The amount of rice.",
+        "The room temperature only."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Your internet connection.”.",
+      "explanationVi": "Đáp án đúng là “Your internet connection.”."
+    },
+    {
+      "questionId": "a2-q086",
+      "order": 86,
+      "categoryId": "technology",
+      "prompt": "What does “upload a file” mean?",
+      "supportVi": "“Upload a file” nghĩa là gì?",
+      "options": [
+        "Print a file on paper.",
+        "Send a file from your device to an online service.",
+        "Delete every copy of a file.",
+        "Fold a file into a box."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Send a file from your device to an online service.”.",
+      "explanationVi": "Đáp án đúng là “Send a file from your device to an online service.”."
+    },
+    {
+      "questionId": "a2-q087",
+      "order": 87,
+      "categoryId": "technology",
+      "prompt": "This phone is lighter than my old phone. Which phone is heavier?",
+      "supportVi": "Điện thoại này nhẹ hơn điện thoại cũ. Máy nào nặng hơn?",
+      "options": [
+        "This phone.",
+        "They are both weightless.",
+        "My old phone.",
+        "The new phone is heavier."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “My old phone.”.",
+      "explanationVi": "Đáp án đúng là “My old phone.”."
+    },
+    {
+      "questionId": "a2-q088",
+      "order": 88,
+      "categoryId": "technology",
+      "prompt": "You forgot your password. What is a safe next step?",
+      "supportVi": "Bạn quên mật khẩu. Bước an toàn là gì?",
+      "options": [
+        "Ask a stranger to guess it.",
+        "Post account details online.",
+        "Use the same simple password everywhere.",
+        "Use the official password reset page."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Use the official password reset page.”.",
+      "explanationVi": "Đáp án đúng là “Use the official password reset page.”."
+    },
+    {
+      "questionId": "a2-q089",
+      "order": 89,
+      "categoryId": "technology",
+      "prompt": "What should you check before installing an app?",
+      "supportVi": "Bạn nên kiểm tra gì trước khi cài ứng dụng?",
+      "options": [
+        "That it comes from a trusted source.",
+        "That it asks for every permission.",
+        "That a pop-up promises a prize.",
+        "That it has no name."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “That it comes from a trusted source.”.",
+      "explanationVi": "Đáp án đúng là “That it comes from a trusted source.”."
+    },
+    {
+      "questionId": "a2-q090",
+      "order": 90,
+      "categoryId": "technology",
+      "prompt": "The printer has no paper. What should you do?",
+      "supportVi": "Máy in hết giấy. Bạn nên làm gì?",
+      "options": [
+        "Put the printer in water.",
+        "Add paper before printing again.",
+        "Remove the computer screen.",
+        "Press every button quickly."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Add paper before printing again.”.",
+      "explanationVi": "Đáp án đúng là “Add paper before printing again.”."
+    },
+    {
+      "questionId": "a2-q091",
+      "order": 91,
+      "categoryId": "culture",
+      "prompt": "Your friend invites you to a wedding. What is a polite reply?",
+      "supportVi": "Bạn được mời dự đám cưới. Câu trả lời lịch sự là gì?",
+      "options": [
+        "I was invited next year yesterday.",
+        "The wedding costs two meters.",
+        "Thank you for inviting me. I'd love to come.",
+        "How many invitation are you?"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “Thank you for inviting me. I'd love to come.”.",
+      "explanationVi": "Đáp án đúng là “Thank you for inviting me. I'd love to come.”."
+    },
+    {
+      "questionId": "a2-q092",
+      "order": 92,
+      "categoryId": "culture",
+      "prompt": "What is polite to do before everyone starts eating?",
+      "supportVi": "Điều gì lịch sự trước khi mọi người bắt đầu ăn?",
+      "options": [
+        "Start eating before the host arrives.",
+        "Put your shoes on the table.",
+        "Leave without saying anything.",
+        "Wait until everyone is ready."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Wait until everyone is ready.”.",
+      "explanationVi": "Đáp án đúng là “Wait until everyone is ready.”."
+    },
+    {
+      "questionId": "a2-q093",
+      "order": 93,
+      "categoryId": "culture",
+      "prompt": "Which sentence describes a festival you attended last year?",
+      "supportVi": "Câu nào kể lễ hội bạn đã tham dự năm ngoái?",
+      "options": [
+        "We watched the lantern parade last year.",
+        "We are watching it right now.",
+        "We watch it every summer.",
+        "We will watch it next year."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “We watched the lantern parade last year.”.",
+      "explanationVi": "Đáp án đúng là “We watched the lantern parade last year.”."
+    },
+    {
+      "questionId": "a2-q094",
+      "order": 94,
+      "categoryId": "culture",
+      "prompt": "You visit a quiet place of worship. What should you do?",
+      "supportVi": "Bạn đến thăm nơi thờ tự yên tĩnh. Bạn nên làm gì?",
+      "options": [
+        "Play loud music.",
+        "Speak quietly and follow the local rules.",
+        "Run through the room.",
+        "Touch everything without asking."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Speak quietly and follow the local rules.”.",
+      "explanationVi": "Đáp án đúng là “Speak quietly and follow the local rules.”."
+    },
+    {
+      "questionId": "a2-q095",
+      "order": 95,
+      "categoryId": "culture",
+      "prompt": "What is a thoughtful thing to bring when invited to dinner?",
+      "supportVi": "Bạn có thể mang món gì chu đáo khi được mời ăn tối?",
+      "options": [
+        "A loud alarm for the table.",
+        "Someone else's shoes.",
+        "A small gift for the host.",
+        "An empty plate to sell."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “A small gift for the host.”.",
+      "explanationVi": "Đáp án đúng là “A small gift for the host.”."
+    },
+    {
+      "questionId": "a2-q096",
+      "order": 96,
+      "categoryId": "culture",
+      "prompt": "Which question asks about a local custom?",
+      "supportVi": "Câu nào hỏi về phong tục địa phương?",
+      "options": [
+        "What did people usually here?",
+        "How much people are custom?",
+        "Where does the custom eat?",
+        "What do people usually do here?"
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “What do people usually do here?”.",
+      "explanationVi": "Đáp án đúng là “What do people usually do here?”."
+    },
+    {
+      "questionId": "a2-q097",
+      "order": 97,
+      "categoryId": "culture",
+      "prompt": "The celebration begins at noon. When should guests arrive?",
+      "supportVi": "Buổi lễ bắt đầu lúc trưa. Khách nên đến khi nào?",
+      "options": [
+        "Around noon or a little earlier.",
+        "At midnight the next day.",
+        "After the celebration ends.",
+        "A week later."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Around noon or a little earlier.”.",
+      "explanationVi": "Đáp án đúng là “Around noon or a little earlier.”."
+    },
+    {
+      "questionId": "a2-q098",
+      "order": 98,
+      "categoryId": "culture",
+      "prompt": "What do families often do at a graduation celebration?",
+      "supportVi": "Gia đình thường làm gì trong lễ tốt nghiệp?",
+      "options": [
+        "Take a spelling test.",
+        "Take photos together.",
+        "Wait for a dentist.",
+        "Clean a bus station."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Take photos together.”.",
+      "explanationVi": "Đáp án đúng là “Take photos together.”."
+    },
+    {
+      "questionId": "a2-q099",
+      "order": 99,
+      "categoryId": "culture",
+      "prompt": "Your host offers more food, but you are full. What can you say?",
+      "supportVi": "Chủ nhà mời thêm nhưng bạn đã no. Bạn có thể nói gì?",
+      "options": [
+        "I'm full yesterday but give me more.",
+        "How many full are you?",
+        "That was lovely, but I'm full, thank you.",
+        "The meal is opposite the bank."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “That was lovely, but I'm full, thank you.”.",
+      "explanationVi": "Đáp án đúng là “That was lovely, but I'm full, thank you.”."
+    },
+    {
+      "questionId": "a2-q100",
+      "order": 100,
+      "categoryId": "culture",
+      "prompt": "Which sentence describes a tradition that happens every year?",
+      "supportVi": "Câu nào mô tả truyền thống diễn ra mỗi năm?",
+      "options": [
+        "Our family got together last spring.",
+        "Our family is meeting right now.",
+        "Our family will meet once next year.",
+        "Our family gets together every spring."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Our family gets together every spring.”.",
+      "explanationVi": "Đáp án đúng là “Our family gets together every spring.”."
+    },
+    {
+      "questionId": "a2-q101",
+      "order": 101,
+      "categoryId": "daily",
+      "prompt": "What were you doing at eight last night?",
+      "supportVi": "Tối qua lúc tám giờ bạn đang làm gì?",
+      "options": [
+        "I was doing my homework.",
+        "I do it tomorrow.",
+        "I will doing it yesterday.",
+        "I am do it every week."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “I was doing my homework.”.",
+      "explanationVi": "Đáp án đúng là “I was doing my homework.”."
+    },
+    {
+      "questionId": "a2-q102",
+      "order": 102,
+      "categoryId": "daily",
+      "prompt": "Your appointment is at three. When should you arrive?",
+      "supportVi": "Cuộc hẹn lúc ba giờ. Bạn nên đến khi nào?",
+      "options": [
+        "At four thirty the next day.",
+        "A few minutes before three.",
+        "After the office closes.",
+        "At midnight yesterday."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “A few minutes before three.”.",
+      "explanationVi": "Đáp án đúng là “A few minutes before three.”."
+    },
+    {
+      "questionId": "a2-q103",
+      "order": 103,
+      "categoryId": "daily",
+      "prompt": "Which sentence describes a weekly chore?",
+      "supportVi": "Câu nào mô tả việc nhà hằng tuần?",
+      "options": [
+        "I did it last Saturday.",
+        "I am doing it now.",
+        "I do the laundry on Saturdays.",
+        "I will do it next Saturday."
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “I do the laundry on Saturdays.”.",
+      "explanationVi": "Đáp án đúng là “I do the laundry on Saturdays.”."
+    },
+    {
+      "questionId": "a2-q104",
+      "order": 104,
+      "categoryId": "daily",
+      "prompt": "The bus leaves in five minutes. What should you do?",
+      "supportVi": "Xe buýt khởi hành sau năm phút. Bạn nên làm gì?",
+      "options": [
+        "Wait for yesterday's bus.",
+        "Go home and miss it.",
+        "Buy a ticket next month.",
+        "Get on the bus now."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Get on the bus now.”.",
+      "explanationVi": "Đáp án đúng là “Get on the bus now.”."
+    },
+    {
+      "questionId": "a2-q105",
+      "order": 105,
+      "categoryId": "daily",
+      "prompt": "Which sentence shows a plan for tomorrow?",
+      "supportVi": "Câu nào thể hiện kế hoạch ngày mai?",
+      "options": [
+        "I'm going to meet my friend tomorrow.",
+        "I met my friend yesterday.",
+        "I meet her every Friday.",
+        "I was meeting her last week."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “I'm going to meet my friend tomorrow.”.",
+      "explanationVi": "Đáp án đúng là “I'm going to meet my friend tomorrow.”."
+    },
+    {
+      "questionId": "a2-q106",
+      "order": 106,
+      "categoryId": "daily",
+      "prompt": "You are tired because you went to bed late. What could help?",
+      "supportVi": "Bạn mệt vì ngủ muộn. Điều gì có thể giúp?",
+      "options": [
+        "Stay awake even later.",
+        "Go to bed earlier tonight.",
+        "Drink coffee at midnight.",
+        "Skip sleep for two days."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “Go to bed earlier tonight.”.",
+      "explanationVi": "Đáp án đúng là “Go to bed earlier tonight.”."
+    },
+    {
+      "questionId": "a2-q107",
+      "order": 107,
+      "categoryId": "daily",
+      "prompt": "Which question asks how often someone cooks?",
+      "supportVi": "Câu nào hỏi ai đó nấu ăn thường xuyên thế nào?",
+      "options": [
+        "How long did you cook yesterday?",
+        "How many cook the dinner?",
+        "How often do you cook dinner?",
+        "Where often is dinner?"
+      ],
+      "correctIndex": 2,
+      "explanation": "The correct answer is “How often do you cook dinner?”.",
+      "explanationVi": "Đáp án đúng là “How often do you cook dinner?”."
+    },
+    {
+      "questionId": "a2-q108",
+      "order": 108,
+      "categoryId": "daily",
+      "prompt": "You need to leave at seven thirty, and it is seven twenty. What should you do?",
+      "supportVi": "Bạn cần đi lúc 7:30, hiện là 7:20. Bạn nên làm gì?",
+      "options": [
+        "Watch a long film.",
+        "Go back to bed.",
+        "Start cooking a big dinner.",
+        "Get ready quickly."
+      ],
+      "correctIndex": 3,
+      "explanation": "The correct answer is “Get ready quickly.”.",
+      "explanationVi": "Đáp án đúng là “Get ready quickly.”."
+    },
+    {
+      "questionId": "a2-q109",
+      "order": 109,
+      "categoryId": "daily",
+      "prompt": "Which sentence is a polite request at home?",
+      "supportVi": "Câu nào là lời nhờ vả lịch sự ở nhà?",
+      "options": [
+        "Could you help me set the table, please?",
+        "You set the table last week now.",
+        "How many table should you help?",
+        "I could helped the table."
+      ],
+      "correctIndex": 0,
+      "explanation": "The correct answer is “Could you help me set the table, please?”.",
+      "explanationVi": "Đáp án đúng là “Could you help me set the table, please?”."
+    },
+    {
+      "questionId": "a2-q110",
+      "order": 110,
+      "categoryId": "daily",
+      "prompt": "You missed your usual train, so you…",
+      "supportVi": "Bạn lỡ chuyến tàu thường đi, nên bạn…",
+      "options": [
+        "take yesterday next one.",
+        "took the next one.",
+        "are took the next one.",
+        "will took it last week."
+      ],
+      "correctIndex": 1,
+      "explanation": "The correct answer is “took the next one.”.",
+      "explanationVi": "Đáp án đúng là “took the next one.”."
+    }
+  ]
+}
