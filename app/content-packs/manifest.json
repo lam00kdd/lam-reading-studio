@@ -56,6 +56,22 @@
       "levelSystemId": "HSK",
       "levelId": "HSK 2",
       "file": "./zh-hans-hsk2-core.json"
+    },
+    {
+      "packId": "vi-b2-core",
+      "title": "Tiếng Việt Bậc 2 Core Reading Pack",
+      "languageId": "vi",
+      "levelSystemId": "KNLTV-DNNN",
+      "levelId": "Bậc 2",
+      "file": "./vi-knltv-bac2-core.json"
+    },
+    {
+      "packId": "en-cefr-b1-core",
+      "title": "English B1 Core Reading Pack",
+      "languageId": "en",
+      "levelSystemId": "CEFR",
+      "levelId": "B1",
+      "file": "./en-cefr-b1-core.json"
     }
   ]
 }
