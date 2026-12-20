@@ -79,7 +79,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “They are open to negotiation but have not accepted the terms.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “They are open to negotiation but have not accepted the terms.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “They are open to negotiation but have not accepted the terms.”.",
+      "optionIpa": [
+        "rɪˈspɑnd æz ðoʊ ðə ˌdɪsəˈɡrimənt wər ˈpɝsənəl ˈræðər ðæn səbˈstænʃəl",
+        "ðeɪ ɑr ˈoʊpən tə nəˌɡoʊʃiˈeɪʃən bət hæv nɑt ækˈsɛptɪd ðə tɝmz",
+        "trit ðə rɪˈmɑrk æz ə ˈbaɪndɪŋ kəˈmɪtmənt dɪˈspaɪt ɪts ɪkˈsplɪsɪt ˌkwɑləfəˈkeɪʃən",
+        "əˈsum ðə ˈspikərz ɪnˈtɛnʃən ɪz ˈɑbviəs ænd æsk fər noʊ ˌklɛrəfəˈkeɪʃən"
+      ],
+      "optionTranslationsVi": [
+        "Đáp lại như thể bất đồng này mang tính cá nhân chứ không phải về nội dung.",
+        "Họ sẵn sàng đàm phán nhưng chưa chấp nhận các điều khoản.",
+        "Coi lời nhận xét là cam kết ràng buộc dù đã có điều kiện giới hạn rõ ràng.",
+        "Cho rằng ý định của người nói đã rõ và không cần yêu cầu làm rõ."
+      ]
     },
     {
       "questionId": "c2-q002",
@@ -95,7 +107,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Identify the qualification briefly and explain why it changes the interpretation.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Identify the qualification briefly and explain why it changes the interpretation.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Identify the qualification briefly and explain why it changes the interpretation.”.",
+      "optionIpa": [
+        "rɪˈspɑnd æz ðoʊ ðə ˌdɪsəˈɡrimənt wər ˈpɝsənəl ˈræðər ðæn səbˈstænʃəl",
+        "trit ðə rɪˈmɑrk æz ə ˈbaɪndɪŋ kəˈmɪtmənt dɪˈspaɪt ɪts ɪkˈsplɪsɪt ˌkwɑləfəˈkeɪʃən",
+        "aɪˈdɛntəˌfaɪ ðə ˌkwɑləfəˈkeɪʃən ˈbrifli ænd ɪkˈspleɪn waɪ ɪt ˈtʃeɪndʒɪz ði ɪnˌtɝprɪˈteɪʃən",
+        "əˈsum ðə ˈspikərz ɪnˈtɛnʃən ɪz ˈɑbviəs ænd æsk fər noʊ ˌklɛrəfəˈkeɪʃən"
+      ],
+      "optionTranslationsVi": [
+        "Đáp lại như thể bất đồng này mang tính cá nhân chứ không phải về nội dung.",
+        "Coi lời nhận xét là cam kết ràng buộc dù đã có điều kiện giới hạn rõ ràng.",
+        "Nêu ngắn gọn điều kiện giới hạn và giải thích vì sao nó làm thay đổi cách diễn giải.",
+        "Cho rằng ý định của người nói đã rõ và không cần yêu cầu làm rõ."
+      ]
     },
     {
       "questionId": "c2-q003",
@@ -111,7 +135,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “Check for explicit agreement and invite dissent before recording a decision.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Check for explicit agreement and invite dissent before recording a decision.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Check for explicit agreement and invite dissent before recording a decision.”.",
+      "optionIpa": [
+        "rɪˈspɑnd æz ðoʊ ðə ˌdɪsəˈɡrimənt wər ˈpɝsənəl ˈræðər ðæn səbˈstænʃəl",
+        "trit ðə rɪˈmɑrk æz ə ˈbaɪndɪŋ kəˈmɪtmənt dɪˈspaɪt ɪts ɪkˈsplɪsɪt ˌkwɑləfəˈkeɪʃən",
+        "əˈsum ðə ˈspikərz ɪnˈtɛnʃən ɪz ˈɑbviəs ænd æsk fər noʊ ˌklɛrəfəˈkeɪʃən",
+        "tʃɛk fər ɪkˈsplɪsɪt əˈɡrimənt ænd ɪnˈvaɪt dɪˈsɛnt bɪˈfɔr rɪˈkɔrdɪŋ ə dɪˈsɪʒən"
+      ],
+      "optionTranslationsVi": [
+        "Đáp lại như thể bất đồng này mang tính cá nhân chứ không phải về nội dung.",
+        "Coi lời nhận xét là cam kết ràng buộc dù đã có điều kiện giới hạn rõ ràng.",
+        "Cho rằng ý định của người nói đã rõ và không cần yêu cầu làm rõ.",
+        "Kiểm tra xem có sự đồng ý rõ ràng không và mời ý kiến phản đối trước khi ghi nhận quyết định."
+      ]
     },
     {
       "questionId": "c2-q004",
@@ -127,7 +163,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “Could we examine whether that premise holds across the cases we are considering?”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Could we examine whether that premise holds across the cases we are considering?”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Could we examine whether that premise holds across the cases we are considering?”.",
+      "optionIpa": [
+        "kʊd wi ɪɡˈzæmɪn ˈwɛðər ðæt ˈprɛmɪs hoʊldz əˈkrɔs ðə ˈkeɪsɪz wi ɑr kənˈsɪdərɪŋ",
+        "trit ðə rɪˈmɑrk æz ə ˈbaɪndɪŋ kəˈmɪtmənt dɪˈspaɪt ɪts ɪkˈsplɪsɪt ˌkwɑləfəˈkeɪʃən",
+        "əˈsum ðə ˈspikərz ɪnˈtɛnʃən ɪz ˈɑbviəs ænd æsk fər noʊ ˌklɛrəfəˈkeɪʃən",
+        "rɪˈspɑnd æz ðoʊ ðə ˌdɪsəˈɡrimənt wər ˈpɝsənəl ˈræðər ðæn səbˈstænʃəl"
+      ],
+      "optionTranslationsVi": [
+        "Ta có thể xem xét liệu tiền đề đó có đúng trong các trường hợp đang cân nhắc không?",
+        "Coi lời nhận xét là cam kết ràng buộc dù đã có điều kiện giới hạn rõ ràng.",
+        "Cho rằng ý định của người nói đã rõ và không cần yêu cầu làm rõ.",
+        "Đáp lại như thể bất đồng này mang tính cá nhân chứ không phải về nội dung."
+      ]
     },
     {
       "questionId": "c2-q005",
@@ -143,7 +191,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “The evidence points in a direction but does not settle the claim.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “The evidence points in a direction but does not settle the claim.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “The evidence points in a direction but does not settle the claim.”.",
+      "optionIpa": [
+        "trit ðə rɪˈmɑrk æz ə ˈbaɪndɪŋ kəˈmɪtmənt dɪˈspaɪt ɪts ɪkˈsplɪsɪt ˌkwɑləfəˈkeɪʃən",
+        "ði ˈɛvədəns pɔɪnts ɪn ə dɪˈrɛkʃən bət dəz nɑt ˈsɛtəl ðə kleɪm",
+        "əˈsum ðə ˈspikərz ɪnˈtɛnʃən ɪz ˈɑbviəs ænd æsk fər noʊ ˌklɛrəfəˈkeɪʃən",
+        "rɪˈspɑnd æz ðoʊ ðə ˌdɪsəˈɡrimənt wər ˈpɝsənəl ˈræðər ðæn səbˈstænʃəl"
+      ],
+      "optionTranslationsVi": [
+        "Coi lời nhận xét là cam kết ràng buộc dù đã có điều kiện giới hạn rõ ràng.",
+        "Bằng chứng gợi ý theo một hướng nhưng chưa đủ để kết luận.",
+        "Cho rằng ý định của người nói đã rõ và không cần yêu cầu làm rõ.",
+        "Đáp lại như thể bất đồng này mang tính cá nhân chứ không phải về nội dung."
+      ]
     },
     {
       "questionId": "c2-q006",
@@ -159,7 +219,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Acknowledge the substance, clarify the issue, and discuss detailed revisions afterward.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Acknowledge the substance, clarify the issue, and discuss detailed revisions afterward.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Acknowledge the substance, clarify the issue, and discuss detailed revisions afterward.”.",
+      "optionIpa": [
+        "trit ðə rɪˈmɑrk æz ə ˈbaɪndɪŋ kəˈmɪtmənt dɪˈspaɪt ɪts ɪkˈsplɪsɪt ˌkwɑləfəˈkeɪʃən",
+        "əˈsum ðə ˈspikərz ɪnˈtɛnʃən ɪz ˈɑbviəs ænd æsk fər noʊ ˌklɛrəfəˈkeɪʃən",
+        "ækˈnɑlɪdʒ ðə ˈsʌbstəns ˈklɛrəˌfaɪ ði ˈɪʃu ænd dɪˈskʌs dɪˈteɪld rɪˈvɪʒənz ˈæftərˌwərd",
+        "rɪˈspɑnd æz ðoʊ ðə ˌdɪsəˈɡrimənt wər ˈpɝsənəl ˈræðər ðæn səbˈstænʃəl"
+      ],
+      "optionTranslationsVi": [
+        "Coi lời nhận xét là cam kết ràng buộc dù đã có điều kiện giới hạn rõ ràng.",
+        "Cho rằng ý định của người nói đã rõ và không cần yêu cầu làm rõ.",
+        "Thừa nhận điểm cốt lõi, làm rõ vấn đề và trao đổi chi tiết về việc chỉnh sửa sau đó.",
+        "Đáp lại như thể bất đồng này mang tính cá nhân chứ không phải về nội dung."
+      ]
     },
     {
       "questionId": "c2-q007",
@@ -175,7 +247,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “What criteria distinguish this concept from the neighbouring terms used here?”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “What criteria distinguish this concept from the neighbouring terms used here?”."
+      "explanationVi": "Đáp án có cơ sở nhất là “What criteria distinguish this concept from the neighbouring terms used here?”.",
+      "optionIpa": [
+        "trit ðə rɪˈmɑrk æz ə ˈbaɪndɪŋ kəˈmɪtmənt dɪˈspaɪt ɪts ɪkˈsplɪsɪt ˌkwɑləfəˈkeɪʃən",
+        "əˈsum ðə ˈspikərz ɪnˈtɛnʃən ɪz ˈɑbviəs ænd æsk fər noʊ ˌklɛrəfəˈkeɪʃən",
+        "rɪˈspɑnd æz ðoʊ ðə ˌdɪsəˈɡrimənt wər ˈpɝsənəl ˈræðər ðæn səbˈstænʃəl",
+        "wʌt kraɪˈtɪriə dɪˈstɪŋɡwɪʃ ðɪs ˈkɑnsɛpt frəm ðə ˈneɪbərɪŋ tɝmz juzd hɪr"
+      ],
+      "optionTranslationsVi": [
+        "Coi lời nhận xét là cam kết ràng buộc dù đã có điều kiện giới hạn rõ ràng.",
+        "Cho rằng ý định của người nói đã rõ và không cần yêu cầu làm rõ.",
+        "Đáp lại như thể bất đồng này mang tính cá nhân chứ không phải về nội dung.",
+        "Tiêu chí nào phân biệt khái niệm này với các thuật ngữ gần nghĩa được dùng ở đây?"
+      ]
     },
     {
       "questionId": "c2-q008",
@@ -191,7 +275,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “Thank them politely without treating the remark as a commitment.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Thank them politely without treating the remark as a commitment.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Thank them politely without treating the remark as a commitment.”.",
+      "optionIpa": [
+        "θæŋk ðɛm pəˈlaɪtli wɪˈðaʊt ˈtritɪŋ ðə rɪˈmɑrk æz ə kəˈmɪtmənt",
+        "əˈsum ðə ˈspikərz ɪnˈtɛnʃən ɪz ˈɑbviəs ænd æsk fər noʊ ˌklɛrəfəˈkeɪʃən",
+        "rɪˈspɑnd æz ðoʊ ðə ˌdɪsəˈɡrimənt wər ˈpɝsənəl ˈræðər ðæn səbˈstænʃəl",
+        "trit ðə rɪˈmɑrk æz ə ˈbaɪndɪŋ kəˈmɪtmənt dɪˈspaɪt ɪts ɪkˈsplɪsɪt ˌkwɑləfəˈkeɪʃən"
+      ],
+      "optionTranslationsVi": [
+        "Lịch sự cảm ơn mà không coi lời nhận xét là một cam kết.",
+        "Cho rằng ý định của người nói đã rõ và không cần yêu cầu làm rõ.",
+        "Đáp lại như thể bất đồng này mang tính cá nhân chứ không phải về nội dung.",
+        "Coi lời nhận xét là cam kết ràng buộc dù đã có điều kiện giới hạn rõ ràng."
+      ]
     },
     {
       "questionId": "c2-q009",
@@ -207,7 +303,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “State the common ground, the unresolved premise, and the decision still pending.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “State the common ground, the unresolved premise, and the decision still pending.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “State the common ground, the unresolved premise, and the decision still pending.”.",
+      "optionIpa": [
+        "əˈsum ðə ˈspikərz ɪnˈtɛnʃən ɪz ˈɑbviəs ænd æsk fər noʊ ˌklɛrəfəˈkeɪʃən",
+        "steɪt ðə ˈkɑmən ɡraʊnd ði ʌnˈrɛzəlvd ˈprɛmɪs ænd ðə dɪˈsɪʒən stɪl ˈpɛndɪŋ",
+        "rɪˈspɑnd æz ðoʊ ðə ˌdɪsəˈɡrimənt wər ˈpɝsənəl ˈræðər ðæn səbˈstænʃəl",
+        "trit ðə rɪˈmɑrk æz ə ˈbaɪndɪŋ kəˈmɪtmənt dɪˈspaɪt ɪts ɪkˈsplɪsɪt ˌkwɑləfəˈkeɪʃən"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng ý định của người nói đã rõ và không cần yêu cầu làm rõ.",
+        "Nêu điểm chung, tiền đề chưa được giải quyết và quyết định vẫn đang chờ.",
+        "Đáp lại như thể bất đồng này mang tính cá nhân chứ không phải về nội dung.",
+        "Coi lời nhận xét là cam kết ràng buộc dù đã có điều kiện giới hạn rõ ràng."
+      ]
     },
     {
       "questionId": "c2-q010",
@@ -223,7 +331,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Express appreciation, state the conflict clearly, and suggest a realistic alternative.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Express appreciation, state the conflict clearly, and suggest a realistic alternative.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Express appreciation, state the conflict clearly, and suggest a realistic alternative.”.",
+      "optionIpa": [
+        "əˈsum ðə ˈspikərz ɪnˈtɛnʃən ɪz ˈɑbviəs ænd æsk fər noʊ ˌklɛrəfəˈkeɪʃən",
+        "rɪˈspɑnd æz ðoʊ ðə ˌdɪsəˈɡrimənt wər ˈpɝsənəl ˈræðər ðæn səbˈstænʃəl",
+        "ɪkˈsprɛs əˌpriʃiˈeɪʃən steɪt ðə ˈkɑnflɪkt ˈklɪrli ænd səˈdʒɛst ə ˌriəˈlɪstɪk ɔlˈtɝnətɪv",
+        "trit ðə rɪˈmɑrk æz ə ˈbaɪndɪŋ kəˈmɪtmənt dɪˈspaɪt ɪts ɪkˈsplɪsɪt ˌkwɑləfəˈkeɪʃən"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng ý định của người nói đã rõ và không cần yêu cầu làm rõ.",
+        "Đáp lại như thể bất đồng này mang tính cá nhân chứ không phải về nội dung.",
+        "Bày tỏ sự cảm kích, nói rõ lịch bị trùng và đề xuất phương án thay thế thực tế.",
+        "Coi lời nhận xét là cam kết ràng buộc dù đã có điều kiện giới hạn rõ ràng."
+      ]
     },
     {
       "questionId": "c2-q011",
