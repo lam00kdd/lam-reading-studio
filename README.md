@@ -30,6 +30,12 @@ Sau khi tải mã nguồn, app chạy cục bộ và không cần API, tài kho�
 
 Artifact công khai gồm HTML, CSS, JavaScript, các gói học liệu nền JSON trong `app/content-packs/` và ba logo watermark cần cho app; các hồ sơ QA, clip kiểm tra, tài liệu kiểm tra nội bộ và học liệu/prompt ngoài thư mục `app/` không được đóng gói.
 
+## Từ vựng
+
+- Trang **Từ vựng** dùng schema và kho riêng tại `app/vocabulary-packs/`; nội dung không bị nhập lẫn vào thư viện bài đọc hoặc gói ngữ pháp.
+- Manifest riêng liệt kê các gói. Gói thử nghiệm English · CEFR A1 có 48 từ/cụm từ trong 6 nhóm, IPA General American, nghĩa và ví dụ dịch tiếng Việt.
+- Trang hỗ trợ tìm kiếm, lọc, xem nghĩa/ví dụ và đánh dấu đã học cục bộ. Nội dung hiện ở trạng thái chưa rà soát chuyên môn.
+
 ## Ngữ pháp
 
 - Trang **Ngữ pháp** có kho và schema riêng trong `app/grammar-packs/`; các file này không được nạp vào thư viện bài đọc LRP.
