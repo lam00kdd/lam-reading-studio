@@ -919,7 +919,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “Consider its functional role and substitute carefully if omitting it.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Consider its functional role and substitute carefully if omitting it.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Consider its functional role and substitute carefully if omitting it.”.",
+      "optionIpa": [
+        "əˈsum ˈɑpʃənəl ɪnˈɡridiənts ˈnɛvər əˈfɛkt ði ˈaʊtˌkʌm",
+        "kənˈsɪdər ɪts ˈfʌŋkʃənəl roʊl ænd ˈsʌbstəˌtut ˈkɛrfəli ɪf əˈmɪtɪŋ ɪt",
+        "rɪˈmuv ɪt wɪˈðaʊt ˈteɪstɪŋ bɪˈkɔz ɪt ɪz ˈleɪbəld ˈɑpʃənəl",
+        "ˈdʌbəl ðə rɪtʃ ɪnˈɡridiənts ɪnˈstɛd"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng nguyên liệu tùy chọn không bao giờ ảnh hưởng đến kết quả.",
+        "Xem xét vai trò chức năng của nguyên liệu và thay thế cẩn thận nếu bỏ nó.",
+        "Bỏ nguyên liệu mà không nếm thử vì nhãn ghi là tùy chọn.",
+        "Tăng gấp đôi lượng nguyên liệu béo/ngậy thay vào đó."
+      ]
     },
     {
       "questionId": "c1-q032",
@@ -935,7 +947,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Confirm restrictions directly, verify labels, and prevent cross-contact where relevant.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Confirm restrictions directly, verify labels, and prevent cross-contact where relevant.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Confirm restrictions directly, verify labels, and prevent cross-contact where relevant.”.",
+      "optionIpa": [
+        "kənˈfɝm rɪˈstrɪkʃənz dɪˈrɛktli ˈvɛrəˌfaɪ ˈleɪbəlz ænd prɪˈvɛnt ˌkrɔsˈkɑntækt wɛr ˈrɛləvənt",
+        "rɪˈlaɪ ɑn ˈmɛməri ænd ɡɛs æt ɪnˈɡridiənt neɪmz",
+        "sɝv wʌn dɪʃ ænd æsk ɡɛsts tə rɪˈmuv wʌt ðeɪ ˈkænɑt it",
+        "əˈsum ˈdaɪəˌtɛri ˈprɛfərənsɪz ɑr ˌɪntərˈtʃeɪndʒəbəl wɪð ˈælɚdʒiz"
+      ],
+      "optionTranslationsVi": [
+        "Xác nhận trực tiếp các hạn chế ăn uống, kiểm tra nhãn và ngăn tiếp xúc chéo khi cần.",
+        "Dựa vào trí nhớ rồi đoán tên nguyên liệu.",
+        "Dọn một món và bảo khách bỏ những thứ họ không ăn được.",
+        "Cho rằng sở thích ăn uống có thể thay thế cho tình trạng dị ứng."
+      ]
     },
     {
       "questionId": "c1-q033",
@@ -951,7 +975,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Standardize measurements and train staff while checking actual outcomes.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Standardize measurements and train staff while checking actual outcomes.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Standardize measurements and train staff while checking actual outcomes.”.",
+      "optionIpa": [
+        "æsk itʃ kʊk tə ˈɛstəˌmeɪt ˈpɔrʃənz baɪ ɪnˈtuɪʃən",
+        "rɪˈdus ðə ˈmɛnju dɪˈskrɪpʃənz ænd tʃeɪndʒ ˈnʌθɪŋ ɛls",
+        "ɪnˈkris ˈpraɪsɪz tə ˈkɑmpənˌseɪt fər ˌɪnkənˈsɪstənsi",
+        "ˈstændərˌdaɪz ˈmɛʒərmənts ænd treɪn stæf waɪl ˈtʃɛkɪŋ ˈæktʃuəl ˈaʊtˌkʌmz"
+      ],
+      "optionTranslationsVi": [
+        "Nhờ mỗi đầu bếp ước lượng khẩu phần theo cảm tính.",
+        "Rút gọn mô tả món ăn và không thay đổi điều gì khác.",
+        "Tăng giá để bù cho sự thiếu nhất quán.",
+        "Chuẩn hóa cách đo, đào tạo nhân viên và kiểm tra kết quả thực tế."
+      ]
     },
     {
       "questionId": "c1-q034",
@@ -967,7 +1003,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Taste it at serving temperature and adjust before plating.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Taste it at serving temperature and adjust before plating.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Taste it at serving temperature and adjust before plating.”.",
+      "optionIpa": [
+        "rɪns ðə ˈpleɪtɪd dɪʃ ˈʌndər koʊld wɔtər",
+        "əˈsum ˈtɛmprətʃər ˈkænɑt əˈfɛkt pərˈsɛpʃən",
+        "teɪst ɪt æt ˈsɝvɪŋ ˈtɛmprətʃər ænd əˈdʒʌst bɪˈfɔr ˈpleɪtɪŋ",
+        "æd mɔr sɔlt bɪˈkɔz hit ˈɔlweɪz haɪdz ˈsɔltinəs"
+      ],
+      "optionTranslationsVi": [
+        "Rửa món đã bày ra đĩa dưới nước lạnh.",
+        "Cho rằng nhiệt độ không thể ảnh hưởng đến cảm nhận.",
+        "Nếm món ở nhiệt độ phục vụ và điều chỉnh trước khi bày đĩa.",
+        "Thêm muối vì nhiệt luôn che vị mặn."
+      ]
     },
     {
       "questionId": "c1-q035",
@@ -983,7 +1031,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “What standards, traceability, and verification support the claim?”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “What standards, traceability, and verification support the claim?”."
+      "explanationVi": "Phản hồi phù hợp nhất là “What standards, traceability, and verification support the claim?”.",
+      "optionIpa": [
+        "ɪz ðə ˈprɑdʌkt ˈpɑpjələr wɪð ˈʌðər ˈbaɪərz",
+        "wʌt ˈstændərdz ˌtreɪsəˈbɪləti ænd ˌvɛrəfəˈkeɪʃən səˈpɔrt ðə kleɪm",
+        "waɪ dəz ðə ˈleɪbəl juz ɡrin ˈkʌlərz",
+        "kæn ju rɪˈpit ðə wɝd səˈsteɪnəbəl mɔr ˈɔfən"
+      ],
+      "optionTranslationsVi": [
+        "Sản phẩm có phổ biến với người mua khác không?",
+        "Tiêu chuẩn, khả năng truy xuất và xác minh nào hỗ trợ cho tuyên bố này?",
+        "Tại sao nhãn lại dùng màu xanh?",
+        "Bạn có thể lặp lại từ “bền vững” thường xuyên hơn không?"
+      ]
     },
     {
       "questionId": "c1-q036",
@@ -999,7 +1059,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Explain the adaptation and consult people familiar with the tradition.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Explain the adaptation and consult people familiar with the tradition.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Explain the adaptation and consult people familiar with the tradition.”.",
+      "optionIpa": [
+        "ɪkˈspleɪn ði ˌædəpˈteɪʃən ænd kənˈsʌlt ˈpipəl fəˈmɪljər wɪð ðə trəˈdɪʃən",
+        "ˌriˈneɪm ɪt æz ən ˈeɪnʃənt ˈrɛsəpi frəm əˈnʌðər ˈriːdʒən",
+        "rɪˈmuv dɪˈfaɪnɪŋ ɪnˈɡridiənts ænd kleɪm ˈnʌθɪŋ tʃeɪndʒd",
+        "əˈsum ɔl ˈriːdʒənəl ˈvɝʒənz ɑr aɪˈdɛntɪkəl"
+      ],
+      "optionTranslationsVi": [
+        "Giải thích cách điều chỉnh và tham khảo người am hiểu truyền thống.",
+        "Đổi tên món thành công thức cổ xưa của vùng khác.",
+        "Bỏ nguyên liệu đặc trưng nhưng khẳng định không có gì thay đổi.",
+        "Cho rằng mọi phiên bản vùng miền đều giống nhau."
+      ]
     },
     {
       "questionId": "c1-q037",
@@ -1015,7 +1087,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Waste by type, storage conditions, demand, and preparation quantities.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Waste by type, storage conditions, demand, and preparation quantities.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Waste by type, storage conditions, demand, and preparation quantities.”.",
+      "optionIpa": [
+        "ˈoʊnli ðə ˈnʌmbər əv milz soʊld",
+        "ðə ˈkʌlər əv ðə bɪnz ænd stæf əˈpɪnjənz",
+        "ðə praɪs əv ɪnˈɡridiənts wɪˈðaʊt dɪˈspoʊzəl ˈdeɪtə",
+        "weɪst baɪ taɪp ˈstɔrɪdʒ kənˈdɪʃənz dɪˈmænd ænd ˌprɛpəˈreɪʃən ˈkwɑntətiz"
+      ],
+      "optionTranslationsVi": [
+        "Chỉ số bữa ăn đã bán.",
+        "Màu thùng rác và ý kiến nhân viên.",
+        "Giá nguyên liệu mà không có dữ liệu về đồ bỏ đi.",
+        "Lượng lãng phí theo loại, điều kiện bảo quản, nhu cầu và lượng chuẩn bị."
+      ]
     },
     {
       "questionId": "c1-q038",
@@ -1031,7 +1115,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Whisk in the ingredient gradually while controlling temperature.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Whisk in the ingredient gradually while controlling temperature.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Whisk in the ingredient gradually while controlling temperature.”.",
+      "optionIpa": [
+        "æd ɔl rɪˈmeɪnɪŋ ɪnˈɡridiənts æt wʌns",
+        "kul ɪt baɪ ˈædɪŋ aɪs wɪˈðaʊt ˈmɪksɪŋ",
+        "wɪsk ɪn ði ɪnˈɡridiənt ˈɡrædʒuəli waɪl kənˈtroʊlɪŋ ˈtɛmprətʃər",
+        "ɪnˈkris hit ˈʃɑrpli ænd stɑp ˈstɝɪŋ"
+      ],
+      "optionTranslationsVi": [
+        "Cho tất cả nguyên liệu còn lại vào cùng lúc.",
+        "Làm nguội bằng cách cho đá vào mà không khuấy.",
+        "Khuấy nguyên liệu vào từ từ trong khi kiểm soát nhiệt độ.",
+        "Tăng nhiệt mạnh rồi ngừng khuấy."
+      ]
     },
     {
       "questionId": "c1-q039",
@@ -1047,7 +1143,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “The comparison may mislead unless portions and broader nutritional context are considered.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “The comparison may mislead unless portions and broader nutritional context are considered.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “The comparison may mislead unless portions and broader nutritional context are considered.”.",
+      "optionIpa": [
+        "ði ˈɑrtɪkəl ɪz rɪˈlaɪəbəl bɪˈkɔz ɪt juzɪz ə ˈnʌmbər",
+        "ðə kəmˈpɛrəsən meɪ mɪsˈlid ənˈlɛs ˈpɔrʃənz ænd ˈbrɔdər nuˈtrɪʃənəl ˈkɑntɛkst ɑr kənˈsɪdərd",
+        "wʌn ˈnutriənt ˈɔlweɪz dɪˈtɝmɪnz ˈoʊvərˌɔl ˈkwɑləti",
+        "ˈsɝvɪŋ saɪz ɪz ɪˈrɛləvənt ɪf ðə ˈleɪbəl ɪz ˈprɪntɪd ˈklɪrli"
+      ],
+      "optionTranslationsVi": [
+        "Bài viết đáng tin vì có đưa ra một con số.",
+        "Phép so sánh có thể gây hiểu nhầm nếu không xét khẩu phần và bối cảnh dinh dưỡng rộng hơn.",
+        "Một chất dinh dưỡng luôn quyết định chất lượng tổng thể.",
+        "Khẩu phần không quan trọng nếu nhãn được in rõ."
+      ]
     },
     {
       "questionId": "c1-q040",
@@ -1063,7 +1171,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “The comment is ambiguous; ask gently if anything could be improved.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “The comment is ambiguous; ask gently if anything could be improved.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “The comment is ambiguous; ask gently if anything could be improved.”.",
+      "optionIpa": [
+        "ðə ˈkɑmɛnt ɪz æmˈbɪɡjuəs æsk ˈdʒɛntli ɪf ˈɛniˌθɪŋ kʊd bi ɪmˈpruvd",
+        "ðeɪ ˈdɛfənətli lʌvd ðə dɪʃ",
+        "ðeɪ ɑr ˈbiɪŋ rud ænd dɪˈzɝv ˈkrɪtɪˌsɪzəm",
+        "ðeɪ ɑr ˈæskɪŋ fər ə ˈlɑrdʒər ˈsɝvɪŋ"
+      ],
+      "optionTranslationsVi": [
+        "Lời nhận xét mơ hồ; hãy nhẹ nhàng hỏi có điều gì cần cải thiện không.",
+        "Họ chắc chắn rất thích món ăn.",
+        "Họ thô lỗ và đáng bị chỉ trích.",
+        "Họ đang xin thêm một phần lớn hơn."
+      ]
     },
     {
       "questionId": "c1-q041",
