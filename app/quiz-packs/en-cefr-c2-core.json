@@ -2319,7 +2319,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “Group-specific error rates and consequences, not only the aggregate score.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Group-specific error rates and consequences, not only the aggregate score.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Group-specific error rates and consequences, not only the aggregate score.”.",
+      "optionIpa": [
+        "ɪˈreɪz ˌdɪsəˈɡrimənt tə kriˈeɪt ə ˈfɔlsi ˈjunəˌfaɪd əˈkaʊnt",
+        "ɡrup spəˈsɪfɪk ˈɛrər reɪts ænd ˈkɑnsəˌkwɛnsɪz nɑt ˈoʊnli ði ˈæɡrɪɡət skɔr",
+        "əˈsum ə ˈsɪŋɡəl əˈθɔrəti kæn dɪˈfaɪn ə ˈvɛrid ˈpræktɪs fər ˈɛvriˌwʌn",
+        "trit trænsˈleɪʃən æz wɝd ˌsʌbstəˈtuʃən wɪˈðaʊt ˌpræɡˈmætɪk ˈminɪŋ"
+      ],
+      "optionTranslationsVi": [
+        "Xóa bỏ bất đồng để tạo ra một bản tường thuật thống nhất giả tạo.",
+        "Tỷ lệ lỗi và hệ quả theo từng nhóm cụ thể, không chỉ điểm tổng hợp.",
+        "Cho rằng một cơ quan duy nhất có thể định nghĩa một tập quán đa dạng cho tất cả mọi người.",
+        "Coi dịch thuật là thay thế từ mà không xét nghĩa dụng học."
+      ]
     },
     {
       "questionId": "c2-q082",
@@ -2335,7 +2347,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “The proxy may reproduce disparate effects despite the omission.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “The proxy may reproduce disparate effects despite the omission.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “The proxy may reproduce disparate effects despite the omission.”.",
+      "optionIpa": [
+        "ɪˈreɪz ˌdɪsəˈɡrimənt tə kriˈeɪt ə ˈfɔlsi ˈjunəˌfaɪd əˈkaʊnt",
+        "əˈsum ə ˈsɪŋɡəl əˈθɔrəti kæn dɪˈfaɪn ə ˈvɛrid ˈpræktɪs fər ˈɛvriˌwʌn",
+        "ðə ˈprɑksi meɪ ˌriːprəˈdus ˈdɪspərət ɪˈfɛkts dɪˈspaɪt ði əˈmɪʃən",
+        "trit trænsˈleɪʃən æz wɝd ˌsʌbstəˈtuʃən wɪˈðaʊt ˌpræɡˈmætɪk ˈminɪŋ"
+      ],
+      "optionTranslationsVi": [
+        "Xóa bỏ bất đồng để tạo ra một bản tường thuật thống nhất giả tạo.",
+        "Cho rằng một cơ quan duy nhất có thể định nghĩa một tập quán đa dạng cho tất cả mọi người.",
+        "Chỉ số đại diện có thể tái tạo tác động chênh lệch dù đã bỏ yếu tố đó.",
+        "Coi dịch thuật là thay thế từ mà không xét nghĩa dụng học."
+      ]
     },
     {
       "questionId": "c2-q083",
@@ -2351,7 +2375,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “Whether explanations are faithful to the decision process and useful to affected users.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Whether explanations are faithful to the decision process and useful to affected users.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Whether explanations are faithful to the decision process and useful to affected users.”.",
+      "optionIpa": [
+        "ɪˈreɪz ˌdɪsəˈɡrimənt tə kriˈeɪt ə ˈfɔlsi ˈjunəˌfaɪd əˈkaʊnt",
+        "əˈsum ə ˈsɪŋɡəl əˈθɔrəti kæn dɪˈfaɪn ə ˈvɛrid ˈpræktɪs fər ˈɛvriˌwʌn",
+        "trit trænsˈleɪʃən æz wɝd ˌsʌbstəˈtuʃən wɪˈðaʊt ˌpræɡˈmætɪk ˈminɪŋ",
+        "ˈwɛðər ˌɛkspləˈneɪʃənz ɑr ˈfeɪθfəl tə ðə dɪˈsɪʒən ˈprɑsɛs ænd ˈjusfəl tə əˈfɛktɪd ˈjuzərz"
+      ],
+      "optionTranslationsVi": [
+        "Xóa bỏ bất đồng để tạo ra một bản tường thuật thống nhất giả tạo.",
+        "Cho rằng một cơ quan duy nhất có thể định nghĩa một tập quán đa dạng cho tất cả mọi người.",
+        "Coi dịch thuật là thay thế từ mà không xét nghĩa dụng học.",
+        "Liệu lời giải thích có phản ánh đúng quy trình ra quyết định và hữu ích cho người chịu ảnh hưởng không?"
+      ]
     },
     {
       "questionId": "c2-q084",
@@ -2367,7 +2403,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “Warning and remediation support versus enabling exploitation prematurely.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Warning and remediation support versus enabling exploitation prematurely.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Warning and remediation support versus enabling exploitation prematurely.”.",
+      "optionIpa": [
+        "ˈwɔrnɪŋ ænd rɪˌmidiˈeɪʃən səˈpɔrt ˈvɝsəs ɪˈneɪbəlɪŋ ˌɛksplɔɪˈteɪʃən ˌpriːməˈtʊrli",
+        "əˈsum ə ˈsɪŋɡəl əˈθɔrəti kæn dɪˈfaɪn ə ˈvɛrid ˈpræktɪs fər ˈɛvriˌwʌn",
+        "trit trænsˈleɪʃən æz wɝd ˌsʌbstəˈtuʃən wɪˈðaʊt ˌpræɡˈmætɪk ˈminɪŋ",
+        "ɪˈreɪz ˌdɪsəˈɡrimənt tə kriˈeɪt ə ˈfɔlsi ˈjunəˌfaɪd əˈkaʊnt"
+      ],
+      "optionTranslationsVi": [
+        "Hỗ trợ cảnh báo và khắc phục so với nguy cơ tạo điều kiện khai thác quá sớm.",
+        "Cho rằng một cơ quan duy nhất có thể định nghĩa một tập quán đa dạng cho tất cả mọi người.",
+        "Coi dịch thuật là thay thế từ mà không xét nghĩa dụng học.",
+        "Xóa bỏ bất đồng để tạo ra một bản tường thuật thống nhất giả tạo."
+      ]
     },
     {
       "questionId": "c2-q085",
@@ -2383,7 +2431,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “Monitor distribution shift and deployment performance with fallback procedures.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Monitor distribution shift and deployment performance with fallback procedures.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Monitor distribution shift and deployment performance with fallback procedures.”.",
+      "optionIpa": [
+        "əˈsum ə ˈsɪŋɡəl əˈθɔrəti kæn dɪˈfaɪn ə ˈvɛrid ˈpræktɪs fər ˈɛvriˌwʌn",
+        "ˈmɑnɪtər ˌdɪstrɪˈbjuʃən ʃɪft ænd dɪˈplɔɪmənt pərˈfɔrməns wɪð ˈfɔlˌbæk prəˈsidʒərz",
+        "trit trænsˈleɪʃən æz wɝd ˌsʌbstəˈtuʃən wɪˈðaʊt ˌpræɡˈmætɪk ˈminɪŋ",
+        "ɪˈreɪz ˌdɪsəˈɡrimənt tə kriˈeɪt ə ˈfɔlsi ˈjunəˌfaɪd əˈkaʊnt"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng một cơ quan duy nhất có thể định nghĩa một tập quán đa dạng cho tất cả mọi người.",
+        "Theo dõi thay đổi phân phối và hiệu suất sau triển khai, kèm quy trình dự phòng.",
+        "Coi dịch thuật là thay thế từ mà không xét nghĩa dụng học.",
+        "Xóa bỏ bất đồng để tạo ra một bản tường thuật thống nhất giả tạo."
+      ]
     },
     {
       "questionId": "c2-q086",
@@ -2399,7 +2459,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Least privilege and purpose limitation: request access when the feature needs it.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Least privilege and purpose limitation: request access when the feature needs it.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Least privilege and purpose limitation: request access when the feature needs it.”.",
+      "optionIpa": [
+        "əˈsum ə ˈsɪŋɡəl əˈθɔrəti kæn dɪˈfaɪn ə ˈvɛrid ˈpræktɪs fər ˈɛvriˌwʌn",
+        "trit trænsˈleɪʃən æz wɝd ˌsʌbstəˈtuʃən wɪˈðaʊt ˌpræɡˈmætɪk ˈminɪŋ",
+        "list ˈprɪvəlɪdʒ ænd ˈpɝpəs ˌlɪməˈteɪʃən rɪˈkwɛst ˈæksɛs wɛn ðə ˈfitʃər nidz ɪt",
+        "ɪˈreɪz ˌdɪsəˈɡrimənt tə kriˈeɪt ə ˈfɔlsi ˈjunəˌfaɪd əˈkaʊnt"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng một cơ quan duy nhất có thể định nghĩa một tập quán đa dạng cho tất cả mọi người.",
+        "Coi dịch thuật là thay thế từ mà không xét nghĩa dụng học.",
+        "Nguyên tắc quyền tối thiểu và giới hạn mục đích: chỉ xin quyền truy cập khi tính năng cần.",
+        "Xóa bỏ bất đồng để tạo ra một bản tường thuật thống nhất giả tạo."
+      ]
     },
     {
       "questionId": "c2-q087",
@@ -2415,7 +2487,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “Meaningful review, clear reasons, correction paths, and accountable oversight.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Meaningful review, clear reasons, correction paths, and accountable oversight.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Meaningful review, clear reasons, correction paths, and accountable oversight.”.",
+      "optionIpa": [
+        "əˈsum ə ˈsɪŋɡəl əˈθɔrəti kæn dɪˈfaɪn ə ˈvɛrid ˈpræktɪs fər ˈɛvriˌwʌn",
+        "trit trænsˈleɪʃən æz wɝd ˌsʌbstəˈtuʃən wɪˈðaʊt ˌpræɡˈmætɪk ˈminɪŋ",
+        "ɪˈreɪz ˌdɪsəˈɡrimənt tə kriˈeɪt ə ˈfɔlsi ˈjunəˌfaɪd əˈkaʊnt",
+        "ˈminɪŋfəl rɪˈvju klɪr ˈrizənz kəˈrɛkʃən pæðz ænd əˈkaʊntəbəl ˈoʊvərˌsaɪt"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng một cơ quan duy nhất có thể định nghĩa một tập quán đa dạng cho tất cả mọi người.",
+        "Coi dịch thuật là thay thế từ mà không xét nghĩa dụng học.",
+        "Xóa bỏ bất đồng để tạo ra một bản tường thuật thống nhất giả tạo.",
+        "Rà soát có ý nghĩa, lý do rõ ràng, con đường sửa sai và giám sát có trách nhiệm."
+      ]
     },
     {
       "questionId": "c2-q088",
@@ -2431,7 +2515,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “Dependency review, testing, monitoring, and a rollback plan.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Dependency review, testing, monitoring, and a rollback plan.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Dependency review, testing, monitoring, and a rollback plan.”.",
+      "optionIpa": [
+        "dɪˈpɛndənsi rɪˈvju ˈtɛstɪŋ ˈmɑnɪtərɪŋ ænd ə roʊlˈbæk plæn",
+        "trit trænsˈleɪʃən æz wɝd ˌsʌbstəˈtuʃən wɪˈðaʊt ˌpræɡˈmætɪk ˈminɪŋ",
+        "ɪˈreɪz ˌdɪsəˈɡrimənt tə kriˈeɪt ə ˈfɔlsi ˈjunəˌfaɪd əˈkaʊnt",
+        "əˈsum ə ˈsɪŋɡəl əˈθɔrəti kæn dɪˈfaɪn ə ˈvɛrid ˈpræktɪs fər ˈɛvriˌwʌn"
+      ],
+      "optionTranslationsVi": [
+        "Rà soát phụ thuộc, kiểm thử, theo dõi và có kế hoạch quay lui.",
+        "Coi dịch thuật là thay thế từ mà không xét nghĩa dụng học.",
+        "Xóa bỏ bất đồng để tạo ra một bản tường thuật thống nhất giả tạo.",
+        "Cho rằng một cơ quan duy nhất có thể định nghĩa một tập quán đa dạng cho tất cả mọi người."
+      ]
     },
     {
       "questionId": "c2-q089",
@@ -2447,7 +2543,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “Volume does not compensate for missing representation relevant to impact.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Volume does not compensate for missing representation relevant to impact.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Volume does not compensate for missing representation relevant to impact.”.",
+      "optionIpa": [
+        "trit trænsˈleɪʃən æz wɝd ˌsʌbstəˈtuʃən wɪˈðaʊt ˌpræɡˈmætɪk ˈminɪŋ",
+        "ˈvɑljum dəz nɑt ˈkɑmpənˌseɪt fər ˈmɪsɪŋ ˌrɛprɪzɛnˈteɪʃən ˈrɛləvənt tə ˈɪmpækt",
+        "ɪˈreɪz ˌdɪsəˈɡrimənt tə kriˈeɪt ə ˈfɔlsi ˈjunəˌfaɪd əˈkaʊnt",
+        "əˈsum ə ˈsɪŋɡəl əˈθɔrəti kæn dɪˈfaɪn ə ˈvɛrid ˈpræktɪs fər ˈɛvriˌwʌn"
+      ],
+      "optionTranslationsVi": [
+        "Coi dịch thuật là thay thế từ mà không xét nghĩa dụng học.",
+        "Số lượng không thể bù cho việc thiếu đại diện có liên quan đến tác động.",
+        "Xóa bỏ bất đồng để tạo ra một bản tường thuật thống nhất giả tạo.",
+        "Cho rằng một cơ quan duy nhất có thể định nghĩa một tập quán đa dạng cho tất cả mọi người."
+      ]
     },
     {
       "questionId": "c2-q090",
@@ -2463,7 +2571,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Balance evaluation across accuracy, harms, and the task’s intended outcomes.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Balance evaluation across accuracy, harms, and the task’s intended outcomes.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Balance evaluation across accuracy, harms, and the task’s intended outcomes.”.",
+      "optionIpa": [
+        "trit trænsˈleɪʃən æz wɝd ˌsʌbstəˈtuʃən wɪˈðaʊt ˌpræɡˈmætɪk ˈminɪŋ",
+        "ɪˈreɪz ˌdɪsəˈɡrimənt tə kriˈeɪt ə ˈfɔlsi ˈjunəˌfaɪd əˈkaʊnt",
+        "ˈbæləns ɪˌvæljuˈeɪʃən əˈkrɔs ˈækjərəsi hɑrmz ænd ðə tæskɪz ɪnˈtɛndɪd ˈaʊtˌkʌmz",
+        "əˈsum ə ˈsɪŋɡəl əˈθɔrəti kæn dɪˈfaɪn ə ˈvɛrid ˈpræktɪs fər ˈɛvriˌwʌn"
+      ],
+      "optionTranslationsVi": [
+        "Coi dịch thuật là thay thế từ mà không xét nghĩa dụng học.",
+        "Xóa bỏ bất đồng để tạo ra một bản tường thuật thống nhất giả tạo.",
+        "Cân bằng đánh giá giữa độ chính xác, tác hại và kết quả dự kiến của nhiệm vụ.",
+        "Cho rằng một cơ quan duy nhất có thể định nghĩa một tập quán đa dạng cho tất cả mọi người."
+      ]
     },
     {
       "questionId": "c2-q091",
