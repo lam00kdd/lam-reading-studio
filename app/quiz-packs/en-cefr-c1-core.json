@@ -79,7 +79,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “They may be signalling reservations about whether it is realistic.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “They may be signalling reservations about whether it is realistic.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “They may be signalling reservations about whether it is realistic.”.",
+      "optionIpa": [
+        "ðeɪ hæv ˌʌnɪˈkwɪvəkəli ɛnˈdɔrst ˈɛvri ˈdiːteɪl",
+        "ðeɪ ɑr ˈæskɪŋ ju tə stɑp ˈspiːkɪŋ ɪˈmiːdiətli",
+        "ðeɪ hæv kənˈfɝmd ðə ˈprɑpəˌzəl ɪz ɪnɪkˈspɛnsɪv",
+        "ðeɪ meɪ bi ˈsɪɡnəlɪŋ rɪˈzɝveɪʃənz əˈbaʊt ˈwɛðər ɪt ɪz ˌriəˈlɪstɪk"
+      ],
+      "optionTranslationsVi": [
+        "Họ đã hoàn toàn tán thành mọi chi tiết.",
+        "Họ đang yêu cầu bạn ngừng nói ngay lập tức.",
+        "Họ đã xác nhận đề xuất này không tốn kém.",
+        "Có thể họ đang ngầm bày tỏ băn khoăn về tính thực tế của đề xuất."
+      ]
     },
     {
       "questionId": "c1-q002",
@@ -95,7 +107,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Might we test that assumption against the latest figures before deciding?”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Might we test that assumption against the latest figures before deciding?”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Might we test that assumption against the latest figures before deciding?”.",
+      "optionIpa": [
+        "aɪ wɪl əkˈsɛpt ɪt ɔlˈðoʊ aɪ noʊ ɪt ɪz fɔls",
+        "ðɛr ɪz noʊ pɔɪnt ɪn ɪɡˈzæmənɪŋ ðə ˈfɪɡjɚz",
+        "maɪt wi tɛst ðæt əˈsʌmpʃən əˈɡɛnst ðə ˈleɪtəst ˈfɪɡjɚz bɪˈfɔr dɪˈsaɪdɪŋ",
+        "ðæt əˈsʌmpʃən ɪz rɪˈdɪkjələs ænd ʃʊd bi drɑpt"
+      ],
+      "optionTranslationsVi": [
+        "Tôi sẽ chấp nhận việc đó, dù biết nó sai.",
+        "Không có ích gì khi xem xét các số liệu.",
+        "Ta có thể đối chiếu giả định đó với số liệu mới nhất trước khi quyết định không?",
+        "Giả định đó thật vô lý và nên bị loại bỏ."
+      ]
     },
     {
       "questionId": "c1-q003",
@@ -111,7 +135,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “I’d like to hear the rest of Priya’s point before we move on.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “I’d like to hear the rest of Priya’s point before we move on.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “I’d like to hear the rest of Priya’s point before we move on.”.",
+      "optionIpa": [
+        "ðə ˈpɝsən ˈspiːkɪŋ ˈlaʊdəst ʃʊd dɪˈsaɪd",
+        "aɪd laɪk tə hɪr ðə rɛst əv ˈpriːjəz pɔɪnt bɪˈfɔr wi muv ɑn",
+        "wi hæv hɝd ɪˈnʌf frəm ˈpriːjə fər təˈdeɪ",
+        "lɛts ɛnd ðə dɪˈskʌʃən bɪˈkɔz ˈpipəl ˌdɪsəˈɡri"
+      ],
+      "optionTranslationsVi": [
+        "Người nói to nhất nên là người quyết định.",
+        "Tôi muốn nghe Priya trình bày hết ý trước khi chúng ta chuyển sang việc khác.",
+        "Hôm nay chúng ta đã nghe Priya đủ rồi.",
+        "Hãy kết thúc thảo luận vì mọi người bất đồng."
+      ]
     },
     {
       "questionId": "c1-q004",
@@ -127,7 +163,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “It’s an honour to meet you; I’ve followed your work on regional cooperation.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “It’s an honour to meet you; I’ve followed your work on regional cooperation.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “It’s an honour to meet you; I’ve followed your work on regional cooperation.”.",
+      "optionIpa": [
+        "ɪts ən ˈɑnər tə mit ju aɪv ˈfɑloʊd jʊr wɝk ɑn ˈriːdʒənəl koʊˌɑpəˈreɪʃən",
+        "heɪ aɪv sin jʊr stʌf əˈraʊnd",
+        "ju mʌst tɛl mi ˈɛvriˌθɪŋ əˈbaʊt jʊr kəˈrɪr",
+        "aɪ doʊnt ˈjuːʒuəli mit ˈpipəl ɪn jʊr pəˈzɪʃən"
+      ],
+      "optionTranslationsVi": [
+        "Rất vinh dự được gặp ông/bà; tôi đã theo dõi công việc của ông/bà về hợp tác khu vực.",
+        "Chào, tôi thấy mấy thứ bạn làm ở đâu đó rồi.",
+        "Bạn phải kể cho tôi mọi điều về sự nghiệp của bạn.",
+        "Tôi thường không gặp những người ở vị trí như bạn."
+      ]
     },
     {
       "questionId": "c1-q005",
@@ -143,7 +191,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Whether the conclusion is logically supported by the preceding point.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Whether the conclusion is logically supported by the preceding point.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Whether the conclusion is logically supported by the preceding point.”.",
+      "optionIpa": [
+        "ˈwɛðər ðə ˈmitɪŋ hæz ɔlˈrɛdi ˈfɪnɪʃt",
+        "ˈwɛðər ðə rɪˈpɔrt juzɪz ðə kəˈrɛkt fɑnt",
+        "ˈwɛðər ðeɪ ɑr pərˈmɪtɪd tə liv ði ˈɔfɪs",
+        "ˈwɛðər ðə kənˈkluːʒən ɪz ˈlɑdʒɪkli səˈpɔrtɪd baɪ ðə prɪˈsidɪŋ pɔɪnt"
+      ],
+      "optionTranslationsVi": [
+        "Liệu cuộc họp đã kết thúc chưa.",
+        "Liệu báo cáo có dùng đúng phông chữ không.",
+        "Liệu họ có được phép rời văn phòng không.",
+        "Liệu kết luận có được luận điểm trước đó hỗ trợ một cách hợp lý không."
+      ]
     },
     {
       "questionId": "c1-q006",
@@ -159,7 +219,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “I think we should pause here and return to this once we’ve considered the details.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “I think we should pause here and return to this once we’ve considered the details.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “I think we should pause here and return to this once we’ve considered the details.”.",
+      "optionIpa": [
+        "aɪ wɪl liv bɪˈfɔr ˈɛniˌwʌn kæn ˌdɪsəˈɡri wɪð mi",
+        "ðɛr ɪz ˈnʌθɪŋ mɔr tə seɪ ænd noʊ nid tə ˌriˈvɪzɪt ɪt",
+        "aɪ θɪŋk wi ʃʊd pɔz hɪr ænd rɪˈtɝn tə ðɪs wʌns wiv kənˈsɪdərd ðə ˈdiːteɪlz",
+        "ðɪs ɪz ˈɡoʊɪŋ ˈnoʊˌwɛr soʊ aɪm dʌn wɪð ju"
+      ],
+      "optionTranslationsVi": [
+        "Tôi sẽ rời đi trước khi bất kỳ ai có thể bất đồng với tôi.",
+        "Không còn gì để nói và cũng không cần xem xét lại.",
+        "Tôi nghĩ chúng ta nên tạm dừng ở đây và quay lại sau khi đã cân nhắc các chi tiết.",
+        "Việc này chẳng đi đến đâu, vậy tôi không muốn dính dáng đến bạn nữa."
+      ]
     },
     {
       "questionId": "c1-q007",
@@ -175,7 +247,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “Could you specify the measure and time period behind that comparison?”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Could you specify the measure and time period behind that comparison?”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Could you specify the measure and time period behind that comparison?”.",
+      "optionIpa": [
+        "wʊd ju rɪˈpit ði ɪnˈtaɪər ˌprɛzənˈteɪʃən frəm ðə bɪˈɡɪnɪŋ",
+        "kʊd ju ˈspɛsəˌfaɪ ðə ˈmɛʒər ænd taɪm ˈpɪriəd bɪˈhaɪnd ðæt kəmˈpɛrəsən",
+        "waɪ dɪd ju juz ə veɪɡ freɪz ɪn jʊr tɔk",
+        "kæn wi əˈsum ði ɪmˈpruvmənt wəz ɪˈnɔrməs"
+      ],
+      "optionTranslationsVi": [
+        "Bạn có thể trình bày lại toàn bộ bài thuyết trình từ đầu không?",
+        "Bạn có thể nêu rõ phép đo và khoảng thời gian làm căn cứ cho sự so sánh đó không?",
+        "Tại sao bạn lại dùng một cụm từ mơ hồ trong bài nói?",
+        "Chúng ta có thể cho rằng mức cải thiện là rất lớn không?"
+      ]
     },
     {
       "questionId": "c1-q008",
@@ -191,7 +275,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “I remember it differently; could we compare what each of us recalls?”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “I remember it differently; could we compare what each of us recalls?”."
+      "explanationVi": "Phản hồi phù hợp nhất là “I remember it differently; could we compare what each of us recalls?”.",
+      "optionIpa": [
+        "aɪ rɪˈmɛmbər ɪt ˈdɪfrəntli kʊd wi kəmˈpɛr wʌt itʃ əv ʌs rɪˈkɔlz",
+        "ju ˈɔlweɪz ɪnˈvɛnt θɪŋz wɛn ju ɑr ʌpˈsɛt",
+        "maɪ ˈvɝʒən mʌst bi raɪt bɪˈkɔz aɪ æm ˈsɝtən",
+        "lɛts ˈnɛvər dɪˈskʌs wʌt ˈhæpənd əˈɡɛn"
+      ],
+      "optionTranslationsVi": [
+        "Tôi nhớ sự việc khác; chúng ta có thể so sánh những gì mỗi người nhớ không?",
+        "Bạn luôn bịa chuyện khi buồn.",
+        "Phiên bản của tôi hẳn phải đúng vì tôi chắc chắn.",
+        "Chúng ta đừng bao giờ nhắc lại chuyện đã xảy ra."
+      ]
     },
     {
       "questionId": "c1-q009",
@@ -207,7 +303,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Thank you; could you point me to the section you think needs the most attention?”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Thank you; could you point me to the section you think needs the most attention?”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Thank you; could you point me to the section you think needs the most attention?”.",
+      "optionIpa": [
+        "ju ʃʊd hæv kɛpt ðæt əˈpɪnjən tə jʊrˈsɛlf",
+        "aɪ rɪˈdʒɛkt ɔl ˈkrɪtɪˌsɪzəm ənˈlɛs ɪt ɪz ˈpraɪvət",
+        "jʊr oʊn wɝk ɪz ˈprɑbəbli wɝs ðæn maɪn",
+        "θæŋk ju kʊd ju pɔɪnt mi tə ðə ˈsɛkʃən ju θɪŋk nidz ðə moʊst əˈtɛnʃən"
+      ],
+      "optionTranslationsVi": [
+        "Lẽ ra bạn nên giữ ý kiến đó cho riêng mình.",
+        "Tôi bác bỏ mọi lời phê bình trừ khi được nói riêng.",
+        "Công việc của bạn có lẽ còn tệ hơn của tôi.",
+        "Cảm ơn; bạn có thể chỉ cho tôi phần nào cần được chú ý nhất không?"
+      ]
     },
     {
       "questionId": "c1-q010",
@@ -223,7 +331,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Which criterion should carry the most weight in making this choice?”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Which criterion should carry the most weight in making this choice?”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Which criterion should carry the most weight in making this choice?”.",
+      "optionIpa": [
+        "kæn wi kip boʊθ ˈtʃɔɪsɪz ˈoʊpən ɪnˈdɛfənətli",
+        "hu wʊd laɪk tə spik ðə ˈlɔŋɡəst əˈbaʊt ðɪs",
+        "wɪtʃ kraɪˈtɪriən ʃʊd ˈkɛri ðə moʊst weɪt ɪn ˈmeɪkɪŋ ðɪs tʃɔɪs",
+        "wɪtʃ ˈɑpʃən saʊndz mɔr ɪkˈsaɪtɪŋ æt fɝst ɡlæns"
+      ],
+      "optionTranslationsVi": [
+        "Ta có thể cứ để ngỏ cả hai lựa chọn mãi không?",
+        "Ai muốn nói lâu nhất về chuyện này?",
+        "Tiêu chí nào nên được đặt trọng số cao nhất khi đưa ra lựa chọn này?",
+        "Thoạt nhìn, lựa chọn nào có vẻ thú vị hơn?"
+      ]
     },
     {
       "questionId": "c1-q011",
