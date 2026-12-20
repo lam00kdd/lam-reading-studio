@@ -1199,7 +1199,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “Aggregate efficiency may conceal unequal distribution of benefits and burdens.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Aggregate efficiency may conceal unequal distribution of benefits and burdens.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Aggregate efficiency may conceal unequal distribution of benefits and burdens.”.",
+      "optionIpa": [
+        "kaʊnt ˈbɛnəfɪts waɪl ˈlivɪŋ dɪˈspləst kɔsts ʌnˈmɛʒərd",
+        "ˈæɡrɪɡət ɪˈfɪʃənsi meɪ kənˈsil ˌʌnˈikwəl ˌdɪstrɪˈbjuʃən əv ˈbɛnəfɪts ænd ˈbɝdənz",
+        "ˈtʃɪtiˌwaɪd ˈævərɪdʒ əz səˈfɪʃənt ˈɛvədəns əˈbaʊt ˈɛvri ˈdɪstrɪkt",
+        "əˈsum ə ˈleɪbəl rɪˈmeɪnz ˈækjərət æz kənˈdɪʃənz tʃeɪndʒ"
+      ],
+      "optionTranslationsVi": [
+        "Đếm lợi ích nhưng không đo lường các chi phí bị chuyển sang nơi khác.",
+        "Hiệu quả tổng hợp có thể che giấu sự phân bổ không đồng đều về lợi ích và gánh nặng.",
+        "Coi mức trung bình toàn thành phố là bằng chứng đủ cho mọi khu vực.",
+        "Cho rằng nhãn vẫn chính xác khi điều kiện thay đổi."
+      ]
     },
     {
       "questionId": "c2-q042",
@@ -1215,7 +1227,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Verify the full route and identify a step-free alternative before travelling.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Verify the full route and identify a step-free alternative before travelling.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Verify the full route and identify a step-free alternative before travelling.”.",
+      "optionIpa": [
+        "kaʊnt ˈbɛnəfɪts waɪl ˈlivɪŋ dɪˈspləst kɔsts ʌnˈmɛʒərd",
+        "ˈtʃɪtiˌwaɪd ˈævərɪdʒ əz səˈfɪʃənt ˈɛvədəns əˈbaʊt ˈɛvri ˈdɪstrɪkt",
+        "ˈvɛrəˌfaɪ ðə fʊl rut ænd aɪˈdɛntəˌfaɪ ə stɛpˈfri ɔlˈtɝnətɪv bɪˈfɔr ˈtrævəlɪŋ",
+        "əˈsum ə ˈleɪbəl rɪˈmeɪnz ˈækjərət æz kənˈdɪʃənz tʃeɪndʒ"
+      ],
+      "optionTranslationsVi": [
+        "Đếm lợi ích nhưng không đo lường các chi phí bị chuyển sang nơi khác.",
+        "Coi mức trung bình toàn thành phố là bằng chứng đủ cho mọi khu vực.",
+        "Xác minh toàn tuyến và xác định phương án không bậc thang trước khi đi.",
+        "Cho rằng nhãn vẫn chính xác khi điều kiện thay đổi."
+      ]
     },
     {
       "questionId": "c2-q043",
@@ -1231,7 +1255,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “Visitor capacity, conservation needs, local livelihoods, and community authority.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Visitor capacity, conservation needs, local livelihoods, and community authority.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Visitor capacity, conservation needs, local livelihoods, and community authority.”.",
+      "optionIpa": [
+        "kaʊnt ˈbɛnəfɪts waɪl ˈlivɪŋ dɪˈspləst kɔsts ʌnˈmɛʒərd",
+        "ˈtʃɪtiˌwaɪd ˈævərɪdʒ əz səˈfɪʃənt ˈɛvədəns əˈbaʊt ˈɛvri ˈdɪstrɪkt",
+        "əˈsum ə ˈleɪbəl rɪˈmeɪnz ˈækjərət æz kənˈdɪʃənz tʃeɪndʒ",
+        "ˈvɪzɪtər kəˈpæsəti ˌkɑnsərˈveɪʃən nidz ˈloʊkəl ˈlaɪvliˌhʊdz ænd kəˈmjunəti əˈθɔrəti"
+      ],
+      "optionTranslationsVi": [
+        "Đếm lợi ích nhưng không đo lường các chi phí bị chuyển sang nơi khác.",
+        "Coi mức trung bình toàn thành phố là bằng chứng đủ cho mọi khu vực.",
+        "Cho rằng nhãn vẫn chính xác khi điều kiện thay đổi.",
+        "Sức chứa khách tham quan, nhu cầu bảo tồn, sinh kế địa phương và thẩm quyền cộng đồng."
+      ]
     },
     {
       "questionId": "c2-q044",
@@ -1247,7 +1283,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “As an estimate conditional on current assumptions, not a guarantee.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “As an estimate conditional on current assumptions, not a guarantee.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “As an estimate conditional on current assumptions, not a guarantee.”.",
+      "optionIpa": [
+        "æz ən ˈɛstəˌmət kənˈdɪʃənəl ɑn ˈkɝənt əˈsʌmpʃənz nɑt ə ˌɡærənˈti",
+        "ˈtʃɪtiˌwaɪd ˈævərɪdʒ əz səˈfɪʃənt ˈɛvədəns əˈbaʊt ˈɛvri ˈdɪstrɪkt",
+        "əˈsum ə ˈleɪbəl rɪˈmeɪnz ˈækjərət æz kənˈdɪʃənz tʃeɪndʒ",
+        "kaʊnt ˈbɛnəfɪts waɪl ˈlivɪŋ dɪˈspləst kɔsts ʌnˈmɛʒərd"
+      ],
+      "optionTranslationsVi": [
+        "Là ước tính dựa trên các giả định hiện tại, không phải sự đảm bảo.",
+        "Coi mức trung bình toàn thành phố là bằng chứng đủ cho mọi khu vực.",
+        "Cho rằng nhãn vẫn chính xác khi điều kiện thay đổi.",
+        "Đếm lợi ích nhưng không đo lường các chi phí bị chuyển sang nơi khác."
+      ]
     },
     {
       "questionId": "c2-q045",
@@ -1263,7 +1311,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “Who receives the revenue, who bears the costs, and how effects change over time.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Who receives the revenue, who bears the costs, and how effects change over time.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Who receives the revenue, who bears the costs, and how effects change over time.”.",
+      "optionIpa": [
+        "ˈtʃɪtiˌwaɪd ˈævərɪdʒ əz səˈfɪʃənt ˈɛvədəns əˈbaʊt ˈɛvri ˈdɪstrɪkt",
+        "hu rɪˈsivz ðə ˈrɛvəˌnu hu bɛrz ðə kɔsts ænd haʊ ɪˈfɛkts tʃeɪndʒ ˈoʊvər taɪm",
+        "əˈsum ə ˈleɪbəl rɪˈmeɪnz ˈækjərət æz kənˈdɪʃənz tʃeɪndʒ",
+        "kaʊnt ˈbɛnəfɪts waɪl ˈlivɪŋ dɪˈspləst kɔsts ʌnˈmɛʒərd"
+      ],
+      "optionTranslationsVi": [
+        "Coi mức trung bình toàn thành phố là bằng chứng đủ cho mọi khu vực.",
+        "Ai nhận doanh thu, ai chịu chi phí và tác động thay đổi thế nào theo thời gian.",
+        "Cho rằng nhãn vẫn chính xác khi điều kiện thay đổi.",
+        "Đếm lợi ích nhưng không đo lường các chi phí bị chuyển sang nơi khác."
+      ]
     },
     {
       "questionId": "c2-q046",
@@ -1279,7 +1339,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Accessibility includes reliable information access as well as physical entry.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Accessibility includes reliable information access as well as physical entry.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Accessibility includes reliable information access as well as physical entry.”.",
+      "optionIpa": [
+        "ˈtʃɪtiˌwaɪd ˈævərɪdʒ əz səˈfɪʃənt ˈɛvədəns əˈbaʊt ˈɛvri ˈdɪstrɪkt",
+        "əˈsum ə ˈleɪbəl rɪˈmeɪnz ˈækjərət æz kənˈdɪʃənz tʃeɪndʒ",
+        "ækˌsɛsəˈbɪləti ɪnˈkludz rɪˈlaɪəbəl ˌɪnfərˈmeɪʃən ˈæksɛs æz wɛl æz ˈfɪzɪkəl ˈɛntri",
+        "kaʊnt ˈbɛnəfɪts waɪl ˈlivɪŋ dɪˈspləst kɔsts ʌnˈmɛʒərd"
+      ],
+      "optionTranslationsVi": [
+        "Coi mức trung bình toàn thành phố là bằng chứng đủ cho mọi khu vực.",
+        "Cho rằng nhãn vẫn chính xác khi điều kiện thay đổi.",
+        "Khả năng tiếp cận bao gồm thông tin đáng tin cậy cũng như lối vào vật lý.",
+        "Đếm lợi ích nhưng không đo lường các chi phí bị chuyển sang nơi khác."
+      ]
     },
     {
       "questionId": "c2-q047",
@@ -1295,7 +1367,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “Network-wide effects on safety, access, emissions, and distribution.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Network-wide effects on safety, access, emissions, and distribution.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Network-wide effects on safety, access, emissions, and distribution.”.",
+      "optionIpa": [
+        "ˈtʃɪtiˌwaɪd ˈævərɪdʒ əz səˈfɪʃənt ˈɛvədəns əˈbaʊt ˈɛvri ˈdɪstrɪkt",
+        "əˈsum ə ˈleɪbəl rɪˈmeɪnz ˈækjərət æz kənˈdɪʃənz tʃeɪndʒ",
+        "kaʊnt ˈbɛnəfɪts waɪl ˈlivɪŋ dɪˈspləst kɔsts ʌnˈmɛʒərd",
+        "ˈnɛtˌwɝk waɪd ɪˈfɛkts ɑn ˈseɪfti ˈæksɛs ɪˈmɪʃənz ænd ˌdɪstrɪˈbjuʃən"
+      ],
+      "optionTranslationsVi": [
+        "Coi mức trung bình toàn thành phố là bằng chứng đủ cho mọi khu vực.",
+        "Cho rằng nhãn vẫn chính xác khi điều kiện thay đổi.",
+        "Đếm lợi ích nhưng không đo lường các chi phí bị chuyển sang nơi khác.",
+        "Ảnh hưởng trên toàn mạng lưới đến an toàn, tiếp cận, phát thải và phân bổ."
+      ]
     },
     {
       "questionId": "c2-q048",
@@ -1311,7 +1395,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “Timely updates and verified alternatives for changing conditions.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Timely updates and verified alternatives for changing conditions.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Timely updates and verified alternatives for changing conditions.”.",
+      "optionIpa": [
+        "ˈtaɪmli ˈʌpˌdeɪts ænd ˈvɛrəˌfaɪd ɔlˈtɝnətɪvz fər ˈtʃeɪndʒɪŋ kənˈdɪʃənz",
+        "əˈsum ə ˈleɪbəl rɪˈmeɪnz ˈækjərət æz kənˈdɪʃənz tʃeɪndʒ",
+        "kaʊnt ˈbɛnəfɪts waɪl ˈlivɪŋ dɪˈspləst kɔsts ʌnˈmɛʒərd",
+        "ˈtʃɪtiˌwaɪd ˈævərɪdʒ əz səˈfɪʃənt ˈɛvədəns əˈbaʊt ˈɛvri ˈdɪstrɪkt"
+      ],
+      "optionTranslationsVi": [
+        "Cập nhật kịp thời và phương án thay thế đã xác minh khi điều kiện thay đổi.",
+        "Cho rằng nhãn vẫn chính xác khi điều kiện thay đổi.",
+        "Đếm lợi ích nhưng không đo lường các chi phí bị chuyển sang nơi khác.",
+        "Coi mức trung bình toàn thành phố là bằng chứng đủ cho mọi khu vực."
+      ]
     },
     {
       "questionId": "c2-q049",
@@ -1327,7 +1423,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “Low opposition may reflect access barriers rather than broad consent.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Low opposition may reflect access barriers rather than broad consent.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Low opposition may reflect access barriers rather than broad consent.”.",
+      "optionIpa": [
+        "əˈsum ə ˈleɪbəl rɪˈmeɪnz ˈækjərət æz kənˈdɪʃənz tʃeɪndʒ",
+        "loʊ ˌɑpəˈzɪʃən meɪ rɪˈflɛkt ˈæksɛs ˈbæriərz ˈræðər ðæn brɔd kənˈsɛnt",
+        "kaʊnt ˈbɛnəfɪts waɪl ˈlivɪŋ dɪˈspləst kɔsts ʌnˈmɛʒərd",
+        "ˈtʃɪtiˌwaɪd ˈævərɪdʒ əz səˈfɪʃənt ˈɛvədəns əˈbaʊt ˈɛvri ˈdɪstrɪkt"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng nhãn vẫn chính xác khi điều kiện thay đổi.",
+        "Mức phản đối thấp có thể phản ánh rào cản tiếp cận thay vì sự đồng thuận rộng rãi.",
+        "Đếm lợi ích nhưng không đo lường các chi phí bị chuyển sang nơi khác.",
+        "Coi mức trung bình toàn thành phố là bằng chứng đủ cho mọi khu vực."
+      ]
     },
     {
       "questionId": "c2-q050",
@@ -1343,7 +1451,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Compare who benefits, who bears residual risk, and whether harm is reduced or displaced.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Compare who benefits, who bears residual risk, and whether harm is reduced or displaced.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Compare who benefits, who bears residual risk, and whether harm is reduced or displaced.”.",
+      "optionIpa": [
+        "əˈsum ə ˈleɪbəl rɪˈmeɪnz ˈækjərət æz kənˈdɪʃənz tʃeɪndʒ",
+        "kaʊnt ˈbɛnəfɪts waɪl ˈlivɪŋ dɪˈspləst kɔsts ʌnˈmɛʒərd",
+        "kəmˈpɛr hu ˈbɛnəˌfɪts hu bɛrz rɪˈzɪdʒuəl rɪsk ænd ˈwɛðər hɑrm ɪz rɪˈdust ɔr dɪˈspləst",
+        "ˈtʃɪtiˌwaɪd ˈævərɪdʒ əz səˈfɪʃənt ˈɛvədəns əˈbaʊt ˈɛvri ˈdɪstrɪkt"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng nhãn vẫn chính xác khi điều kiện thay đổi.",
+        "Đếm lợi ích nhưng không đo lường các chi phí bị chuyển sang nơi khác.",
+        "So sánh ai được lợi, ai chịu rủi ro còn lại và liệu tác hại được giảm hay chỉ chuyển đi.",
+        "Coi mức trung bình toàn thành phố là bằng chứng đủ cho mọi khu vực."
+      ]
     },
     {
       "questionId": "c2-q051",
