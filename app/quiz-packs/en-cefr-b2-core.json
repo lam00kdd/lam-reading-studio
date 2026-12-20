@@ -79,7 +79,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Could you explain which part concerns you most? I’d like to address it.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Could you explain which part concerns you most? I’d like to address it.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Could you explain which part concerns you most? I’d like to address it.”.",
+      "optionIpa": [
+        "/aɪ wɪl ɪɡˈnɔːr jʊr ˈkɑːmɛnts frəm naʊ ɑːn/",
+        "/kʊd ju ɪkˈspleɪn wɪtʃ pɑːrt kənˈsɜːrnz ju moʊst? aɪd laɪk tə əˈdrɛs ɪt/",
+        "/ðæt ɪz ˈɑːbviəsli ə ˈpɔɪntləs əbˈdʒɛkʃən/",
+        "/ju ʃʊd hæv əˈɡriːd bɪˈfɔːr ðə ˈmiːtɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Từ giờ tôi sẽ phớt lờ những lời nhận xét của bạn.",
+        "Bạn có thể giải thích phần nào khiến bạn lo ngại nhất không? Tôi muốn giải quyết điều đó.",
+        "Đó rõ ràng là một ý kiến phản đối vô ích.",
+        "Lẽ ra bạn nên đồng ý trước cuộc họp."
+      ]
     },
     {
       "questionId": "b2-q002",
@@ -95,7 +107,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “They still have reservations and may need more evidence.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “They still have reservations and may need more evidence.”."
+      "explanationVi": "Đáp án phù hợp nhất là “They still have reservations and may need more evidence.”.",
+      "optionIpa": [
+        "/ðeɪ rɪˈfjuːz tə dɪˈskʌs ðə plæn əˈɡɛn/",
+        "/ðeɪ hæv fərˈɡɑːtn wʌt ðə plæn ɪz/",
+        "/ðeɪ stɪl hæv rɪˈzɜːrvˈeɪʃənz ænd meɪ niːd mɔːr ˈɛvɪdəns/",
+        "/ðeɪ hæv əˈpruːvd ˈɛvri ˈdiːteɪl/"
+      ],
+      "optionTranslationsVi": [
+        "Họ từ chối thảo luận lại kế hoạch.",
+        "Họ đã quên kế hoạch là gì.",
+        "Họ vẫn còn băn khoăn và có thể cần thêm bằng chứng.",
+        "Họ đã chấp thuận mọi chi tiết."
+      ]
     },
     {
       "questionId": "b2-q003",
@@ -111,7 +135,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “I see your point, although I wonder whether we should also consider…”.",
-      "explanationVi": "Đáp án phù hợp nhất là “I see your point, although I wonder whether we should also consider…”."
+      "explanationVi": "Đáp án phù hợp nhất là “I see your point, although I wonder whether we should also consider…”.",
+      "optionIpa": [
+        "/ju ɑːr kəmˈpliːtli rɔːŋ əˈbaʊt ðɪs/",
+        "/ðæt aɪˈdiːə meɪks noʊ sɛns æt ɔːl/",
+        "/aɪ doʊnt kɛr wʌt ju θɪŋk/",
+        "/aɪ siː jʊr pɔɪnt, ɔːlˈðoʊ aɪ ˈwʌndər ˈwɛðər wi ʃʊd ˈɔːlsoʊ kənˈsɪdər/"
+      ],
+      "optionTranslationsVi": [
+        "Bạn hoàn toàn sai về việc này.",
+        "Ý tưởng đó hoàn toàn vô lý.",
+        "Tôi không quan tâm bạn nghĩ gì.",
+        "Tôi hiểu ý bạn, dù tôi tự hỏi liệu chúng ta cũng nên cân nhắc…"
+      ]
     },
     {
       "questionId": "b2-q004",
@@ -127,7 +163,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “It’s a pleasure to meet you; I’ve read your recent work on urban design.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “It’s a pleasure to meet you; I’ve read your recent work on urban design.”."
+      "explanationVi": "Đáp án phù hợp nhất là “It’s a pleasure to meet you; I’ve read your recent work on urban design.”.",
+      "optionIpa": [
+        "/ɪts ə ˈplɛʒər tə miːt ju; aɪv rɛd jʊr ˈriːsənt wɜːrk ɑːn ˈɜːrbən dɪˈzaɪn/",
+        "/aɪ noʊ ɔːl jʊr ˈriːsɜːrtʃ ɔːlˈrɛdi, soʊ ðɪs ɪz ˌʌnˈnɛsəˌsɛri/",
+        "/ju mʌst tɛl mi ˈɛvriˌθɪŋ ju noʊ raɪt naʊ/",
+        "/aɪ hæv ˈnɛvər mɛt ən ɪmˈpɔːrtənt ˈpɜːrsən bɪˈfɔːr/"
+      ],
+      "optionTranslationsVi": [
+        "Rất vui được gặp bạn; tôi đã đọc công trình gần đây của bạn về thiết kế đô thị.",
+        "Tôi đã biết hết nghiên cứu của bạn rồi, nên việc này không cần thiết.",
+        "Ngay bây giờ bạn phải kể cho tôi mọi điều bạn biết.",
+        "Trước đây tôi chưa từng gặp một người quan trọng."
+      ]
     },
     {
       "questionId": "b2-q005",
@@ -143,7 +191,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Clarify your meaning calmly and invite them to ask questions.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Clarify your meaning calmly and invite them to ask questions.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Clarify your meaning calmly and invite them to ask questions.”.",
+      "optionIpa": [
+        "/rɪˈpiːt ðə seɪm ˈsɛntəns ˈlaʊdər/",
+        "/ˈklærəˌfaɪ jʊr ˈmiːnɪŋ ˈkɑːmli ænd ɪnˈvaɪt ðɛm tə æsk ˈkwɛstʃənz/",
+        "/tɛl ðɛm ðeɪ ʃʊd hæv ˈlɪsənd mɔːr ˈkɛrfəli/",
+        "/tʃeɪndʒ ðə ˈsʌbdʒɛkt wɪˈðaʊt ˌɛkspləˈneɪʃən/"
+      ],
+      "optionTranslationsVi": [
+        "Hãy lặp lại cùng một câu to hơn.",
+        "Hãy bình tĩnh làm rõ ý của bạn và mời họ đặt câu hỏi.",
+        "Hãy nói họ lẽ ra nên lắng nghe kỹ hơn.",
+        "Đổi chủ đề mà không giải thích."
+      ]
     },
     {
       "questionId": "b2-q006",
@@ -159,7 +219,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “I’ve enjoyed speaking with you. I’m afraid I need to get to my next meeting.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “I’ve enjoyed speaking with you. I’m afraid I need to get to my next meeting.”."
+      "explanationVi": "Đáp án phù hợp nhất là “I’ve enjoyed speaking with you. I’m afraid I need to get to my next meeting.”.",
+      "optionIpa": [
+        "/aɪm ˈbɔːrd, soʊ aɪl ɡoʊ naʊ/",
+        "/wi ʃʊd ˈnɛvər spiːk əˈɡɛn/",
+        "/aɪv ɪnˈdʒɔɪd ˈspiːkɪŋ wɪð ju. aɪm əˈfreɪd aɪ niːd tə ɡɛt tə maɪ nɛkst ˈmiːtɪŋ/",
+        "/ju hæv tɔːkt lɔːŋ ɪˈnʌf; aɪm ˈliːvɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Tôi chán rồi, nên giờ tôi đi đây.",
+        "Chúng ta không nên nói chuyện với nhau nữa.",
+        "Tôi rất vui khi trò chuyện với bạn. E rằng tôi phải đến cuộc họp tiếp theo.",
+        "Bạn nói đủ lâu rồi; tôi đi đây."
+      ]
     },
     {
       "questionId": "b2-q007",
@@ -175,7 +247,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Could you clarify how the second stage will be evaluated?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Could you clarify how the second stage will be evaluated?”."
+      "explanationVi": "Đáp án phù hợp nhất là “Could you clarify how the second stage will be evaluated?”.",
+      "optionIpa": [
+        "/waɪ ˈdɪdənt ju meɪk ðə hoʊl ˌprɛzənˈteɪʃən ˈsɪmplər/",
+        "/aɪ dɪd nɑːt ˌʌndərˈstænd ˈɛnɪˌθɪŋ ju sɛd/",
+        "/kæn ju rɪˈpiːt ði ɪnˈtaɪər ˌprɛzənˈteɪʃən/",
+        "/kʊd ju ˈklærəˌfaɪ haʊ ðə ˈsɛkənd steɪdʒ wɪl bi ɪˈvæljuˌeɪtɪd/"
+      ],
+      "optionTranslationsVi": [
+        "Sao bạn không làm toàn bộ bài thuyết trình đơn giản hơn?",
+        "Tôi chẳng hiểu điều gì bạn đã nói.",
+        "Bạn có thể trình bày lại toàn bộ bài thuyết trình không?",
+        "Bạn có thể làm rõ giai đoạn hai sẽ được đánh giá như thế nào không?"
+      ]
     },
     {
       "questionId": "b2-q008",
@@ -191,7 +275,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “So, we’ll test the smaller version first and review the results next Friday.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “So, we’ll test the smaller version first and review the results next Friday.”."
+      "explanationVi": "Đáp án phù hợp nhất là “So, we’ll test the smaller version first and review the results next Friday.”.",
+      "optionIpa": [
+        "/soʊ, wiːl tɛst ðə ˈsmɔːlər ˈvɜːrʒən fɜːrst ænd rɪˈvju ðə rɪˈzʌlts nɛkst ˈfraɪdeɪ/",
+        "/ˈnoʊˌbɑːdi hæz ˈɛni aɪˈdiːəz, soʊ aɪ wɪl dɪˈsaɪd ˈɛvriˌθɪŋ/",
+        "/wi dɪˈskʌst ˈsɛvrəl θɪŋz ænd ðæts ɔːl/",
+        "/lɛts fərˈɡɛt ðə ˌkɑːnvərˈseɪʃən ænd stɑːrt ˈoʊvər/"
+      ],
+      "optionTranslationsVi": [
+        "Vậy chúng ta sẽ thử phiên bản nhỏ hơn trước và xem lại kết quả vào thứ Sáu tới.",
+        "Không ai có ý kiến, nên tôi sẽ quyết định mọi việc.",
+        "Chúng tôi đã bàn vài việc và chỉ có vậy.",
+        "Hãy quên cuộc trò chuyện đó và bắt đầu lại."
+      ]
     },
     {
       "questionId": "b2-q009",
@@ -207,7 +303,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “You’re welcome. I’m glad we could work it out.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “You’re welcome. I’m glad we could work it out.”."
+      "explanationVi": "Đáp án phù hợp nhất là “You’re welcome. I’m glad we could work it out.”.",
+      "optionIpa": [
+        "/aɪ wɪl ˈoʊnli hɛlp ju ɪf ju peɪ mi/",
+        "/jʊr ˈwɛlkəm. aɪm ɡlæd wi kʊd wɜːrk ɪt aʊt/",
+        "/ju oʊ mi ə lɑːrdʒ ˈfeɪvər naʊ/",
+        "/ɪt wəz ˈnʌθɪŋ, ænd ju ʃʊd nɑːt ˈmɛnʃən ɪt/"
+      ],
+      "optionTranslationsVi": [
+        "Tôi chỉ giúp bạn nếu bạn trả tiền cho tôi.",
+        "Không có gì. Tôi mừng vì chúng ta đã giải quyết được việc đó.",
+        "Giờ bạn nợ tôi một ân huệ lớn.",
+        "Chẳng có gì đâu, bạn không cần nhắc đến."
+      ]
     },
     {
       "questionId": "b2-q010",
@@ -223,7 +331,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Would you be able to send me the report by the end of today?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Would you be able to send me the report by the end of today?”."
+      "explanationVi": "Đáp án phù hợp nhất là “Would you be able to send me the report by the end of today?”.",
+      "optionIpa": [
+        "/waɪ hæv ju nɑːt sɛnt ðə rɪˈpɔːrt jɛt/",
+        "/ðə rɪˈpɔːrt ɪz jʊrz tə sɛnd wɛnˈɛvər ju wɑːnt/",
+        "/wʊd ju bi ˈeɪbəl tə sɛnd mi ðə rɪˈpɔːrt baɪ ði ɛnd əv təˈdeɪ/",
+        "/ju mʌst sɛnd ðə rɪˈpɔːrt ɪˈmiːdiətli/"
+      ],
+      "optionTranslationsVi": [
+        "Sao bạn vẫn chưa gửi báo cáo?",
+        "Báo cáo là việc của bạn, muốn gửi lúc nào cũng được.",
+        "Bạn có thể gửi báo cáo cho tôi trước khi hết hôm nay không?",
+        "Bạn phải gửi báo cáo ngay lập tức."
+      ]
     },
     {
       "questionId": "b2-q011",
@@ -239,7 +359,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “I’m sorry; would you like to talk about it or take your mind off it?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “I’m sorry; would you like to talk about it or take your mind off it?”."
+      "explanationVi": "Đáp án phù hợp nhất là “I’m sorry; would you like to talk about it or take your mind off it?”.",
+      "optionIpa": [
+        "/ju ʃʊd stɑːp əˈplaɪɪŋ fər dʒɑːbz/",
+        "/æt liːst ju dɪd nɑːt hæv tə muːv/",
+        "/aɪ nu ju wʊd nɑːt ɡɛt ɪt/",
+        "/aɪm ˈsɑːri; wʊd ju laɪk tə tɔːk əˈbaʊt ɪt ɔːr teɪk jʊr maɪnd əˈfɪt/"
+      ],
+      "optionTranslationsVi": [
+        "Bạn nên ngừng ứng tuyển việc làm.",
+        "Ít nhất bạn đã không phải chuyển nhà.",
+        "Tôi biết bạn sẽ không đạt được việc đó.",
+        "Tôi rất tiếc; bạn muốn nói về chuyện đó hay làm việc gì để khuây khỏa?"
+      ]
     },
     {
       "questionId": "b2-q012",
@@ -255,7 +387,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Ask what kind of support would be most helpful to them.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Ask what kind of support would be most helpful to them.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Ask what kind of support would be most helpful to them.”.",
+      "optionIpa": [
+        "/æsk wʌt kaɪnd əv səˈpɔːrt wʊd bi moʊst ˈhɛlpfəl tə ðɛm/",
+        "/meɪk ðə dɪˈsɪʒən fər ðɛm streɪt əˈweɪ/",
+        "/tɛl ðə hoʊl ˈfæməli bɪˈfɔːr ˈlɪsənɪŋ/",
+        "/ɪkˈspleɪn waɪ ðɛr ˈfiːlɪŋz ɑːr ʌnˈriːzənəbəl/"
+      ],
+      "optionTranslationsVi": [
+        "Hãy hỏi xem sự hỗ trợ nào sẽ hữu ích nhất cho họ.",
+        "Quyết định thay họ ngay lập tức.",
+        "Kể với cả gia đình trước khi lắng nghe.",
+        "Giải thích vì sao cảm xúc của họ là vô lý."
+      ]
     },
     {
       "questionId": "b2-q013",
@@ -271,7 +415,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “I can stay with them on Saturday if you’d like a few hours to rest.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “I can stay with them on Saturday if you’d like a few hours to rest.”."
+      "explanationVi": "Đáp án phù hợp nhất là “I can stay with them on Saturday if you’d like a few hours to rest.”.",
+      "optionIpa": [
+        "/traɪ nɑːt tə θɪŋk əˈbaʊt ɪt ˌɛniˈmɔːr/",
+        "/aɪ kæn steɪ wɪð ðɛm ɑːn ˈsætərdeɪ ɪf ju laɪk ə fju ˈaʊərz tə rɛst/",
+        "/ju ʃʊd ˈmænɪdʒ ˈbɛtər wɪˈðaʊt ˈæskɪŋ fər hɛlp/",
+        "/aɪ wɪl tɛl ju wʌt ju hæv bɪn ˈduːɪŋ rɔːŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Cố đừng nghĩ về chuyện đó nữa.",
+        "Nếu bạn muốn nghỉ vài giờ, thứ Bảy tôi có thể ở cùng họ.",
+        "Bạn nên tự xoay xở tốt hơn mà không cần nhờ giúp đỡ.",
+        "Tôi sẽ nói cho bạn biết bạn đã làm sai điều gì."
+      ]
     },
     {
       "questionId": "b2-q014",
@@ -287,7 +443,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Compare each person’s limits and agree on costs before booking.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Compare each person’s limits and agree on costs before booking.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Compare each person’s limits and agree on costs before booking.”.",
+      "optionIpa": [
+        "/bʊk fɜːrst ænd dɪˈskʌs ðə praɪs ˈæftərwərd/",
+        "/əˈvɔɪd dɪˈskʌsɪŋ ˈmʌni ənˈtɪl ðə trɪp ɛndz/",
+        "/kəmˈpɛr iːtʃ ˈpɜːrsənz ˈlɪmɪts ænd əˈɡriː ɑːn kɔːsts bɪˈfɔːr ˈbʊkɪŋ/",
+        "/lɛt ðə ˈpɜːrsən wɪð mɔːr ˈmʌni tʃuːz ˈɛvriˌθɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Cứ đặt chỗ trước rồi bàn giá sau.",
+        "Tránh bàn chuyện tiền bạc cho đến khi chuyến đi kết thúc.",
+        "So sánh giới hạn của mỗi người và thống nhất chi phí trước khi đặt.",
+        "Để người có nhiều tiền hơn chọn mọi thứ."
+      ]
     },
     {
       "questionId": "b2-q015",
@@ -303,7 +471,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “I understand work is busy, but can we choose a time you can realistically keep?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “I understand work is busy, but can we choose a time you can realistically keep?”."
+      "explanationVi": "Đáp án phù hợp nhất là “I understand work is busy, but can we choose a time you can realistically keep?”.",
+      "optionIpa": [
+        "/ju ˈklɪrli du nɑːt ˈvælju ɑːr ˈfrɛndʃɪp/",
+        "/aɪ wɪl ˈkænsəl ˈɛvri plæn frəm naʊ ɑːn/",
+        "/jʊr dʒɑːb ɪz nɑːt ɪmˈpɔːrtənt, soʊ stɑːp ˈduːɪŋ ɪt/",
+        "/aɪ ˌʌndərˈstænd wɜːrk ɪz ˈbɪzi, bət kæn wi tʃuːz ə taɪm ju kæn ˈriːəlɪstɪkli kiːp/"
+      ],
+      "optionTranslationsVi": [
+        "Rõ ràng bạn không coi trọng tình bạn của chúng ta.",
+        "Từ giờ tôi sẽ hủy mọi kế hoạch.",
+        "Công việc của bạn không quan trọng, vậy nên hãy nghỉ đi.",
+        "Tôi hiểu bạn bận việc, nhưng ta chọn thời điểm mà bạn thực sự có thể sắp xếp nhé?"
+      ]
     },
     {
       "questionId": "b2-q016",
@@ -319,7 +499,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Keep it confidential unless they agree to involve someone else.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Keep it confidential unless they agree to involve someone else.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Keep it confidential unless they agree to involve someone else.”.",
+      "optionIpa": [
+        "/kiːp ɪt ˌkɑːnfɪˈdɛnʃəl ənˈlɛs ðeɪ əˈɡriː tə ɪnˈvɑːlv ˈsʌmˌwʌn ɛls/",
+        "/ʃɛr ɪt wɪð ˈrɛlətɪvz soʊ ðeɪ kæn ˈdʒʌdʒ ðə ˌsɪtʃuˈeɪʃən/",
+        "/poʊst ən əˈnɑːnəməs ˈvɜːrʒən ˌɑːnˈlaɪn/",
+        "/brɪŋ ɪt ʌp æz ə dʒoʊk æt ˈdɪnər/"
+      ],
+      "optionTranslationsVi": [
+        "Giữ kín việc đó trừ khi họ đồng ý để người khác tham gia.",
+        "Chia sẻ với họ hàng để họ phán xét tình hình.",
+        "Đăng một phiên bản ẩn danh lên mạng.",
+        "Đem chuyện đó ra đùa trong bữa tối."
+      ]
     },
     {
       "questionId": "b2-q017",
@@ -335,7 +527,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Discuss the possible benefits and challenges, then let them decide.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Discuss the possible benefits and challenges, then let them decide.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Discuss the possible benefits and challenges, then let them decide.”.",
+      "optionIpa": [
+        "/tʃuːz ə ˈsɪti fər ðɛm wɪˈðaʊt ˈæskɪŋ/",
+        "/dɪˈskʌs ðə ˈpɑːsəbəl ˈbɛnəfɪts ænd ˈtʃælɪndʒɪz, ðɛn lɛt ðɛm dɪˈsaɪd/",
+        "/tɛl ðɛm tə muːv bɪˈkɔːz ju prɪˈfɜːr ðæt ˈkʌntri/",
+        "/ɪnˈsɪst ðæt ˈmuːvɪŋ ɪz ˈɔːlweɪz ə mɪˈsteɪk/"
+      ],
+      "optionTranslationsVi": [
+        "Chọn thành phố thay họ mà không hỏi.",
+        "Thảo luận lợi ích và khó khăn có thể có, rồi để họ quyết định.",
+        "Bảo họ chuyển đi vì bạn thích đất nước đó.",
+        "Khăng khăng rằng chuyển nhà lúc nào cũng là sai lầm."
+      ]
     },
     {
       "questionId": "b2-q018",
@@ -351,7 +555,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Contact them promptly, explain the situation, and offer a realistic alternative.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Contact them promptly, explain the situation, and offer a realistic alternative.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Contact them promptly, explain the situation, and offer a realistic alternative.”.",
+      "optionIpa": [
+        "/prɪˈtɛnd ju ˈnɛvər meɪd ðə ˈprɑːmɪs/",
+        "/tɛl ðɛm ðə muːv ɪz nɑːt jʊr rɪˌspɑːnsəˈbɪləti/",
+        "/ˈkɑːntækt ðɛm ˈprɑːmptli, ɪkˈspleɪn ðə ˌsɪtʃuˈeɪʃən, ænd ˈɔːfər ə ˌriːəlɪstɪk ɔːlˈtɜːrnətɪv/",
+        "/du nɑːt ʃoʊ ʌp ænd weɪt fər ðɛm tə æsk/"
+      ],
+      "optionTranslationsVi": [
+        "Giả vờ như bạn chưa từng hứa.",
+        "Nói với họ việc chuyển đi không phải trách nhiệm của bạn.",
+        "Liên hệ sớm, giải thích tình hình và đề xuất phương án thay thế thực tế.",
+        "Đừng đến rồi chờ họ hỏi."
+      ]
     },
     {
       "questionId": "b2-q019",
@@ -367,7 +583,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Congratulate them sincerely and reflect privately on your own goals.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Congratulate them sincerely and reflect privately on your own goals.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Congratulate them sincerely and reflect privately on your own goals.”.",
+      "optionIpa": [
+        "/ˌʌndərˈmaɪn ðɛr əˈtʃiːvmənt ɪn frʌnt əv ˈʌðərz/",
+        "/əˈvɔɪd ðɛm ənˈtɪl ðɛr səkˈsɛs feɪdz/",
+        "/kleɪm ðæt ðɛr səkˈsɛs wəz ˈoʊnli lʌk/",
+        "/kənˈɡrætʃəˌleɪt ðɛm sɪnˈsɪrli ænd rɪˈflɛkt ˈpraɪvətli ɑːn jʊr oʊn ɡoʊlz/"
+      ],
+      "optionTranslationsVi": [
+        "Hạ thấp thành tựu của họ trước mặt người khác.",
+        "Tránh mặt họ cho đến khi thành công của họ phai nhạt.",
+        "Cho rằng thành công của họ chỉ là may mắn.",
+        "Chân thành chúc mừng họ và tự suy ngẫm về mục tiêu của mình."
+      ]
     },
     {
       "questionId": "b2-q020",
@@ -383,7 +611,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Listen to what the tradition means to each side and look for a compromise.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Listen to what the tradition means to each side and look for a compromise.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Listen to what the tradition means to each side and look for a compromise.”.",
+      "optionIpa": [
+        "/ˈlɪsən tə wʌt ðə trəˈdɪʃən miːnz tə iːtʃ saɪd ænd lʊk fər ə ˈkɑːmprəˌmaɪz/",
+        "/æsk wʌn saɪd tə stɑːp ˈkɛrɪŋ əˈbaʊt ɪt/",
+        "/ˈkænsəl ˈɛvri ˈfæməli ˈɡæðərɪŋ ˈpɜːrmənəntli/",
+        "/dɪˈsaɪd ðæt ðə ˈlaʊdəst ˈpɜːrsən wɪnz/"
+      ],
+      "optionTranslationsVi": [
+        "Lắng nghe ý nghĩa truyền thống với mỗi bên rồi tìm cách thỏa hiệp.",
+        "Bảo một bên đừng quan tâm đến chuyện đó nữa.",
+        "Hủy vĩnh viễn mọi buổi họp mặt gia đình.",
+        "Quyết định rằng ai nói to nhất sẽ thắng."
+      ]
     },
     {
       "questionId": "b2-q021",
@@ -399,7 +639,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Using the concept in varied examples and explaining each step.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Using the concept in varied examples and explaining each step.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Using the concept in varied examples and explaining each step.”.",
+      "optionIpa": [
+        "/ˈkɑːpiɪŋ kəmˈpliːtɪd ˈænsərz wɪˈðaʊt rɪˈvjuːɪŋ ðɛm/",
+        "/ˈjuːzɪŋ ðə ˈkɑːnsɛpt ɪn ˈvɛrid ˈɪɡzæmpəlz ænd ɪkˈspleɪnɪŋ iːtʃ stɛp/",
+        "/ˈmɛməˌraɪzɪŋ ðə ˈtaɪtəl əv ðə ˈtʃæptər rɪˈpiːtədli/",
+        "/ˈskɪpɪŋ ɔːl ˌʌnˈfəmɪliər ˈkwɛstʃənz/"
+      ],
+      "optionTranslationsVi": [
+        "Chép đáp án đã làm xong mà không xem lại.",
+        "Dùng khái niệm trong nhiều ví dụ khác nhau và giải thích từng bước.",
+        "Liên tục học thuộc tiêu đề chương.",
+        "Bỏ qua mọi câu hỏi lạ."
+      ]
     },
     {
       "questionId": "b2-q022",
@@ -415,7 +667,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “State a focused claim and connect each section of evidence to it.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “State a focused claim and connect each section of evidence to it.”."
+      "explanationVi": "Đáp án phù hợp nhất là “State a focused claim and connect each section of evidence to it.”.",
+      "optionIpa": [
+        "/rɪˈmuːv ði ˌɪntrəˈdʌkʃən ænd ˌkɑːnˈkluːʒən/",
+        "/rɪˈpleɪs ði ˈɛvɪdəns wɪð ˈpɜːrsənəl əˈpɪnjənz/",
+        "/steɪt ə ˈfoʊkəst kleɪm ænd kəˈnɛkt iːtʃ ˈsɛkʃən əv ˈɛvɪdəns tə ɪt/",
+        "/æd mɔːr ˈkwoʊˌteɪʃənz wɪˈðaʊt ˈtʃeɪndʒɪŋ ðə ˈstrʌktʃər/"
+      ],
+      "optionTranslationsVi": [
+        "Bỏ phần mở đầu và kết luận.",
+        "Thay bằng chứng bằng ý kiến cá nhân.",
+        "Nêu luận điểm rõ ràng và liên kết từng phần bằng chứng với luận điểm đó.",
+        "Thêm nhiều trích dẫn mà không thay đổi cấu trúc."
+      ]
     },
     {
       "questionId": "b2-q023",
@@ -431,7 +695,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Assign specific tasks, owners, and deadlines, then check progress.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Assign specific tasks, owners, and deadlines, then check progress.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Assign specific tasks, owners, and deadlines, then check progress.”.",
+      "optionIpa": [
+        "/weɪt ənˈtɪl ˈsʌmˌwʌn teɪks kənˈtroʊl ˈnætʃərəli/",
+        "/ɡɪv ˈɛvriˌwʌn ðə seɪm tæsk ænd hoʊp fər ðə bɛst/",
+        "/bleɪm ðə ˈkwaɪətəst ˈmɛmbər/",
+        "/əˈsaɪn spəˈsɪfɪk tæasks, ˈoʊnərz, ænd ˈdɛdˌlaɪnz, ðɛn tʃɛk ˈprɑːɡrɛs/"
+      ],
+      "optionTranslationsVi": [
+        "Chờ đến khi có người tự nhiên đứng ra điều phối.",
+        "Giao cho mọi người cùng một nhiệm vụ và hy vọng mọi việc suôn sẻ.",
+        "Đổ lỗi cho thành viên ít nói nhất.",
+        "Giao nhiệm vụ, người phụ trách và hạn chót cụ thể, rồi kiểm tra tiến độ."
+      ]
     },
     {
       "questionId": "b2-q024",
@@ -447,7 +723,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Check whether its claims remain relevant and compare them with recent evidence.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Check whether its claims remain relevant and compare them with recent evidence.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Check whether its claims remain relevant and compare them with recent evidence.”.",
+      "optionIpa": [
+        "/tʃɛk ˈwɛðər ɪts kleɪmz rɪˈmeɪn ˈrɛlətɪv ænd kəmˈpɛr ðɛm wɪð ˈriːsənt ˈɛvɪdəns/",
+        "/trit ɪts eɪdʒ æz pruːf ðæt ɪts mɔːr rɪˈlaɪəbəl/",
+        "/juːz ɪt wɪˈðaʊt ˈtʃɛkɪŋ wɛn ðə fiːld hæz tʃeɪndʒd/",
+        "/rɪˈdʒɛkt ɪt ˌɔːtəˈmætɪkli wɪˈðaʊt ˈriːdɪŋ ɪt/"
+      ],
+      "optionTranslationsVi": [
+        "Kiểm tra các luận điểm còn phù hợp không và so sánh với bằng chứng mới.",
+        "Coi tuổi đời của nó là bằng chứng cho thấy nó đáng tin hơn.",
+        "Dùng nó mà không kiểm tra lĩnh vực đã thay đổi chưa.",
+        "Tự động bác bỏ nó mà không đọc."
+      ]
     },
     {
       "questionId": "b2-q025",
@@ -463,7 +751,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Present textual evidence and explain why it supports another interpretation.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Present textual evidence and explain why it supports another interpretation.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Present textual evidence and explain why it supports another interpretation.”.",
+      "optionIpa": [
+        "/ˈkrɪtɪˌsaɪzɪŋ ðə ˈriːdər ɪnˈstɛd əv ði ˈɑːrɡjəmənt/",
+        "/prɪˈzɛnt tɛkstʃuəl ˈɛvɪdəns ænd ɪkˈspleɪn waɪ ɪt səˈpɔːrts əˈnʌðər ɪnˌtɜːrprɪˈteɪʃən/",
+        "/seɪ ði ˈɔːθərz vju ɪz ˈfuːlɪʃ/",
+        "/rɪˈpiːt jʊr ˈprɛfərəns wɪˈðaʊt ɪɡˈzæmpəlz/"
+      ],
+      "optionTranslationsVi": [
+        "Chỉ trích người đọc thay vì lập luận.",
+        "Trình bày bằng chứng trong văn bản và giải thích vì sao nó ủng hộ cách diễn giải khác.",
+        "Nói quan điểm của tác giả thật ngớ ngẩn.",
+        "Lặp lại sở thích của bạn mà không đưa ví dụ."
+      ]
     },
     {
       "questionId": "b2-q026",
@@ -479,7 +779,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Prioritize the central findings and move supporting detail to backup material.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Prioritize the central findings and move supporting detail to backup material.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Prioritize the central findings and move supporting detail to backup material.”.",
+      "optionIpa": [
+        "/rɪˈmuːv ðə meɪn kənˈkluːʒən fɜːrst/",
+        "/æd ˈɛkstrə slaɪdz tə meɪk ðə tɔːk ˈʃɔːrtər/",
+        "/praɪˈɔːrəˌtaɪz ðə ˈsɛntrəl ˈfaɪndɪŋz ænd muːv səˈpɔːrtɪŋ dɪˈteɪl tə ˈbækˌʌp ˈmætərɪəl/",
+        "/spiːk æz ˈkwɪkli æz ˈpɑːsəbəl tə ɪnˈkluːd ˈɛvriˌθɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Bỏ kết luận chính trước tiên.",
+        "Thêm slide để bài nói ngắn hơn.",
+        "Ưu tiên kết quả chính và chuyển chi tiết bổ trợ sang phần dự phòng.",
+        "Nói nhanh hết mức để đưa mọi thứ vào."
+      ]
     },
     {
       "questionId": "b2-q027",
@@ -495,7 +807,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “What evidence would help us assess that claim?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “What evidence would help us assess that claim?”."
+      "explanationVi": "Đáp án phù hợp nhất là “What evidence would help us assess that claim?”.",
+      "optionIpa": [
+        "/waɪ ɑːr ju ˈmeɪkɪŋ θɪŋz ʌp əˈɡɛn/",
+        "/kæn wi ɪɡˈnɔːr ɔːl ˈɛvɪdəns təˈdeɪ/",
+        "/hu ɛls hæz rɪˈpiːtɪd ðæt əˈpɪnjən/",
+        "/wʌt ˈɛvɪdəns wʊd hɛlp ʌs əˈsɛs ðæt kleɪm/"
+      ],
+      "optionTranslationsVi": [
+        "Sao bạn lại bịa chuyện nữa?",
+        "Hôm nay chúng ta có thể phớt lờ mọi bằng chứng không?",
+        "Còn ai đã nhắc lại ý kiến đó?",
+        "Bằng chứng nào sẽ giúp chúng ta đánh giá luận điểm đó?"
+      ]
     },
     {
       "questionId": "b2-q028",
@@ -511,7 +835,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Break both into tasks, estimate effort, and schedule the highest-risk work early.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Break both into tasks, estimate effort, and schedule the highest-risk work early.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Break both into tasks, estimate effort, and schedule the highest-risk work early.”.",
+      "optionIpa": [
+        "/breɪk boʊθ ˈɪntu tæasks, ˈɛstəˌmeɪt ˈɛfərt, ænd ˈskɛdʒuːl ðə ˈhaɪəst rɪsk wɜːrk ˈɜːrli/",
+        "/wɜːrk ˈoʊnli ɑːn ði ˈiːziər əˈsaɪnmənt ənˈtɪl ðə læst ˈiːvnɪŋ/",
+        "/weɪt fər ˌmoʊtəˈveɪʃən bɪˈfɔːr bɪˈɡɪnɪŋ ˈiːðər tæsk/",
+        "/spɛnd ðə taɪm ˌriːdɪˈzaɪnɪŋ jʊr ˈstʌdi ˈplænər/"
+      ],
+      "optionTranslationsVi": [
+        "Chia cả hai thành các việc nhỏ, ước lượng công sức và xếp việc rủi ro cao làm sớm.",
+        "Chỉ làm bài dễ hơn cho đến tối cuối cùng.",
+        "Chờ có động lực rồi mới bắt đầu một trong hai việc.",
+        "Dành thời gian thiết kế lại sổ kế hoạch học tập."
+      ]
     },
     {
       "questionId": "b2-q029",
@@ -527,7 +863,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Report the result accurately and consider what it suggests about the hypothesis.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Report the result accurately and consider what it suggests about the hypothesis.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Report the result accurately and consider what it suggests about the hypothesis.”.",
+      "optionIpa": [
+        "/əˈsuːm ðə ˈdeɪtə mʌst bi rɔːŋ wɪˈðaʊt ˈtʃɛkɪŋ/",
+        "/rɪˈpɔːrt ðə rɪˈzʌlt ˈækjərətli ænd kənˈsɪdər wʌt ɪt səˈdʒɛsts əˈbaʊt ðə haɪˈpɑːθəsɪs/",
+        "/tʃeɪndʒ ðə rɪˈzʌlt soʊ ɪt mætʃɪz jʊr ˌɛkspɛkˈteɪʃən/",
+        "/haɪd ðə ˈfaɪndɪŋ frəm ðə ˈfaɪnəl rɪˈpɔːrt/"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng dữ liệu chắc chắn sai mà không kiểm tra.",
+        "Báo cáo kết quả chính xác và xem nó gợi ý điều gì về giả thuyết.",
+        "Thay đổi kết quả để nó khớp với mong đợi của bạn.",
+        "Giấu phát hiện khỏi báo cáo cuối cùng."
+      ]
     },
     {
       "questionId": "b2-q030",
@@ -543,7 +891,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Practise unfamiliar questions and explain why each answer follows.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Practise unfamiliar questions and explain why each answer follows.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Practise unfamiliar questions and explain why each answer follows.”.",
+      "optionIpa": [
+        "/ˈmɛməˌraɪz ˈɛvri ˈsɛntəns ɪn ðə ˈtɛkstˌbʊk/",
+        "/ˈstʌdi ˈoʊnli ði ɪɡˈzæmpəlz ɔːlˈrɛdi sɑːlvd ɪn klæs/",
+        "/ˈpræktɪs ʌnˈfəmɪliər ˈkwɛstʃənz ænd ɪkˈspleɪn waɪ iːtʃ ˈænsər ˈfɑːloʊz/",
+        "/riːˈrɛd noʊts wɪˈðaʊt ˈtɛstɪŋ jʊr ˌʌndərˈstændɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Học thuộc mọi câu trong sách giáo khoa.",
+        "Chỉ học các ví dụ đã giải trên lớp.",
+        "Luyện câu hỏi lạ và giải thích vì sao mỗi đáp án đúng theo lập luận.",
+        "Đọc lại ghi chú mà không tự kiểm tra mức độ hiểu."
+      ]
     },
     {
       "questionId": "b2-q031",
@@ -559,7 +919,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Ask whether they avoid all dairy and check ingredients carefully.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Ask whether they avoid all dairy and check ingredients carefully.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Ask whether they avoid all dairy and check ingredients carefully.”.",
+      "optionIpa": [
+        "/əˈsuːm ə smɔːl əˈmaʊnt wɪl bi əkˈsɛptəbəl/",
+        "/sɜːrv ðə dɪʃ ænd ɪkˈspleɪn ˈæftərwərd/",
+        "/rɪˈmuːv ðə ˈleɪbəl ænd meɪk noʊ ˈtʃeɪndʒɪz/",
+        "/æsk ˈwɛðər ðeɪ əˈvɔɪd ɔːl ˈdɛri ænd tʃɛk ɪnˈɡriːdiənts ˈkɛrfəli/"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng một lượng nhỏ sẽ được chấp nhận.",
+        "Phục vụ món ăn rồi giải thích sau.",
+        "Bỏ nhãn và không thay đổi gì.",
+        "Hỏi xem họ có kiêng toàn bộ sản phẩm sữa không và kiểm tra kỹ thành phần."
+      ]
     },
     {
       "questionId": "b2-q032",
@@ -575,7 +947,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Scale the ingredients proportionally and check cooking time as needed.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Scale the ingredients proportionally and check cooking time as needed.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Scale the ingredients proportionally and check cooking time as needed.”.",
+      "optionIpa": [
+        "/skeɪl ði ɪnˈɡriːdiənts prəˈpɔːrʃənəli ænd tʃɛk ˈkʊkɪŋ taɪm æz ˈniːdɪd/",
+        "/æd ɪɡˈzæktli tu ˈɛkstrə ˈmɪnɪts tə ˈɛvri stɛp/",
+        "/dʌbəl ˈoʊnli ðə ˈspaɪsɪz ænd liːv ðə rɛst ʌnˈtʃeɪndʒd/",
+        "/juːz lɛs fuːd soʊ ˈɛvriˌwʌn teɪks ˈsmɔːlər ˈpɔːrʃənz/"
+      ],
+      "optionTranslationsVi": [
+        "Điều chỉnh tỷ lệ nguyên liệu và kiểm tra thời gian nấu khi cần.",
+        "Thêm chính xác hai phút cho mỗi bước.",
+        "Chỉ tăng gấp đôi gia vị, giữ nguyên phần còn lại.",
+        "Dùng ít thức ăn hơn để mọi người lấy khẩu phần nhỏ hơn."
+      ]
     },
     {
       "questionId": "b2-q033",
@@ -591,7 +975,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Add a small amount of sweetness or fat, tasting as you go.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Add a small amount of sweetness or fat, tasting as you go.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Add a small amount of sweetness or fat, tasting as you go.”.",
+      "optionIpa": [
+        "/æd sɔːlt rɪˈpiːtɪdli wɪˈðaʊt ˈteɪstɪŋ/",
+        "/æd ə smɔːl əˈmaʊnt əv ˈswiːtnəs ɔːr fæt, ˈteɪstɪŋ æz ju ɡoʊ/",
+        "/æd ə lɑːrdʒ əˈmaʊnt əv ˈvɪnɪɡər/",
+        "/bɔɪl ɪt ənˈtɪl ɔːl ðə sɔːs ˌdɪsəˈpɪrz/"
+      ],
+      "optionTranslationsVi": [
+        "Liên tục thêm muối mà không nếm.",
+        "Thêm một ít vị ngọt hoặc chất béo, vừa thêm vừa nếm.",
+        "Thêm một lượng lớn giấm.",
+        "Đun đến khi nước sốt bay hơi hết."
+      ]
     },
     {
       "questionId": "b2-q034",
@@ -607,7 +1003,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Ask the kitchen to confirm the ingredients before recommending it.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Ask the kitchen to confirm the ingredients before recommending it.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Ask the kitchen to confirm the ingredients before recommending it.”.",
+      "optionIpa": [
+        "/rɪˈmuːv ðə ˈɡɑːrnɪʃ ænd kɔːl ɪt ˌvɛdʒəˈtɛriən/",
+        "/səˈdʒɛst ðə ɡɛst ɪɡˈnɔːr ði ʌnˈsɜːrtənti/",
+        "/æsk ðə ˈkɪtʃən tə kənˈfɜːrm ði ɪnˈɡriːdiənts bɪˈfɔːr ˌrɛkəˈmɛndɪŋ ɪt/",
+        "/əˈʃʊr ðə ɡɛst ðæt ɪt mʌst bi ˌvɛdʒəˈtɛriən/"
+      ],
+      "optionTranslationsVi": [
+        "Bỏ đồ trang trí rồi gọi món đó là món chay.",
+        "Gợi ý khách bỏ qua điều chưa chắc chắn.",
+        "Nhờ bếp xác nhận thành phần trước khi giới thiệu món.",
+        "Đảm bảo với khách rằng món đó chắc chắn là món chay."
+      ]
     },
     {
       "questionId": "b2-q035",
@@ -623,7 +1031,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Sugar makes up a relatively substantial share of that product.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Sugar makes up a relatively substantial share of that product.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Sugar makes up a relatively substantial share of that product.”.",
+      "optionIpa": [
+        "/ðə ˈprɑːdʌkt kənˈteɪnz noʊ ædɪd ˈʃʊɡər/",
+        "/ðə ˈprɑːdʌkt ɪz ˈnɛsəˌsɛrəli ˈhɛlθiər ðæn ði ˈʌðər/",
+        "/ði ɪnˈɡriːdiənt ˈɔːrdər hæz noʊ ˈmiːnɪŋ/",
+        "/ˈʃʊɡər meɪks ʌp ə ˈrɛlətɪvli səbˈstænʃəl ʃɛr əv ðæt ˈprɑːdʌkt/"
+      ],
+      "optionTranslationsVi": [
+        "Sản phẩm không có thêm đường.",
+        "Sản phẩm nhất định lành mạnh hơn sản phẩm kia.",
+        "Thứ tự thành phần không có ý nghĩa.",
+        "Đường chiếm tỷ lệ tương đối đáng kể trong sản phẩm đó."
+      ]
     },
     {
       "questionId": "b2-q036",
@@ -639,7 +1059,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Toast it or use it in a dish that benefits from firmer bread.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Toast it or use it in a dish that benefits from firmer bread.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Toast it or use it in a dish that benefits from firmer bread.”.",
+      "optionIpa": [
+        "/toʊst ɪt ɔːr juːz ɪt ɪn ə dɪʃ ðæt ˈbɛnəfɪts frəm ˈfɜːrmər brɛd/",
+        "/sɜːrv ɪt æz frɛʃ brɛd wɪˈðaʊt ˈmɛnʃənɪŋ ɪts ˈtɛkstʃər/",
+        "/soʊk ɪt ɪn ˈwɔːtər ænd rɪˈtɜːrn ɪt tə ðə bæɡ/",
+        "/dɪˈskɑːrd ɪt ˈsoʊli bɪˈkɔːz ɪt ɪz nɑːt sɔːft/"
+      ],
+      "optionTranslationsVi": [
+        "Nướng bánh hoặc dùng trong món phù hợp với bánh mì cứng hơn.",
+        "Phục vụ như bánh mì tươi và không nhắc đến kết cấu.",
+        "Ngâm nó trong nước rồi cho lại vào túi.",
+        "Vứt nó chỉ vì nó không mềm."
+      ]
     },
     {
       "questionId": "b2-q037",
@@ -655,7 +1087,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Keep the main dish moderate and offer hot sauce separately.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Keep the main dish moderate and offer hot sauce separately.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Keep the main dish moderate and offer hot sauce separately.”.",
+      "optionIpa": [
+        "/əˈvɔɪd ˈsɛzənɪŋ ˈɛni fuːd æt ɔːl/",
+        "/kiːp ðə meɪn dɪʃ ˈmɑːdərət ænd ˈɔːfər hɑːt sɔːs ˈsɛpərətli/",
+        "/meɪk ˈɛvri dɪʃ ɪkˈstriːmli ˈspaɪsi/",
+        "/æsk ɡɛsts tə brɪŋ ðɛr oʊn ˈdɪnər/"
+      ],
+      "optionTranslationsVi": [
+        "Tránh nêm gia vị cho tất cả món ăn.",
+        "Giữ món chính ở độ cay vừa phải và để riêng sốt cay.",
+        "Làm mọi món cay nồng.",
+        "Nhờ khách tự mang bữa tối."
+      ]
     },
     {
       "questionId": "b2-q038",
@@ -671,7 +1115,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Cover it loosely and continue baking while checking the centre.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Cover it loosely and continue baking while checking the centre.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Cover it loosely and continue baking while checking the centre.”.",
+      "optionIpa": [
+        "/kʌt ɪt ˈɪntu ˈpiːsɪz ɪnˈsaɪd ði ˈʌvən/",
+        "/æd koʊld ˈwɔːtər tə ðə ˈbeɪkɪŋ tɪn/",
+        "/ˈkʌvər ɪt ˈluːsli ænd kənˈtɪnju ˈbeɪkɪŋ waɪl ˈtʃɛkɪŋ ðə ˈsɛntər/",
+        "/reɪz ði ˈʌvən ˈtɛmpərətʃər ʃɑːrpli ænd rɪˈmuːv ɪt naʊ/"
+      ],
+      "optionTranslationsVi": [
+        "Cắt nó thành miếng trong lò nướng.",
+        "Thêm nước lạnh vào khay nướng.",
+        "Đậy hờ và tiếp tục nướng, đồng thời kiểm tra phần giữa.",
+        "Tăng nhiệt độ lò đột ngột rồi lấy món ra ngay."
+      ]
     },
     {
       "questionId": "b2-q039",
@@ -687,7 +1143,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Track leftovers and adjust preparation quantities to demand.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Track leftovers and adjust preparation quantities to demand.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Track leftovers and adjust preparation quantities to demand.”.",
+      "optionIpa": [
+        "/prɪˈpɛr ðə seɪm lɑːrdʒ əˈmaʊnt ˈɛvri deɪ/",
+        "/haɪd ˌʌnˈsoʊld fuːd frəm ði ˈɪnvənˌtɔːri/",
+        "/rɪˈmuːv ɔːl frɛʃ ˈaɪtəmz frəm ðə ˈmɛnju/",
+        "/træk ˈlɛftˌoʊvərz ænd əˈdʒʌst ˌprɛpəˈreɪʃən ˈkwɑːntətiz tə dɪˈmænd/"
+      ],
+      "optionTranslationsVi": [
+        "Mỗi ngày chuẩn bị cùng một lượng lớn.",
+        "Giấu thức ăn chưa bán khỏi danh sách tồn kho.",
+        "Bỏ toàn bộ món tươi khỏi thực đơn.",
+        "Theo dõi đồ thừa và điều chỉnh lượng chế biến theo nhu cầu."
+      ]
     },
     {
       "questionId": "b2-q040",
@@ -703,7 +1171,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Add a little acid or aromatic ingredient and taste again.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Add a little acid or aromatic ingredient and taste again.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Add a little acid or aromatic ingredient and taste again.”.",
+      "optionIpa": [
+        "/æd ə ˈlɪtəl ˈæsɪd ɔːr ˌærəˈmætɪk ɪnˈɡriːdiənt ænd teɪst əˈɡɛn/",
+        "/æd ə lɑːrdʒ əˈmaʊnt əv ˈʃʊɡər ɪˈmiːdiətli/",
+        "/daɪˈluːt ɪt wɪð ˈwɔːtər ənˈtɪl ðə ˈfleɪvər ˌdɪsəˈpɪrz/",
+        "/bɔɪl ɪt ˈlɔːŋɡər wɪˈðaʊt ˈteɪstɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Thêm chút vị chua hoặc nguyên liệu thơm rồi nếm lại.",
+        "Thêm một lượng lớn đường ngay lập tức.",
+        "Pha loãng bằng nước đến khi mất vị.",
+        "Đun lâu hơn mà không nếm."
+      ]
     },
     {
       "questionId": "b2-q041",
@@ -719,7 +1199,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Official onward travel options and whether replacement transport is available.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Official onward travel options and whether replacement transport is available.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Official onward travel options and whether replacement transport is available.”.",
+      "optionIpa": [
+        "/ðə ˌdɛstəˈneɪʃən əv ə ˈdɪfrənt treɪn laɪn/",
+        "/əˈfɪʃəl ˈɑːnwərd ˈtrævəl ˈɑːpʃənz ænd ˈwɛðər rɪˈpleɪsmənt ˈtrænspɔːrt ɪz əˈveɪləbəl/",
+        "/ə ˈrændəm ˈtrævəl blɑːɡ frəm læst jɪr/",
+        "/ˈwɛðər ðə ˈsteɪʃən kæˈfeɪ ɪz oʊpən təˈmɑːroʊ/"
+      ],
+      "optionTranslationsVi": [
+        "Điểm đến của một tuyến tàu khác.",
+        "Các lựa chọn di chuyển tiếp theo chính thức và khả năng có phương tiện thay thế.",
+        "Một blog du lịch bất kỳ từ năm ngoái.",
+        "Quán cà phê nhà ga ngày mai có mở cửa không."
+      ]
     },
     {
       "questionId": "b2-q042",
@@ -735,7 +1227,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Ask politely whether a quieter room is available and explain the booking note.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Ask politely whether a quieter room is available and explain the booking note.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Ask politely whether a quieter room is available and explain the booking note.”.",
+      "optionIpa": [
+        "/muːv ˈɪntu əˈnʌðər ruːm wɪˈðaʊt ɪnˈfɔːrmɪŋ stæf/",
+        "/ɪnˈsɪst ðæt ðə hoʊˈtɛl kloʊz ðə striːt/",
+        "/æsk pəˈlaɪtli ˈwɛðər ə ˈkwaɪətər ruːm ɪz əˈveɪləbəl ænd ɪkˈspleɪn ðə ˈbʊkɪŋ noʊt/",
+        "/dɪˈmænd ə friː ˈʌpɡreɪd bɪˈfɔːr ˈtʃɛkɪŋ əˌveɪləˈbɪləti/"
+      ],
+      "optionTranslationsVi": [
+        "Chuyển sang phòng khác mà không báo nhân viên.",
+        "Khăng khăng yêu cầu khách sạn đóng con đường.",
+        "Lịch sự hỏi còn phòng yên tĩnh hơn không và giải thích ghi chú đặt phòng.",
+        "Đòi nâng hạng miễn phí trước khi kiểm tra phòng còn hay không."
+      ]
     },
     {
       "questionId": "b2-q043",
@@ -751,7 +1255,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Follow the signed diversion rather than entering the closed area.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Follow the signed diversion rather than entering the closed area.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Follow the signed diversion rather than entering the closed area.”.",
+      "optionIpa": [
+        "/wɔːk əˈraʊnd ðə ˈbæriər ɪf ðə pæθ lʊks klɪr/",
+        "/ɪɡˈnɔːr ðə saɪnz bɪˈkɔːz ðə mæp ɪz ˈnuːər/",
+        "/æsk ə ˈstreɪndʒər tə muːv ðə ˈbæriər/",
+        "/ˈfɑːloʊ ðə saɪnd ˌdaɪˈvɜːrʒən ræðər ðæn ˈɛntərɪŋ ðə kloʊzd ˈɛriə/"
+      ],
+      "optionTranslationsVi": [
+        "Đi vòng qua rào chắn nếu lối đi trông có vẻ trống.",
+        "Bỏ qua biển báo vì bản đồ mới hơn.",
+        "Nhờ người lạ di chuyển rào chắn.",
+        "Đi theo đường vòng có biển chỉ dẫn thay vì vào khu vực đã đóng."
+      ]
     },
     {
       "questionId": "b2-q044",
@@ -767,7 +1283,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “The updated arrival time, platform, and minimum connection route.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “The updated arrival time, platform, and minimum connection route.”."
+      "explanationVi": "Đáp án phù hợp nhất là “The updated arrival time, platform, and minimum connection route.”.",
+      "optionIpa": [
+        "/ði ʌpˈdeɪtɪd əˈraɪvəl taɪm, ˈplætfɔːrm, ænd ˈmɪnɪməm kəˈnɛkʃən ruːt/",
+        "/ðə ˈsteɪʃənz ˈoʊpənɪŋ jɪr/",
+        "/ðə ˈnʌmbər əv ʃɑːps nɪr ði ˈɛntrəns/",
+        "/ðə ˈwɛðər ˈfɔːrˌkæst fər nɛkst wiːk/"
+      ],
+      "optionTranslationsVi": [
+        "Giờ đến cập nhật, sân ga và tuyến nối chuyến tối thiểu.",
+        "Năm nhà ga khai trương.",
+        "Số cửa hàng gần lối vào.",
+        "Dự báo thời tiết tuần tới."
+      ]
     },
     {
       "questionId": "b2-q045",
@@ -783,7 +1311,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Explain the time difference and recommend the safer well-lit route.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Explain the time difference and recommend the safer well-lit route.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Explain the time difference and recommend the safer well-lit route.”.",
+      "optionIpa": [
+        "/sɛnd ðɛm təˈwɔːrd ðə kloʊzd kənˈstrʌkʃən saɪt/",
+        "/ɪkˈspleɪn ðə taɪm ˈdɪfrəns ænd ˌrɛkəˈmɛnd ðə ˈseɪfər wɛl laɪtɪd ruːt/",
+        "/ɡɪv ˈoʊnli ðə ˈʃɔːrtˌkʌt ænd əˈmɪt ðə rɪsk/",
+        "/tɛl ðɛm ɔːl ruːts ɑːr ˈiːkwəli seɪf/"
+      ],
+      "optionTranslationsVi": [
+        "Chỉ họ đến công trường đang đóng cửa.",
+        "Giải thích chênh lệch thời gian và khuyên đi tuyến an toàn, đủ sáng hơn.",
+        "Chỉ đưa đường tắt và bỏ qua nguy cơ.",
+        "Nói với họ mọi tuyến đường đều an toàn như nhau."
+      ]
     },
     {
       "questionId": "b2-q046",
@@ -799,7 +1339,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Ask the delivery company about assistance or rescheduling safely.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Ask the delivery company about assistance or rescheduling safely.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Ask the delivery company about assistance or rescheduling safely.”.",
+      "optionIpa": [
+        "/liːv ɪt ˈblɑːkɪŋ ðə faɪər ˈɛɡrɛs/",
+        "/æsk ðə ˈdraɪvər tə juːz ðə lɪft ˈɛnɪˌweɪ/",
+        "/æsk ðə dɪˈlɪvəri ˈkʌmpəni əˈbaʊt əˈsɪstəns ɔːr riːˈskɛdʒuːlɪŋ ˈseɪfli/",
+        "/əˈtɛmpt tə lɪft ɪt əˈloʊn rɪˈɡɑːrdləs əv ðə weɪt/"
+      ],
+      "optionTranslationsVi": [
+        "Để nó chắn lối thoát hiểm.",
+        "Dù sao cũng yêu cầu tài xế dùng thang máy.",
+        "Hỏi công ty giao hàng về hỗ trợ hoặc sắp xếp lại an toàn.",
+        "Cố nhấc nó một mình bất kể trọng lượng."
+      ]
     },
     {
       "questionId": "b2-q047",
@@ -815,7 +1367,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Ask staff whether the timed entry will still be honoured or needs adjustment.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Ask staff whether the timed entry will still be honoured or needs adjustment.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Ask staff whether the timed entry will still be honoured or needs adjustment.”.",
+      "optionIpa": [
+        "/liːv ðə kjuː ænd ˈɛntər θruː ə stæf dɔːr/",
+        "/tʃeɪndʒ ðə ˈtɪkɪt taɪm jʊrˈsɛlf/",
+        "/əˈsuːm ðə ˈtɪkɪt ˈɡærənˌtiːz ɪˈmiːdiət ˈɛntri/",
+        "/æsk stæf ˈwɛðər ðə taɪmd ˈɛntri wɪl stɪl bi ˈɑːnərd ɔːr niːdz əˈdʒʌstmənt/"
+      ],
+      "optionTranslationsVi": [
+        "Rời hàng và đi vào qua cửa nhân viên.",
+        "Tự đổi giờ trên vé.",
+        "Cho rằng vé đảm bảo được vào ngay lập tức.",
+        "Hỏi nhân viên liệu khung giờ vào vẫn được giữ hay cần điều chỉnh."
+      ]
     },
     {
       "questionId": "b2-q048",
@@ -831,7 +1395,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Use an official detour and check current local travel updates.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Use an official detour and check current local travel updates.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Use an official detour and check current local travel updates.”.",
+      "optionIpa": [
+        "/juːz ən əˈfɪʃəl ˈdiːtɜːr ænd tʃɛk ˈkɜːrənt ˈloʊkəl ˈtrævəl ʌpˈdeɪts/",
+        "/draɪv θruː ˈʃæloʊ ˈlʊkɪŋ ˈflʌdˌwɔːtər/",
+        "/ˈfɑːloʊ əˈnʌðər kɑːr θruː ðə ˈkloʊʒər/",
+        "/wɔːk əˈlɔːŋ ðə ˈflʌdɪd roʊd ɛdʒ/"
+      ],
+      "optionTranslationsVi": [
+        "Đi đường vòng chính thức và kiểm tra thông tin đi lại địa phương mới nhất.",
+        "Lái xe qua đoạn nước lụt trông có vẻ nông.",
+        "Đi theo xe khác qua đoạn đường bị chặn.",
+        "Đi bộ dọc mép đường ngập nước."
+      ]
     },
     {
       "questionId": "b2-q049",
@@ -847,7 +1423,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Access, capacity, exits, facilities, and the event’s technical requirements.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Access, capacity, exits, facilities, and the event’s technical requirements.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Access, capacity, exits, facilities, and the event’s technical requirements.”.",
+      "optionIpa": [
+        "/ðə stæfs ˈpɜːrsənəl əˈpɪnjənz əˈbaʊt jʊr ˈtɑːpɪk/",
+        "/ˈæksɛs, kəˈpæsəti, ˈɛɡrɛsɪz, fəˈsɪlətiz, ænd ði ɪˈvɛnts ˈtɛknɪkəl rɪˈkwaɪərmənts/",
+        "/ˈoʊnli ðə ˈkʌlər əv ðə wɔːlz/",
+        "/ˈwɛðər ðə ˈvɛnju lʊks ˈbɪzi ɑːn ˈsoʊʃəl ˈmiːdiə/"
+      ],
+      "optionTranslationsVi": [
+        "Ý kiến cá nhân của nhân viên về chủ đề của bạn.",
+        "Khả năng tiếp cận, sức chứa, lối ra, tiện nghi và yêu cầu kỹ thuật của sự kiện.",
+        "Chỉ màu của những bức tường.",
+        "Địa điểm có vẻ đông trên mạng xã hội hay không."
+      ]
     },
     {
       "questionId": "b2-q050",
@@ -863,7 +1451,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Confirmed step-free access throughout the route, including transfers.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Confirmed step-free access throughout the route, including transfers.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Confirmed step-free access throughout the route, including transfers.”.",
+      "optionIpa": [
+        "/ðə ˈtʃiːpəst ˈɑːpʃən ˈiːvən ɪf ˈæksɛs ɪz ʌnˈnoʊn/",
+        "/ə ˈsiːnɪk ruːt wɪð stɛrz æt iːtʃ ˈsteɪʃən/",
+        "/kənˈfɜːrmd stɛp friː ˈæksɛs θruːˈaʊt ðə ruːt, ɪnˈkluːdɪŋ ˈtrænsfərz/",
+        "/ðə ruːt wɪð ðə ˈfjuːəst wɜːrdz ɑːn ðə mæp/"
+      ],
+      "optionTranslationsVi": [
+        "Lựa chọn rẻ nhất dù chưa rõ khả năng tiếp cận.",
+        "Một tuyến đường đẹp nhưng mỗi ga đều có cầu thang.",
+        "Xác nhận lối đi không bậc thang trên toàn tuyến, kể cả chỗ chuyển tuyến.",
+        "Tuyến đường có ít chữ nhất trên bản đồ."
+      ]
     },
     {
       "questionId": "b2-q051",
@@ -879,7 +1479,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Arrange medical advice from a qualified health professional.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Arrange medical advice from a qualified health professional.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Arrange medical advice from a qualified health professional.”.",
+      "optionIpa": [
+        "/teɪk ˈsʌmˌwʌnz prɪˈskrɪpʃən ˈmɛdəsən/",
+        "/ɪɡˈnɔːr ɪt bɪˈkɔːz ɔːl kɔːfs rɪˈzɑːlv ˈkwɪkli/",
+        "/stɑːp ˈdrɪŋkɪŋ ˈwɔːtər ənˈtɪl ɪt ɪmˈpruːvz/",
+        "/əˈreɪndʒ ˈmɛdɪkəl ædˈvaɪs frəm ə ˈkwɑːləˌfaɪd hɛlθ ˈprəˌfɛʃənəl/"
+      ],
+      "optionTranslationsVi": [
+        "Dùng thuốc kê đơn của người khác.",
+        "Bỏ qua vì mọi cơn ho đều nhanh khỏi.",
+        "Ngừng uống nước cho đến khi tình trạng cải thiện.",
+        "Xin tư vấn y tế từ chuyên gia sức khỏe có chuyên môn."
+      ]
     },
     {
       "questionId": "b2-q052",
@@ -895,7 +1507,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Reduce the intensity, include recovery, and seek professional guidance if needed.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Reduce the intensity, include recovery, and seek professional guidance if needed.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Reduce the intensity, include recovery, and seek professional guidance if needed.”.",
+      "optionIpa": [
+        "/rɪˈduːs ði ɪnˈtɛnsəti, ɪnˈkluːd rɪˈkʌvəri, ænd siːk prəˈfɛʃənəl ˈɡaɪdəns ɪf ˈniːdɪd/",
+        "/ɪnˈkriːs ðə ˈdeɪli ˈtɑːrɡɪt tə əˈdæpt ˈfæstər/",
+        "/skɪp sliːp soʊ ju kæn kəmˈpliːt ˈɛvri ˈsɛʃən/",
+        "/əˈsuːm ɪɡˈzɔːstʃən pruːvz ðə plæn ɪz ˈwɜːrkɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Giảm cường độ, dành thời gian hồi phục và xin hướng dẫn chuyên môn nếu cần.",
+        "Tăng mục tiêu mỗi ngày để thích nghi nhanh hơn.",
+        "Bỏ ngủ để hoàn thành mọi buổi tập.",
+        "Cho rằng kiệt sức chứng minh kế hoạch đang hiệu quả."
+      ]
     },
     {
       "questionId": "b2-q053",
@@ -911,7 +1535,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Offer practical help and let them choose whether to talk later.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Offer practical help and let them choose whether to talk later.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Offer practical help and let them choose whether to talk later.”.",
+      "optionIpa": [
+        "/seɪ ðæt ˈɛvriˌwʌn ɪz ˌoʊvərˈwɛlmd, soʊ ɪt dʌz nɑːt ˈmætər/",
+        "/ˈɔːfər ˈpræktɪkəl hɛlp ænd lɛt ðɛm tʃuːz ˈwɛðər tə tɔːk ˈleɪtər/",
+        "/æsk rɪˈpiːtɪdli ənˈtɪl ðeɪ ɪkˈspleɪn ˈɛvriˌθɪŋ/",
+        "/tɛl ˈʌðərz soʊ ðeɪ kæn ˌɪntərˈviːn wɪˈðaʊt ˈæskɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Nói rằng ai cũng quá tải nên việc đó không quan trọng.",
+        "Đề nghị giúp việc thiết thực và để họ chọn có muốn nói chuyện sau không.",
+        "Hỏi liên tục đến khi họ kể hết mọi việc.",
+        "Kể với người khác để họ can thiệp mà không cần hỏi."
+      ]
     },
     {
       "questionId": "b2-q054",
@@ -927,7 +1563,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Check with a pharmacist or prescriber before changing how you take it.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Check with a pharmacist or prescriber before changing how you take it.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Check with a pharmacist or prescriber before changing how you take it.”.",
+      "optionIpa": [
+        "/teɪk boʊθ ˈvɜːrʒənz tə bi seɪf/",
+        "/ɪɡˈnɔːr ðə ˈleɪbəl ænd ɡɛs ðə doʊs/",
+        "/tʃɛk wɪð ə ˈfɑːrməsɪst ɔːr prɪˈskraɪbər bɪˈfɔːr ˈtʃeɪndʒɪŋ haʊ ju teɪk ɪt/",
+        "/tʃuːz ði ˈoʊldər ɪnˈstrʌkʃən bɪˈkɔːz ɪt saʊndz fəˈmɪliər/"
+      ],
+      "optionTranslationsVi": [
+        "Mang theo cả hai phiên bản cho chắc.",
+        "Bỏ qua nhãn và đoán liều dùng.",
+        "Hỏi dược sĩ hoặc người kê đơn trước khi thay đổi cách dùng.",
+        "Chọn hướng dẫn cũ hơn vì nghe quen thuộc."
+      ]
     },
     {
       "questionId": "b2-q055",
@@ -943,7 +1591,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Acknowledge the frustration and encourage them to follow their care plan.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Acknowledge the frustration and encourage them to follow their care plan.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Acknowledge the frustration and encourage them to follow their care plan.”.",
+      "optionIpa": [
+        "/ˈprɑːmɪs ðæt ðeɪ wɪl bi ˈfʊli rɪˈkʌvərd təˈmɑːroʊ/",
+        "/kəmˈpɛr ðɛr ˈprɑːɡrɛs wɪð ˈsʌmˌwʌn ɛls/",
+        "/tɛl ðɛm tə stɑːp ɔːl ˈtriːtmənt/",
+        "/əkˈnɑːlɪdʒ ðə frʌˈstreɪʃən ænd ɪnˈkɜːrɪdʒ ðɛm tə ˈfɑːloʊ ðɛr kɛr plæn/"
+      ],
+      "optionTranslationsVi": [
+        "Hứa rằng ngày mai họ sẽ hồi phục hoàn toàn.",
+        "So sánh tiến triển của họ với người khác.",
+        "Bảo họ dừng mọi điều trị.",
+        "Thừa nhận sự bực bội và khuyến khích họ làm theo kế hoạch chăm sóc."
+      ]
     },
     {
       "questionId": "b2-q056",
@@ -959,7 +1619,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Offer varied activities and invite feedback without pressuring participation.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Offer varied activities and invite feedback without pressuring participation.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Offer varied activities and invite feedback without pressuring participation.”.",
+      "optionIpa": [
+        "/ˈɔːfər ˈvɛrid ækˈtɪvətiz ænd ɪnˈvaɪt ˈfiːdˌbæk wɪˈðaʊt ˈprɛʃərɪŋ pɑːrtɪsɪˈpeɪʃən/",
+        "/rɪˈkwaɪər ˈɛvriˌwʌn tə dʒɔɪn ðə seɪm ɪnˈtɛns ˈɛksərˌsaɪz/",
+        "/ˈfoʊkəs ˈoʊnli ɑːn ɪmˈplɔɪiːz hu ɔːlˈrɛdi ˈɛksərˌsaɪz/",
+        "/kəˈlɛkt ˈpɜːrsənəl hɛlθ ˈdiːteɪlz ˈpʌblɪkli/"
+      ],
+      "optionTranslationsVi": [
+        "Đề xuất nhiều hoạt động và mời góp ý mà không gây áp lực tham gia.",
+        "Bắt buộc mọi người tham gia cùng một bài tập cường độ cao.",
+        "Chỉ tập trung vào nhân viên vốn đã tập thể dục.",
+        "Công khai thu thập thông tin sức khỏe cá nhân."
+      ]
     },
     {
       "questionId": "b2-q057",
@@ -975,7 +1647,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Review sleep habits and seek medical advice if the problem persists.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Review sleep habits and seek medical advice if the problem persists.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Review sleep habits and seek medical advice if the problem persists.”.",
+      "optionIpa": [
+        "/stɑːp ɔːl ˈfɪzɪkəl ækˈtɪvəti ˈpɜːrmənəntli/",
+        "/rɪˈvju sliːp ˈhæbɪts ænd siːk ˈmɛdɪkəl ædˈvaɪs ɪf ðə ˈprɑːbləm pərˈsɪsts/",
+        "/drɪŋk ɪnˈkriːsɪŋ əˈmaʊnts əv kæˈfiːn leɪt æt naɪt/",
+        "/wɜːrk ˈlɔːŋɡər tə ˌoʊvərˈkʌm ˈtaɪərdnəs/"
+      ],
+      "optionTranslationsVi": [
+        "Ngừng vĩnh viễn mọi hoạt động thể chất.",
+        "Xem lại thói quen ngủ và xin tư vấn y tế nếu vấn đề kéo dài.",
+        "Uống ngày càng nhiều caffeine vào đêm muộn.",
+        "Làm việc lâu hơn để vượt qua mệt mỏi."
+      ]
     },
     {
       "questionId": "b2-q058",
@@ -991,7 +1675,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Pressuring them to explain personal details in front of others.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Pressuring them to explain personal details in front of others.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Pressuring them to explain personal details in front of others.”.",
+      "optionIpa": [
+        "/ˈlɪsənɪŋ wɪˈðaʊt ˈtraɪɪŋ tə dʒʌdʒ ðɛr riˈækʃən/",
+        "/ˈtʃɛkɪŋ ˈwɛðər ðeɪ wɑːnt ˈsʌmˌwʌn ˈtrʌstɪd ˈkɑːntæktɪd/",
+        "/ˈprɛʃərɪŋ ðɛm tə ɪkˈspleɪn ˈpɜːrsənəl dɪˈteɪlz ɪn frʌnt əv ˈʌðərz/",
+        "/ˈɔːfərɪŋ ə ˈkwaɪət speɪs ænd ˈæskɪŋ wʌt səˈpɔːrt ðeɪ prɪˈfɜːr/"
+      ],
+      "optionTranslationsVi": [
+        "Lắng nghe mà không phán xét phản ứng của họ.",
+        "Kiểm tra xem họ có muốn liên hệ một người đáng tin cậy không.",
+        "Ép họ kể chi tiết riêng tư trước mặt người khác.",
+        "Đề nghị một không gian yên tĩnh và hỏi họ thích được hỗ trợ thế nào."
+      ]
     },
     {
       "questionId": "b2-q059",
@@ -1007,7 +1703,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Review workloads and priorities with the people responsible for them.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Review workloads and priorities with the people responsible for them.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Review workloads and priorities with the people responsible for them.”.",
+      "optionIpa": [
+        "/æd ə ˌmoʊtəˈveɪʃənəl ˈpoʊstər ænd liːv ˈwɜːrkˌloʊdz ʌnˈtʃeɪndʒd/",
+        "/ˈskɛdʒuːl ˈɛkstrə ˈmiːtɪŋz ˈɛvri ˈiːvnɪŋ/",
+        "/tɛl stæf tə stɑːp ˈmɛnʃənɪŋ ˈdɛdˌlaɪnz/",
+        "/rɪˈvju ˈwɜːrkˌloʊdz ænd praɪˈɔːrətiz wɪð ðə ˈpiːpəl rɪˈspɑːnsəbəl fər ðɛm/"
+      ],
+      "optionTranslationsVi": [
+        "Thêm áp phích tạo động lực nhưng giữ nguyên khối lượng công việc.",
+        "Xếp thêm cuộc họp vào mỗi tối.",
+        "Bảo nhân viên ngừng nhắc đến hạn chót.",
+        "Cùng những người phụ trách xem lại khối lượng công việc và thứ tự ưu tiên."
+      ]
     },
     {
       "questionId": "b2-q060",
@@ -1023,7 +1731,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Use plain language, explain key actions, and test it with the intended audience.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Use plain language, explain key actions, and test it with the intended audience.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Use plain language, explain key actions, and test it with the intended audience.”.",
+      "optionIpa": [
+        "/juːz pleɪn ˈlæŋɡwɪdʒ, ɪkˈspleɪn kiː ækˈʃənz, ænd tɛst ɪt wɪð ði ɪnˈtɛndɪd ˈɔːdiəns/",
+        "/æd mɔːr ˈtɛknɪkəl tɜːrmz tə saʊnd əˈθɔːrətətɪv/",
+        "/meɪk ðə tɛkst ˈlɔːŋɡər wɪˈðaʊt ˈtʃeɪndʒɪŋ ɪts ˈwɜːrdɪŋ/",
+        "/rɪˈmuːv ði ˈækʃən stɛps ænd kiːp ˈoʊnli ə ˈsloʊɡən/"
+      ],
+      "optionTranslationsVi": [
+        "Dùng ngôn ngữ đơn giản, giải thích hành động chính và thử với đúng đối tượng.",
+        "Thêm thuật ngữ chuyên môn để nghe có vẻ uy quyền.",
+        "Viết dài hơn mà không đổi cách diễn đạt.",
+        "Bỏ các bước hành động và chỉ giữ lại khẩu hiệu."
+      ]
     },
     {
       "questionId": "b2-q061",
@@ -1039,7 +1759,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Whether residents understand the rules and can access convenient collection.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Whether residents understand the rules and can access convenient collection.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Whether residents understand the rules and can access convenient collection.”.",
+      "optionIpa": [
+        "/ˈwɛðər ˈpiːpəl prɪˈfɜːr ˈhævɪŋ ˈfjuːər ˈtʃɔɪsɪz/",
+        "/ˈwɛðər ˈrɛzɪdənts ˌʌndərˈstænd ðə ruːlz ænd kæn ˈæksɛs kənˈviːniənt kəˈlɛkʃən/",
+        "/ˈwɛðər ðə bɪnz ɑːr ə ˈfæʃənəbəl ˈkʌlər/",
+        "/haʊ tə rɪˈmuːv ɔːl ˌriːˈsaɪklɪŋ ˌɪnfərˈmeɪʃən/"
+      ],
+      "optionTranslationsVi": [
+        "Liệu mọi người thích có ít lựa chọn hơn không.",
+        "Liệu cư dân hiểu quy định và có thể tiếp cận điểm thu gom thuận tiện không.",
+        "Thùng rác có màu hợp thời hay không.",
+        "Cách xóa bỏ mọi thông tin tái chế."
+      ]
     },
     {
       "questionId": "b2-q062",
@@ -1055,7 +1787,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “A short cold period does not by itself disprove a longer-term warming trend.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “A short cold period does not by itself disprove a longer-term warming trend.”."
+      "explanationVi": "Đáp án phù hợp nhất là “A short cold period does not by itself disprove a longer-term warming trend.”.",
+      "optionIpa": [
+        "/ˈævərɪdʒɪz ˈkænɑːt bi juːzd ɪn ˈklaɪmət rɪˈsɜːrtʃ/",
+        "/ðə rɪˈpɔːrt mʌst dɪˈskraɪb ˈoʊnli wʌn loʊˈkeɪʃən/",
+        "/ə ʃɔːrt koʊld ˈpɪriəd dʌz nɑːt baɪ ɪtˈsɛlf dɪsˈpruːv ə ˈlɔːŋər tɜːrm ˈwɔːrmɪŋ trɛnd/",
+        "/wʌn koʊld wiːk pruːvz ði ˈævərɪdʒɪz ɑːr fɔːls/"
+      ],
+      "optionTranslationsVi": [
+        "Không thể dùng giá trị trung bình trong nghiên cứu khí hậu.",
+        "Báo cáo chỉ được mô tả một địa điểm.",
+        "Một đợt lạnh ngắn tự nó không bác bỏ xu hướng ấm lên dài hạn.",
+        "Một tuần lạnh chứng minh các số trung bình là sai."
+      ]
     },
     {
       "questionId": "b2-q063",
@@ -1071,7 +1815,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Transport benefits alongside habitat, flood protection, and alternative routes.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Transport benefits alongside habitat, flood protection, and alternative routes.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Transport benefits alongside habitat, flood protection, and alternative routes.”.",
+      "optionIpa": [
+        "/ˈoʊnli ðə kənˈstrʌkʃən kɔːst/",
+        "/ˈwɛðər ðə ˈwɛtˌlænd lʊks əˈtræktɪv frəm ðə roʊd/",
+        "/haʊ ˈkwɪkli ðə ˈprɑːdʒɛkt kæn əˈvɔɪd ˈpʌblɪk rɪˈvju/",
+        "/ˈtrænspɔːrt ˈbɛnəfɪts əˈlɔːŋˌsaɪd ˈhæbɪˌtæt, flʌd prəˈtɛkʃən, ænd ɔːlˈtɜːrnətɪv ruːts/"
+      ],
+      "optionTranslationsVi": [
+        "Chỉ chi phí xây dựng.",
+        "Liệu vùng đất ngập nước trông đẹp từ đường hay không.",
+        "Dự án có thể tránh việc xem xét công khai nhanh đến mức nào.",
+        "Lợi ích giao thông cùng với môi trường sống, chống lũ và các tuyến thay thế."
+      ]
     },
     {
       "questionId": "b2-q064",
@@ -1087,7 +1843,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Increase shade with trees and reflective surfaces where appropriate.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Increase shade with trees and reflective surfaces where appropriate.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Increase shade with trees and reflective surfaces where appropriate.”.",
+      "optionIpa": [
+        "/ɪnˈkriːs ʃeɪd wɪð triːz ænd rɪˈflɛktɪv ˈsɜːrfəsɪz wɛr əˈprɑːpriət/",
+        "/rɪˈmuːv striːt triːz tə ɪmˈpruːv ˈɛrˌfloʊ ˈɛvriˌwɛr/",
+        "/rʌn ˈaʊtˌdɔːr ˈhiːtərz θruːˈaʊt ðə deɪ/",
+        "/rɪˈpleɪs pɑːrks wɪð dɑːrk ˈpeɪvɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Tăng bóng mát bằng cây và bề mặt phản xạ khi phù hợp.",
+        "Chặt cây đường phố để cải thiện luồng không khí ở khắp nơi.",
+        "Bật máy sưởi ngoài trời suốt cả ngày.",
+        "Thay công viên bằng mặt lát màu tối."
+      ]
     },
     {
       "questionId": "b2-q065",
@@ -1103,7 +1871,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Measure water quality and examine other possible causes over time.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Measure water quality and examine other possible causes over time.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Measure water quality and examine other possible causes over time.”.",
+      "optionIpa": [
+        "/muːv fɪʃ tə ən ˌʌnəˈrɛləˌtɪd leɪk ɪˈmiːdiətli/",
+        "/ˈmɛʒər ˈwɔːtər ˈkwɑːləti ænd ɪɡˈzæmɪn ˈʌðər ˈpɑːsəbəl ˈkɔːzɪz ˈoʊvər taɪm/",
+        "/əˈsuːm ðə ˈfæktəri ɪz rɪˈspɑːnsəbəl wɪˈðaʊt kəˈlɛktɪŋ ˈɛvɪdəns/",
+        "/ɪɡˈnɔːr ðə ˈtaɪmɪŋ bɪˈkɔːz ɪt ɪz ˌɪnˈkɑːnviːniənt/"
+      ],
+      "optionTranslationsVi": [
+        "Chuyển cá ngay đến một hồ không liên quan.",
+        "Đo chất lượng nước và xem xét các nguyên nhân khác theo thời gian.",
+        "Cho rằng nhà máy có lỗi mà không thu thập bằng chứng.",
+        "Bỏ qua thời điểm vì nó bất tiện."
+      ]
     },
     {
       "questionId": "b2-q066",
@@ -1119,7 +1899,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Repair leaks and install efficient fixtures while tracking use.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Repair leaks and install efficient fixtures while tracking use.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Repair leaks and install efficient fixtures while tracking use.”.",
+      "optionIpa": [
+        "/baɪ ˈbɑːtəld ˈwɔːtər ɪnˈstɛd əv ˈfɪksɪŋ paɪps/",
+        "/rʌn ðə ˈdɪʃˌwɑːʃər hæf ˈɛmpti mɔːr ˈɔːfən/",
+        "/rɪˈpɛr liːks ænd ɪnˈstɔːl ɪˈfɪʃənt ˈfɪkstʃərz waɪl ˈtrækɪŋ juːs/",
+        "/stɑːp ˈwɑːʃɪŋ hændz tə rɪˈduː kənˈsʌmpʃən/"
+      ],
+      "optionTranslationsVi": [
+        "Mua nước đóng chai thay vì sửa đường ống.",
+        "Chạy máy rửa chén khi mới đầy một nửa thường xuyên hơn.",
+        "Sửa chỗ rò và lắp thiết bị tiết kiệm trong khi theo dõi lượng dùng.",
+        "Ngừng rửa tay để giảm tiêu thụ."
+      ]
     },
     {
       "questionId": "b2-q067",
@@ -1135,7 +1927,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Follow official alerts and prepare to leave if authorities advise evacuation.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Follow official alerts and prepare to leave if authorities advise evacuation.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Follow official alerts and prepare to leave if authorities advise evacuation.”.",
+      "optionIpa": [
+        "/weɪt fər ˈvɪzəbəl fleɪmz bɪˈfɔːr ˈplænɪŋ/",
+        "/draɪv ˈɪntu ðə ˈfɔːrɪst tə tʃɛk kənˈdɪʃənz/",
+        "/ɪɡˈnɔːr ɪˌvækjəˈeɪʃən ruːts tə əˈvɔɪd ˌɪnkənˈviːniəns/",
+        "/ˈfɑːloʊ əˈfɪʃəl əˈlɜːrts ænd prɪˈpɛr tə liːv ɪf əˈθɔːrətiz ædˈvaɪz ˌɪvækjəˈeɪʃən/"
+      ],
+      "optionTranslationsVi": [
+        "Chờ thấy lửa rồi mới lên kế hoạch.",
+        "Lái xe vào rừng để kiểm tra tình hình.",
+        "Bỏ qua lối sơ tán để khỏi bất tiện.",
+        "Theo dõi cảnh báo chính thức và chuẩn bị rời đi nếu cơ quan chức năng khuyên sơ tán."
+      ]
     },
     {
       "questionId": "b2-q068",
@@ -1151,7 +1955,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Individual choices help, while policy and industry changes are also needed.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Individual choices help, while policy and industry changes are also needed.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Individual choices help, while policy and industry changes are also needed.”.",
+      "optionIpa": [
+        "/ˌɪndɪˈvɪdʒuəl ˈtʃɔɪsɪz hɛlp, waɪl ˈpɑːləsi ænd ˈɪndəstri ˈtʃeɪndʒɪz ɑːr ˈɔːlsoʊ ˈniːdɪd/",
+        "/ˈplæstɪk pəˈluːʃən hæz ɔːlˈrɛdi bɪn sɑːlvd ˈɛvriˌwɛr/",
+        "/ˈpɜːrsənəl ˈækʃənz ˈnɛvər meɪk ˈɛni ˈdɪfrəns/",
+        "/ˈoʊnli wʌn ˈprɑːdʌkt ɪz rɪˈspɑːnsəbəl fər ɔːl ˈplæstɪk weɪst/"
+      ],
+      "optionTranslationsVi": [
+        "Lựa chọn cá nhân có ích, nhưng cũng cần thay đổi chính sách và ngành công nghiệp.",
+        "Ô nhiễm nhựa đã được giải quyết ở mọi nơi.",
+        "Hành động cá nhân không bao giờ tạo ra khác biệt.",
+        "Chỉ một sản phẩm gây ra toàn bộ rác thải nhựa."
+      ]
     },
     {
       "questionId": "b2-q069",
@@ -1167,7 +1983,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Consider lifecycle emissions, energy sources, cost, and operating conditions.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Consider lifecycle emissions, energy sources, cost, and operating conditions.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Consider lifecycle emissions, energy sources, cost, and operating conditions.”.",
+      "optionIpa": [
+        "/əˈsuːm ˈnuːər tɛkˈnɑːlədʒi ˈɔːlweɪz hæz noʊ ɪnˌvaɪrənˈmɛntl ˈɪmpækt/",
+        "/kənˈsɪdər ˈlaɪfˌsaɪkəl ɪˈmɪʃənz, ˈɛnərdʒi ˈsɔːrsɪz, kɔːst, ænd ˈɑːpəˌreɪtɪŋ kənˈdɪʃənz/",
+        "/kəmˈpɛr ˈoʊnli ðə ˈpɜːrtʃəs praɪs/",
+        "/ɪɡˈnɔːr wɛr ði ɪˌlɛkˈtrɪsəti kʌmz frəm/"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng công nghệ mới hơn luôn không gây tác động môi trường.",
+        "Xem xét phát thải vòng đời, nguồn năng lượng, chi phí và điều kiện vận hành.",
+        "Chỉ so sánh giá mua.",
+        "Bỏ qua nguồn gốc điện năng."
+      ]
     },
     {
       "questionId": "b2-q070",
@@ -1183,7 +2011,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “The result alone cannot show whether pollution fell; participation also changed.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “The result alone cannot show whether pollution fell; participation also changed.”."
+      "explanationVi": "Đáp án phù hợp nhất là “The result alone cannot show whether pollution fell; participation also changed.”.",
+      "optionIpa": [
+        "/mɔːr weɪst wəz prəˈduːst ðæn ˈɛvər bɪˈfɔːr/",
+        "/ðə ˈkliːnˌʌp kɔːzd ðə pəˈluːʃən/",
+        "/ðə rɪˈzʌlt əˈloʊn ˈkænɑːt ʃoʊ ˈwɛðər pəˈluːʃən fɛl; pɑːrˌtɪsɪˈpeɪʃən ˈɔːlsoʊ tʃeɪndʒd/",
+        "/ðə ˈrɪvər ɪz ˈdɛfənətli kliːn naʊ/"
+      ],
+      "optionTranslationsVi": [
+        "Lượng rác thải tạo ra nhiều hơn bao giờ hết.",
+        "Việc dọn dẹp đã gây ra ô nhiễm.",
+        "Chỉ kết quả thôi chưa cho biết ô nhiễm có giảm không; số người tham gia cũng thay đổi.",
+        "Con sông hiện chắc chắn đã sạch."
+      ]
     },
     {
       "questionId": "b2-q071",
@@ -1199,7 +2039,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Confirm the impact, agree on recovery actions, and assess alternatives.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Confirm the impact, agree on recovery actions, and assess alternatives.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Confirm the impact, agree on recovery actions, and assess alternatives.”.",
+      "optionIpa": [
+        "/weɪt ənˈtɪl ðə ˈfaɪnəl ˈdɛdˌlaɪn ˈpæsɪz/",
+        "/bleɪm ðə səˈplaɪər ˈpʌblɪkli bɪˈfɔːr ˈtʃɛkɪŋ ˈdiːteɪlz/",
+        "/rɪˈmuːv ɔːl ˈmaɪlˌstoʊnz frəm ðə ˈskɛdʒuːl/",
+        "/kənˈfɜːrm ði ˈɪmpækt, əˈɡriː ɑːn rɪˈkʌvəri ˈækʃənz, ænd əˈsɛs ɔːlˈtɜːrnətɪvz/"
+      ],
+      "optionTranslationsVi": [
+        "Chờ cho đến khi hạn cuối trôi qua.",
+        "Công khai đổ lỗi cho nhà cung cấp trước khi kiểm tra chi tiết.",
+        "Xóa mọi mốc tiến độ khỏi lịch trình.",
+        "Xác nhận ảnh hưởng, thống nhất hành động khắc phục và đánh giá phương án khác."
+      ]
     },
     {
       "questionId": "b2-q072",
@@ -1215,7 +2067,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Acknowledge the disruption, gather details, and explain when you will update them.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Acknowledge the disruption, gather details, and explain when you will update them.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Acknowledge the disruption, gather details, and explain when you will update them.”.",
+      "optionIpa": [
+        "/əkˈnɑːlɪdʒ ðə ˌdɪsˈrʌpʃən, ˈɡæðər ˈdiːteɪlz, ænd ɪkˈspleɪn wɛn ju wɪl ʌpˈdeɪt ðɛm/",
+        "/ˈprɑːmɪs ə fʊl ˈriːfʌnd bɪˈfɔːr ˈtʃɛkɪŋ ðə keɪs/",
+        "/ˈɑːrɡju ðæt ðə ˈkʌstəmər ˈprɑːbəbli kɔːzd ɪt/",
+        "/ɛnd ðə ˌkɑːnvərˈseɪʃən wɪˈðaʊt rɪˈkɔːrdɪŋ ði ˈɪʃuː/"
+      ],
+      "optionTranslationsVi": [
+        "Thừa nhận sự gián đoạn, thu thập thông tin và cho biết khi nào bạn sẽ cập nhật.",
+        "Hứa hoàn tiền toàn bộ trước khi xem xét vụ việc.",
+        "Tranh cãi rằng có lẽ khách hàng đã gây ra việc đó.",
+        "Kết thúc cuộc trò chuyện mà không ghi lại vấn đề."
+      ]
     },
     {
       "questionId": "b2-q073",
@@ -1231,7 +2095,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “State the assumptions, give a provisional range, and identify what could change it.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “State the assumptions, give a provisional range, and identify what could change it.”."
+      "explanationVi": "Đáp án phù hợp nhất là “State the assumptions, give a provisional range, and identify what could change it.”.",
+      "optionIpa": [
+        "/tʃuːz ə ˈnʌmbər ðæt saʊndz ɪmˈprɛsɪv/",
+        "/steɪt ði əˈsʌmpʃənz, ɡɪv ə prəˈvɪʒənəl reɪndʒ, ænd aɪˈdɛntəˌfaɪ wʌt kʊd tʃeɪndʒ ɪt/",
+        "/prəˈvaɪd ə prɪˈsaɪs ˈfɪɡjər wɪð noʊ ˌɛkspləˈneɪʃən/",
+        "/rɪˈfjuːz tə ˈɛstəˌmeɪt ˈɛni pɑːrt əv ðə wɜːrk/"
+      ],
+      "optionTranslationsVi": [
+        "Chọn một con số nghe thật ấn tượng.",
+        "Nêu giả định, đưa khoảng ước tính tạm thời và chỉ rõ điều gì có thể làm thay đổi.",
+        "Đưa ra con số chính xác mà không giải thích.",
+        "Từ chối ước tính bất kỳ phần nào của công việc."
+      ]
     },
     {
       "questionId": "b2-q074",
@@ -1247,7 +2123,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Clarify ownership and agree on a shared handover process.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Clarify ownership and agree on a shared handover process.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Clarify ownership and agree on a shared handover process.”.",
+      "optionIpa": [
+        "/lɛt ðə ˌduːplɪˈkeɪʃən kənˈtɪnju ənˈtɪl ˈsʌmˌwʌn kəmˈpleɪnz/",
+        "/æsk iːtʃ tiːm tə haɪd ɪts wɜːrk frəm ði ˈʌðər/",
+        "/ˈklærəˌfaɪ ˈoʊnərˌʃɪp ænd əˈɡriː ɑːn ə ʃɛrd ˈhændˌoʊvər ˈprɑːsɛs/",
+        "/kriˈeɪt ə θɜːrd tiːm tə rɪˈpiːt boʊθ tæasks/"
+      ],
+      "optionTranslationsVi": [
+        "Để việc trùng lặp tiếp diễn đến khi có người phàn nàn.",
+        "Yêu cầu mỗi nhóm giấu việc của mình với nhóm kia.",
+        "Làm rõ trách nhiệm và thống nhất quy trình bàn giao chung.",
+        "Lập nhóm thứ ba để làm lại cả hai nhiệm vụ."
+      ]
     },
     {
       "questionId": "b2-q075",
@@ -1263,7 +2151,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Verify the error, notify the client promptly, and send a corrected version.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Verify the error, notify the client promptly, and send a corrected version.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Verify the error, notify the client promptly, and send a corrected version.”.",
+      "optionIpa": [
+        "/weɪt tə siː ˈwɛðər ðə ˈklaɪənt ˈnoʊtɪsɪz/",
+        "/dɪˈliːt jʊr kɑːpi ænd seɪ ˈnʌθɪŋ/",
+        "/tʃeɪndʒ ˈfjuːtʃər ˈfɪɡjərz wɪˈðaʊt ˈdɑːkjəˌmɛntɪŋ ðə kəˈrɛkʃən/",
+        "/ˈvɛrəˌfaɪ ði ˈɛrər, ˈnoʊtəˌfaɪ ðə ˈklaɪənt ˈprɑːmptli, ænd sɛnd ə kəˈrɛktɪd ˈvɜːrʒən/"
+      ],
+      "optionTranslationsVi": [
+        "Chờ xem khách hàng có phát hiện không.",
+        "Xóa bản của bạn và không nói gì.",
+        "Đổi số liệu sau này mà không ghi lại việc sửa.",
+        "Xác minh lỗi, báo khách kịp thời và gửi bản đã sửa."
+      ]
     },
     {
       "questionId": "b2-q076",
@@ -1279,7 +2179,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Set an agenda, assign decision owners, and record actions with deadlines.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Set an agenda, assign decision owners, and record actions with deadlines.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Set an agenda, assign decision owners, and record actions with deadlines.”.",
+      "optionIpa": [
+        "/sɛt ən ˈædʒəndə, əˈsaɪn dɪˈsɪʒən ˈoʊnərz, ænd rɪˈkɔːrd ˈækʃənz wɪð ˈdɛdˌlaɪnz/",
+        "/ɪnˈvaɪt mɔːr ˈpiːpəl tə ɪnˈkriːs dɪˈskʌʃən/",
+        "/rɪˈmuːv ði əˈdʒɛndə soʊ ðə ˈmiːtɪŋ fiːlz ˈflɛksəbəl/",
+        "/ˈskɛdʒuːl ðə seɪm ˈmiːtɪŋ fər twaɪs æz lɔːŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Lập chương trình, giao người quyết định và ghi hành động kèm hạn chót.",
+        "Mời thêm người để tăng thảo luận.",
+        "Bỏ chương trình để cuộc họp có vẻ linh hoạt.",
+        "Xếp cuộc họp đó dài gấp đôi."
+      ]
     },
     {
       "questionId": "b2-q077",
@@ -1295,7 +2207,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Whether priorities, workload, or support need adjustment.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Whether priorities, workload, or support need adjustment.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Whether priorities, workload, or support need adjustment.”.",
+      "optionIpa": [
+        "/ˈwɛðər ˈdɛdˌlaɪnz ʃʊd bi rɪˈmuːvd fər ˈɛvriˌwʌn/",
+        "/ˈwɛðər praɪˈɔːrətiz, ˈwɜːrkˌloʊd, ɔːr səˈpɔːrt niːd əˈdʒʌstmənt/",
+        "/ˈwɛðər ði ɪmˈplɔɪiː ʃʊd bi ˈpʌblɪkli ˈkrɪtəˌsaɪzd/",
+        "/haʊ tə əˈsaɪn mɔːr wɜːrk ɪˈmiːdiətli/"
+      ],
+      "optionTranslationsVi": [
+        "Liệu có nên bỏ hạn chót cho tất cả mọi người không.",
+        "Liệu mức ưu tiên, khối lượng công việc hay hỗ trợ có cần điều chỉnh không.",
+        "Liệu nhân viên có nên bị chỉ trích công khai không.",
+        "Cách giao thêm việc ngay lập tức."
+      ]
     },
     {
       "questionId": "b2-q078",
@@ -1311,7 +2235,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Use agreed criteria such as impact, feasibility, cost, and community need.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Use agreed criteria such as impact, feasibility, cost, and community need.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Use agreed criteria such as impact, feasibility, cost, and community need.”.",
+      "optionIpa": [
+        "/splɪt ðə ˈmʌni ˈiːkwəli wɪˈðaʊt kənˈsɪdərɪŋ ˈaʊtˌkʌmz/",
+        "/tʃuːz ˈoʊnli ðə prəˈpoʊzəl wɪð ðə bɛst ˈsloʊɡən/",
+        "/juːz əˈɡriːd ˈkɹaɪˌtɪriə sʌtʃ æz ˈɪmpækt, ˌfiːzəˈbɪləti, kɔːst, ænd kəˈmjuːnəti niːd/",
+        "/fʌnd wətˈɛvər prəˈpoʊzəl ɪz prɪˈzɛntɪd læst/"
+      ],
+      "optionTranslationsVi": [
+        "Chia tiền đều mà không xét kết quả.",
+        "Chỉ chọn đề xuất có khẩu hiệu hay nhất.",
+        "Dùng tiêu chí đã thống nhất như tác động, tính khả thi, chi phí và nhu cầu cộng đồng.",
+        "Cấp tiền cho đề xuất được trình bày cuối cùng."
+      ]
     },
     {
       "questionId": "b2-q079",
@@ -1327,7 +2263,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “I can review it by tomorrow, but I can’t approve it before checking.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “I can review it by tomorrow, but I can’t approve it before checking.”."
+      "explanationVi": "Đáp án phù hợp nhất là “I can review it by tomorrow, but I can’t approve it before checking.”.",
+      "optionIpa": [
+        "/əˈpruːvd; aɪ trʌst ðæt ˈɛvriˌθɪŋ ɪz kəˈrɛkt/",
+        "/sɛnd ɪt ˈʌndər maɪ neɪm wɪˈðaʊt ˈriːdɪŋ ɪt/",
+        "/tɛl ðə ˈklaɪənt ɪt hæz bɪn rɪˈvjuːd ɔːlˈrɛdi/",
+        "/aɪ kæn rɪˈvju ɪt baɪ təˈmɑːroʊ, bət aɪ kænt əˈpruːv ɪt bɪˈfɔːr ˈtʃɛkɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Đã duyệt; tôi tin mọi thứ đều chính xác.",
+        "Gửi dưới tên tôi mà không đọc.",
+        "Nói với khách hàng rằng việc đó đã được xem xét rồi.",
+        "Tôi có thể xem lại vào ngày mai, nhưng chưa thể duyệt trước khi kiểm tra."
+      ]
     },
     {
       "questionId": "b2-q080",
@@ -1343,7 +2291,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Both cycle time and error rates, then compare the overall impact.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Both cycle time and error rates, then compare the overall impact.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Both cycle time and error rates, then compare the overall impact.”.",
+      "optionIpa": [
+        "/boʊθ ˈsaɪkəl taɪm ænd ˈɛrər reɪts, ðɛn kəmˈpɛr ði ˈoʊvərˌɔːl ˈɪmpækt/",
+        "/ˈoʊnli ðə taɪm seɪvd baɪ ðə ˈfæstəst ɪmˈplɔɪiː/",
+        "/ðə ˈnʌmbər əv ˈmiːtɪŋz əˈbaʊt ðə ˈprɑːsɛs/",
+        "/ˈwɛðər ðə ˈprɑːsɛs ɪz ˈpɑːpjələr ɑːn lɔːntʃ deɪ/"
+      ],
+      "optionTranslationsVi": [
+        "Cả thời gian chu kỳ lẫn tỷ lệ lỗi, sau đó so sánh tác động tổng thể.",
+        "Chỉ thời gian được tiết kiệm bởi nhân viên nhanh nhất.",
+        "Số cuộc họp về quy trình.",
+        "Liệu quy trình có phổ biến vào ngày ra mắt hay không."
+      ]
     },
     {
       "questionId": "b2-q081",
@@ -1359,7 +2319,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Plan a prompt update with a tested backup and an appropriate maintenance window.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Plan a prompt update with a tested backup and an appropriate maintenance window.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Plan a prompt update with a tested backup and an appropriate maintenance window.”.",
+      "optionIpa": [
+        "/dɪsˈeɪbəl sɪˈkjʊrəti ˌnoʊtəfɪˈkeɪʃənz ˈpɜːrmənəntli/",
+        "/plæn ə prɑːmpt ˈʌpˌdeɪt wɪð ə ˈtɛstɪd ˈbækˌʌp ænd ən əˈproʊpriət ˈmeɪntənəns ˈwɪndoʊ/",
+        "/ɪɡˈnɔːr ði ˈʌpˌdeɪt ɪnˈdɛfənətli/",
+        "/ɪnˈstɔːl ɪt ˈdʊrɪŋ ðə moʊst ˈkrɪtɪkəl ˌɑːpəˈreɪʃən wɪˈðaʊt ˌprɛpəˈreɪʃən/"
+      ],
+      "optionTranslationsVi": [
+        "Tắt vĩnh viễn thông báo bảo mật.",
+        "Lên kế hoạch cập nhật gợi ý với bản sao lưu đã thử và khung thời gian bảo trì phù hợp.",
+        "Bỏ qua bản cập nhật vô thời hạn.",
+        "Cài đặt trong lúc vận hành quan trọng nhất mà không chuẩn bị."
+      ]
     },
     {
       "questionId": "b2-q082",
@@ -1375,7 +2347,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Contact the bank through its official app or known number, not the link.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Contact the bank through its official app or known number, not the link.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Contact the bank through its official app or known number, not the link.”.",
+      "optionIpa": [
+        "/ˈfɔːrwərd ðə lɪŋk tə ˈkoʊˌwɜːrkərz tə tɛst ɪt/",
+        "/ˈɛntər ˈpɑːrʃəl ˈpæsˌwɜːrd ˈdiːteɪlz ænd weɪt/",
+        "/ˈkɑːntækt ðə bæŋk θruː ɪts əˈfɪʃəl æp ɔːr noʊn ˈnʌmbər, nɑːt ðə lɪŋk/",
+        "/rɪˈplaɪ wɪð jʊr ˈpæsˌwɜːrd tə kənˈfɜːrm jʊr aɪˈdɛntəti/"
+      ],
+      "optionTranslationsVi": [
+        "Chuyển tiếp liên kết cho đồng nghiệp để thử.",
+        "Nhập một phần thông tin mật khẩu rồi chờ.",
+        "Liên hệ ngân hàng qua ứng dụng chính thức hoặc số đã biết, không dùng liên kết.",
+        "Trả lời bằng mật khẩu để xác nhận danh tính."
+      ]
     },
     {
       "questionId": "b2-q083",
@@ -1391,7 +2375,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Security, access needs, backup, compliance, cost, and connectivity.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Security, access needs, backup, compliance, cost, and connectivity.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Security, access needs, backup, compliance, cost, and connectivity.”.",
+      "optionIpa": [
+        "/wɪtʃ ˈɑːpʃən hæz ðə moʊst əˈtræktɪv ˈaɪˌkɑːn/",
+        "/əˈsuːm klaʊd ˈstɔːrɪdʒ rɪˈmuːvz ðə niːd fər ˈbækˌʌps/",
+        "/tʃuːz ðə ˈnuːəst ˈsɜːrvɪs wɪˈðaʊt ˈtʃɛkɪŋ ɪts tɜːrmz/",
+        "/sɪˈkjʊrəti, ˈæksɛs niːdz, ˈbækˌʌp, kəmˈplaɪəns, kɔːst, ænd kəˌnɛkˈtɪvəti/"
+      ],
+      "optionTranslationsVi": [
+        "Lựa chọn nào có biểu tượng hấp dẫn nhất.",
+        "Cho rằng lưu trữ đám mây khiến sao lưu không còn cần thiết.",
+        "Chọn dịch vụ mới nhất mà không kiểm tra điều khoản.",
+        "Bảo mật, nhu cầu truy cập, sao lưu, tuân thủ, chi phí và kết nối."
+      ]
     },
     {
       "questionId": "b2-q084",
@@ -1407,7 +2403,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Verify important claims against reliable sources before relying on them.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Verify important claims against reliable sources before relying on them.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Verify important claims against reliable sources before relying on them.”.",
+      "optionIpa": [
+        "/ˈvɛrəˌfaɪ ɪmˈpɔːrtənt kleɪmz əˈɡɛnst rɪˈlaɪəbəl ˈsɔːrsɪz bɪˈfɔːr rɪˈlaɪɪŋ ɑːn ðɛm/",
+        "/trit ˈkɑːnfədənt ˈwɜːrdɪŋ æz pruːf əv ˈækjərəsi/",
+        "/ʃɛr ɪt ɪˈmiːdiətli bɪˈkɔːz ɪt saʊndz ˈdiːteɪld/",
+        "/əˈsuːm ɪt ɪz kəˈrɛkt ɪf ði ˈænsər ɪz lɔːŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Đối chiếu các khẳng định quan trọng với nguồn đáng tin trước khi dựa vào chúng.",
+        "Coi cách diễn đạt tự tin là bằng chứng chính xác.",
+        "Chia sẻ ngay vì nó nghe có vẻ chi tiết.",
+        "Cho rằng câu trả lời đúng nếu nó dài."
+      ]
     },
     {
       "questionId": "b2-q085",
@@ -1423,7 +2431,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Review and disable the extension, then check whether performance improves.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Review and disable the extension, then check whether performance improves.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Review and disable the extension, then check whether performance improves.”.",
+      "optionIpa": [
+        "/ɪɡˈnɔːr ɪt ænd ɡrænt mɔːr pərˈmɪʃənz/",
+        "/rɪˈvju ænd dɪsˈeɪbəl ði ɪkˈstɛnʃən, ðɛn tʃɛk ˈwɛðər pərˈfɔːrməns ɪmˈpruːvz/",
+        "/ɪnˈstɔːl ˈsɛvrəl mɔːr ɪkˈstɛnʃənz tə ɪnˈvɛstəˌɡeɪt/",
+        "/ʃɛr əˈkaʊnt ˈpæsˌwɜːrdz wɪð ði ɪkˈstɛnʃən dɪˈvɛləpər/"
+      ],
+      "optionTranslationsVi": [
+        "Bỏ qua nó và cấp thêm quyền.",
+        "Xem lại rồi tắt tiện ích, sau đó kiểm tra hiệu suất có cải thiện không.",
+        "Cài thêm vài tiện ích để tìm hiểu.",
+        "Chia sẻ mật khẩu tài khoản với nhà phát triển tiện ích."
+      ]
     },
     {
       "questionId": "b2-q086",
@@ -1439,7 +2459,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Why it is needed, how it is used, how long it is kept, and how users can control it.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Why it is needed, how it is used, how long it is kept, and how users can control it.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Why it is needed, how it is used, how long it is kept, and how users can control it.”.",
+      "optionIpa": [
+        "/ˈoʊnli ðə neɪm əv ðə ˈfiːtʃər/",
+        "/ˈnʌθɪŋ, ɪf ðə ˈfiːtʃər ɪz kənˈviːniənt/",
+        "/waɪ ɪt ɪz ˈniːdɪd, haʊ ɪt ɪz juːzd, haʊ lɔːŋ ɪt ɪz kɛpt, ænd haʊ ˈjuːzərz kæn kənˈtroʊl ɪt/",
+        "/ðæt ɔːl loʊˈkeɪʃən ˈdeɪtə ɪz ˈhɑːrmləs baɪ ˌdɛfəˈnɪʃən/"
+      ],
+      "optionTranslationsVi": [
+        "Chỉ tên của tính năng.",
+        "Không gì cả, nếu tính năng đó tiện lợi.",
+        "Vì sao cần, được dùng thế nào, lưu trong bao lâu và người dùng kiểm soát ra sao.",
+        "Rằng mọi dữ liệu vị trí mặc nhiên đều vô hại."
+      ]
     },
     {
       "questionId": "b2-q087",
@@ -1455,7 +2487,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “One device failure or attack could affect both copies.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “One device failure or attack could affect both copies.”."
+      "explanationVi": "Đáp án phù hợp nhất là “One device failure or attack could affect both copies.”.",
+      "optionIpa": [
+        "/ɪt wɪl ˈɔːlweɪz juːz tu mʌtʃ ɪˈlɛktrɪsəti/",
+        "/ɪt prɪˈvɛnts faɪlz frəm ˈbiːɪŋ ˈoʊpənd/",
+        "/ɪt meɪks ði əˈrɪdʒənəl faɪlz ˈrɛdˌoʊnli/",
+        "/wʌn dɪˈvaɪs ˈfeɪljər ɔːr əˈtæk kʊd əˈfɛkt boʊθ ˈkɑːpiz/"
+      ],
+      "optionTranslationsVi": [
+        "Nó sẽ luôn tiêu tốn quá nhiều điện.",
+        "Nó ngăn không cho mở tệp.",
+        "Nó khiến tệp gốc chỉ có thể đọc.",
+        "Một thiết bị hỏng hoặc bị tấn công có thể ảnh hưởng cả hai bản sao."
+      ]
     },
     {
       "questionId": "b2-q088",
@@ -1471,7 +2515,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Network stability, bandwidth use, and background applications.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Network stability, bandwidth use, and background applications.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Network stability, bandwidth use, and background applications.”.",
+      "optionIpa": [
+        "/ˈnɛtˌwɜːrk stəˈbɪləti, ˈbændˌwɪdθ juːs, ænd ˈbækˌɡraʊnd ˌæpləˈkeɪʃənz/",
+        "/ðə kəmˈpjuːtərz ˈkʌlər θiːm fɜːrst/",
+        "/ˈwɛðər ðə ˈkiːˌbɔːrd ɪz ˈwaɪərˌləs/",
+        "/ði eɪdʒ əv ðə ˈmɑːnətər əˈloʊn/"
+      ],
+      "optionTranslationsVi": [
+        "Độ ổn định mạng, mức dùng băng thông và ứng dụng chạy nền.",
+        "Trước hết là giao diện màu của máy tính.",
+        "Bàn phím có không dây hay không.",
+        "Chỉ tuổi đời của màn hình."
+      ]
     },
     {
       "questionId": "b2-q089",
@@ -1487,7 +2543,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Map the process, test exceptions, and define how failures will be handled.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Map the process, test exceptions, and define how failures will be handled.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Map the process, test exceptions, and define how failures will be handled.”.",
+      "optionIpa": [
+        "/rɪˈmuːv ˈhjuːmən rɪˈvju frəm ɔːl ˌhaɪ ˈɪmpækt dɪˈsɪʒənz/",
+        "/mæp ðə ˈprɑːsɛs, tɛst ɪkˈsɛpʃənz, ænd dɪˈfaɪn haʊ ˈfeɪljərz wɪl bi ˈhændəld/",
+        "/ˈɔːtəˌmeɪt ˈɛvri stɛp bɪˈfɔːr ˈdɑːkjəˌmɛntɪŋ ɪt/",
+        "/əˈsuːm ðə ˈkɜːrənt ˈprɑːsɛs hæz noʊ ɪkˈsɛpʃənz/"
+      ],
+      "optionTranslationsVi": [
+        "Loại bỏ việc con người xem xét khỏi mọi quyết định có ảnh hưởng lớn.",
+        "Lập sơ đồ quy trình, thử ngoại lệ và xác định cách xử lý sự cố.",
+        "Tự động hóa mọi bước trước khi ghi lại quy trình.",
+        "Cho rằng quy trình hiện tại không có ngoại lệ."
+      ]
     },
     {
       "questionId": "b2-q090",
@@ -1503,7 +2571,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Limit access where possible and question why broader access is required.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Limit access where possible and question why broader access is required.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Limit access where possible and question why broader access is required.”.",
+      "optionIpa": [
+        "/ˈʌpˌloʊd jʊr ɪnˈtaɪər əˈdrɛs bʊk ˈmænjuəli/",
+        "/əˈsuːm pərˈmɪʃənz ˈkænɑːt bi tʃeɪndʒd ˈleɪtər/",
+        "/ˈlɪmɪt ˈæksɛs wɛr ˈpɑːsəbəl ænd ˈkwɛstʃən waɪ ˈbrɔːdər ˈæksɛs ɪz rɪˈkwaɪərd/",
+        "/ɡrænt ˈɛvri pərˈmɪʃən tə əˈvɔɪd dɪˈleɪ/"
+      ],
+      "optionTranslationsVi": [
+        "Tự tải toàn bộ sổ địa chỉ lên.",
+        "Cho rằng quyền truy cập không thể đổi về sau.",
+        "Giới hạn quyền truy cập nếu có thể và hỏi vì sao cần quyền rộng hơn.",
+        "Cấp mọi quyền để tránh chậm trễ."
+      ]
     },
     {
       "questionId": "b2-q091",
@@ -1519,7 +2599,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Ask the host about expectations and follow their guidance without treating it as exotic.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Ask the host about expectations and follow their guidance without treating it as exotic.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Ask the host about expectations and follow their guidance without treating it as exotic.”.",
+      "optionIpa": [
+        "/əˈsuːm ˈkʌstəmz ɑːr aɪˈdɛntɪkəl ˈɛvriˌwɛr/",
+        "/meɪk dʒoʊks əˈbaʊt ˈpræktɪsɪz ju du nɑːt ˌʌndərˈstænd/",
+        "/ɪɡˈnɔːr ðə hoʊsts ˌɛkspləˈneɪʃən/",
+        "/æsk ðə hoʊst əˈbaʊt ɪkˈspɛkˈteɪʃənz ænd ˈfɑːloʊ ðɛr ˈɡaɪdəns wɪˈðaʊt ˈtritɪŋ ɪt æz ɪɡˈzɑːtɪk/"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng phong tục ở đâu cũng giống nhau.",
+        "Đùa cợt về những tập quán bạn không hiểu.",
+        "Bỏ qua lời giải thích của chủ nhà.",
+        "Hỏi chủ nhà về điều họ mong đợi và làm theo hướng dẫn, không coi đó là điều kỳ lạ."
+      ]
     },
     {
       "questionId": "b2-q092",
@@ -1535,7 +2627,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Ask what they value about it and listen without making assumptions.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Ask what they value about it and listen without making assumptions.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Ask what they value about it and listen without making assumptions.”.",
+      "optionIpa": [
+        "/æsk wʌt ðeɪ ˈvælju əˈbaʊt ɪt ænd ˈlɪsən wɪˈðaʊt ˈmeɪkɪŋ əˈsʌmpʃənz/",
+        "/tɛl ðɛm jʊr trəˈdɪʃən ɪz mɔːr ˈmiːnɪŋfəl/",
+        "/æsk ðɛm tə pruːv ðæt ðə ˈhɑːləˌdeɪ ˈmætərz/",
+        "/tʃeɪndʒ ðə ˈtɑːpɪk tə əˈvɔɪd ˈlɜːrnɪŋ ˈɛniˌθɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Hỏi họ trân trọng điều gì ở tập quán đó và lắng nghe, không vội giả định.",
+        "Nói truyền thống của bạn ý nghĩa hơn.",
+        "Yêu cầu họ chứng minh ngày lễ đó quan trọng.",
+        "Đổi chủ đề để tránh tìm hiểu điều gì."
+      ]
     },
     {
       "questionId": "b2-q093",
@@ -1551,7 +2655,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Use varied credible sources and distinguish individual experiences from broad claims.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Use varied credible sources and distinguish individual experiences from broad claims.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Use varied credible sources and distinguish individual experiences from broad claims.”.",
+      "optionIpa": [
+        "/juːz ˌaʊtˈdeɪtɪd ˈleɪbəlz bɪˈkɔːz ðeɪ ɑːr fəˈmɪliər/",
+        "/juːz ˈvɛrid ˈkrɛdəbəl ˈsɔːrsɪz ænd dɪˈstɪŋɡwɪʃ ˌɪndəˈvɪdʒuəl ɪkˈspɪriənsɪz frəm brɔːd kleɪmz/",
+        "/dɪˈskraɪb ðə ɡruːp æz ɪf ˈɛvri ˈmɛmbər wər ðə seɪm/",
+        "/rɪˈlaɪ ɑːn ə ˈsɪŋɡəl ˈdræmætɪk ˈænɪkˌdoʊt/"
+      ],
+      "optionTranslationsVi": [
+        "Dùng cách gọi lỗi thời vì chúng quen thuộc.",
+        "Dùng nhiều nguồn đáng tin và phân biệt trải nghiệm cá nhân với khẳng định khái quát.",
+        "Mô tả nhóm như thể mọi thành viên đều giống nhau.",
+        "Dựa vào một câu chuyện cá nhân gây sốc."
+      ]
     },
     {
       "questionId": "b2-q094",
@@ -1567,7 +2683,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Acknowledge it briefly, apologize if appropriate, and follow the host’s guidance.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Acknowledge it briefly, apologize if appropriate, and follow the host’s guidance.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Acknowledge it briefly, apologize if appropriate, and follow the host’s guidance.”.",
+      "optionIpa": [
+        "/meɪk ðə seɪm mɪˈsteɪk əˈɡɛn tə pruːv ˈkɑːnfədəns/",
+        "/dɪˈmænd ðæt ˈʌðərz ɪkˈspleɪn ˈɛvriˌθɪŋ ɪˈmiːdiətli/",
+        "/əkˈnɑːlɪdʒ ɪt ˈbrifli, əˈpɑːləˌdʒaɪz ɪf əˈproʊpriət, ænd ˈfɑːloʊ ðə hoʊsts ˈɡaɪdəns/",
+        "/ɪnˈsɪst ðæt jʊr ɪnˈtɛnʃən miːnz ˈnoʊˌbɑːdi kæn bi əˈfɛktɪd/"
+      ],
+      "optionTranslationsVi": [
+        "Lặp lại sai lầm để chứng tỏ tự tin.",
+        "Đòi người khác giải thích tất cả ngay lập tức.",
+        "Thừa nhận ngắn gọn, xin lỗi nếu phù hợp và làm theo hướng dẫn của chủ nhà.",
+        "Khăng khăng rằng ý định của bạn có nghĩa không ai bị xúc phạm."
+      ]
     },
     {
       "questionId": "b2-q095",
@@ -1583,7 +2711,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Consult residents and organizers to manage impacts while preserving the event.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Consult residents and organizers to manage impacts while preserving the event.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Consult residents and organizers to manage impacts while preserving the event.”.",
+      "optionIpa": [
+        "/ɪɡˈnɔːr ˈrɛzɪdənts bɪˈkɔːz ˈvɪzɪtərz spɛnd ˈmʌni/",
+        "/ˈkænsəl ðə ˈfɛstəvəl wɪˈðaʊt dɪˈskʌʃən/",
+        "/prəˈmoʊt ði ɪˈvɛnt mɔːr ˈhɛvəli bɪˈfɔːr rɪˈvjuɪŋ kənˈsɜːrnz/",
+        "/kənˈsʌlt ˈrɛzɪdənts ænd ˈɔːrɡəˌnaɪzərz tə ˈmænɪdʒ ˈɪmpækts waɪl prɪˈzɜːrvɪŋ ði ɪˈvɛnt/"
+      ],
+      "optionTranslationsVi": [
+        "Bỏ qua cư dân vì khách tham quan mang lại tiền.",
+        "Hủy lễ hội mà không thảo luận.",
+        "Quảng bá sự kiện mạnh hơn trước khi xem xét mối lo ngại.",
+        "Tham khảo cư dân và ban tổ chức để quản lý ảnh hưởng mà vẫn duy trì sự kiện."
+      ]
     },
     {
       "questionId": "b2-q096",
@@ -1599,7 +2739,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Explain its meaning and use an equivalent expression if one fits.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Explain its meaning and use an equivalent expression if one fits.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Explain its meaning and use an equivalent expression if one fits.”.",
+      "optionIpa": [
+        "/ɪkˈspleɪn ɪts ˈmiːnɪŋ ænd juːz ən ɪˈkwɪvələnt ɪkˈsprɛʃən ɪf wʌn fɪts/",
+        "/trænsˈleɪt iːtʃ wɜːrd ˈlɪtərəli rɪˈɡɑːrdləs əv ˈmiːnɪŋ/",
+        "/rɪˈpleɪs ɪt wɪð ən ˌʌnəˈrɛləˌtɪd dʒoʊk/",
+        "/kleɪm ðæt ðə ˈprɑːvɜːrb hæz noʊ ˈkʌltʃərəl ˈkɑːntɛkst/"
+      ],
+      "optionTranslationsVi": [
+        "Giải thích ý nghĩa và dùng cách diễn đạt tương đương nếu phù hợp.",
+        "Dịch từng từ theo nghĩa đen bất kể ý nghĩa.",
+        "Thay bằng một câu đùa không liên quan.",
+        "Khẳng định tục ngữ không có bối cảnh văn hóa."
+      ]
     },
     {
       "questionId": "b2-q097",
@@ -1615,7 +2767,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Consult people with relevant knowledge and credit the sources of materials.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Consult people with relevant knowledge and credit the sources of materials.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Consult people with relevant knowledge and credit the sources of materials.”.",
+      "optionIpa": [
+        "/mɪks trəˈdɪʃənz təˈɡɛðər wɪˈðaʊt ɪkˈspleɪnɪŋ ðɛm/",
+        "/kənˈsʌlt ˈpiːpəl wɪð ˈrɛlətɪv ˈnɑːlɪdʒ ænd krɛdɪt ðə ˈsɔːrsɪz əv məˈtɪriəlz/",
+        "/sɪˈlɛkt ˈaɪtəmz beɪst ɑːn əˈpɪrəns əˈloʊn/",
+        "/əˈsuːm wʌn ædˈvaɪzər kæn ˌrɛprɪˈzɛnt ˈɛvriˌwʌn/"
+      ],
+      "optionTranslationsVi": [
+        "Trộn lẫn các truyền thống mà không giải thích.",
+        "Tham khảo người có hiểu biết liên quan và ghi công nguồn tư liệu.",
+        "Chỉ chọn đồ vật dựa trên vẻ ngoài.",
+        "Cho rằng một cố vấn có thể đại diện cho tất cả."
+      ]
     },
     {
       "questionId": "b2-q098",
@@ -1631,7 +2795,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “They differ in history and values; superiority depends on a biased criterion.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “They differ in history and values; superiority depends on a biased criterion.”."
+      "explanationVi": "Đáp án phù hợp nhất là “They differ in history and values; superiority depends on a biased criterion.”.",
+      "optionIpa": [
+        "/ðeɪ ˈdɪfər ɪn ˈhɪstəri ænd ˈvæljuːz; suːˌpɪriˈɔːrəti dɪˈpɛndz ɑːn ə baɪəst kraɪˈtɪriən/",
+        "/ðə ˈsmɔːlər ˈkʌltʃər hæz lɛs ˈvælju/",
+        "/wʌn ˈkʌltʃər ɪz ˈɑːbviəsli mɔːr ədˈvænst ɪn ˈɛvri weɪ/",
+        "/tʃuːz ðə ˈlaʊdəst vju æz ði ˈoʊnli ɔːˈθɛntɪk wʌn/"
+      ],
+      "optionTranslationsVi": [
+        "Chúng khác nhau về lịch sử và giá trị; việc hơn kém phụ thuộc tiêu chí thiên lệch.",
+        "Nền văn hóa nhỏ hơn có giá trị thấp hơn.",
+        "Một nền văn hóa rõ ràng tiến bộ hơn về mọi mặt.",
+        "Chọn ý kiến lớn tiếng nhất làm tiếng nói xác thực duy nhất."
+      ]
     },
     {
       "questionId": "b2-q099",
@@ -1647,7 +2823,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Present differing views and avoid suggesting the community has one opinion.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Present differing views and avoid suggesting the community has one opinion.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Present differing views and avoid suggesting the community has one opinion.”.",
+      "optionIpa": [
+        "/dɪˈskraɪb ˌdɪsəˈɡriːmənt æz dɪsˈrɛspɛkt baɪ ˌdɛfəˈnɪʃən/",
+        "/əˈmɪt ðə dɪˈbeɪt tə kiːp ðə ˈstɔːri ˈsɪmpəl/",
+        "/prɪˈzɛnt ˈdɪfərɪŋ vjuːz ænd əˈvɔɪd səˈdʒɛstɪŋ ðə kəˈmjuːnəti hæz wʌn əˈpɪnjən/",
+        "/əbˈzɜːrv ðə hoʊst ɔːr pəˈlaɪtli æsk wʌt ðeɪ prɪˈfɜːr/"
+      ],
+      "optionTranslationsVi": [
+        "Mặc định mô tả bất đồng là thiếu tôn trọng.",
+        "Bỏ cuộc tranh luận để câu chuyện đơn giản.",
+        "Trình bày các quan điểm khác nhau và tránh gợi ý rằng cộng đồng chỉ có một ý kiến.",
+        "Quan sát chủ nhà hoặc lịch sự hỏi họ muốn thế nào."
+      ]
     },
     {
       "questionId": "b2-q100",
@@ -1663,7 +2851,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Observe the host or politely ask what they prefer.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Observe the host or politely ask what they prefer.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Observe the host or politely ask what they prefer.”.",
+      "optionIpa": [
+        "/wɔːk θruː ðə hoʊm bɪˈfɔːr ˈɛniˌwʌn ˈnoʊtɪsɪz/",
+        "/tɛl ðə hoʊst ðɛr ˈkʌstəm ɪz ˌɪnkənˈviːniənt/",
+        "/kiːp jʊr ʃuːz ɑːn ænd tʃeɪndʒ ðə ˈsʌbdʒɛkt/",
+        "/əˈraɪv ɪɡˈzæktli æt ði əˈpɔɪntmənt taɪm wɪð noʊ kənˈtɪndʒənsi/"
+      ],
+      "optionTranslationsVi": [
+        "Đi khắp nhà trước khi ai nhận ra.",
+        "Nói với chủ nhà phong tục của họ bất tiện.",
+        "Vẫn mang giày và đổi chủ đề.",
+        "Đến đúng giờ hẹn mà không dự phòng."
+      ]
     },
     {
       "questionId": "b2-q101",
@@ -1679,7 +2879,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Check current travel options, allow a buffer, and update the other person if delays arise.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Check current travel options, allow a buffer, and update the other person if delays arise.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Check current travel options, allow a buffer, and update the other person if delays arise.”.",
+      "optionIpa": [
+        "/tʃɛk ˈkɜːrənt ˈtrævəl ˈɑːpʃənz, əˈlaʊ ə ˈbʌfər, ænd ʌpˈdeɪt ði ˈʌðər ˈpɜːrsən ɪf dɪˈleɪz əˈraɪz/",
+        "/liːv æt ðə ˈjuːʒuəl taɪm wɪˈðaʊt ˈtʃɛkɪŋ kənˈdɪʃənz/",
+        "/əˈsuːm ðə ˈfæstəst ruːt ˈjɛstərdeɪ wɪl bi ˈfæstəst təˈdeɪ/",
+        "/ˈbɑːroʊ ˈmʌni bɪˈfɔːr rɪˈvjuɪŋ ðə ˈfɪɡjərz/"
+      ],
+      "optionTranslationsVi": [
+        "Kiểm tra lựa chọn di chuyển, chừa thời gian dự phòng và báo người kia nếu bị trễ.",
+        "Rời đi theo giờ thường lệ mà không kiểm tra tình hình.",
+        "Cho rằng tuyến nhanh nhất hôm qua sẽ nhanh nhất hôm nay.",
+        "Vay tiền trước khi xem lại số liệu."
+      ]
     },
     {
       "questionId": "b2-q102",
@@ -1695,7 +2907,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Review recent categories and identify where the increase occurred.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Review recent categories and identify where the increase occurred.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Review recent categories and identify where the increase occurred.”.",
+      "optionIpa": [
+        "/əˈsuːm ðə bæŋk meɪd ən ˈɛrər/",
+        "/rɪˈvju ˈriːsənt ˈkætəˌɡɔːriz ænd aɪˈdɛntəˌfaɪ wɛr ði ˈɪnkriːs əˈkɜːrd/",
+        "/ˈkænsəl ˈɛvri ɪˈsɛnʃəl ɪkˈspɛns ɪˈmiːdiətli/",
+        "/ˈprɑːmɪs tə əˈtɛnd boʊθ fər ðə hoʊl ˈiːvnɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng ngân hàng đã mắc lỗi.",
+        "Xem lại các nhóm chi gần đây và xác định khoản tăng xuất hiện ở đâu.",
+        "Lập tức hủy mọi khoản chi thiết yếu.",
+        "Hứa tham dự cả hai suốt buổi tối."
+      ]
     },
     {
       "questionId": "b2-q103",
@@ -1711,7 +2935,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Explain the conflict early and discuss whether a brief visit is realistic.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Explain the conflict early and discuss whether a brief visit is realistic.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Explain the conflict early and discuss whether a brief visit is realistic.”.",
+      "optionIpa": [
+        "/tʃuːz wʌn ænd ˈnɛvər ɪnˈfɔːrm ði ˈʌðər/",
+        "/weɪt ənˈtɪl ðə deɪ ænd dɪˈsaɪd wɪˈðaʊt rɪˈplaɪɪŋ/",
+        "/ɪkˈspleɪn ðə ˈkɑːnflɪkt ˈɜːrli ænd dɪˈskʌs ˈwɛðər ə brif ˈvɪzɪt ɪz ˌriːəˈlɪstɪk/",
+        "/tʃɛk seɪf ˈpleɪsɪz ænd ˈneɪbərz, ðɛn ˈkɑːntækt ðə ˈkæriər wɪð ðə ˈtrækɪŋ ˈdiːteɪlz/"
+      ],
+      "optionTranslationsVi": [
+        "Chọn một bên và không báo cho người bạn kia.",
+        "Đợi đến đúng ngày mới quyết định mà không trả lời.",
+        "Giải thích sớm việc trùng lịch và bàn xem ghé thăm ngắn có khả thi không.",
+        "Kiểm tra nơi an toàn và hỏi hàng xóm, rồi liên hệ đơn vị vận chuyển kèm mã theo dõi."
+      ]
     },
     {
       "questionId": "b2-q104",
@@ -1727,7 +2963,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Check safe places and neighbours, then contact the carrier with the tracking details.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Check safe places and neighbours, then contact the carrier with the tracking details.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Check safe places and neighbours, then contact the carrier with the tracking details.”.",
+      "optionIpa": [
+        "/əˈkjuːz ðə fɜːrst ˈneɪbər ju siː/",
+        "/ˈɔːrdər ə rɪˈpleɪsmənt bɪˈfɔːr ˈtʃɛkɪŋ ðə dɪˈlɪvəri ˈrɛkərd/",
+        "/poʊst jʊr əˈdrɛs ænd ˈtrækɪŋ ˈnʌmbər ˈpʌblɪkli/",
+        "/stɑːrt ɔːl tæasks æt wʌns ænd kəmˈpliːt nʌn/"
+      ],
+      "optionTranslationsVi": [
+        "Buộc tội người hàng xóm đầu tiên bạn gặp.",
+        "Đặt món thay thế trước khi kiểm tra hồ sơ giao hàng.",
+        "Đăng công khai địa chỉ và mã theo dõi.",
+        "Bắt đầu mọi việc cùng lúc nhưng không hoàn thành việc nào."
+      ]
     },
     {
       "questionId": "b2-q105",
@@ -1743,7 +2991,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Handle essential or time-sensitive tasks and reschedule the rest realistically.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Handle essential or time-sensitive tasks and reschedule the rest realistically.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Handle essential or time-sensitive tasks and reschedule the rest realistically.”.",
+      "optionIpa": [
+        "/ˈhændəl ɪˈsɛnʃəl ɔːr ˈtaɪmˌsɛnsətɪv tæasks ænd riːˈskɛdʒuːl ðə rɛst ˌriːəˈlɪstɪkli/",
+        "/steɪ ʌp ənˈtɪl ˈɛvri ˈmaɪnər tæsk ɪz ˈfɪnɪʃt/",
+        "/ɪɡˈnɔːr ˈɜːrdʒənt tæasks ænd ˌriːˈɔːrɡəˌnaɪz ə drɔːr/",
+        "/meɪk ə ˈmɛnju wɪˈðaʊt ˈtʃɛkɪŋ ˈɛni rɪˈstrɪkʃənz/"
+      ],
+      "optionTranslationsVi": [
+        "Xử lý việc thiết yếu hoặc gấp, rồi sắp xếp lại những việc còn lại thực tế hơn.",
+        "Thức đến khi mọi việc nhỏ đều xong.",
+        "Bỏ qua việc gấp và sắp xếp lại ngăn kéo.",
+        "Lên thực đơn mà không kiểm tra điều kiêng kỵ."
+      ]
     },
     {
       "questionId": "b2-q106",
@@ -1759,7 +3019,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Ask about constraints in advance and choose a flexible time and menu.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Ask about constraints in advance and choose a flexible time and menu.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Ask about constraints in advance and choose a flexible time and menu.”.",
+      "optionIpa": [
+        "/æsk wʌn ˈpɜːrsən tə skɪp ðə miːl/",
+        "/æsk əˈbaʊt kənˈstreɪnts ɪn ədˈvæns ænd tʃuːz ə ˈflɛksəbəl taɪm ænd ˈmɛnju/",
+        "/əˈsuːm ˈɛvriˌwʌn kæn iːt ðə seɪm fuːd æt ðə seɪm taɪm/",
+        "/ˈskɛdʒuːl ˈɛvri ˈmɪnɪt wɪð noʊ brɛɪks/"
+      ],
+      "optionTranslationsVi": [
+        "Yêu cầu một người bỏ bữa.",
+        "Hỏi trước về các hạn chế và chọn giờ cùng thực đơn linh hoạt.",
+        "Cho rằng ai cũng có thể ăn cùng món vào cùng thời điểm.",
+        "Lên lịch kín từng phút mà không nghỉ."
+      ]
     },
     {
       "questionId": "b2-q107",
@@ -1775,7 +3047,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Leave flexible time and review priorities as the week changes.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Leave flexible time and review priorities as the week changes.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Leave flexible time and review priorities as the week changes.”.",
+      "optionIpa": [
+        "/æd mɔːr tæasks tə ˈkɑːmpənˌseɪt fər dɪˈleɪz/",
+        "/stɑːp ˈmeɪkɪŋ plænz əv ˈɛni kaɪnd/",
+        "/liːv ˈflɛksəbəl taɪm ænd rɪˈvju praɪˈɔːrətiz æz ðə wiːk ˈtʃeɪndʒɪz/",
+        "/rɪˈvju əˈkaʊnt ˈrɛkərdz ænd ˈkɑːntækt ðə prəˈvaɪdər ɔːr bæŋk θruː əˈfɪʃəl ˈtʃænəlz/"
+      ],
+      "optionTranslationsVi": [
+        "Thêm việc để bù cho sự chậm trễ.",
+        "Ngừng lập mọi kế hoạch.",
+        "Chừa thời gian linh hoạt và xem lại ưu tiên khi tuần thay đổi.",
+        "Xem lại hồ sơ tài khoản và liên hệ nhà cung cấp hoặc ngân hàng qua kênh chính thức."
+      ]
     },
     {
       "questionId": "b2-q108",
@@ -1791,7 +3075,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Review account records and contact the provider or bank through official channels.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Review account records and contact the provider or bank through official channels.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Review account records and contact the provider or bank through official channels.”.",
+      "optionIpa": [
+        "/ʃɛr jʊr kɑːrd ˈdiːteɪlz ɪn ə ˈpʌblɪk ˈfɔːrəm/",
+        "/ɪɡˈnɔːr ɪt fər ˈsɛvrəl mʌnθs/",
+        "/klɪk ðə fɜːrst ˈriːfʌnd lɪŋk ɪn ən ˌʌnˈsɑːləsɪtɪd ˈmɛsɪdʒ/",
+        "/meɪk nɔɪz leɪt æt naɪt ɪn rɪˈtɜːrn/"
+      ],
+      "optionTranslationsVi": [
+        "Chia sẻ thông tin thẻ ở diễn đàn công khai.",
+        "Bỏ qua việc đó trong vài tháng.",
+        "Nhấp vào liên kết hoàn tiền đầu tiên trong tin nhắn không mong muốn.",
+        "Đáp trả bằng cách gây tiếng ồn khuya."
+      ]
     },
     {
       "questionId": "b2-q109",
@@ -1807,7 +3103,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Check local rules and speak politely with the neighbour about the schedule.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Check local rules and speak politely with the neighbour about the schedule.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Check local rules and speak politely with the neighbour about the schedule.”.",
+      "optionIpa": [
+        "/tʃɛk ˈloʊkəl ruːlz ænd spiːk pəˈlaɪtli wɪð ðə ˈneɪbər əˈbaʊt ðə ˈskɛdʒuːl/",
+        "/ˈθrɛtən ðɛm bɪˈfɔːr ˈtʃɛkɪŋ ˈɛni fæks/",
+        "/əˈsuːm ɔːl ˈdeɪˌtaɪm wɜːrk ɪz ɪˈliːɡəl/",
+        "/ði əˈrɪdʒənəl ˈpɜːrtʃəs praɪs əˈloʊn/"
+      ],
+      "optionTranslationsVi": [
+        "Kiểm tra quy định địa phương và lịch sự trao đổi với hàng xóm về thời gian.",
+        "Đe dọa họ trước khi kiểm tra sự việc.",
+        "Cho rằng mọi việc làm ban ngày đều bất hợp pháp.",
+        "Chỉ giá mua ban đầu."
+      ]
     },
     {
       "questionId": "b2-q110",
@@ -1823,7 +3131,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Repair cost, reliability, safety, efficiency, and the appliance’s remaining life.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Repair cost, reliability, safety, efficiency, and the appliance’s remaining life.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Repair cost, reliability, safety, efficiency, and the appliance’s remaining life.”.",
+      "optionIpa": [
+        "/wɪtʃ ˈɑːpʃən ɪz ˈiːziəst tə dɪˈsaɪd wɪˈðaʊt ɪnˈspɛkʃən/",
+        "/rɪˈpɛr kɔːst, rɪˌlaɪəˈbɪləti, ˈseɪfti, ɪˈfɪʃənsi, ænd ði əˈplaɪənsɪz rɪˈmeɪnɪŋ laɪf/",
+        "/ˈoʊnli ðə ˈkʌlər əv ðə ˈnuːər ˈmɑːdəl/",
+        "/ˈoʊnli ðə ˈkʌlər əv ðə ˈnuːər ˈmɑːdəl/"
+      ],
+      "optionTranslationsVi": [
+        "Lựa chọn nào dễ quyết nhất mà không cần kiểm tra.",
+        "Chi phí sửa, độ tin cậy, an toàn, hiệu suất và tuổi thọ còn lại của thiết bị.",
+        "Chỉ màu của mẫu mới hơn.",
+        "Chỉ màu của mẫu mới hơn."
+      ]
     }
   ]
 }
