@@ -64,5 +64,6 @@ Artifact công khai gồm HTML, CSS, JavaScript, các gói học liệu nền JS
 - Khi bổ sung gói: đặt JSON đã kiểm tra vào `app/content-packs/`, thêm mục vào `manifest.json`, rồi cập nhật danh sách đóng gói trong `.github/workflows/pages.yml` nếu cần mở rộng cấu hình. Tránh dùng `contentId` đã có; loader báo và bỏ qua ID trùng, không ghi đè bài hiện hữu.
 - Các tệp JSON được phục vụ cùng origin nên chạy offline qua web server cục bộ và dùng đường dẫn tương đối đúng trên GitHub Pages.
 
+## Trắc nghiệm
 
-
+Trang Trắc nghiệm dùng học liệu riêng trong `app/quiz-packs/`, độc lập với các pack bài đọc, ngữ pháp, từ vựng, nghe và viết. Manifest liệt kê các gói; mỗi gói xác định ngôn ngữ, chuẩn/cấp độ, nhóm chủ đề và các câu hỏi trắc nghiệm. Tiến độ trả lời được lưu cục bộ trong trình duyệt. Gói English CEFR A1 ban đầu có 12 câu thuộc nhiều chủ đề; có thể mở rộng thêm ngôn ngữ bằng pack mới.
