@@ -36,6 +36,13 @@ Artifact công khai gồm HTML, CSS, JavaScript, các gói học liệu nền JS
 - Manifest riêng liệt kê các gói. Gói thử nghiệm English · CEFR A1 có 48 từ/cụm từ trong 6 nhóm, IPA General American, nghĩa và ví dụ dịch tiếng Việt.
 - Trang hỗ trợ tìm kiếm, lọc, xem nghĩa/ví dụ và đánh dấu đã học cục bộ. Nội dung hiện ở trạng thái chưa rà soát chuyên môn.
 
+## Luyện viết
+
+- Trang **Luyện viết** dùng schema và kho học liệu riêng tại `app/writing-packs/`, tách khỏi các gói bài đọc, ngữ pháp, từ vựng và luyện nghe.
+- Gói English · CEFR A1 thử nghiệm có 12 đề theo 6 nhóm, gợi ý từng bước, checklist tự rà soát và bài tham khảo có thể mở khi cần.
+- Bản nháp và checklist lưu cục bộ trong trình duyệt; app không tự chấm điểm hoặc gửi nội dung đi nơi khác.
+- Khi bổ sung gói, thêm JSON vào `app/writing-packs/`, cập nhật manifest và danh sách file đóng gói trong Pages workflow.
+
 ## Luyện nghe
 
 - Trang **Luyện nghe** có kho học liệu riêng tại `app/listening-packs/`; dữ liệu bài nghe không nhập vào LRP bài đọc, ngữ pháp hoặc từ vựng.
