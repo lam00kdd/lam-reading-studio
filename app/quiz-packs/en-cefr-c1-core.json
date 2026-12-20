@@ -2599,7 +2599,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “Consult the community about permission, interpretation, care, and possible non-display.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Consult the community about permission, interpretation, care, and possible non-display.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Consult the community about permission, interpretation, care, and possible non-display.”.",
+      "optionIpa": [
+        "juz ði ˈɑbdʒɛkts æz ˌdɛkəˈreɪʃən wɪˈðaʊt ˈkɑntɛkst",
+        "kənˈsʌlt ðə kəˈmjunəti əˈbaʊt pərˈmɪʃən ɪnˌtɝprɪˈteɪʃən kɛr ænd ˈpɑsəbəl ˌnɑnˈdɪspleɪ",
+        "əˈsum ˈpʌblɪk ˈoʊnərˌʃɪp rɪˈmuvz ˈkʌltʃərəl kənˈsɝnz",
+        "dɪˈspleɪ ði ˈɑbdʒɛkts fɝst ænd æsk ˈleɪtər"
+      ],
+      "optionTranslationsVi": [
+        "Dùng các đồ vật làm vật trang trí mà không có bối cảnh.",
+        "Tham khảo cộng đồng về sự cho phép, cách diễn giải, bảo quản và khả năng không trưng bày.",
+        "Cho rằng quyền sở hữu công cộng xóa bỏ các mối lo ngại văn hóa.",
+        "Trưng bày đồ vật trước rồi hỏi sau."
+      ]
     },
     {
       "questionId": "c1-q092",
@@ -2615,7 +2627,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Show continuity and change, noting variation within the community.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Show continuity and change, noting variation within the community.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Show continuity and change, noting variation within the community.”.",
+      "optionIpa": [
+        "ʃoʊ ˌkɑntəˈnuəti ænd tʃeɪndʒ ˈnoʊtɪŋ ˌvɛriˈeɪʃən wɪˈðɪn ðə kəˈmjunəti",
+        "prɪˈzɛnt ði ˈoʊldəst ˈvɝʒən æz ði ˈoʊnli ɔˈθɛntɪk wʌn",
+        "dɪˈskraɪb tʃeɪndʒ æz pruːf ðæt ðə trəˈdɪʃən ɪz noʊ ˈlɔŋɡər ˈminɪŋfəl",
+        "trit ɔl ˈmɛmbərz æz ˈhævɪŋ aɪˈdɛntɪkəl vjuz"
+      ],
+      "optionTranslationsVi": [
+        "Thể hiện sự tiếp nối và thay đổi, đồng thời ghi nhận khác biệt trong cộng đồng.",
+        "Trình bày phiên bản lâu đời nhất như phiên bản duy nhất đích thực.",
+        "Mô tả sự thay đổi như bằng chứng truyền thống không còn ý nghĩa.",
+        "Coi mọi thành viên có quan điểm giống hệt nhau."
+      ]
     },
     {
       "questionId": "c1-q093",
@@ -2631,7 +2655,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “The celebration may shift labour and representation burdens onto those employees.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “The celebration may shift labour and representation burdens onto those employees.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “The celebration may shift labour and representation burdens onto those employees.”.",
+      "optionIpa": [
+        "ðə ˈhɑləˌdeɪ ɪz tu ˌʌnfəˈmɪljər tə ˈmɛnʃən æt wɝk",
+        "ðə ˈkʌmpəni hæz ˈdɛmənˌstreɪtɪd ɪnˈkluʒən ˈmɪrli baɪ ˈdɛkəˌreɪtɪŋ",
+        "ɪmˈplɔɪiz ʃʊd nɑt bi əˈlaʊd tə kənˈtrɪbjut",
+        "ðə ˌsɛləˈbreɪʃən meɪ ʃɪft ˈleɪbər ænd ˌrɛprɪzɛnˈteɪʃən ˈbɝdənz ˈɑntu ðoʊz ɪmˈplɔɪiz"
+      ],
+      "optionTranslationsVi": [
+        "Ngày lễ ấy quá xa lạ để nhắc đến ở nơi làm việc.",
+        "Công ty đã thể hiện sự hòa nhập chỉ bằng việc trang trí.",
+        "Không nên cho phép nhân viên đóng góp.",
+        "Lễ kỷ niệm có thể chuyển gánh nặng công việc và đại diện sang chính những nhân viên đó."
+      ]
     },
     {
       "questionId": "c1-q094",
@@ -2647,7 +2683,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Convey the intended meaning and register, explaining culturally specific terms when needed.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Convey the intended meaning and register, explaining culturally specific terms when needed.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Convey the intended meaning and register, explaining culturally specific terms when needed.”.",
+      "optionIpa": [
+        "rɪˈpleɪs ðə ˈsɛrəˌmoʊni wɪð ə fəˈmɪljər ˈloʊkəl ˈkʌstəm",
+        "oʊˈmɪt ˈrɛfərənsɪz ðæt nid ˈkɑntɛkst",
+        "kənˈveɪ ði ɪnˈtɛndɪd ˈminɪŋ ænd ˈrɛdʒɪstər ɪkˈspleɪnɪŋ ˈkʌltʃərəli spəˈsɪfɪk tɝmz wɛn ˈnidɪd",
+        "prɪˈzɝv wɝd ˈɔrdər ivən ɪf ði ˈɔdiəns ˌmɪsʌndərˈstændz"
+      ],
+      "optionTranslationsVi": [
+        "Thay nghi lễ bằng phong tục địa phương quen thuộc.",
+        "Lược bỏ những tham chiếu cần bối cảnh.",
+        "Truyền đạt ý nghĩa và sắc thái dự định, giải thích thuật ngữ đặc thù văn hóa khi cần.",
+        "Giữ nguyên trật tự từ ngay cả khi khán giả hiểu nhầm."
+      ]
     },
     {
       "questionId": "c1-q095",
@@ -2663,7 +2711,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “State the photography rules clearly and ask them to stop or seek permission.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “State the photography rules clearly and ask them to stop or seek permission.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “State the photography rules clearly and ask them to stop or seek permission.”.",
+      "optionIpa": [
+        "ɪɡˈnɔr ðə kəˈmjunətiz ˈprɛfərənsɪz",
+        "steɪt ðə fəˈtɑɡrəfi rulz ˈklɪrli ænd æsk ðɛm tə stɑp ɔr sik pərˈmɪʃən",
+        "əˈsum ˈɛvri ˈpʌblɪk ɪˈvɛnt əˈlaʊz ˌʌnˈrɛstrɪktɪd rɪˈkɔrdɪŋ",
+        "ˈkɑnfəˌskeɪt ðɛr bɪˈlɔŋɪŋz wɪˈðaʊt ˌɛkspləˈneɪʃən"
+      ],
+      "optionTranslationsVi": [
+        "Bỏ qua mong muốn của cộng đồng.",
+        "Nêu rõ quy định chụp ảnh và yêu cầu họ dừng lại hoặc xin phép.",
+        "Cho rằng mọi sự kiện công cộng đều cho phép ghi hình không giới hạn.",
+        "Tịch thu đồ đạc của họ mà không giải thích."
+      ]
     },
     {
       "questionId": "c1-q096",
@@ -2679,7 +2739,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Identify it as one perspective and include a broader range of voices.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Identify it as one perspective and include a broader range of voices.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Identify it as one perspective and include a broader range of voices.”.",
+      "optionIpa": [
+        "aɪˈdɛntəˌfaɪ ɪt æz wʌn pərˈspɛktɪv ænd ɪnˈklud ə ˈbrɔdər reɪndʒ əv ˈvɔɪsɪz",
+        "prɪˈzɛnt ɪt æz ðə dɪˈfɪnətɪv kəˈmjunəti pəˈzɪʃən",
+        "rɪˈmuv ɔl ˌdɪsəˈɡrimənt tə meɪk ði ɪɡˈzɪbɪt koʊˈhɪrənt",
+        "juz əˈnɑnəməs kwoʊts wɪˈðaʊt ˈkɑntɛkst"
+      ],
+      "optionTranslationsVi": [
+        "Xác định đó là một góc nhìn và đưa thêm nhiều tiếng nói đa dạng.",
+        "Trình bày nó như lập trường chính thức duy nhất của cộng đồng.",
+        "Loại bỏ mọi bất đồng để triển lãm mạch lạc.",
+        "Dùng trích dẫn ẩn danh không có bối cảnh."
+      ]
     },
     {
       "questionId": "c1-q097",
@@ -2695,7 +2767,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Who is affected, how do they describe the impact, and what alternatives do they propose?”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Who is affected, how do they describe the impact, and what alternatives do they propose?”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Who is affected, how do they describe the impact, and what alternatives do they propose?”.",
+      "optionIpa": [
+        "haʊ kæn ðə ˈkrɪtəˌsɪzəm bi dɪsˈmɪst moʊst ˈkwɪkli",
+        "wɪtʃ saɪd hæz ði ˈoʊldəst ˈrɪtən ˈrɛkərd",
+        "haʊ kæn əˈtɛndəns bi ɪnˈkrist wɪˈðaʊt ˈtʃeɪndʒɪz",
+        "hu ɪz əˈfɛktɪd haʊ du ðeɪ dɪˈskraɪb ði ˈɪmpækt ænd wʌt ɔlˈtɝnətɪvz du ðeɪ prəˈpoʊz"
+      ],
+      "optionTranslationsVi": [
+        "Làm sao bác bỏ lời phê bình nhanh nhất?",
+        "Bên nào có hồ sơ bằng văn bản lâu đời hơn?",
+        "Làm sao tăng người tham dự mà không thay đổi gì?",
+        "Ai bị ảnh hưởng, họ mô tả tác động ra sao và đề xuất phương án nào?"
+      ]
     },
     {
       "questionId": "c1-q098",
@@ -2711,7 +2795,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Community priorities, cultural meaning, consent, and who benefits economically.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Community priorities, cultural meaning, consent, and who benefits economically.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Community priorities, cultural meaning, consent, and who benefits economically.”.",
+      "optionIpa": [
+        "haʊ tə rɪˈmuv ˈloʊkəl pɑrˌtɪsəˈpeɪʃən fər kənˈsɪstənsi",
+        "haʊ tə ˈmæksəˌmaɪz pʌbˈlɪsəti rɪˈɡɑrdləs əv ˈɪmpækt",
+        "kəˈmjunəti praɪˈɔrətiz ˈkʌltʃərəl ˈminɪŋ kənˈsɛnt ænd hu ˈbɛnəˌfɪts ˌiːkəˈnɑmɪkli",
+        "ˈwɛðər ˈvɪzɪtərz prɪˈfɝ ˈʃɔrtər pərˈfɔrmənsɪz"
+      ],
+      "optionTranslationsVi": [
+        "Làm sao loại bỏ sự tham gia của địa phương để bảo đảm nhất quán.",
+        "Làm sao tối đa hóa quảng bá bất kể tác động.",
+        "Ưu tiên cộng đồng, ý nghĩa văn hóa, sự đồng thuận và ai hưởng lợi kinh tế.",
+        "Khách tham quan có thích màn trình diễn ngắn hơn không?"
+      ]
     },
     {
       "questionId": "c1-q099",
@@ -2727,7 +2823,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “The scale may impose a culturally biased standard and flatten distinct values.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “The scale may impose a culturally biased standard and flatten distinct values.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “The scale may impose a culturally biased standard and flatten distinct values.”.",
+      "optionIpa": [
+        "ði ˈɑrtɪkəl nidz mɔr ˈædʒɪktɪvz nɑt ə ˈbɛtər ˈfreɪmˌwɝk",
+        "ðə skeɪl meɪ ɪmˈpoʊz ə ˈkʌltʃərəli baɪəst ˈstændərd ænd flætən dɪˈstɪŋkt ˈvæljuz",
+        "ˈɛvri ˈkʌstəm kæn bi ræŋkt əbˈdʒɛktɪvli wɪð wʌn ˈnʌmbər",
+        "ə ˈsɪŋɡəl skeɪl ˌɡærənˈtiz ˈnutrəl kəmˈpɛrəsən"
+      ],
+      "optionTranslationsVi": [
+        "Bài viết cần nhiều tính từ hơn, chứ không cần khung phân tích tốt hơn.",
+        "Thang đo có thể áp đặt tiêu chuẩn thiên lệch văn hóa và làm phẳng các giá trị khác biệt.",
+        "Mọi phong tục đều có thể được xếp hạng khách quan bằng một con số.",
+        "Một thang đo duy nhất đảm bảo so sánh trung lập."
+      ]
     },
     {
       "questionId": "c1-q100",
@@ -2743,7 +2851,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Represent internal debate accurately and let participants explain their reasoning.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Represent internal debate accurately and let participants explain their reasoning.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Represent internal debate accurately and let participants explain their reasoning.”.",
+      "optionIpa": [
+        "ˌrɛprɪˈzɛnt ɪnˈtɝnəl dɪˈbeɪt ˈækjərətli ænd lɛt pɑrˈtɪsəpənts ɪkˈspleɪn ðɛr ˈrizənɪŋ",
+        "tʃuz wʌn ˈspoʊksˌpɝsən ænd ɪmˈplaɪ kənˈsɛnsəs",
+        "freɪm ðə dɪˈbeɪt æz ə ˈkɑnflɪkt bɪˈtwin trəˈdɪʃən ænd ˈprɑɡrɛs ˈoʊnli",
+        "trit ˈkrɪtɪˌsɪzəm æz ˈɛvədəns əv ˈkʌltʃərəl dɪsˈlɔɪəlti"
+      ],
+      "optionTranslationsVi": [
+        "Trình bày chính xác những tranh luận nội bộ và để người tham gia giải thích lý do.",
+        "Chọn một người phát ngôn và ngụ ý rằng mọi người đồng thuận.",
+        "Chỉ đóng khung tranh luận như xung đột giữa truyền thống và tiến bộ.",
+        "Coi phê bình là bằng chứng của sự bất trung với văn hóa."
+      ]
     },
     {
       "questionId": "c1-q101",
