@@ -156,7 +156,7 @@
     {
       "taskId": "invite-and-organize",
       "order": 7,
-      "categoryId": "friends",
+      "categoryId": "community",
       "title": "Invite a Friend to an Event",
       "prompt": "Write a message inviting a friend to a community event.",
       "steps": "Give the event details, explain why your friend may enjoy it, and ask for a reply.",
@@ -172,7 +172,7 @@
     {
       "taskId": "explain-a-process",
       "order": 8,
-      "categoryId": "daily-life",
+      "categoryId": "plans",
       "title": "How to Prepare for a Busy Morning",
       "prompt": "Explain a simple process that helps you get ready on time.",
       "steps": "Put the steps in order and explain how the process prevents delays.",
@@ -220,7 +220,7 @@
     {
       "taskId": "unexpected-delay-message",
       "order": 11,
-      "categoryId": "travel",
+      "categoryId": "places",
       "title": "A Message About a Travel Delay",
       "prompt": "Write a message to someone waiting for you.",
       "steps": "Explain the delay, give your new arrival time, and suggest what the other person should do.",
