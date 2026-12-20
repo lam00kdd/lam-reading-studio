@@ -56,6 +56,14 @@
       "frameworkId": "HSK",
       "levelId": "HSK 1",
       "file": "./zh-hsk-1-core.json"
+    },
+    {
+      "packId": "ja-jlpt-n5-quiz-core",
+      "title": "日本語 JLPT N5 · Core Quiz",
+      "languageId": "ja",
+      "frameworkId": "JLPT",
+      "levelId": "N5",
+      "file": "./ja-jlpt-n5-core.json"
     }
   ]
 }

@@ -1,0 +1,3590 @@
+{
+  "quizSchemaVersion": "1.0.0",
+  "pack": {
+    "packId": "ja-jlpt-n5-quiz-core",
+    "packVersion": "1.0.0",
+    "title": "日本語 JLPT N5 · Core Quiz",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languageId": "ja",
+  "languageLabel": "日本語",
+  "supportLanguageId": "vi",
+  "framework": {
+    "frameworkId": "JLPT",
+    "levelId": "N5",
+    "label": "JLPT · N5"
+  },
+  "categories": [
+    {
+      "id": "greetings",
+      "name": "Greetings & introductions"
+    },
+    {
+      "id": "family",
+      "name": "Family & friends"
+    },
+    {
+      "id": "school",
+      "name": "School & learning"
+    },
+    {
+      "id": "food",
+      "name": "Food & cooking"
+    },
+    {
+      "id": "places",
+      "name": "Places & directions"
+    },
+    {
+      "id": "health",
+      "name": "Health & wellbeing"
+    },
+    {
+      "id": "nature",
+      "name": "Nature & environment"
+    },
+    {
+      "id": "work",
+      "name": "Work & community"
+    },
+    {
+      "id": "technology",
+      "name": "Technology"
+    },
+    {
+      "id": "culture",
+      "name": "Culture & traditions"
+    },
+    {
+      "id": "daily",
+      "name": "Daily life"
+    }
+  ],
+  "quizzes": [
+    {
+      "questionId": "ja-jlptn5-q001",
+      "order": 1,
+      "categoryId": "greetings",
+      "prompt": "「挨拶」の読み方はどれですか？",
+      "promptFurigana": "「あいさつ」のよみかたはどれですか？",
+      "promptRomaji": "\"aisatsu\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「挨拶」 có cách đọc nào?",
+      "options": [
+        "あいさつ",
+        "こんにちは",
+        "ありがとう",
+        "なまえ"
+      ],
+      "optionFurigana": [
+        "あいさつ",
+        "こんにちは",
+        "ありがとう",
+        "なまえ"
+      ],
+      "optionRomaji": [
+        "aisatsu",
+        "konnichiwa",
+        "arigatō",
+        "namae"
+      ],
+      "correctIndex": 0,
+      "explanation": "「挨拶」は「あいさつ」と読みます。",
+      "explanationFurigana": "「あいさつ」は「あいさつ」とよみます。",
+      "explanationRomaji": "\"aisatsu\" wa \"aisatsu\" to yomimasu.",
+      "explanationVi": "「挨拶」đọc là 「あいさつ」 (aisatsu), nghĩa là “lời chào”."
+    },
+    {
+      "questionId": "ja-jlptn5-q002",
+      "order": 2,
+      "categoryId": "greetings",
+      "prompt": "「こんにちは」の読み方はどれですか？",
+      "promptFurigana": "「こんにちは」のよみかたはどれですか？",
+      "promptRomaji": "\"konnichiwa\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「こんにちは」 có cách đọc nào?",
+      "options": [
+        "こんばんは",
+        "こんにちは",
+        "すみません",
+        "せんせい"
+      ],
+      "optionFurigana": [
+        "こんばんは",
+        "こんにちは",
+        "すみません",
+        "せんせい"
+      ],
+      "optionRomaji": [
+        "konbanwa",
+        "konnichiwa",
+        "sumimasen",
+        "sensei"
+      ],
+      "correctIndex": 1,
+      "explanation": "「こんにちは」は「こんにちは」と読みます。",
+      "explanationFurigana": "「こんにちは」は「こんにちは」とよみます。",
+      "explanationRomaji": "\"konnichiwa\" wa \"konnichiwa\" to yomimasu.",
+      "explanationVi": "「こんにちは」đọc là 「こんにちは」 (konnichiwa), nghĩa là “xin chào”."
+    },
+    {
+      "questionId": "ja-jlptn5-q003",
+      "order": 3,
+      "categoryId": "greetings",
+      "prompt": "「こんばんは」の読み方はどれですか？",
+      "promptFurigana": "「こんばんは」のよみかたはどれですか？",
+      "promptRomaji": "\"konbanwa\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「こんばんは」 có cách đọc nào?",
+      "options": [
+        "さようなら",
+        "はじめまして",
+        "こんばんは",
+        "ともだち"
+      ],
+      "optionFurigana": [
+        "さようなら",
+        "はじめまして",
+        "こんばんは",
+        "ともだち"
+      ],
+      "optionRomaji": [
+        "sayōnara",
+        "hajimemashite",
+        "konbanwa",
+        "tomodachi"
+      ],
+      "correctIndex": 2,
+      "explanation": "「こんばんは」は「こんばんは」と読みます。",
+      "explanationFurigana": "「こんばんは」は「こんばんは」とよみます。",
+      "explanationRomaji": "\"konbanwa\" wa \"konbanwa\" to yomimasu.",
+      "explanationVi": "「こんばんは」đọc là 「こんばんは」 (konbanwa), nghĩa là “chào buổi tối”."
+    },
+    {
+      "questionId": "ja-jlptn5-q004",
+      "order": 4,
+      "categoryId": "greetings",
+      "prompt": "「さようなら」の読み方はどれですか？",
+      "promptFurigana": "「さようなら」のよみかたはどれですか？",
+      "promptRomaji": "\"sayōnara\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「さようなら」 có cách đọc nào?",
+      "options": [
+        "ありがとう",
+        "なまえ",
+        "あいさつ",
+        "さようなら"
+      ],
+      "optionFurigana": [
+        "ありがとう",
+        "なまえ",
+        "あいさつ",
+        "さようなら"
+      ],
+      "optionRomaji": [
+        "arigatō",
+        "namae",
+        "aisatsu",
+        "sayōnara"
+      ],
+      "correctIndex": 3,
+      "explanation": "「さようなら」は「さようなら」と読みます。",
+      "explanationFurigana": "「さようなら」は「さようなら」とよみます。",
+      "explanationRomaji": "\"sayōnara\" wa \"sayōnara\" to yomimasu.",
+      "explanationVi": "「さようなら」đọc là 「さようなら」 (sayōnara), nghĩa là “tạm biệt”."
+    },
+    {
+      "questionId": "ja-jlptn5-q005",
+      "order": 5,
+      "categoryId": "greetings",
+      "prompt": "「ありがとう」の読み方はどれですか？",
+      "promptFurigana": "「ありがとう」のよみかたはどれですか？",
+      "promptRomaji": "\"arigatō\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「ありがとう」 có cách đọc nào?",
+      "options": [
+        "ありがとう",
+        "すみません",
+        "せんせい",
+        "こんにちは"
+      ],
+      "optionFurigana": [
+        "ありがとう",
+        "すみません",
+        "せんせい",
+        "こんにちは"
+      ],
+      "optionRomaji": [
+        "arigatō",
+        "sumimasen",
+        "sensei",
+        "konnichiwa"
+      ],
+      "correctIndex": 0,
+      "explanation": "「ありがとう」は「ありがとう」と読みます。",
+      "explanationFurigana": "「ありがとう」は「ありがとう」とよみます。",
+      "explanationRomaji": "\"arigatō\" wa \"arigatō\" to yomimasu.",
+      "explanationVi": "「ありがとう」đọc là 「ありがとう」 (arigatō), nghĩa là “cảm ơn”."
+    },
+    {
+      "questionId": "ja-jlptn5-q006",
+      "order": 6,
+      "categoryId": "greetings",
+      "prompt": "「すみません」の読み方はどれですか？",
+      "promptFurigana": "「すみません」のよみかたはどれですか？",
+      "promptRomaji": "\"sumimasen\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「すみません」 có cách đọc nào?",
+      "options": [
+        "はじめまして",
+        "すみません",
+        "ともだち",
+        "こんばんは"
+      ],
+      "optionFurigana": [
+        "はじめまして",
+        "すみません",
+        "ともだち",
+        "こんばんは"
+      ],
+      "optionRomaji": [
+        "hajimemashite",
+        "sumimasen",
+        "tomodachi",
+        "konbanwa"
+      ],
+      "correctIndex": 1,
+      "explanation": "「すみません」は「すみません」と読みます。",
+      "explanationFurigana": "「すみません」は「すみません」とよみます。",
+      "explanationRomaji": "\"sumimasen\" wa \"sumimasen\" to yomimasu.",
+      "explanationVi": "「すみません」đọc là 「すみません」 (sumimasen), nghĩa là “xin lỗi / làm phiền”."
+    },
+    {
+      "questionId": "ja-jlptn5-q007",
+      "order": 7,
+      "categoryId": "greetings",
+      "prompt": "「はじめまして」の読み方はどれですか？",
+      "promptFurigana": "「はじめまして」のよみかたはどれですか？",
+      "promptRomaji": "\"hajimemashite\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「はじめまして」 có cách đọc nào?",
+      "options": [
+        "なまえ",
+        "あいさつ",
+        "はじめまして",
+        "さようなら"
+      ],
+      "optionFurigana": [
+        "なまえ",
+        "あいさつ",
+        "はじめまして",
+        "さようなら"
+      ],
+      "optionRomaji": [
+        "namae",
+        "aisatsu",
+        "hajimemashite",
+        "sayōnara"
+      ],
+      "correctIndex": 2,
+      "explanation": "「はじめまして」は「はじめまして」と読みます。",
+      "explanationFurigana": "「はじめまして」は「はじめまして」とよみます。",
+      "explanationRomaji": "\"hajimemashite\" wa \"hajimemashite\" to yomimasu.",
+      "explanationVi": "「はじめまして」đọc là 「はじめまして」 (hajimemashite), nghĩa là “rất vui được gặp”."
+    },
+    {
+      "questionId": "ja-jlptn5-q008",
+      "order": 8,
+      "categoryId": "greetings",
+      "prompt": "「名前」の読み方はどれですか？",
+      "promptFurigana": "「なまえ」のよみかたはどれですか？",
+      "promptRomaji": "\"namae\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「名前」 có cách đọc nào?",
+      "options": [
+        "せんせい",
+        "こんにちは",
+        "ありがとう",
+        "なまえ"
+      ],
+      "optionFurigana": [
+        "せんせい",
+        "こんにちは",
+        "ありがとう",
+        "なまえ"
+      ],
+      "optionRomaji": [
+        "sensei",
+        "konnichiwa",
+        "arigatō",
+        "namae"
+      ],
+      "correctIndex": 3,
+      "explanation": "「名前」は「なまえ」と読みます。",
+      "explanationFurigana": "「なまえ」は「なまえ」とよみます。",
+      "explanationRomaji": "\"namae\" wa \"namae\" to yomimasu.",
+      "explanationVi": "「名前」đọc là 「なまえ」 (namae), nghĩa là “tên”."
+    },
+    {
+      "questionId": "ja-jlptn5-q009",
+      "order": 9,
+      "categoryId": "greetings",
+      "prompt": "「先生」の読み方はどれですか？",
+      "promptFurigana": "「せんせい」のよみかたはどれですか？",
+      "promptRomaji": "\"sensei\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「先生」 có cách đọc nào?",
+      "options": [
+        "せんせい",
+        "ともだち",
+        "こんばんは",
+        "すみません"
+      ],
+      "optionFurigana": [
+        "せんせい",
+        "ともだち",
+        "こんばんは",
+        "すみません"
+      ],
+      "optionRomaji": [
+        "sensei",
+        "tomodachi",
+        "konbanwa",
+        "sumimasen"
+      ],
+      "correctIndex": 0,
+      "explanation": "「先生」は「せんせい」と読みます。",
+      "explanationFurigana": "「せんせい」は「せんせい」とよみます。",
+      "explanationRomaji": "\"sensei\" wa \"sensei\" to yomimasu.",
+      "explanationVi": "「先生」đọc là 「せんせい」 (sensei), nghĩa là “thầy cô”."
+    },
+    {
+      "questionId": "ja-jlptn5-q010",
+      "order": 10,
+      "categoryId": "greetings",
+      "prompt": "「友達」の読み方はどれですか？",
+      "promptFurigana": "「ともだち」のよみかたはどれですか？",
+      "promptRomaji": "\"tomodachi\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「友達」 có cách đọc nào?",
+      "options": [
+        "あいさつ",
+        "ともだち",
+        "さようなら",
+        "はじめまして"
+      ],
+      "optionFurigana": [
+        "あいさつ",
+        "ともだち",
+        "さようなら",
+        "はじめまして"
+      ],
+      "optionRomaji": [
+        "aisatsu",
+        "tomodachi",
+        "sayōnara",
+        "hajimemashite"
+      ],
+      "correctIndex": 1,
+      "explanation": "「友達」は「ともだち」と読みます。",
+      "explanationFurigana": "「ともだち」は「ともだち」とよみます。",
+      "explanationRomaji": "\"tomodachi\" wa \"tomodachi\" to yomimasu.",
+      "explanationVi": "「友達」đọc là 「ともだち」 (tomodachi), nghĩa là “bạn bè”."
+    },
+    {
+      "questionId": "ja-jlptn5-q011",
+      "order": 11,
+      "categoryId": "family",
+      "prompt": "「家族」の読み方はどれですか？",
+      "promptFurigana": "「かぞく」のよみかたはどれですか？",
+      "promptRomaji": "\"kazoku\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「家族」 có cách đọc nào?",
+      "options": [
+        "ちち",
+        "あね",
+        "かぞく",
+        "こども"
+      ],
+      "optionFurigana": [
+        "ちち",
+        "あね",
+        "かぞく",
+        "こども"
+      ],
+      "optionRomaji": [
+        "chichi",
+        "ane",
+        "kazoku",
+        "kodomo"
+      ],
+      "correctIndex": 2,
+      "explanation": "「家族」は「かぞく」と読みます。",
+      "explanationFurigana": "「かぞく」は「かぞく」とよみます。",
+      "explanationRomaji": "\"kazoku\" wa \"kazoku\" to yomimasu.",
+      "explanationVi": "「家族」đọc là 「かぞく」 (kazoku), nghĩa là “gia đình”."
+    },
+    {
+      "questionId": "ja-jlptn5-q012",
+      "order": 12,
+      "categoryId": "family",
+      "prompt": "「父」の読み方はどれですか？",
+      "promptFurigana": "「ちち」のよみかたはどれですか？",
+      "promptRomaji": "\"chichi\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「父」 có cách đọc nào?",
+      "options": [
+        "はは",
+        "おとうと",
+        "おっと",
+        "ちち"
+      ],
+      "optionFurigana": [
+        "はは",
+        "おとうと",
+        "おっと",
+        "ちち"
+      ],
+      "optionRomaji": [
+        "haha",
+        "otōto",
+        "otto",
+        "chichi"
+      ],
+      "correctIndex": 3,
+      "explanation": "「父」は「ちち」と読みます。",
+      "explanationFurigana": "「ちち」は「ちち」とよみます。",
+      "explanationRomaji": "\"chichi\" wa \"chichi\" to yomimasu.",
+      "explanationVi": "「父」đọc là 「ちち」 (chichi), nghĩa là “bố tôi”."
+    },
+    {
+      "questionId": "ja-jlptn5-q013",
+      "order": 13,
+      "categoryId": "family",
+      "prompt": "「母」の読み方はどれですか？",
+      "promptFurigana": "「はは」のよみかたはどれですか？",
+      "promptRomaji": "\"haha\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「母」 có cách đọc nào?",
+      "options": [
+        "はは",
+        "あに",
+        "いもうと",
+        "つま"
+      ],
+      "optionFurigana": [
+        "はは",
+        "あに",
+        "いもうと",
+        "つま"
+      ],
+      "optionRomaji": [
+        "haha",
+        "ani",
+        "imōto",
+        "tsuma"
+      ],
+      "correctIndex": 0,
+      "explanation": "「母」は「はは」と読みます。",
+      "explanationFurigana": "「はは」は「はは」とよみます。",
+      "explanationRomaji": "\"haha\" wa \"haha\" to yomimasu.",
+      "explanationVi": "「母」đọc là 「はは」 (haha), nghĩa là “mẹ tôi”."
+    },
+    {
+      "questionId": "ja-jlptn5-q014",
+      "order": 14,
+      "categoryId": "family",
+      "prompt": "「兄」の読み方はどれですか？",
+      "promptFurigana": "「あに」のよみかたはどれですか？",
+      "promptRomaji": "\"ani\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「兄」 có cách đọc nào?",
+      "options": [
+        "あね",
+        "あに",
+        "こども",
+        "かぞく"
+      ],
+      "optionFurigana": [
+        "あね",
+        "あに",
+        "こども",
+        "かぞく"
+      ],
+      "optionRomaji": [
+        "ane",
+        "ani",
+        "kodomo",
+        "kazoku"
+      ],
+      "correctIndex": 1,
+      "explanation": "「兄」は「あに」と読みます。",
+      "explanationFurigana": "「あに」は「あに」とよみます。",
+      "explanationRomaji": "\"ani\" wa \"ani\" to yomimasu.",
+      "explanationVi": "「兄」đọc là 「あに」 (ani), nghĩa là “anh trai tôi”."
+    },
+    {
+      "questionId": "ja-jlptn5-q015",
+      "order": 15,
+      "categoryId": "family",
+      "prompt": "「姉」の読み方はどれですか？",
+      "promptFurigana": "「あね」のよみかたはどれですか？",
+      "promptRomaji": "\"ane\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「姉」 có cách đọc nào?",
+      "options": [
+        "おとうと",
+        "おっと",
+        "あね",
+        "ちち"
+      ],
+      "optionFurigana": [
+        "おとうと",
+        "おっと",
+        "あね",
+        "ちち"
+      ],
+      "optionRomaji": [
+        "otōto",
+        "otto",
+        "ane",
+        "chichi"
+      ],
+      "correctIndex": 2,
+      "explanation": "「姉」は「あね」と読みます。",
+      "explanationFurigana": "「あね」は「あね」とよみます。",
+      "explanationRomaji": "\"ane\" wa \"ane\" to yomimasu.",
+      "explanationVi": "「姉」đọc là 「あね」 (ane), nghĩa là “chị gái tôi”."
+    },
+    {
+      "questionId": "ja-jlptn5-q016",
+      "order": 16,
+      "categoryId": "family",
+      "prompt": "「弟」の読み方はどれですか？",
+      "promptFurigana": "「おとうと」のよみかたはどれですか？",
+      "promptRomaji": "\"otōto\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「弟」 có cách đọc nào?",
+      "options": [
+        "いもうと",
+        "つま",
+        "はは",
+        "おとうと"
+      ],
+      "optionFurigana": [
+        "いもうと",
+        "つま",
+        "はは",
+        "おとうと"
+      ],
+      "optionRomaji": [
+        "imōto",
+        "tsuma",
+        "haha",
+        "otōto"
+      ],
+      "correctIndex": 3,
+      "explanation": "「弟」は「おとうと」と読みます。",
+      "explanationFurigana": "「おとうと」は「おとうと」とよみます。",
+      "explanationRomaji": "\"otōto\" wa \"otōto\" to yomimasu.",
+      "explanationVi": "「弟」đọc là 「おとうと」 (otōto), nghĩa là “em trai”."
+    },
+    {
+      "questionId": "ja-jlptn5-q017",
+      "order": 17,
+      "categoryId": "family",
+      "prompt": "「妹」の読み方はどれですか？",
+      "promptFurigana": "「いもうと」のよみかたはどれですか？",
+      "promptRomaji": "\"imōto\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「妹」 có cách đọc nào?",
+      "options": [
+        "いもうと",
+        "こども",
+        "かぞく",
+        "あに"
+      ],
+      "optionFurigana": [
+        "いもうと",
+        "こども",
+        "かぞく",
+        "あに"
+      ],
+      "optionRomaji": [
+        "imōto",
+        "kodomo",
+        "kazoku",
+        "ani"
+      ],
+      "correctIndex": 0,
+      "explanation": "「妹」は「いもうと」と読みます。",
+      "explanationFurigana": "「いもうと」は「いもうと」とよみます。",
+      "explanationRomaji": "\"imōto\" wa \"imōto\" to yomimasu.",
+      "explanationVi": "「妹」đọc là 「いもうと」 (imōto), nghĩa là “em gái”."
+    },
+    {
+      "questionId": "ja-jlptn5-q018",
+      "order": 18,
+      "categoryId": "family",
+      "prompt": "「子供」の読み方はどれですか？",
+      "promptFurigana": "「こども」のよみかたはどれですか？",
+      "promptRomaji": "\"kodomo\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「子供」 có cách đọc nào?",
+      "options": [
+        "おっと",
+        "こども",
+        "ちち",
+        "あね"
+      ],
+      "optionFurigana": [
+        "おっと",
+        "こども",
+        "ちち",
+        "あね"
+      ],
+      "optionRomaji": [
+        "otto",
+        "kodomo",
+        "chichi",
+        "ane"
+      ],
+      "correctIndex": 1,
+      "explanation": "「子供」は「こども」と読みます。",
+      "explanationFurigana": "「こども」は「こども」とよみます。",
+      "explanationRomaji": "\"kodomo\" wa \"kodomo\" to yomimasu.",
+      "explanationVi": "「子供」đọc là 「こども」 (kodomo), nghĩa là “trẻ em”."
+    },
+    {
+      "questionId": "ja-jlptn5-q019",
+      "order": 19,
+      "categoryId": "family",
+      "prompt": "「夫」の読み方はどれですか？",
+      "promptFurigana": "「おっと」のよみかたはどれですか？",
+      "promptRomaji": "\"otto\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「夫」 có cách đọc nào?",
+      "options": [
+        "つま",
+        "はは",
+        "おっと",
+        "おとうと"
+      ],
+      "optionFurigana": [
+        "つま",
+        "はは",
+        "おっと",
+        "おとうと"
+      ],
+      "optionRomaji": [
+        "tsuma",
+        "haha",
+        "otto",
+        "otōto"
+      ],
+      "correctIndex": 2,
+      "explanation": "「夫」は「おっと」と読みます。",
+      "explanationFurigana": "「おっと」は「おっと」とよみます。",
+      "explanationRomaji": "\"otto\" wa \"otto\" to yomimasu.",
+      "explanationVi": "「夫」đọc là 「おっと」 (otto), nghĩa là “chồng”."
+    },
+    {
+      "questionId": "ja-jlptn5-q020",
+      "order": 20,
+      "categoryId": "family",
+      "prompt": "「妻」の読み方はどれですか？",
+      "promptFurigana": "「つま」のよみかたはどれですか？",
+      "promptRomaji": "\"tsuma\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「妻」 có cách đọc nào?",
+      "options": [
+        "かぞく",
+        "あに",
+        "いもうと",
+        "つま"
+      ],
+      "optionFurigana": [
+        "かぞく",
+        "あに",
+        "いもうと",
+        "つま"
+      ],
+      "optionRomaji": [
+        "kazoku",
+        "ani",
+        "imōto",
+        "tsuma"
+      ],
+      "correctIndex": 3,
+      "explanation": "「妻」は「つま」と読みます。",
+      "explanationFurigana": "「つま」は「つま」とよみます。",
+      "explanationRomaji": "\"tsuma\" wa \"tsuma\" to yomimasu.",
+      "explanationVi": "「妻」đọc là 「つま」 (tsuma), nghĩa là “vợ”."
+    },
+    {
+      "questionId": "ja-jlptn5-q021",
+      "order": 21,
+      "categoryId": "school",
+      "prompt": "「学校」の読み方はどれですか？",
+      "promptFurigana": "「がっこう」のよみかたはどれですか？",
+      "promptRomaji": "\"gakkō\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「学校」 có cách đọc nào?",
+      "options": [
+        "がっこう",
+        "がくせい",
+        "つくえ",
+        "べんきょう"
+      ],
+      "optionFurigana": [
+        "がっこう",
+        "がくせい",
+        "つくえ",
+        "べんきょう"
+      ],
+      "optionRomaji": [
+        "gakkō",
+        "gakusei",
+        "tsukue",
+        "benkyō"
+      ],
+      "correctIndex": 0,
+      "explanation": "「学校」は「がっこう」と読みます。",
+      "explanationFurigana": "「がっこう」は「がっこう」とよみます。",
+      "explanationRomaji": "\"gakkō\" wa \"gakkō\" to yomimasu.",
+      "explanationVi": "「学校」đọc là 「がっこう」 (gakkō), nghĩa là “trường học”."
+    },
+    {
+      "questionId": "ja-jlptn5-q022",
+      "order": 22,
+      "categoryId": "school",
+      "prompt": "「学生」の読み方はどれですか？",
+      "promptFurigana": "「がくせい」のよみかたはどれですか？",
+      "promptRomaji": "\"gakusei\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「学生」 có cách đọc nào?",
+      "options": [
+        "きょうしつ",
+        "がくせい",
+        "えんぴつ",
+        "しゅくだい"
+      ],
+      "optionFurigana": [
+        "きょうしつ",
+        "がくせい",
+        "えんぴつ",
+        "しゅくだい"
+      ],
+      "optionRomaji": [
+        "kyōshitsu",
+        "gakusei",
+        "enpitsu",
+        "shukudai"
+      ],
+      "correctIndex": 1,
+      "explanation": "「学生」は「がくせい」と読みます。",
+      "explanationFurigana": "「がくせい」は「がくせい」とよみます。",
+      "explanationRomaji": "\"gakusei\" wa \"gakusei\" to yomimasu.",
+      "explanationVi": "「学生」đọc là 「がくせい」 (gakusei), nghĩa là “học sinh”."
+    },
+    {
+      "questionId": "ja-jlptn5-q023",
+      "order": 23,
+      "categoryId": "school",
+      "prompt": "「教室」の読み方はどれですか？",
+      "promptFurigana": "「きょうしつ」のよみかたはどれですか？",
+      "promptRomaji": "\"kyōshitsu\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「教室」 có cách đọc nào?",
+      "options": [
+        "ほん",
+        "かみ",
+        "きょうしつ",
+        "しけん"
+      ],
+      "optionFurigana": [
+        "ほん",
+        "かみ",
+        "きょうしつ",
+        "しけん"
+      ],
+      "optionRomaji": [
+        "hon",
+        "kami",
+        "kyōshitsu",
+        "shiken"
+      ],
+      "correctIndex": 2,
+      "explanation": "「教室」は「きょうしつ」と読みます。",
+      "explanationFurigana": "「きょうしつ」は「きょうしつ」とよみます。",
+      "explanationRomaji": "\"kyōshitsu\" wa \"kyōshitsu\" to yomimasu.",
+      "explanationVi": "「教室」đọc là 「きょうしつ」 (kyōshitsu), nghĩa là “phòng học”."
+    },
+    {
+      "questionId": "ja-jlptn5-q024",
+      "order": 24,
+      "categoryId": "school",
+      "prompt": "「本」の読み方はどれですか？",
+      "promptFurigana": "「ほん」のよみかたはどれですか？",
+      "promptRomaji": "\"hon\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「本」 có cách đọc nào?",
+      "options": [
+        "つくえ",
+        "べんきょう",
+        "がっこう",
+        "ほん"
+      ],
+      "optionFurigana": [
+        "つくえ",
+        "べんきょう",
+        "がっこう",
+        "ほん"
+      ],
+      "optionRomaji": [
+        "tsukue",
+        "benkyō",
+        "gakkō",
+        "hon"
+      ],
+      "correctIndex": 3,
+      "explanation": "「本」は「ほん」と読みます。",
+      "explanationFurigana": "「ほん」は「ほん」とよみます。",
+      "explanationRomaji": "\"hon\" wa \"hon\" to yomimasu.",
+      "explanationVi": "「本」đọc là 「ほん」 (hon), nghĩa là “sách”."
+    },
+    {
+      "questionId": "ja-jlptn5-q025",
+      "order": 25,
+      "categoryId": "school",
+      "prompt": "「机」の読み方はどれですか？",
+      "promptFurigana": "「つくえ」のよみかたはどれですか？",
+      "promptRomaji": "\"tsukue\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「机」 có cách đọc nào?",
+      "options": [
+        "つくえ",
+        "えんぴつ",
+        "しゅくだい",
+        "がくせい"
+      ],
+      "optionFurigana": [
+        "つくえ",
+        "えんぴつ",
+        "しゅくだい",
+        "がくせい"
+      ],
+      "optionRomaji": [
+        "tsukue",
+        "enpitsu",
+        "shukudai",
+        "gakusei"
+      ],
+      "correctIndex": 0,
+      "explanation": "「机」は「つくえ」と読みます。",
+      "explanationFurigana": "「つくえ」は「つくえ」とよみます。",
+      "explanationRomaji": "\"tsukue\" wa \"tsukue\" to yomimasu.",
+      "explanationVi": "「机」đọc là 「つくえ」 (tsukue), nghĩa là “bàn”."
+    },
+    {
+      "questionId": "ja-jlptn5-q026",
+      "order": 26,
+      "categoryId": "school",
+      "prompt": "「鉛筆」の読み方はどれですか？",
+      "promptFurigana": "「えんぴつ」のよみかたはどれですか？",
+      "promptRomaji": "\"enpitsu\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「鉛筆」 có cách đọc nào?",
+      "options": [
+        "かみ",
+        "えんぴつ",
+        "しけん",
+        "きょうしつ"
+      ],
+      "optionFurigana": [
+        "かみ",
+        "えんぴつ",
+        "しけん",
+        "きょうしつ"
+      ],
+      "optionRomaji": [
+        "kami",
+        "enpitsu",
+        "shiken",
+        "kyōshitsu"
+      ],
+      "correctIndex": 1,
+      "explanation": "「鉛筆」は「えんぴつ」と読みます。",
+      "explanationFurigana": "「えんぴつ」は「えんぴつ」とよみます。",
+      "explanationRomaji": "\"enpitsu\" wa \"enpitsu\" to yomimasu.",
+      "explanationVi": "「鉛筆」đọc là 「えんぴつ」 (enpitsu), nghĩa là “bút chì”."
+    },
+    {
+      "questionId": "ja-jlptn5-q027",
+      "order": 27,
+      "categoryId": "school",
+      "prompt": "「紙」の読み方はどれですか？",
+      "promptFurigana": "「かみ」のよみかたはどれですか？",
+      "promptRomaji": "\"kami\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「紙」 có cách đọc nào?",
+      "options": [
+        "べんきょう",
+        "がっこう",
+        "かみ",
+        "ほん"
+      ],
+      "optionFurigana": [
+        "べんきょう",
+        "がっこう",
+        "かみ",
+        "ほん"
+      ],
+      "optionRomaji": [
+        "benkyō",
+        "gakkō",
+        "kami",
+        "hon"
+      ],
+      "correctIndex": 2,
+      "explanation": "「紙」は「かみ」と読みます。",
+      "explanationFurigana": "「かみ」は「かみ」とよみます。",
+      "explanationRomaji": "\"kami\" wa \"kami\" to yomimasu.",
+      "explanationVi": "「紙」đọc là 「かみ」 (kami), nghĩa là “giấy”."
+    },
+    {
+      "questionId": "ja-jlptn5-q028",
+      "order": 28,
+      "categoryId": "school",
+      "prompt": "「勉強」の読み方はどれですか？",
+      "promptFurigana": "「べんきょう」のよみかたはどれですか？",
+      "promptRomaji": "\"benkyō\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「勉強」 có cách đọc nào?",
+      "options": [
+        "しゅくだい",
+        "がくせい",
+        "つくえ",
+        "べんきょう"
+      ],
+      "optionFurigana": [
+        "しゅくだい",
+        "がくせい",
+        "つくえ",
+        "べんきょう"
+      ],
+      "optionRomaji": [
+        "shukudai",
+        "gakusei",
+        "tsukue",
+        "benkyō"
+      ],
+      "correctIndex": 3,
+      "explanation": "「勉強」は「べんきょう」と読みます。",
+      "explanationFurigana": "「べんきょう」は「べんきょう」とよみます。",
+      "explanationRomaji": "\"benkyō\" wa \"benkyō\" to yomimasu.",
+      "explanationVi": "「勉強」đọc là 「べんきょう」 (benkyō), nghĩa là “việc học”."
+    },
+    {
+      "questionId": "ja-jlptn5-q029",
+      "order": 29,
+      "categoryId": "school",
+      "prompt": "「宿題」の読み方はどれですか？",
+      "promptFurigana": "「しゅくだい」のよみかたはどれですか？",
+      "promptRomaji": "\"shukudai\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「宿題」 có cách đọc nào?",
+      "options": [
+        "しゅくだい",
+        "しけん",
+        "きょうしつ",
+        "えんぴつ"
+      ],
+      "optionFurigana": [
+        "しゅくだい",
+        "しけん",
+        "きょうしつ",
+        "えんぴつ"
+      ],
+      "optionRomaji": [
+        "shukudai",
+        "shiken",
+        "kyōshitsu",
+        "enpitsu"
+      ],
+      "correctIndex": 0,
+      "explanation": "「宿題」は「しゅくだい」と読みます。",
+      "explanationFurigana": "「しゅくだい」は「しゅくだい」とよみます。",
+      "explanationRomaji": "\"shukudai\" wa \"shukudai\" to yomimasu.",
+      "explanationVi": "「宿題」đọc là 「しゅくだい」 (shukudai), nghĩa là “bài tập về nhà”."
+    },
+    {
+      "questionId": "ja-jlptn5-q030",
+      "order": 30,
+      "categoryId": "school",
+      "prompt": "「試験」の読み方はどれですか？",
+      "promptFurigana": "「しけん」のよみかたはどれですか？",
+      "promptRomaji": "\"shiken\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「試験」 có cách đọc nào?",
+      "options": [
+        "がっこう",
+        "しけん",
+        "ほん",
+        "かみ"
+      ],
+      "optionFurigana": [
+        "がっこう",
+        "しけん",
+        "ほん",
+        "かみ"
+      ],
+      "optionRomaji": [
+        "gakkō",
+        "shiken",
+        "hon",
+        "kami"
+      ],
+      "correctIndex": 1,
+      "explanation": "「試験」は「しけん」と読みます。",
+      "explanationFurigana": "「しけん」は「しけん」とよみます。",
+      "explanationRomaji": "\"shiken\" wa \"shiken\" to yomimasu.",
+      "explanationVi": "「試験」đọc là 「しけん」 (shiken), nghĩa là “kỳ thi”."
+    },
+    {
+      "questionId": "ja-jlptn5-q031",
+      "order": 31,
+      "categoryId": "food",
+      "prompt": "「食べ物」の読み方はどれですか？",
+      "promptFurigana": "「たべもの」のよみかたはどれですか？",
+      "promptRomaji": "\"tabemono\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「食べ物」 có cách đọc nào?",
+      "options": [
+        "ごはん",
+        "ばんごはん",
+        "たべもの",
+        "ぎゅうにゅう"
+      ],
+      "optionFurigana": [
+        "ごはん",
+        "ばんごはん",
+        "たべもの",
+        "ぎゅうにゅう"
+      ],
+      "optionRomaji": [
+        "gohan",
+        "bangohan",
+        "tabemono",
+        "gyūnyū"
+      ],
+      "correctIndex": 2,
+      "explanation": "「食べ物」は「たべもの」と読みます。",
+      "explanationFurigana": "「たべもの」は「たべもの」とよみます。",
+      "explanationRomaji": "\"tabemono\" wa \"tabemono\" to yomimasu.",
+      "explanationVi": "「食べ物」đọc là 「たべもの」 (tabemono), nghĩa là “đồ ăn”."
+    },
+    {
+      "questionId": "ja-jlptn5-q032",
+      "order": 32,
+      "categoryId": "food",
+      "prompt": "「ご飯」の読み方はどれですか？",
+      "promptFurigana": "「ごはん」のよみかたはどれですか？",
+      "promptRomaji": "\"gohan\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「ご飯」 có cách đọc nào?",
+      "options": [
+        "あさごはん",
+        "みず",
+        "くだもの",
+        "ごはん"
+      ],
+      "optionFurigana": [
+        "あさごはん",
+        "みず",
+        "くだもの",
+        "ごはん"
+      ],
+      "optionRomaji": [
+        "asagohan",
+        "mizu",
+        "kudamono",
+        "gohan"
+      ],
+      "correctIndex": 3,
+      "explanation": "「ご飯」は「ごはん」と読みます。",
+      "explanationFurigana": "「ごはん」は「ごはん」とよみます。",
+      "explanationRomaji": "\"gohan\" wa \"gohan\" to yomimasu.",
+      "explanationVi": "「ご飯」đọc là 「ごはん」 (gohan), nghĩa là “cơm / bữa ăn”."
+    },
+    {
+      "questionId": "ja-jlptn5-q033",
+      "order": 33,
+      "categoryId": "food",
+      "prompt": "「朝ご飯」の読み方はどれですか？",
+      "promptFurigana": "「あさごはん」のよみかたはどれですか？",
+      "promptRomaji": "\"asagohan\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「朝ご飯」 có cách đọc nào?",
+      "options": [
+        "あさごはん",
+        "ひるごはん",
+        "おちゃ",
+        "やさい"
+      ],
+      "optionFurigana": [
+        "あさごはん",
+        "ひるごはん",
+        "おちゃ",
+        "やさい"
+      ],
+      "optionRomaji": [
+        "asagohan",
+        "hirugohan",
+        "ocha",
+        "yasai"
+      ],
+      "correctIndex": 0,
+      "explanation": "「朝ご飯」は「あさごはん」と読みます。",
+      "explanationFurigana": "「あさごはん」は「あさごはん」とよみます。",
+      "explanationRomaji": "\"asagohan\" wa \"asagohan\" to yomimasu.",
+      "explanationVi": "「朝ご飯」đọc là 「あさごはん」 (asagohan), nghĩa là “bữa sáng”."
+    },
+    {
+      "questionId": "ja-jlptn5-q034",
+      "order": 34,
+      "categoryId": "food",
+      "prompt": "「昼ご飯」の読み方はどれですか？",
+      "promptFurigana": "「ひるごはん」のよみかたはどれですか？",
+      "promptRomaji": "\"hirugohan\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「昼ご飯」 có cách đọc nào?",
+      "options": [
+        "ばんごはん",
+        "ひるごはん",
+        "ぎゅうにゅう",
+        "たべもの"
+      ],
+      "optionFurigana": [
+        "ばんごはん",
+        "ひるごはん",
+        "ぎゅうにゅう",
+        "たべもの"
+      ],
+      "optionRomaji": [
+        "bangohan",
+        "hirugohan",
+        "gyūnyū",
+        "tabemono"
+      ],
+      "correctIndex": 1,
+      "explanation": "「昼ご飯」は「ひるごはん」と読みます。",
+      "explanationFurigana": "「ひるごはん」は「ひるごはん」とよみます。",
+      "explanationRomaji": "\"hirugohan\" wa \"hirugohan\" to yomimasu.",
+      "explanationVi": "「昼ご飯」đọc là 「ひるごはん」 (hirugohan), nghĩa là “bữa trưa”."
+    },
+    {
+      "questionId": "ja-jlptn5-q035",
+      "order": 35,
+      "categoryId": "food",
+      "prompt": "「晩ご飯」の読み方はどれですか？",
+      "promptFurigana": "「ばんごはん」のよみかたはどれですか？",
+      "promptRomaji": "\"bangohan\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「晩ご飯」 có cách đọc nào?",
+      "options": [
+        "みず",
+        "くだもの",
+        "ばんごはん",
+        "ごはん"
+      ],
+      "optionFurigana": [
+        "みず",
+        "くだもの",
+        "ばんごはん",
+        "ごはん"
+      ],
+      "optionRomaji": [
+        "mizu",
+        "kudamono",
+        "bangohan",
+        "gohan"
+      ],
+      "correctIndex": 2,
+      "explanation": "「晩ご飯」は「ばんごはん」と読みます。",
+      "explanationFurigana": "「ばんごはん」は「ばんごはん」とよみます。",
+      "explanationRomaji": "\"bangohan\" wa \"bangohan\" to yomimasu.",
+      "explanationVi": "「晩ご飯」đọc là 「ばんごはん」 (bangohan), nghĩa là “bữa tối”."
+    },
+    {
+      "questionId": "ja-jlptn5-q036",
+      "order": 36,
+      "categoryId": "food",
+      "prompt": "「水」の読み方はどれですか？",
+      "promptFurigana": "「みず」のよみかたはどれですか？",
+      "promptRomaji": "\"mizu\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「水」 có cách đọc nào?",
+      "options": [
+        "おちゃ",
+        "やさい",
+        "あさごはん",
+        "みず"
+      ],
+      "optionFurigana": [
+        "おちゃ",
+        "やさい",
+        "あさごはん",
+        "みず"
+      ],
+      "optionRomaji": [
+        "ocha",
+        "yasai",
+        "asagohan",
+        "mizu"
+      ],
+      "correctIndex": 3,
+      "explanation": "「水」は「みず」と読みます。",
+      "explanationFurigana": "「みず」は「みず」とよみます。",
+      "explanationRomaji": "\"mizu\" wa \"mizu\" to yomimasu.",
+      "explanationVi": "「水」đọc là 「みず」 (mizu), nghĩa là “nước”."
+    },
+    {
+      "questionId": "ja-jlptn5-q037",
+      "order": 37,
+      "categoryId": "food",
+      "prompt": "「お茶」の読み方はどれですか？",
+      "promptFurigana": "「おちゃ」のよみかたはどれですか？",
+      "promptRomaji": "\"ocha\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「お茶」 có cách đọc nào?",
+      "options": [
+        "おちゃ",
+        "ぎゅうにゅう",
+        "たべもの",
+        "ひるごはん"
+      ],
+      "optionFurigana": [
+        "おちゃ",
+        "ぎゅうにゅう",
+        "たべもの",
+        "ひるごはん"
+      ],
+      "optionRomaji": [
+        "ocha",
+        "gyūnyū",
+        "tabemono",
+        "hirugohan"
+      ],
+      "correctIndex": 0,
+      "explanation": "「お茶」は「おちゃ」と読みます。",
+      "explanationFurigana": "「おちゃ」は「おちゃ」とよみます。",
+      "explanationRomaji": "\"ocha\" wa \"ocha\" to yomimasu.",
+      "explanationVi": "「お茶」đọc là 「おちゃ」 (ocha), nghĩa là “trà”."
+    },
+    {
+      "questionId": "ja-jlptn5-q038",
+      "order": 38,
+      "categoryId": "food",
+      "prompt": "「牛乳」の読み方はどれですか？",
+      "promptFurigana": "「ぎゅうにゅう」のよみかたはどれですか？",
+      "promptRomaji": "\"gyūnyū\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「牛乳」 có cách đọc nào?",
+      "options": [
+        "くだもの",
+        "ぎゅうにゅう",
+        "ごはん",
+        "ばんごはん"
+      ],
+      "optionFurigana": [
+        "くだもの",
+        "ぎゅうにゅう",
+        "ごはん",
+        "ばんごはん"
+      ],
+      "optionRomaji": [
+        "kudamono",
+        "gyūnyū",
+        "gohan",
+        "bangohan"
+      ],
+      "correctIndex": 1,
+      "explanation": "「牛乳」は「ぎゅうにゅう」と読みます。",
+      "explanationFurigana": "「ぎゅうにゅう」は「ぎゅうにゅう」とよみます。",
+      "explanationRomaji": "\"gyūnyū\" wa \"gyūnyū\" to yomimasu.",
+      "explanationVi": "「牛乳」đọc là 「ぎゅうにゅう」 (gyūnyū), nghĩa là “sữa”."
+    },
+    {
+      "questionId": "ja-jlptn5-q039",
+      "order": 39,
+      "categoryId": "food",
+      "prompt": "「果物」の読み方はどれですか？",
+      "promptFurigana": "「くだもの」のよみかたはどれですか？",
+      "promptRomaji": "\"kudamono\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「果物」 có cách đọc nào?",
+      "options": [
+        "やさい",
+        "あさごはん",
+        "くだもの",
+        "みず"
+      ],
+      "optionFurigana": [
+        "やさい",
+        "あさごはん",
+        "くだもの",
+        "みず"
+      ],
+      "optionRomaji": [
+        "yasai",
+        "asagohan",
+        "kudamono",
+        "mizu"
+      ],
+      "correctIndex": 2,
+      "explanation": "「果物」は「くだもの」と読みます。",
+      "explanationFurigana": "「くだもの」は「くだもの」とよみます。",
+      "explanationRomaji": "\"kudamono\" wa \"kudamono\" to yomimasu.",
+      "explanationVi": "「果物」đọc là 「くだもの」 (kudamono), nghĩa là “trái cây”."
+    },
+    {
+      "questionId": "ja-jlptn5-q040",
+      "order": 40,
+      "categoryId": "food",
+      "prompt": "「野菜」の読み方はどれですか？",
+      "promptFurigana": "「やさい」のよみかたはどれですか？",
+      "promptRomaji": "\"yasai\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「野菜」 có cách đọc nào?",
+      "options": [
+        "たべもの",
+        "ひるごはん",
+        "おちゃ",
+        "やさい"
+      ],
+      "optionFurigana": [
+        "たべもの",
+        "ひるごはん",
+        "おちゃ",
+        "やさい"
+      ],
+      "optionRomaji": [
+        "tabemono",
+        "hirugohan",
+        "ocha",
+        "yasai"
+      ],
+      "correctIndex": 3,
+      "explanation": "「野菜」は「やさい」と読みます。",
+      "explanationFurigana": "「やさい」は「やさい」とよみます。",
+      "explanationRomaji": "\"yasai\" wa \"yasai\" to yomimasu.",
+      "explanationVi": "「野菜」đọc là 「やさい」 (yasai), nghĩa là “rau củ”."
+    },
+    {
+      "questionId": "ja-jlptn5-q041",
+      "order": 41,
+      "categoryId": "places",
+      "prompt": "「駅」の読み方はどれですか？",
+      "promptFurigana": "「えき」のよみかたはどれですか？",
+      "promptRomaji": "\"eki\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「駅」 có cách đọc nào?",
+      "options": [
+        "えき",
+        "でんしゃ",
+        "みせ",
+        "いえ"
+      ],
+      "optionFurigana": [
+        "えき",
+        "でんしゃ",
+        "みせ",
+        "いえ"
+      ],
+      "optionRomaji": [
+        "eki",
+        "densha",
+        "mise",
+        "ie"
+      ],
+      "correctIndex": 0,
+      "explanation": "「駅」は「えき」と読みます。",
+      "explanationFurigana": "「えき」は「えき」とよみます。",
+      "explanationRomaji": "\"eki\" wa \"eki\" to yomimasu.",
+      "explanationVi": "「駅」đọc là 「えき」 (eki), nghĩa là “nhà ga”."
+    },
+    {
+      "questionId": "ja-jlptn5-q042",
+      "order": 42,
+      "categoryId": "places",
+      "prompt": "「電車」の読み方はどれですか？",
+      "promptFurigana": "「でんしゃ」のよみかたはどれですか？",
+      "promptRomaji": "\"densha\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「電車」 có cách đọc nào?",
+      "options": [
+        "としょかん",
+        "でんしゃ",
+        "ぎんこう",
+        "こうえん"
+      ],
+      "optionFurigana": [
+        "としょかん",
+        "でんしゃ",
+        "ぎんこう",
+        "こうえん"
+      ],
+      "optionRomaji": [
+        "toshokan",
+        "densha",
+        "ginkō",
+        "kōen"
+      ],
+      "correctIndex": 1,
+      "explanation": "「電車」は「でんしゃ」と読みます。",
+      "explanationFurigana": "「でんしゃ」は「でんしゃ」とよみます。",
+      "explanationRomaji": "\"densha\" wa \"densha\" to yomimasu.",
+      "explanationVi": "「電車」đọc là 「でんしゃ」 (densha), nghĩa là “tàu điện”."
+    },
+    {
+      "questionId": "ja-jlptn5-q043",
+      "order": 43,
+      "categoryId": "places",
+      "prompt": "「図書館」の読み方はどれですか？",
+      "promptFurigana": "「としょかん」のよみかたはどれですか？",
+      "promptRomaji": "\"toshokan\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「図書館」 có cách đọc nào?",
+      "options": [
+        "びょういん",
+        "かいしゃ",
+        "としょかん",
+        "ゆうびんきょく"
+      ],
+      "optionFurigana": [
+        "びょういん",
+        "かいしゃ",
+        "としょかん",
+        "ゆうびんきょく"
+      ],
+      "optionRomaji": [
+        "byōin",
+        "kaisha",
+        "toshokan",
+        "yūbinkyoku"
+      ],
+      "correctIndex": 2,
+      "explanation": "「図書館」は「としょかん」と読みます。",
+      "explanationFurigana": "「としょかん」は「としょかん」とよみます。",
+      "explanationRomaji": "\"toshokan\" wa \"toshokan\" to yomimasu.",
+      "explanationVi": "「図書館」đọc là 「としょかん」 (toshokan), nghĩa là “thư viện”."
+    },
+    {
+      "questionId": "ja-jlptn5-q044",
+      "order": 44,
+      "categoryId": "places",
+      "prompt": "「病院」の読み方はどれですか？",
+      "promptFurigana": "「びょういん」のよみかたはどれですか？",
+      "promptRomaji": "\"byōin\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「病院」 có cách đọc nào?",
+      "options": [
+        "みせ",
+        "いえ",
+        "えき",
+        "びょういん"
+      ],
+      "optionFurigana": [
+        "みせ",
+        "いえ",
+        "えき",
+        "びょういん"
+      ],
+      "optionRomaji": [
+        "mise",
+        "ie",
+        "eki",
+        "byōin"
+      ],
+      "correctIndex": 3,
+      "explanation": "「病院」は「びょういん」と読みます。",
+      "explanationFurigana": "「びょういん」は「びょういん」とよみます。",
+      "explanationRomaji": "\"byōin\" wa \"byōin\" to yomimasu.",
+      "explanationVi": "「病院」đọc là 「びょういん」 (byōin), nghĩa là “bệnh viện”."
+    },
+    {
+      "questionId": "ja-jlptn5-q045",
+      "order": 45,
+      "categoryId": "places",
+      "prompt": "「店」の読み方はどれですか？",
+      "promptFurigana": "「みせ」のよみかたはどれですか？",
+      "promptRomaji": "\"mise\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「店」 có cách đọc nào?",
+      "options": [
+        "みせ",
+        "ぎんこう",
+        "こうえん",
+        "でんしゃ"
+      ],
+      "optionFurigana": [
+        "みせ",
+        "ぎんこう",
+        "こうえん",
+        "でんしゃ"
+      ],
+      "optionRomaji": [
+        "mise",
+        "ginkō",
+        "kōen",
+        "densha"
+      ],
+      "correctIndex": 0,
+      "explanation": "「店」は「みせ」と読みます。",
+      "explanationFurigana": "「みせ」は「みせ」とよみます。",
+      "explanationRomaji": "\"mise\" wa \"mise\" to yomimasu.",
+      "explanationVi": "「店」đọc là 「みせ」 (mise), nghĩa là “cửa hàng”."
+    },
+    {
+      "questionId": "ja-jlptn5-q046",
+      "order": 46,
+      "categoryId": "places",
+      "prompt": "「銀行」の読み方はどれですか？",
+      "promptFurigana": "「ぎんこう」のよみかたはどれですか？",
+      "promptRomaji": "\"ginkō\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「銀行」 có cách đọc nào?",
+      "options": [
+        "かいしゃ",
+        "ぎんこう",
+        "ゆうびんきょく",
+        "としょかん"
+      ],
+      "optionFurigana": [
+        "かいしゃ",
+        "ぎんこう",
+        "ゆうびんきょく",
+        "としょかん"
+      ],
+      "optionRomaji": [
+        "kaisha",
+        "ginkō",
+        "yūbinkyoku",
+        "toshokan"
+      ],
+      "correctIndex": 1,
+      "explanation": "「銀行」は「ぎんこう」と読みます。",
+      "explanationFurigana": "「ぎんこう」は「ぎんこう」とよみます。",
+      "explanationRomaji": "\"ginkō\" wa \"ginkō\" to yomimasu.",
+      "explanationVi": "「銀行」đọc là 「ぎんこう」 (ginkō), nghĩa là “ngân hàng”."
+    },
+    {
+      "questionId": "ja-jlptn5-q047",
+      "order": 47,
+      "categoryId": "places",
+      "prompt": "「会社」の読み方はどれですか？",
+      "promptFurigana": "「かいしゃ」のよみかたはどれですか？",
+      "promptRomaji": "\"kaisha\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「会社」 có cách đọc nào?",
+      "options": [
+        "いえ",
+        "えき",
+        "かいしゃ",
+        "びょういん"
+      ],
+      "optionFurigana": [
+        "いえ",
+        "えき",
+        "かいしゃ",
+        "びょういん"
+      ],
+      "optionRomaji": [
+        "ie",
+        "eki",
+        "kaisha",
+        "byōin"
+      ],
+      "correctIndex": 2,
+      "explanation": "「会社」は「かいしゃ」と読みます。",
+      "explanationFurigana": "「かいしゃ」は「かいしゃ」とよみます。",
+      "explanationRomaji": "\"kaisha\" wa \"kaisha\" to yomimasu.",
+      "explanationVi": "「会社」đọc là 「かいしゃ」 (kaisha), nghĩa là “công ty”."
+    },
+    {
+      "questionId": "ja-jlptn5-q048",
+      "order": 48,
+      "categoryId": "places",
+      "prompt": "「家」の読み方はどれですか？",
+      "promptFurigana": "「いえ」のよみかたはどれですか？",
+      "promptRomaji": "\"ie\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「家」 có cách đọc nào?",
+      "options": [
+        "こうえん",
+        "でんしゃ",
+        "みせ",
+        "いえ"
+      ],
+      "optionFurigana": [
+        "こうえん",
+        "でんしゃ",
+        "みせ",
+        "いえ"
+      ],
+      "optionRomaji": [
+        "kōen",
+        "densha",
+        "mise",
+        "ie"
+      ],
+      "correctIndex": 3,
+      "explanation": "「家」は「いえ」と読みます。",
+      "explanationFurigana": "「いえ」は「いえ」とよみます。",
+      "explanationRomaji": "\"ie\" wa \"ie\" to yomimasu.",
+      "explanationVi": "「家」đọc là 「いえ」 (ie), nghĩa là “ngôi nhà”."
+    },
+    {
+      "questionId": "ja-jlptn5-q049",
+      "order": 49,
+      "categoryId": "places",
+      "prompt": "「公園」の読み方はどれですか？",
+      "promptFurigana": "「こうえん」のよみかたはどれですか？",
+      "promptRomaji": "\"kōen\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「公園」 có cách đọc nào?",
+      "options": [
+        "こうえん",
+        "ゆうびんきょく",
+        "としょかん",
+        "ぎんこう"
+      ],
+      "optionFurigana": [
+        "こうえん",
+        "ゆうびんきょく",
+        "としょかん",
+        "ぎんこう"
+      ],
+      "optionRomaji": [
+        "kōen",
+        "yūbinkyoku",
+        "toshokan",
+        "ginkō"
+      ],
+      "correctIndex": 0,
+      "explanation": "「公園」は「こうえん」と読みます。",
+      "explanationFurigana": "「こうえん」は「こうえん」とよみます。",
+      "explanationRomaji": "\"kōen\" wa \"kōen\" to yomimasu.",
+      "explanationVi": "「公園」đọc là 「こうえん」 (kōen), nghĩa là “công viên”."
+    },
+    {
+      "questionId": "ja-jlptn5-q050",
+      "order": 50,
+      "categoryId": "places",
+      "prompt": "「郵便局」の読み方はどれですか？",
+      "promptFurigana": "「ゆうびんきょく」のよみかたはどれですか？",
+      "promptRomaji": "\"yūbinkyoku\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「郵便局」 có cách đọc nào?",
+      "options": [
+        "えき",
+        "ゆうびんきょく",
+        "びょういん",
+        "かいしゃ"
+      ],
+      "optionFurigana": [
+        "えき",
+        "ゆうびんきょく",
+        "びょういん",
+        "かいしゃ"
+      ],
+      "optionRomaji": [
+        "eki",
+        "yūbinkyoku",
+        "byōin",
+        "kaisha"
+      ],
+      "correctIndex": 1,
+      "explanation": "「郵便局」は「ゆうびんきょく」と読みます。",
+      "explanationFurigana": "「ゆうびんきょく」は「ゆうびんきょく」とよみます。",
+      "explanationRomaji": "\"yūbinkyoku\" wa \"yūbinkyoku\" to yomimasu.",
+      "explanationVi": "「郵便局」đọc là 「ゆうびんきょく」 (yūbinkyoku), nghĩa là “bưu điện”."
+    },
+    {
+      "questionId": "ja-jlptn5-q051",
+      "order": 51,
+      "categoryId": "health",
+      "prompt": "「元気」の読み方はどれですか？",
+      "promptFurigana": "「げんき」のよみかたはどれですか？",
+      "promptRomaji": "\"genki\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「元気」 có cách đọc nào?",
+      "options": [
+        "びょうき",
+        "あたま",
+        "げんき",
+        "やすみ"
+      ],
+      "optionFurigana": [
+        "びょうき",
+        "あたま",
+        "げんき",
+        "やすみ"
+      ],
+      "optionRomaji": [
+        "byōki",
+        "atama",
+        "genki",
+        "yasumi"
+      ],
+      "correctIndex": 2,
+      "explanation": "「元気」は「げんき」と読みます。",
+      "explanationFurigana": "「げんき」は「げんき」とよみます。",
+      "explanationRomaji": "\"genki\" wa \"genki\" to yomimasu.",
+      "explanationVi": "「元気」đọc là 「げんき」 (genki), nghĩa là “khỏe mạnh”."
+    },
+    {
+      "questionId": "ja-jlptn5-q052",
+      "order": 52,
+      "categoryId": "health",
+      "prompt": "「病気」の読み方はどれですか？",
+      "promptFurigana": "「びょうき」のよみかたはどれですか？",
+      "promptRomaji": "\"byōki\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「病気」 có cách đọc nào?",
+      "options": [
+        "くすり",
+        "て",
+        "いたい",
+        "びょうき"
+      ],
+      "optionFurigana": [
+        "くすり",
+        "て",
+        "いたい",
+        "びょうき"
+      ],
+      "optionRomaji": [
+        "kusuri",
+        "te",
+        "itai",
+        "byōki"
+      ],
+      "correctIndex": 3,
+      "explanation": "「病気」は「びょうき」と読みます。",
+      "explanationFurigana": "「びょうき」は「びょうき」とよみます。",
+      "explanationRomaji": "\"byōki\" wa \"byōki\" to yomimasu.",
+      "explanationVi": "「病気」đọc là 「びょうき」 (byōki), nghĩa là “ốm / bệnh”."
+    },
+    {
+      "questionId": "ja-jlptn5-q053",
+      "order": 53,
+      "categoryId": "health",
+      "prompt": "「薬」の読み方はどれですか？",
+      "promptFurigana": "「くすり」のよみかたはどれですか？",
+      "promptRomaji": "\"kusuri\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「薬」 có cách đọc nào?",
+      "options": [
+        "くすり",
+        "からだ",
+        "あし",
+        "いしゃ"
+      ],
+      "optionFurigana": [
+        "くすり",
+        "からだ",
+        "あし",
+        "いしゃ"
+      ],
+      "optionRomaji": [
+        "kusuri",
+        "karada",
+        "ashi",
+        "isha"
+      ],
+      "correctIndex": 0,
+      "explanation": "「薬」は「くすり」と読みます。",
+      "explanationFurigana": "「くすり」は「くすり」とよみます。",
+      "explanationRomaji": "\"kusuri\" wa \"kusuri\" to yomimasu.",
+      "explanationVi": "「薬」đọc là 「くすり」 (kusuri), nghĩa là “thuốc”."
+    },
+    {
+      "questionId": "ja-jlptn5-q054",
+      "order": 54,
+      "categoryId": "health",
+      "prompt": "「体」の読み方はどれですか？",
+      "promptFurigana": "「からだ」のよみかたはどれですか？",
+      "promptRomaji": "\"karada\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「体」 có cách đọc nào?",
+      "options": [
+        "あたま",
+        "からだ",
+        "やすみ",
+        "げんき"
+      ],
+      "optionFurigana": [
+        "あたま",
+        "からだ",
+        "やすみ",
+        "げんき"
+      ],
+      "optionRomaji": [
+        "atama",
+        "karada",
+        "yasumi",
+        "genki"
+      ],
+      "correctIndex": 1,
+      "explanation": "「体」は「からだ」と読みます。",
+      "explanationFurigana": "「からだ」は「からだ」とよみます。",
+      "explanationRomaji": "\"karada\" wa \"karada\" to yomimasu.",
+      "explanationVi": "「体」đọc là 「からだ」 (karada), nghĩa là “cơ thể”."
+    },
+    {
+      "questionId": "ja-jlptn5-q055",
+      "order": 55,
+      "categoryId": "health",
+      "prompt": "「頭」の読み方はどれですか？",
+      "promptFurigana": "「あたま」のよみかたはどれですか？",
+      "promptRomaji": "\"atama\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「頭」 có cách đọc nào?",
+      "options": [
+        "て",
+        "いたい",
+        "あたま",
+        "びょうき"
+      ],
+      "optionFurigana": [
+        "て",
+        "いたい",
+        "あたま",
+        "びょうき"
+      ],
+      "optionRomaji": [
+        "te",
+        "itai",
+        "atama",
+        "byōki"
+      ],
+      "correctIndex": 2,
+      "explanation": "「頭」は「あたま」と読みます。",
+      "explanationFurigana": "「あたま」は「あたま」とよみます。",
+      "explanationRomaji": "\"atama\" wa \"atama\" to yomimasu.",
+      "explanationVi": "「頭」đọc là 「あたま」 (atama), nghĩa là “đầu”."
+    },
+    {
+      "questionId": "ja-jlptn5-q056",
+      "order": 56,
+      "categoryId": "health",
+      "prompt": "「手」の読み方はどれですか？",
+      "promptFurigana": "「て」のよみかたはどれですか？",
+      "promptRomaji": "\"te\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「手」 có cách đọc nào?",
+      "options": [
+        "あし",
+        "いしゃ",
+        "くすり",
+        "て"
+      ],
+      "optionFurigana": [
+        "あし",
+        "いしゃ",
+        "くすり",
+        "て"
+      ],
+      "optionRomaji": [
+        "ashi",
+        "isha",
+        "kusuri",
+        "te"
+      ],
+      "correctIndex": 3,
+      "explanation": "「手」は「て」と読みます。",
+      "explanationFurigana": "「て」は「て」とよみます。",
+      "explanationRomaji": "\"te\" wa \"te\" to yomimasu.",
+      "explanationVi": "「手」đọc là 「て」 (te), nghĩa là “bàn tay”."
+    },
+    {
+      "questionId": "ja-jlptn5-q057",
+      "order": 57,
+      "categoryId": "health",
+      "prompt": "「足」の読み方はどれですか？",
+      "promptFurigana": "「あし」のよみかたはどれですか？",
+      "promptRomaji": "\"ashi\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「足」 có cách đọc nào?",
+      "options": [
+        "あし",
+        "やすみ",
+        "げんき",
+        "からだ"
+      ],
+      "optionFurigana": [
+        "あし",
+        "やすみ",
+        "げんき",
+        "からだ"
+      ],
+      "optionRomaji": [
+        "ashi",
+        "yasumi",
+        "genki",
+        "karada"
+      ],
+      "correctIndex": 0,
+      "explanation": "「足」は「あし」と読みます。",
+      "explanationFurigana": "「あし」は「あし」とよみます。",
+      "explanationRomaji": "\"ashi\" wa \"ashi\" to yomimasu.",
+      "explanationVi": "「足」đọc là 「あし」 (ashi), nghĩa là “chân”."
+    },
+    {
+      "questionId": "ja-jlptn5-q058",
+      "order": 58,
+      "categoryId": "health",
+      "prompt": "「休み」の読み方はどれですか？",
+      "promptFurigana": "「やすみ」のよみかたはどれですか？",
+      "promptRomaji": "\"yasumi\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「休み」 có cách đọc nào?",
+      "options": [
+        "いたい",
+        "やすみ",
+        "びょうき",
+        "あたま"
+      ],
+      "optionFurigana": [
+        "いたい",
+        "やすみ",
+        "びょうき",
+        "あたま"
+      ],
+      "optionRomaji": [
+        "itai",
+        "yasumi",
+        "byōki",
+        "atama"
+      ],
+      "correctIndex": 1,
+      "explanation": "「休み」は「やすみ」と読みます。",
+      "explanationFurigana": "「やすみ」は「やすみ」とよみます。",
+      "explanationRomaji": "\"yasumi\" wa \"yasumi\" to yomimasu.",
+      "explanationVi": "「休み」đọc là 「やすみ」 (yasumi), nghĩa là “nghỉ ngơi”."
+    },
+    {
+      "questionId": "ja-jlptn5-q059",
+      "order": 59,
+      "categoryId": "health",
+      "prompt": "「痛い」の読み方はどれですか？",
+      "promptFurigana": "「いたい」のよみかたはどれですか？",
+      "promptRomaji": "\"itai\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「痛い」 có cách đọc nào?",
+      "options": [
+        "いしゃ",
+        "くすり",
+        "いたい",
+        "て"
+      ],
+      "optionFurigana": [
+        "いしゃ",
+        "くすり",
+        "いたい",
+        "て"
+      ],
+      "optionRomaji": [
+        "isha",
+        "kusuri",
+        "itai",
+        "te"
+      ],
+      "correctIndex": 2,
+      "explanation": "「痛い」は「いたい」と読みます。",
+      "explanationFurigana": "「いたい」は「いたい」とよみます。",
+      "explanationRomaji": "\"itai\" wa \"itai\" to yomimasu.",
+      "explanationVi": "「痛い」đọc là 「いたい」 (itai), nghĩa là “đau”."
+    },
+    {
+      "questionId": "ja-jlptn5-q060",
+      "order": 60,
+      "categoryId": "health",
+      "prompt": "「医者」の読み方はどれですか？",
+      "promptFurigana": "「いしゃ」のよみかたはどれですか？",
+      "promptRomaji": "\"isha\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「医者」 có cách đọc nào?",
+      "options": [
+        "げんき",
+        "からだ",
+        "あし",
+        "いしゃ"
+      ],
+      "optionFurigana": [
+        "げんき",
+        "からだ",
+        "あし",
+        "いしゃ"
+      ],
+      "optionRomaji": [
+        "genki",
+        "karada",
+        "ashi",
+        "isha"
+      ],
+      "correctIndex": 3,
+      "explanation": "「医者」は「いしゃ」と読みます。",
+      "explanationFurigana": "「いしゃ」は「いしゃ」とよみます。",
+      "explanationRomaji": "\"isha\" wa \"isha\" to yomimasu.",
+      "explanationVi": "「医者」đọc là 「いしゃ」 (isha), nghĩa là “bác sĩ”."
+    },
+    {
+      "questionId": "ja-jlptn5-q061",
+      "order": 61,
+      "categoryId": "nature",
+      "prompt": "「天気」の読み方はどれですか？",
+      "promptFurigana": "「てんき」のよみかたはどれですか？",
+      "promptRomaji": "\"tenki\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「天気」 có cách đọc nào?",
+      "options": [
+        "てんき",
+        "あめ",
+        "やま",
+        "はな"
+      ],
+      "optionFurigana": [
+        "てんき",
+        "あめ",
+        "やま",
+        "はな"
+      ],
+      "optionRomaji": [
+        "tenki",
+        "ame",
+        "yama",
+        "hana"
+      ],
+      "correctIndex": 0,
+      "explanation": "「天気」は「てんき」と読みます。",
+      "explanationFurigana": "「てんき」は「てんき」とよみます。",
+      "explanationRomaji": "\"tenki\" wa \"tenki\" to yomimasu.",
+      "explanationVi": "「天気」đọc là 「てんき」 (tenki), nghĩa là “thời tiết”."
+    },
+    {
+      "questionId": "ja-jlptn5-q062",
+      "order": 62,
+      "categoryId": "nature",
+      "prompt": "「雨」の読み方はどれですか？",
+      "promptFurigana": "「あめ」のよみかたはどれですか？",
+      "promptRomaji": "\"ame\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「雨」 có cách đọc nào?",
+      "options": [
+        "ゆき",
+        "あめ",
+        "かわ",
+        "き"
+      ],
+      "optionFurigana": [
+        "ゆき",
+        "あめ",
+        "かわ",
+        "き"
+      ],
+      "optionRomaji": [
+        "yuki",
+        "ame",
+        "kawa",
+        "ki"
+      ],
+      "correctIndex": 1,
+      "explanation": "「雨」は「あめ」と読みます。",
+      "explanationFurigana": "「あめ」は「あめ」とよみます。",
+      "explanationRomaji": "\"ame\" wa \"ame\" to yomimasu.",
+      "explanationVi": "「雨」đọc là 「あめ」 (ame), nghĩa là “mưa”."
+    },
+    {
+      "questionId": "ja-jlptn5-q063",
+      "order": 63,
+      "categoryId": "nature",
+      "prompt": "「雪」の読み方はどれですか？",
+      "promptFurigana": "「ゆき」のよみかたはどれですか？",
+      "promptRomaji": "\"yuki\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「雪」 có cách đọc nào?",
+      "options": [
+        "そら",
+        "うみ",
+        "ゆき",
+        "いぬ"
+      ],
+      "optionFurigana": [
+        "そら",
+        "うみ",
+        "ゆき",
+        "いぬ"
+      ],
+      "optionRomaji": [
+        "sora",
+        "umi",
+        "yuki",
+        "inu"
+      ],
+      "correctIndex": 2,
+      "explanation": "「雪」は「ゆき」と読みます。",
+      "explanationFurigana": "「ゆき」は「ゆき」とよみます。",
+      "explanationRomaji": "\"yuki\" wa \"yuki\" to yomimasu.",
+      "explanationVi": "「雪」đọc là 「ゆき」 (yuki), nghĩa là “tuyết”."
+    },
+    {
+      "questionId": "ja-jlptn5-q064",
+      "order": 64,
+      "categoryId": "nature",
+      "prompt": "「空」の読み方はどれですか？",
+      "promptFurigana": "「そら」のよみかたはどれですか？",
+      "promptRomaji": "\"sora\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「空」 có cách đọc nào?",
+      "options": [
+        "やま",
+        "はな",
+        "てんき",
+        "そら"
+      ],
+      "optionFurigana": [
+        "やま",
+        "はな",
+        "てんき",
+        "そら"
+      ],
+      "optionRomaji": [
+        "yama",
+        "hana",
+        "tenki",
+        "sora"
+      ],
+      "correctIndex": 3,
+      "explanation": "「空」は「そら」と読みます。",
+      "explanationFurigana": "「そら」は「そら」とよみます。",
+      "explanationRomaji": "\"sora\" wa \"sora\" to yomimasu.",
+      "explanationVi": "「空」đọc là 「そら」 (sora), nghĩa là “bầu trời”."
+    },
+    {
+      "questionId": "ja-jlptn5-q065",
+      "order": 65,
+      "categoryId": "nature",
+      "prompt": "「山」の読み方はどれですか？",
+      "promptFurigana": "「やま」のよみかたはどれですか？",
+      "promptRomaji": "\"yama\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「山」 có cách đọc nào?",
+      "options": [
+        "やま",
+        "かわ",
+        "き",
+        "あめ"
+      ],
+      "optionFurigana": [
+        "やま",
+        "かわ",
+        "き",
+        "あめ"
+      ],
+      "optionRomaji": [
+        "yama",
+        "kawa",
+        "ki",
+        "ame"
+      ],
+      "correctIndex": 0,
+      "explanation": "「山」は「やま」と読みます。",
+      "explanationFurigana": "「やま」は「やま」とよみます。",
+      "explanationRomaji": "\"yama\" wa \"yama\" to yomimasu.",
+      "explanationVi": "「山」đọc là 「やま」 (yama), nghĩa là “núi”."
+    },
+    {
+      "questionId": "ja-jlptn5-q066",
+      "order": 66,
+      "categoryId": "nature",
+      "prompt": "「川」の読み方はどれですか？",
+      "promptFurigana": "「かわ」のよみかたはどれですか？",
+      "promptRomaji": "\"kawa\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「川」 có cách đọc nào?",
+      "options": [
+        "うみ",
+        "かわ",
+        "いぬ",
+        "ゆき"
+      ],
+      "optionFurigana": [
+        "うみ",
+        "かわ",
+        "いぬ",
+        "ゆき"
+      ],
+      "optionRomaji": [
+        "umi",
+        "kawa",
+        "inu",
+        "yuki"
+      ],
+      "correctIndex": 1,
+      "explanation": "「川」は「かわ」と読みます。",
+      "explanationFurigana": "「かわ」は「かわ」とよみます。",
+      "explanationRomaji": "\"kawa\" wa \"kawa\" to yomimasu.",
+      "explanationVi": "「川」đọc là 「かわ」 (kawa), nghĩa là “sông”."
+    },
+    {
+      "questionId": "ja-jlptn5-q067",
+      "order": 67,
+      "categoryId": "nature",
+      "prompt": "「海」の読み方はどれですか？",
+      "promptFurigana": "「うみ」のよみかたはどれですか？",
+      "promptRomaji": "\"umi\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「海」 có cách đọc nào?",
+      "options": [
+        "はな",
+        "てんき",
+        "うみ",
+        "そら"
+      ],
+      "optionFurigana": [
+        "はな",
+        "てんき",
+        "うみ",
+        "そら"
+      ],
+      "optionRomaji": [
+        "hana",
+        "tenki",
+        "umi",
+        "sora"
+      ],
+      "correctIndex": 2,
+      "explanation": "「海」は「うみ」と読みます。",
+      "explanationFurigana": "「うみ」は「うみ」とよみます。",
+      "explanationRomaji": "\"umi\" wa \"umi\" to yomimasu.",
+      "explanationVi": "「海」đọc là 「うみ」 (umi), nghĩa là “biển”."
+    },
+    {
+      "questionId": "ja-jlptn5-q068",
+      "order": 68,
+      "categoryId": "nature",
+      "prompt": "「花」の読み方はどれですか？",
+      "promptFurigana": "「はな」のよみかたはどれですか？",
+      "promptRomaji": "\"hana\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「花」 có cách đọc nào?",
+      "options": [
+        "き",
+        "あめ",
+        "やま",
+        "はな"
+      ],
+      "optionFurigana": [
+        "き",
+        "あめ",
+        "やま",
+        "はな"
+      ],
+      "optionRomaji": [
+        "ki",
+        "ame",
+        "yama",
+        "hana"
+      ],
+      "correctIndex": 3,
+      "explanation": "「花」は「はな」と読みます。",
+      "explanationFurigana": "「はな」は「はな」とよみます。",
+      "explanationRomaji": "\"hana\" wa \"hana\" to yomimasu.",
+      "explanationVi": "「花」đọc là 「はな」 (hana), nghĩa là “hoa”."
+    },
+    {
+      "questionId": "ja-jlptn5-q069",
+      "order": 69,
+      "categoryId": "nature",
+      "prompt": "「木」の読み方はどれですか？",
+      "promptFurigana": "「き」のよみかたはどれですか？",
+      "promptRomaji": "\"ki\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「木」 có cách đọc nào?",
+      "options": [
+        "き",
+        "いぬ",
+        "ゆき",
+        "かわ"
+      ],
+      "optionFurigana": [
+        "き",
+        "いぬ",
+        "ゆき",
+        "かわ"
+      ],
+      "optionRomaji": [
+        "ki",
+        "inu",
+        "yuki",
+        "kawa"
+      ],
+      "correctIndex": 0,
+      "explanation": "「木」は「き」と読みます。",
+      "explanationFurigana": "「き」は「き」とよみます。",
+      "explanationRomaji": "\"ki\" wa \"ki\" to yomimasu.",
+      "explanationVi": "「木」đọc là 「き」 (ki), nghĩa là “cây”."
+    },
+    {
+      "questionId": "ja-jlptn5-q070",
+      "order": 70,
+      "categoryId": "nature",
+      "prompt": "「犬」の読み方はどれですか？",
+      "promptFurigana": "「いぬ」のよみかたはどれですか？",
+      "promptRomaji": "\"inu\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「犬」 có cách đọc nào?",
+      "options": [
+        "てんき",
+        "いぬ",
+        "そら",
+        "うみ"
+      ],
+      "optionFurigana": [
+        "てんき",
+        "いぬ",
+        "そら",
+        "うみ"
+      ],
+      "optionRomaji": [
+        "tenki",
+        "inu",
+        "sora",
+        "umi"
+      ],
+      "correctIndex": 1,
+      "explanation": "「犬」は「いぬ」と読みます。",
+      "explanationFurigana": "「いぬ」は「いぬ」とよみます。",
+      "explanationRomaji": "\"inu\" wa \"inu\" to yomimasu.",
+      "explanationVi": "「犬」đọc là 「いぬ」 (inu), nghĩa là “chó”."
+    },
+    {
+      "questionId": "ja-jlptn5-q071",
+      "order": 71,
+      "categoryId": "work",
+      "prompt": "「仕事」の読み方はどれですか？",
+      "promptFurigana": "「しごと」のよみかたはどれですか？",
+      "promptRomaji": "\"shigoto\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「仕事」 có cách đọc nào?",
+      "options": [
+        "かいしゃいん",
+        "せんせい",
+        "しごと",
+        "でんわ"
+      ],
+      "optionFurigana": [
+        "かいしゃいん",
+        "せんせい",
+        "しごと",
+        "でんわ"
+      ],
+      "optionRomaji": [
+        "kaishain",
+        "sensei",
+        "shigoto",
+        "denwa"
+      ],
+      "correctIndex": 2,
+      "explanation": "「仕事」は「しごと」と読みます。",
+      "explanationFurigana": "「しごと」は「しごと」とよみます。",
+      "explanationRomaji": "\"shigoto\" wa \"shigoto\" to yomimasu.",
+      "explanationVi": "「仕事」đọc là 「しごと」 (shigoto), nghĩa là “công việc”."
+    },
+    {
+      "questionId": "ja-jlptn5-q072",
+      "order": 72,
+      "categoryId": "work",
+      "prompt": "「会社員」の読み方はどれですか？",
+      "promptFurigana": "「かいしゃいん」のよみかたはどれですか？",
+      "promptRomaji": "\"kaishain\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「会社員」 có cách đọc nào?",
+      "options": [
+        "てんいん",
+        "えきいん",
+        "かいぎ",
+        "かいしゃいん"
+      ],
+      "optionFurigana": [
+        "てんいん",
+        "えきいん",
+        "かいぎ",
+        "かいしゃいん"
+      ],
+      "optionRomaji": [
+        "ten'in",
+        "ekiin",
+        "kaigi",
+        "kaishain"
+      ],
+      "correctIndex": 3,
+      "explanation": "「会社員」は「かいしゃいん」と読みます。",
+      "explanationFurigana": "「かいしゃいん」は「かいしゃいん」とよみます。",
+      "explanationRomaji": "\"kaishain\" wa \"kaishain\" to yomimasu.",
+      "explanationVi": "「会社員」đọc là 「かいしゃいん」 (kaishain), nghĩa là “nhân viên công ty”."
+    },
+    {
+      "questionId": "ja-jlptn5-q073",
+      "order": 73,
+      "categoryId": "work",
+      "prompt": "「店員」の読み方はどれですか？",
+      "promptFurigana": "「てんいん」のよみかたはどれですか？",
+      "promptRomaji": "\"ten'in\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「店員」 có cách đọc nào?",
+      "options": [
+        "てんいん",
+        "いしゃ",
+        "りょうり",
+        "はたらく"
+      ],
+      "optionFurigana": [
+        "てんいん",
+        "いしゃ",
+        "りょうり",
+        "はたらく"
+      ],
+      "optionRomaji": [
+        "ten'in",
+        "isha",
+        "ryōri",
+        "hataraku"
+      ],
+      "correctIndex": 0,
+      "explanation": "「店員」は「てんいん」と読みます。",
+      "explanationFurigana": "「てんいん」は「てんいん」とよみます。",
+      "explanationRomaji": "\"ten'in\" wa \"ten'in\" to yomimasu.",
+      "explanationVi": "「店員」đọc là 「てんいん」 (ten'in), nghĩa là “nhân viên cửa hàng”."
+    },
+    {
+      "questionId": "ja-jlptn5-q074",
+      "order": 74,
+      "categoryId": "work",
+      "prompt": "「医者」の読み方はどれですか？",
+      "promptFurigana": "「いしゃ」のよみかたはどれですか？",
+      "promptRomaji": "\"isha\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「医者」 có cách đọc nào?",
+      "options": [
+        "せんせい",
+        "いしゃ",
+        "でんわ",
+        "しごと"
+      ],
+      "optionFurigana": [
+        "せんせい",
+        "いしゃ",
+        "でんわ",
+        "しごと"
+      ],
+      "optionRomaji": [
+        "sensei",
+        "isha",
+        "denwa",
+        "shigoto"
+      ],
+      "correctIndex": 1,
+      "explanation": "「医者」は「いしゃ」と読みます。",
+      "explanationFurigana": "「いしゃ」は「いしゃ」とよみます。",
+      "explanationRomaji": "\"isha\" wa \"isha\" to yomimasu.",
+      "explanationVi": "「医者」đọc là 「いしゃ」 (isha), nghĩa là “bác sĩ”."
+    },
+    {
+      "questionId": "ja-jlptn5-q075",
+      "order": 75,
+      "categoryId": "work",
+      "prompt": "「先生」の読み方はどれですか？",
+      "promptFurigana": "「せんせい」のよみかたはどれですか？",
+      "promptRomaji": "\"sensei\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「先生」 có cách đọc nào?",
+      "options": [
+        "えきいん",
+        "かいぎ",
+        "せんせい",
+        "かいしゃいん"
+      ],
+      "optionFurigana": [
+        "えきいん",
+        "かいぎ",
+        "せんせい",
+        "かいしゃいん"
+      ],
+      "optionRomaji": [
+        "ekiin",
+        "kaigi",
+        "sensei",
+        "kaishain"
+      ],
+      "correctIndex": 2,
+      "explanation": "「先生」は「せんせい」と読みます。",
+      "explanationFurigana": "「せんせい」は「せんせい」とよみます。",
+      "explanationRomaji": "\"sensei\" wa \"sensei\" to yomimasu.",
+      "explanationVi": "「先生」đọc là 「せんせい」 (sensei), nghĩa là “giáo viên”."
+    },
+    {
+      "questionId": "ja-jlptn5-q076",
+      "order": 76,
+      "categoryId": "work",
+      "prompt": "「駅員」の読み方はどれですか？",
+      "promptFurigana": "「えきいん」のよみかたはどれですか？",
+      "promptRomaji": "\"ekiin\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「駅員」 có cách đọc nào?",
+      "options": [
+        "りょうり",
+        "はたらく",
+        "てんいん",
+        "えきいん"
+      ],
+      "optionFurigana": [
+        "りょうり",
+        "はたらく",
+        "てんいん",
+        "えきいん"
+      ],
+      "optionRomaji": [
+        "ryōri",
+        "hataraku",
+        "ten'in",
+        "ekiin"
+      ],
+      "correctIndex": 3,
+      "explanation": "「駅員」は「えきいん」と読みます。",
+      "explanationFurigana": "「えきいん」は「えきいん」とよみます。",
+      "explanationRomaji": "\"ekiin\" wa \"ekiin\" to yomimasu.",
+      "explanationVi": "「駅員」đọc là 「えきいん」 (ekiin), nghĩa là “nhân viên nhà ga”."
+    },
+    {
+      "questionId": "ja-jlptn5-q077",
+      "order": 77,
+      "categoryId": "work",
+      "prompt": "「料理」の読み方はどれですか？",
+      "promptFurigana": "「りょうり」のよみかたはどれですか？",
+      "promptRomaji": "\"ryōri\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「料理」 có cách đọc nào?",
+      "options": [
+        "りょうり",
+        "でんわ",
+        "しごと",
+        "いしゃ"
+      ],
+      "optionFurigana": [
+        "りょうり",
+        "でんわ",
+        "しごと",
+        "いしゃ"
+      ],
+      "optionRomaji": [
+        "ryōri",
+        "denwa",
+        "shigoto",
+        "isha"
+      ],
+      "correctIndex": 0,
+      "explanation": "「料理」は「りょうり」と読みます。",
+      "explanationFurigana": "「りょうり」は「りょうり」とよみます。",
+      "explanationRomaji": "\"ryōri\" wa \"ryōri\" to yomimasu.",
+      "explanationVi": "「料理」đọc là 「りょうり」 (ryōri), nghĩa là “món ăn / nấu ăn”."
+    },
+    {
+      "questionId": "ja-jlptn5-q078",
+      "order": 78,
+      "categoryId": "work",
+      "prompt": "「電話」の読み方はどれですか？",
+      "promptFurigana": "「でんわ」のよみかたはどれですか？",
+      "promptRomaji": "\"denwa\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「電話」 có cách đọc nào?",
+      "options": [
+        "かいぎ",
+        "でんわ",
+        "かいしゃいん",
+        "せんせい"
+      ],
+      "optionFurigana": [
+        "かいぎ",
+        "でんわ",
+        "かいしゃいん",
+        "せんせい"
+      ],
+      "optionRomaji": [
+        "kaigi",
+        "denwa",
+        "kaishain",
+        "sensei"
+      ],
+      "correctIndex": 1,
+      "explanation": "「電話」は「でんわ」と読みます。",
+      "explanationFurigana": "「でんわ」は「でんわ」とよみます。",
+      "explanationRomaji": "\"denwa\" wa \"denwa\" to yomimasu.",
+      "explanationVi": "「電話」đọc là 「でんわ」 (denwa), nghĩa là “điện thoại”."
+    },
+    {
+      "questionId": "ja-jlptn5-q079",
+      "order": 79,
+      "categoryId": "work",
+      "prompt": "「会議」の読み方はどれですか？",
+      "promptFurigana": "「かいぎ」のよみかたはどれですか？",
+      "promptRomaji": "\"kaigi\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「会議」 có cách đọc nào?",
+      "options": [
+        "はたらく",
+        "てんいん",
+        "かいぎ",
+        "えきいん"
+      ],
+      "optionFurigana": [
+        "はたらく",
+        "てんいん",
+        "かいぎ",
+        "えきいん"
+      ],
+      "optionRomaji": [
+        "hataraku",
+        "ten'in",
+        "kaigi",
+        "ekiin"
+      ],
+      "correctIndex": 2,
+      "explanation": "「会議」は「かいぎ」と読みます。",
+      "explanationFurigana": "「かいぎ」は「かいぎ」とよみます。",
+      "explanationRomaji": "\"kaigi\" wa \"kaigi\" to yomimasu.",
+      "explanationVi": "「会議」đọc là 「かいぎ」 (kaigi), nghĩa là “cuộc họp”."
+    },
+    {
+      "questionId": "ja-jlptn5-q080",
+      "order": 80,
+      "categoryId": "work",
+      "prompt": "「働く」の読み方はどれですか？",
+      "promptFurigana": "「はたらく」のよみかたはどれですか？",
+      "promptRomaji": "\"hataraku\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「働く」 có cách đọc nào?",
+      "options": [
+        "しごと",
+        "いしゃ",
+        "りょうり",
+        "はたらく"
+      ],
+      "optionFurigana": [
+        "しごと",
+        "いしゃ",
+        "りょうり",
+        "はたらく"
+      ],
+      "optionRomaji": [
+        "shigoto",
+        "isha",
+        "ryōri",
+        "hataraku"
+      ],
+      "correctIndex": 3,
+      "explanation": "「働く」は「はたらく」と読みます。",
+      "explanationFurigana": "「はたらく」は「はたらく」とよみます。",
+      "explanationRomaji": "\"hataraku\" wa \"hataraku\" to yomimasu.",
+      "explanationVi": "「働く」đọc là 「はたらく」 (hataraku), nghĩa là “làm việc”."
+    },
+    {
+      "questionId": "ja-jlptn5-q081",
+      "order": 81,
+      "categoryId": "technology",
+      "prompt": "「電話」の読み方はどれですか？",
+      "promptFurigana": "「でんわ」のよみかたはどれですか？",
+      "promptRomaji": "\"denwa\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「電話」 có cách đọc nào?",
+      "options": [
+        "でんわ",
+        "けいたいでんわ",
+        "しゃしん",
+        "くるま"
+      ],
+      "optionFurigana": [
+        "でんわ",
+        "けいたいでんわ",
+        "しゃしん",
+        "くるま"
+      ],
+      "optionRomaji": [
+        "denwa",
+        "keitai denwa",
+        "shashin",
+        "kuruma"
+      ],
+      "correctIndex": 0,
+      "explanation": "「電話」は「でんわ」と読みます。",
+      "explanationFurigana": "「でんわ」は「でんわ」とよみます。",
+      "explanationRomaji": "\"denwa\" wa \"denwa\" to yomimasu.",
+      "explanationVi": "「電話」đọc là 「でんわ」 (denwa), nghĩa là “điện thoại”."
+    },
+    {
+      "questionId": "ja-jlptn5-q082",
+      "order": 82,
+      "categoryId": "technology",
+      "prompt": "「携帯電話」の読み方はどれですか？",
+      "promptFurigana": "「けいたいでんわ」のよみかたはどれですか？",
+      "promptRomaji": "\"keitai denwa\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「携帯電話」 có cách đọc nào?",
+      "options": [
+        "テレビ",
+        "けいたいでんわ",
+        "おんがく",
+        "じてんしゃ"
+      ],
+      "optionFurigana": [
+        "テレビ",
+        "けいたいでんわ",
+        "おんがく",
+        "じてんしゃ"
+      ],
+      "optionRomaji": [
+        "terebi",
+        "keitai denwa",
+        "ongaku",
+        "jitensha"
+      ],
+      "correctIndex": 1,
+      "explanation": "「携帯電話」は「けいたいでんわ」と読みます。",
+      "explanationFurigana": "「けいたいでんわ」は「けいたいでんわ」とよみます。",
+      "explanationRomaji": "\"keitai denwa\" wa \"keitai denwa\" to yomimasu.",
+      "explanationVi": "「携帯電話」đọc là 「けいたいでんわ」 (keitai denwa), nghĩa là “điện thoại di động”."
+    },
+    {
+      "questionId": "ja-jlptn5-q083",
+      "order": 83,
+      "categoryId": "technology",
+      "prompt": "「テレビ」の読み方はどれですか？",
+      "promptFurigana": "「テレビ」のよみかたはどれですか？",
+      "promptRomaji": "\"terebi\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「テレビ」 có cách đọc nào?",
+      "options": [
+        "とけい",
+        "てがみ",
+        "テレビ",
+        "しんぶん"
+      ],
+      "optionFurigana": [
+        "とけい",
+        "てがみ",
+        "テレビ",
+        "しんぶん"
+      ],
+      "optionRomaji": [
+        "tokei",
+        "tegami",
+        "terebi",
+        "shinbun"
+      ],
+      "correctIndex": 2,
+      "explanation": "「テレビ」は「テレビ」と読みます。",
+      "explanationFurigana": "「テレビ」は「テレビ」とよみます。",
+      "explanationRomaji": "\"terebi\" wa \"terebi\" to yomimasu.",
+      "explanationVi": "「テレビ」đọc là 「テレビ」 (terebi), nghĩa là “ti vi”."
+    },
+    {
+      "questionId": "ja-jlptn5-q084",
+      "order": 84,
+      "categoryId": "technology",
+      "prompt": "「時計」の読み方はどれですか？",
+      "promptFurigana": "「とけい」のよみかたはどれですか？",
+      "promptRomaji": "\"tokei\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「時計」 có cách đọc nào?",
+      "options": [
+        "しゃしん",
+        "くるま",
+        "でんわ",
+        "とけい"
+      ],
+      "optionFurigana": [
+        "しゃしん",
+        "くるま",
+        "でんわ",
+        "とけい"
+      ],
+      "optionRomaji": [
+        "shashin",
+        "kuruma",
+        "denwa",
+        "tokei"
+      ],
+      "correctIndex": 3,
+      "explanation": "「時計」は「とけい」と読みます。",
+      "explanationFurigana": "「とけい」は「とけい」とよみます。",
+      "explanationRomaji": "\"tokei\" wa \"tokei\" to yomimasu.",
+      "explanationVi": "「時計」đọc là 「とけい」 (tokei), nghĩa là “đồng hồ”."
+    },
+    {
+      "questionId": "ja-jlptn5-q085",
+      "order": 85,
+      "categoryId": "technology",
+      "prompt": "「写真」の読み方はどれですか？",
+      "promptFurigana": "「しゃしん」のよみかたはどれですか？",
+      "promptRomaji": "\"shashin\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「写真」 có cách đọc nào?",
+      "options": [
+        "しゃしん",
+        "おんがく",
+        "じてんしゃ",
+        "けいたいでんわ"
+      ],
+      "optionFurigana": [
+        "しゃしん",
+        "おんがく",
+        "じてんしゃ",
+        "けいたいでんわ"
+      ],
+      "optionRomaji": [
+        "shashin",
+        "ongaku",
+        "jitensha",
+        "keitai denwa"
+      ],
+      "correctIndex": 0,
+      "explanation": "「写真」は「しゃしん」と読みます。",
+      "explanationFurigana": "「しゃしん」は「しゃしん」とよみます。",
+      "explanationRomaji": "\"shashin\" wa \"shashin\" to yomimasu.",
+      "explanationVi": "「写真」đọc là 「しゃしん」 (shashin), nghĩa là “ảnh”."
+    },
+    {
+      "questionId": "ja-jlptn5-q086",
+      "order": 86,
+      "categoryId": "technology",
+      "prompt": "「音楽」の読み方はどれですか？",
+      "promptFurigana": "「おんがく」のよみかたはどれですか？",
+      "promptRomaji": "\"ongaku\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「音楽」 có cách đọc nào?",
+      "options": [
+        "てがみ",
+        "おんがく",
+        "しんぶん",
+        "テレビ"
+      ],
+      "optionFurigana": [
+        "てがみ",
+        "おんがく",
+        "しんぶん",
+        "テレビ"
+      ],
+      "optionRomaji": [
+        "tegami",
+        "ongaku",
+        "shinbun",
+        "terebi"
+      ],
+      "correctIndex": 1,
+      "explanation": "「音楽」は「おんがく」と読みます。",
+      "explanationFurigana": "「おんがく」は「おんがく」とよみます。",
+      "explanationRomaji": "\"ongaku\" wa \"ongaku\" to yomimasu.",
+      "explanationVi": "「音楽」đọc là 「おんがく」 (ongaku), nghĩa là “âm nhạc”."
+    },
+    {
+      "questionId": "ja-jlptn5-q087",
+      "order": 87,
+      "categoryId": "technology",
+      "prompt": "「手紙」の読み方はどれですか？",
+      "promptFurigana": "「てがみ」のよみかたはどれですか？",
+      "promptRomaji": "\"tegami\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「手紙」 có cách đọc nào?",
+      "options": [
+        "くるま",
+        "でんわ",
+        "てがみ",
+        "とけい"
+      ],
+      "optionFurigana": [
+        "くるま",
+        "でんわ",
+        "てがみ",
+        "とけい"
+      ],
+      "optionRomaji": [
+        "kuruma",
+        "denwa",
+        "tegami",
+        "tokei"
+      ],
+      "correctIndex": 2,
+      "explanation": "「手紙」は「てがみ」と読みます。",
+      "explanationFurigana": "「てがみ」は「てがみ」とよみます。",
+      "explanationRomaji": "\"tegami\" wa \"tegami\" to yomimasu.",
+      "explanationVi": "「手紙」đọc là 「てがみ」 (tegami), nghĩa là “lá thư”."
+    },
+    {
+      "questionId": "ja-jlptn5-q088",
+      "order": 88,
+      "categoryId": "technology",
+      "prompt": "「車」の読み方はどれですか？",
+      "promptFurigana": "「くるま」のよみかたはどれですか？",
+      "promptRomaji": "\"kuruma\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「車」 có cách đọc nào?",
+      "options": [
+        "じてんしゃ",
+        "けいたいでんわ",
+        "しゃしん",
+        "くるま"
+      ],
+      "optionFurigana": [
+        "じてんしゃ",
+        "けいたいでんわ",
+        "しゃしん",
+        "くるま"
+      ],
+      "optionRomaji": [
+        "jitensha",
+        "keitai denwa",
+        "shashin",
+        "kuruma"
+      ],
+      "correctIndex": 3,
+      "explanation": "「車」は「くるま」と読みます。",
+      "explanationFurigana": "「くるま」は「くるま」とよみます。",
+      "explanationRomaji": "\"kuruma\" wa \"kuruma\" to yomimasu.",
+      "explanationVi": "「車」đọc là 「くるま」 (kuruma), nghĩa là “ô tô”."
+    },
+    {
+      "questionId": "ja-jlptn5-q089",
+      "order": 89,
+      "categoryId": "technology",
+      "prompt": "「自転車」の読み方はどれですか？",
+      "promptFurigana": "「じてんしゃ」のよみかたはどれですか？",
+      "promptRomaji": "\"jitensha\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「自転車」 có cách đọc nào?",
+      "options": [
+        "じてんしゃ",
+        "しんぶん",
+        "テレビ",
+        "おんがく"
+      ],
+      "optionFurigana": [
+        "じてんしゃ",
+        "しんぶん",
+        "テレビ",
+        "おんがく"
+      ],
+      "optionRomaji": [
+        "jitensha",
+        "shinbun",
+        "terebi",
+        "ongaku"
+      ],
+      "correctIndex": 0,
+      "explanation": "「自転車」は「じてんしゃ」と読みます。",
+      "explanationFurigana": "「じてんしゃ」は「じてんしゃ」とよみます。",
+      "explanationRomaji": "\"jitensha\" wa \"jitensha\" to yomimasu.",
+      "explanationVi": "「自転車」đọc là 「じてんしゃ」 (jitensha), nghĩa là “xe đạp”."
+    },
+    {
+      "questionId": "ja-jlptn5-q090",
+      "order": 90,
+      "categoryId": "technology",
+      "prompt": "「新聞」の読み方はどれですか？",
+      "promptFurigana": "「しんぶん」のよみかたはどれですか？",
+      "promptRomaji": "\"shinbun\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「新聞」 có cách đọc nào?",
+      "options": [
+        "でんわ",
+        "しんぶん",
+        "とけい",
+        "てがみ"
+      ],
+      "optionFurigana": [
+        "でんわ",
+        "しんぶん",
+        "とけい",
+        "てがみ"
+      ],
+      "optionRomaji": [
+        "denwa",
+        "shinbun",
+        "tokei",
+        "tegami"
+      ],
+      "correctIndex": 1,
+      "explanation": "「新聞」は「しんぶん」と読みます。",
+      "explanationFurigana": "「しんぶん」は「しんぶん」とよみます。",
+      "explanationRomaji": "\"shinbun\" wa \"shinbun\" to yomimasu.",
+      "explanationVi": "「新聞」đọc là 「しんぶん」 (shinbun), nghĩa là “báo”."
+    },
+    {
+      "questionId": "ja-jlptn5-q091",
+      "order": 91,
+      "categoryId": "culture",
+      "prompt": "「誕生日」の読み方はどれですか？",
+      "promptFurigana": "「たんじょうび」のよみかたはどれですか？",
+      "promptRomaji": "\"tanjōbi\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「誕生日」 có cách đọc nào?",
+      "options": [
+        "まつり",
+        "にちようび",
+        "たんじょうび",
+        "らいねん"
+      ],
+      "optionFurigana": [
+        "まつり",
+        "にちようび",
+        "たんじょうび",
+        "らいねん"
+      ],
+      "optionRomaji": [
+        "matsuri",
+        "nichiyōbi",
+        "tanjōbi",
+        "rainen"
+      ],
+      "correctIndex": 2,
+      "explanation": "「誕生日」は「たんじょうび」と読みます。",
+      "explanationFurigana": "「たんじょうび」は「たんじょうび」とよみます。",
+      "explanationRomaji": "\"tanjōbi\" wa \"tanjōbi\" to yomimasu.",
+      "explanationVi": "「誕生日」đọc là 「たんじょうび」 (tanjōbi), nghĩa là “sinh nhật”."
+    },
+    {
+      "questionId": "ja-jlptn5-q092",
+      "order": 92,
+      "categoryId": "culture",
+      "prompt": "「祭り」の読み方はどれですか？",
+      "promptFurigana": "「まつり」のよみかたはどれですか？",
+      "promptRomaji": "\"matsuri\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「祭り」 có cách đọc nào?",
+      "options": [
+        "しゅうまつ",
+        "ことし",
+        "はる",
+        "まつり"
+      ],
+      "optionFurigana": [
+        "しゅうまつ",
+        "ことし",
+        "はる",
+        "まつり"
+      ],
+      "optionRomaji": [
+        "shūmatsu",
+        "kotoshi",
+        "haru",
+        "matsuri"
+      ],
+      "correctIndex": 3,
+      "explanation": "「祭り」は「まつり」と読みます。",
+      "explanationFurigana": "「まつり」は「まつり」とよみます。",
+      "explanationRomaji": "\"matsuri\" wa \"matsuri\" to yomimasu.",
+      "explanationVi": "「祭り」đọc là 「まつり」 (matsuri), nghĩa là “lễ hội”."
+    },
+    {
+      "questionId": "ja-jlptn5-q093",
+      "order": 93,
+      "categoryId": "culture",
+      "prompt": "「週末」の読み方はどれですか？",
+      "promptFurigana": "「しゅうまつ」のよみかたはどれですか？",
+      "promptRomaji": "\"shūmatsu\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「週末」 có cách đọc nào?",
+      "options": [
+        "しゅうまつ",
+        "げつようび",
+        "きょねん",
+        "なつ"
+      ],
+      "optionFurigana": [
+        "しゅうまつ",
+        "げつようび",
+        "きょねん",
+        "なつ"
+      ],
+      "optionRomaji": [
+        "shūmatsu",
+        "getsuyōbi",
+        "kyonen",
+        "natsu"
+      ],
+      "correctIndex": 0,
+      "explanation": "「週末」は「しゅうまつ」と読みます。",
+      "explanationFurigana": "「しゅうまつ」は「しゅうまつ」とよみます。",
+      "explanationRomaji": "\"shūmatsu\" wa \"shūmatsu\" to yomimasu.",
+      "explanationVi": "「週末」đọc là 「しゅうまつ」 (shūmatsu), nghĩa là “cuối tuần”."
+    },
+    {
+      "questionId": "ja-jlptn5-q094",
+      "order": 94,
+      "categoryId": "culture",
+      "prompt": "「月曜日」の読み方はどれですか？",
+      "promptFurigana": "「げつようび」のよみかたはどれですか？",
+      "promptRomaji": "\"getsuyōbi\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「月曜日」 có cách đọc nào?",
+      "options": [
+        "にちようび",
+        "げつようび",
+        "らいねん",
+        "たんじょうび"
+      ],
+      "optionFurigana": [
+        "にちようび",
+        "げつようび",
+        "らいねん",
+        "たんじょうび"
+      ],
+      "optionRomaji": [
+        "nichiyōbi",
+        "getsuyōbi",
+        "rainen",
+        "tanjōbi"
+      ],
+      "correctIndex": 1,
+      "explanation": "「月曜日」は「げつようび」と読みます。",
+      "explanationFurigana": "「げつようび」は「げつようび」とよみます。",
+      "explanationRomaji": "\"getsuyōbi\" wa \"getsuyōbi\" to yomimasu.",
+      "explanationVi": "「月曜日」đọc là 「げつようび」 (getsuyōbi), nghĩa là “thứ Hai”."
+    },
+    {
+      "questionId": "ja-jlptn5-q095",
+      "order": 95,
+      "categoryId": "culture",
+      "prompt": "「日曜日」の読み方はどれですか？",
+      "promptFurigana": "「にちようび」のよみかたはどれですか？",
+      "promptRomaji": "\"nichiyōbi\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「日曜日」 có cách đọc nào?",
+      "options": [
+        "ことし",
+        "はる",
+        "にちようび",
+        "まつり"
+      ],
+      "optionFurigana": [
+        "ことし",
+        "はる",
+        "にちようび",
+        "まつり"
+      ],
+      "optionRomaji": [
+        "kotoshi",
+        "haru",
+        "nichiyōbi",
+        "matsuri"
+      ],
+      "correctIndex": 2,
+      "explanation": "「日曜日」は「にちようび」と読みます。",
+      "explanationFurigana": "「にちようび」は「にちようび」とよみます。",
+      "explanationRomaji": "\"nichiyōbi\" wa \"nichiyōbi\" to yomimasu.",
+      "explanationVi": "「日曜日」đọc là 「にちようび」 (nichiyōbi), nghĩa là “Chủ nhật”."
+    },
+    {
+      "questionId": "ja-jlptn5-q096",
+      "order": 96,
+      "categoryId": "culture",
+      "prompt": "「今年」の読み方はどれですか？",
+      "promptFurigana": "「ことし」のよみかたはどれですか？",
+      "promptRomaji": "\"kotoshi\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「今年」 có cách đọc nào?",
+      "options": [
+        "きょねん",
+        "なつ",
+        "しゅうまつ",
+        "ことし"
+      ],
+      "optionFurigana": [
+        "きょねん",
+        "なつ",
+        "しゅうまつ",
+        "ことし"
+      ],
+      "optionRomaji": [
+        "kyonen",
+        "natsu",
+        "shūmatsu",
+        "kotoshi"
+      ],
+      "correctIndex": 3,
+      "explanation": "「今年」は「ことし」と読みます。",
+      "explanationFurigana": "「ことし」は「ことし」とよみます。",
+      "explanationRomaji": "\"kotoshi\" wa \"kotoshi\" to yomimasu.",
+      "explanationVi": "「今年」đọc là 「ことし」 (kotoshi), nghĩa là “năm nay”."
+    },
+    {
+      "questionId": "ja-jlptn5-q097",
+      "order": 97,
+      "categoryId": "culture",
+      "prompt": "「去年」の読み方はどれですか？",
+      "promptFurigana": "「きょねん」のよみかたはどれですか？",
+      "promptRomaji": "\"kyonen\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「去年」 có cách đọc nào?",
+      "options": [
+        "きょねん",
+        "らいねん",
+        "たんじょうび",
+        "げつようび"
+      ],
+      "optionFurigana": [
+        "きょねん",
+        "らいねん",
+        "たんじょうび",
+        "げつようび"
+      ],
+      "optionRomaji": [
+        "kyonen",
+        "rainen",
+        "tanjōbi",
+        "getsuyōbi"
+      ],
+      "correctIndex": 0,
+      "explanation": "「去年」は「きょねん」と読みます。",
+      "explanationFurigana": "「きょねん」は「きょねん」とよみます。",
+      "explanationRomaji": "\"kyonen\" wa \"kyonen\" to yomimasu.",
+      "explanationVi": "「去年」đọc là 「きょねん」 (kyonen), nghĩa là “năm ngoái”."
+    },
+    {
+      "questionId": "ja-jlptn5-q098",
+      "order": 98,
+      "categoryId": "culture",
+      "prompt": "「来年」の読み方はどれですか？",
+      "promptFurigana": "「らいねん」のよみかたはどれですか？",
+      "promptRomaji": "\"rainen\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「来年」 có cách đọc nào?",
+      "options": [
+        "はる",
+        "らいねん",
+        "まつり",
+        "にちようび"
+      ],
+      "optionFurigana": [
+        "はる",
+        "らいねん",
+        "まつり",
+        "にちようび"
+      ],
+      "optionRomaji": [
+        "haru",
+        "rainen",
+        "matsuri",
+        "nichiyōbi"
+      ],
+      "correctIndex": 1,
+      "explanation": "「来年」は「らいねん」と読みます。",
+      "explanationFurigana": "「らいねん」は「らいねん」とよみます。",
+      "explanationRomaji": "\"rainen\" wa \"rainen\" to yomimasu.",
+      "explanationVi": "「来年」đọc là 「らいねん」 (rainen), nghĩa là “năm sau”."
+    },
+    {
+      "questionId": "ja-jlptn5-q099",
+      "order": 99,
+      "categoryId": "culture",
+      "prompt": "「春」の読み方はどれですか？",
+      "promptFurigana": "「はる」のよみかたはどれですか？",
+      "promptRomaji": "\"haru\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「春」 có cách đọc nào?",
+      "options": [
+        "なつ",
+        "しゅうまつ",
+        "はる",
+        "ことし"
+      ],
+      "optionFurigana": [
+        "なつ",
+        "しゅうまつ",
+        "はる",
+        "ことし"
+      ],
+      "optionRomaji": [
+        "natsu",
+        "shūmatsu",
+        "haru",
+        "kotoshi"
+      ],
+      "correctIndex": 2,
+      "explanation": "「春」は「はる」と読みます。",
+      "explanationFurigana": "「はる」は「はる」とよみます。",
+      "explanationRomaji": "\"haru\" wa \"haru\" to yomimasu.",
+      "explanationVi": "「春」đọc là 「はる」 (haru), nghĩa là “mùa xuân”."
+    },
+    {
+      "questionId": "ja-jlptn5-q100",
+      "order": 100,
+      "categoryId": "culture",
+      "prompt": "「夏」の読み方はどれですか？",
+      "promptFurigana": "「なつ」のよみかたはどれですか？",
+      "promptRomaji": "\"natsu\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「夏」 có cách đọc nào?",
+      "options": [
+        "たんじょうび",
+        "げつようび",
+        "きょねん",
+        "なつ"
+      ],
+      "optionFurigana": [
+        "たんじょうび",
+        "げつようび",
+        "きょねん",
+        "なつ"
+      ],
+      "optionRomaji": [
+        "tanjōbi",
+        "getsuyōbi",
+        "kyonen",
+        "natsu"
+      ],
+      "correctIndex": 3,
+      "explanation": "「夏」は「なつ」と読みます。",
+      "explanationFurigana": "「なつ」は「なつ」とよみます。",
+      "explanationRomaji": "\"natsu\" wa \"natsu\" to yomimasu.",
+      "explanationVi": "「夏」đọc là 「なつ」 (natsu), nghĩa là “mùa hè”."
+    },
+    {
+      "questionId": "ja-jlptn5-q101",
+      "order": 101,
+      "categoryId": "daily",
+      "prompt": "「起きる」の読み方はどれですか？",
+      "promptFurigana": "「おきる」のよみかたはどれですか？",
+      "promptRomaji": "\"okiru\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「起きる」 có cách đọc nào?",
+      "options": [
+        "おきる",
+        "ねる",
+        "いく",
+        "よむ"
+      ],
+      "optionFurigana": [
+        "おきる",
+        "ねる",
+        "いく",
+        "よむ"
+      ],
+      "optionRomaji": [
+        "okiru",
+        "neru",
+        "iku",
+        "yomu"
+      ],
+      "correctIndex": 0,
+      "explanation": "「起きる」は「おきる」と読みます。",
+      "explanationFurigana": "「おきる」は「おきる」とよみます。",
+      "explanationRomaji": "\"okiru\" wa \"okiru\" to yomimasu.",
+      "explanationVi": "「起きる」đọc là 「おきる」 (okiru), nghĩa là “thức dậy”."
+    },
+    {
+      "questionId": "ja-jlptn5-q102",
+      "order": 102,
+      "categoryId": "daily",
+      "prompt": "「寝る」の読み方はどれですか？",
+      "promptFurigana": "「ねる」のよみかたはどれですか？",
+      "promptRomaji": "\"neru\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「寝る」 có cách đọc nào?",
+      "options": [
+        "たべる",
+        "ねる",
+        "くる",
+        "かく"
+      ],
+      "optionFurigana": [
+        "たべる",
+        "ねる",
+        "くる",
+        "かく"
+      ],
+      "optionRomaji": [
+        "taberu",
+        "neru",
+        "kuru",
+        "kaku"
+      ],
+      "correctIndex": 1,
+      "explanation": "「寝る」は「ねる」と読みます。",
+      "explanationFurigana": "「ねる」は「ねる」とよみます。",
+      "explanationRomaji": "\"neru\" wa \"neru\" to yomimasu.",
+      "explanationVi": "「寝る」đọc là 「ねる」 (neru), nghĩa là “ngủ”."
+    },
+    {
+      "questionId": "ja-jlptn5-q103",
+      "order": 103,
+      "categoryId": "daily",
+      "prompt": "「食べる」の読み方はどれですか？",
+      "promptFurigana": "「たべる」のよみかたはどれですか？",
+      "promptRomaji": "\"taberu\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「食べる」 có cách đọc nào?",
+      "options": [
+        "のむ",
+        "かえる",
+        "たべる",
+        "みる"
+      ],
+      "optionFurigana": [
+        "のむ",
+        "かえる",
+        "たべる",
+        "みる"
+      ],
+      "optionRomaji": [
+        "nomu",
+        "kaeru",
+        "taberu",
+        "miru"
+      ],
+      "correctIndex": 2,
+      "explanation": "「食べる」は「たべる」と読みます。",
+      "explanationFurigana": "「たべる」は「たべる」とよみます。",
+      "explanationRomaji": "\"taberu\" wa \"taberu\" to yomimasu.",
+      "explanationVi": "「食べる」đọc là 「たべる」 (taberu), nghĩa là “ăn”."
+    },
+    {
+      "questionId": "ja-jlptn5-q104",
+      "order": 104,
+      "categoryId": "daily",
+      "prompt": "「飲む」の読み方はどれですか？",
+      "promptFurigana": "「のむ」のよみかたはどれですか？",
+      "promptRomaji": "\"nomu\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「飲む」 có cách đọc nào?",
+      "options": [
+        "いく",
+        "よむ",
+        "おきる",
+        "のむ"
+      ],
+      "optionFurigana": [
+        "いく",
+        "よむ",
+        "おきる",
+        "のむ"
+      ],
+      "optionRomaji": [
+        "iku",
+        "yomu",
+        "okiru",
+        "nomu"
+      ],
+      "correctIndex": 3,
+      "explanation": "「飲む」は「のむ」と読みます。",
+      "explanationFurigana": "「のむ」は「のむ」とよみます。",
+      "explanationRomaji": "\"nomu\" wa \"nomu\" to yomimasu.",
+      "explanationVi": "「飲む」đọc là 「のむ」 (nomu), nghĩa là “uống”."
+    },
+    {
+      "questionId": "ja-jlptn5-q105",
+      "order": 105,
+      "categoryId": "daily",
+      "prompt": "「行く」の読み方はどれですか？",
+      "promptFurigana": "「いく」のよみかたはどれですか？",
+      "promptRomaji": "\"iku\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「行く」 có cách đọc nào?",
+      "options": [
+        "いく",
+        "くる",
+        "かく",
+        "ねる"
+      ],
+      "optionFurigana": [
+        "いく",
+        "くる",
+        "かく",
+        "ねる"
+      ],
+      "optionRomaji": [
+        "iku",
+        "kuru",
+        "kaku",
+        "neru"
+      ],
+      "correctIndex": 0,
+      "explanation": "「行く」は「いく」と読みます。",
+      "explanationFurigana": "「いく」は「いく」とよみます。",
+      "explanationRomaji": "\"iku\" wa \"iku\" to yomimasu.",
+      "explanationVi": "「行く」đọc là 「いく」 (iku), nghĩa là “đi”."
+    },
+    {
+      "questionId": "ja-jlptn5-q106",
+      "order": 106,
+      "categoryId": "daily",
+      "prompt": "「来る」の読み方はどれですか？",
+      "promptFurigana": "「くる」のよみかたはどれですか？",
+      "promptRomaji": "\"kuru\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「来る」 có cách đọc nào?",
+      "options": [
+        "かえる",
+        "くる",
+        "みる",
+        "たべる"
+      ],
+      "optionFurigana": [
+        "かえる",
+        "くる",
+        "みる",
+        "たべる"
+      ],
+      "optionRomaji": [
+        "kaeru",
+        "kuru",
+        "miru",
+        "taberu"
+      ],
+      "correctIndex": 1,
+      "explanation": "「来る」は「くる」と読みます。",
+      "explanationFurigana": "「くる」は「くる」とよみます。",
+      "explanationRomaji": "\"kuru\" wa \"kuru\" to yomimasu.",
+      "explanationVi": "「来る」đọc là 「くる」 (kuru), nghĩa là “đến”."
+    },
+    {
+      "questionId": "ja-jlptn5-q107",
+      "order": 107,
+      "categoryId": "daily",
+      "prompt": "「帰る」の読み方はどれですか？",
+      "promptFurigana": "「かえる」のよみかたはどれですか？",
+      "promptRomaji": "\"kaeru\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「帰る」 có cách đọc nào?",
+      "options": [
+        "よむ",
+        "おきる",
+        "かえる",
+        "のむ"
+      ],
+      "optionFurigana": [
+        "よむ",
+        "おきる",
+        "かえる",
+        "のむ"
+      ],
+      "optionRomaji": [
+        "yomu",
+        "okiru",
+        "kaeru",
+        "nomu"
+      ],
+      "correctIndex": 2,
+      "explanation": "「帰る」は「かえる」と読みます。",
+      "explanationFurigana": "「かえる」は「かえる」とよみます。",
+      "explanationRomaji": "\"kaeru\" wa \"kaeru\" to yomimasu.",
+      "explanationVi": "「帰る」đọc là 「かえる」 (kaeru), nghĩa là “trở về”."
+    },
+    {
+      "questionId": "ja-jlptn5-q108",
+      "order": 108,
+      "categoryId": "daily",
+      "prompt": "「読む」の読み方はどれですか？",
+      "promptFurigana": "「よむ」のよみかたはどれですか？",
+      "promptRomaji": "\"yomu\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「読む」 có cách đọc nào?",
+      "options": [
+        "かく",
+        "ねる",
+        "いく",
+        "よむ"
+      ],
+      "optionFurigana": [
+        "かく",
+        "ねる",
+        "いく",
+        "よむ"
+      ],
+      "optionRomaji": [
+        "kaku",
+        "neru",
+        "iku",
+        "yomu"
+      ],
+      "correctIndex": 3,
+      "explanation": "「読む」は「よむ」と読みます。",
+      "explanationFurigana": "「よむ」は「よむ」とよみます。",
+      "explanationRomaji": "\"yomu\" wa \"yomu\" to yomimasu.",
+      "explanationVi": "「読む」đọc là 「よむ」 (yomu), nghĩa là “đọc”."
+    },
+    {
+      "questionId": "ja-jlptn5-q109",
+      "order": 109,
+      "categoryId": "daily",
+      "prompt": "「書く」の読み方はどれですか？",
+      "promptFurigana": "「かく」のよみかたはどれですか？",
+      "promptRomaji": "\"kaku\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「書く」 có cách đọc nào?",
+      "options": [
+        "かく",
+        "みる",
+        "たべる",
+        "くる"
+      ],
+      "optionFurigana": [
+        "かく",
+        "みる",
+        "たべる",
+        "くる"
+      ],
+      "optionRomaji": [
+        "kaku",
+        "miru",
+        "taberu",
+        "kuru"
+      ],
+      "correctIndex": 0,
+      "explanation": "「書く」は「かく」と読みます。",
+      "explanationFurigana": "「かく」は「かく」とよみます。",
+      "explanationRomaji": "\"kaku\" wa \"kaku\" to yomimasu.",
+      "explanationVi": "「書く」đọc là 「かく」 (kaku), nghĩa là “viết”."
+    },
+    {
+      "questionId": "ja-jlptn5-q110",
+      "order": 110,
+      "categoryId": "daily",
+      "prompt": "「見る」の読み方はどれですか？",
+      "promptFurigana": "「みる」のよみかたはどれですか？",
+      "promptRomaji": "\"miru\" no yomikata wa dore desu ka?",
+      "supportVi": "Từ 「見る」 có cách đọc nào?",
+      "options": [
+        "おきる",
+        "みる",
+        "のむ",
+        "かえる"
+      ],
+      "optionFurigana": [
+        "おきる",
+        "みる",
+        "のむ",
+        "かえる"
+      ],
+      "optionRomaji": [
+        "okiru",
+        "miru",
+        "nomu",
+        "kaeru"
+      ],
+      "correctIndex": 1,
+      "explanation": "「見る」は「みる」と読みます。",
+      "explanationFurigana": "「みる」は「みる」とよみます。",
+      "explanationRomaji": "\"miru\" wa \"miru\" to yomimasu.",
+      "explanationVi": "「見る」đọc là 「みる」 (miru), nghĩa là “xem / nhìn”."
+    }
+  ]
+}
