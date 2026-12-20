@@ -21,6 +21,7 @@
         <a class="nav-link" href="#grammar" title="Ngữ pháp"><span class="nav-icon">文</span><span class="nav-label">Ngữ pháp</span></a>
         <a class="nav-link" href="#vocabulary" title="Từ vựng"><span class="nav-icon">A</span><span class="nav-label">Từ vựng</span></a>
         <a class="nav-link" href="#listening" title="Luyện nghe"><span class="nav-icon">♫</span><span class="nav-label">Luyện nghe</span></a>
+        <a class="nav-link" href="#writing" title="Luyện viết"><span class="nav-icon">✎</span><span class="nav-label">Luyện viết</span></a>
       </nav>
       <button id="sidebar-collapse" class="sidebar-collapse" type="button" aria-label="Thu gọn menu">‹ <span>Thu gọn menu</span></button>
     </aside>
@@ -57,6 +58,11 @@
       <div class="listening-filters"><label>Ngôn ngữ<select id="listening-language"><option value="en">English</option></select></label><label>Chuẩn/cấp độ<select id="listening-level"></select></label><label>Chủ đề<select id="listening-category"></select></label><label class="listening-search">Tìm bài nghe<input id="listening-search" type="search" placeholder="Tiêu đề, chủ đề, từ khóa"></label></div>
       <div class="listening-workspace"><div class="listening-results"><div class="listening-results-heading"><h3>Danh sách bài nghe</h3><span id="listening-count"></span></div><div id="listening-lesson-list" class="listening-lesson-list"></div></div><article id="listening-detail" class="listening-detail"><div class="listening-empty">Chọn một bài nghe để bắt đầu.</div></article></div>
     </section>
+    <section id="writing" class="writing-section hidden" aria-live="polite">
+      <div class="writing-heading"><div><p class="eyebrow">LÊN Ý · VIẾT · TỰ RÀ SOÁT</p><h2>Luyện viết</h2><p>Thực hành từng bước với đề bài ngắn theo chủ đề và cấp độ.</p></div><span id="writing-pack-status" class="writing-pack-status" role="status">Đang nạp học liệu…</span></div>
+      <div class="writing-filters"><label>Ngôn ngữ<select id="writing-language"><option value="en">English</option></select></label><label>Chuẩn/cấp độ<select id="writing-level"></select></label><label>Chủ đề<select id="writing-category"></select></label><label class="writing-search">Tìm đề viết<input id="writing-search" type="search" placeholder="Tiêu đề, nội dung, từ khóa"></label></div>
+      <div class="writing-workspace"><div class="writing-results"><div class="writing-results-heading"><h3>Danh sách đề viết</h3><span id="writing-count"></span></div><div id="writing-task-list" class="writing-task-list"></div></div><article id="writing-detail" class="writing-detail"><div class="writing-empty">Chọn một đề để bắt đầu viết.</div></article></div>
+    </section>
     <section id="reader" class="reader-section hidden" aria-live="polite"></section>
     <section id="studio" class="studio-section hidden" aria-live="polite"></section>
       </main>
@@ -70,6 +76,7 @@
   <script type="module" src="./grammar.js?v=20261220-2"></script>
   <script type="module" src="./vocabulary.js?v=20261220-1"></script>
   <script type="module" src="./listening.js?v=20261220-2"></script>
+  <script type="module" src="./writing.js?v=20261220-1"></script>
   <script type="module" src="./app.js?v=20261220-1"></script>
 </body>
 </html>
