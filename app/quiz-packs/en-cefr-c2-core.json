@@ -1479,7 +1479,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “Detection rates are not evidence by themselves of reduced illness or mortality.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Detection rates are not evidence by themselves of reduced illness or mortality.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Detection rates are not evidence by themselves of reduced illness or mortality.”.",
+      "optionIpa": [
+        "trit ən ˌɪntərˈmidiət ˈmɛʒər æz pruːf əv ðə ˈfaɪnəl ˈaʊtˌkʌm",
+        "kənˈfjuz əˌsoʊsiˈeɪʃən wɪð ə dɪˈmɑnˌstreɪtɪd ˈkɔzəl ɪˈfɛkt",
+        "əˈsum ə rɪˈzʌlt ˈdʒɛnərəˌlaɪzɪz bɪˈjɑnd ðə ˌpɑpjəˈleɪʃən ˈstʌdid",
+        "dɪˈtɛkʃən reɪts ɑr nɑt ˈɛvədəns baɪ ðəmˈsɛlvz əv rɪˈdust ˈɪlnəs ɔr mɔrˈtæləti"
+      ],
+      "optionTranslationsVi": [
+        "Coi thước đo trung gian là bằng chứng cho kết quả cuối cùng.",
+        "Nhầm lẫn mối liên hệ với tác động nhân quả đã được chứng minh.",
+        "Cho rằng kết quả có thể khái quát ra ngoài nhóm dân số được nghiên cứu.",
+        "Tỷ lệ phát hiện không tự nó chứng minh bệnh tật hoặc tử vong đã giảm."
+      ]
     },
     {
       "questionId": "c2-q052",
@@ -1495,7 +1507,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “Absolute risks and the time frame to understand the practical size of the change.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Absolute risks and the time frame to understand the practical size of the change.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Absolute risks and the time frame to understand the practical size of the change.”.",
+      "optionIpa": [
+        "ˈæbsəˌlut rɪsks ænd ðə taɪm freɪm tə ˌʌndərˈstænd ðə ˈpræktɪkəl saɪz əv ðə tʃeɪndʒ",
+        "kənˈfjuz əˌsoʊsiˈeɪʃən wɪð ə dɪˈmɑnˌstreɪtɪd ˈkɔzəl ɪˈfɛkt",
+        "əˈsum ə rɪˈzʌlt ˈdʒɛnərəˌlaɪzɪz bɪˈjɑnd ðə ˌpɑpjəˈleɪʃən ˈstʌdid",
+        "trit ən ˌɪntərˈmidiət ˈmɛʒər æz pruːf əv ðə ˈfaɪnəl ˈaʊtˌkʌm"
+      ],
+      "optionTranslationsVi": [
+        "Rủi ro tuyệt đối và khung thời gian để hiểu mức độ thay đổi trong thực tế.",
+        "Nhầm lẫn mối liên hệ với tác động nhân quả đã được chứng minh.",
+        "Cho rằng kết quả có thể khái quát ra ngoài nhóm dân số được nghiên cứu.",
+        "Coi thước đo trung gian là bằng chứng cho kết quả cuối cùng."
+      ]
     },
     {
       "questionId": "c2-q053",
@@ -1511,7 +1535,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “Respect informed autonomy while ensuring questions and safety needs are addressed.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Respect informed autonomy while ensuring questions and safety needs are addressed.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Respect informed autonomy while ensuring questions and safety needs are addressed.”.",
+      "optionIpa": [
+        "kənˈfjuz əˌsoʊsiˈeɪʃən wɪð ə dɪˈmɑnˌstreɪtɪd ˈkɔzəl ɪˈfɛkt",
+        "rɪˈspɛkt ɪnˈfɔrmd ɔˈtɑnəmi waɪl ɪnˈʃʊrɪŋ ˈkwɛstʃənz ænd ˈseɪfti nidz ɑr əˈdrɛst",
+        "əˈsum ə rɪˈzʌlt ˈdʒɛnərəˌlaɪzɪz bɪˈjɑnd ðə ˌpɑpjəˈleɪʃən ˈstʌdid",
+        "trit ən ˌɪntərˈmidiət ˈmɛʒər æz pruːf əv ðə ˈfaɪnəl ˈaʊtˌkʌm"
+      ],
+      "optionTranslationsVi": [
+        "Nhầm lẫn mối liên hệ với tác động nhân quả đã được chứng minh.",
+        "Tôn trọng quyền tự quyết có hiểu biết, đồng thời giải đáp thắc mắc và đáp ứng nhu cầu an toàn.",
+        "Cho rằng kết quả có thể khái quát ra ngoài nhóm dân số được nghiên cứu.",
+        "Coi thước đo trung gian là bằng chứng cho kết quả cuối cùng."
+      ]
     },
     {
       "questionId": "c2-q054",
@@ -1527,7 +1563,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Selection effects may mean the result does not generalize to all staff.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Selection effects may mean the result does not generalize to all staff.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Selection effects may mean the result does not generalize to all staff.”.",
+      "optionIpa": [
+        "kənˈfjuz əˌsoʊsiˈeɪʃən wɪð ə dɪˈmɑnˌstreɪtɪd ˈkɔzəl ɪˈfɛkt",
+        "əˈsum ə rɪˈzʌlt ˈdʒɛnərəˌlaɪzɪz bɪˈjɑnd ðə ˌpɑpjəˈleɪʃən ˈstʌdid",
+        "sɪˈlɛkʃən ɪˈfɛkts meɪ min ðə rɪˈzʌlt dəz nɑt ˈdʒɛnərəˌlaɪz tə ɔl stæf",
+        "trit ən ˌɪntərˈmidiət ˈmɛʒər æz pruːf əv ðə ˈfaɪnəl ˈaʊtˌkʌm"
+      ],
+      "optionTranslationsVi": [
+        "Nhầm lẫn mối liên hệ với tác động nhân quả đã được chứng minh.",
+        "Cho rằng kết quả có thể khái quát ra ngoài nhóm dân số được nghiên cứu.",
+        "Ảnh hưởng từ việc lựa chọn mẫu có thể khiến kết quả không khái quát cho toàn bộ nhân viên.",
+        "Coi thước đo trung gian là bằng chứng cho kết quả cuối cùng."
+      ]
     },
     {
       "questionId": "c2-q055",
@@ -1543,7 +1591,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “Listen supportively and encourage assessment by a qualified clinician.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Listen supportively and encourage assessment by a qualified clinician.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Listen supportively and encourage assessment by a qualified clinician.”.",
+      "optionIpa": [
+        "kənˈfjuz əˌsoʊsiˈeɪʃən wɪð ə dɪˈmɑnˌstreɪtɪd ˈkɔzəl ɪˈfɛkt",
+        "əˈsum ə rɪˈzʌlt ˈdʒɛnərəˌlaɪzɪz bɪˈjɑnd ðə ˌpɑpjəˈleɪʃən ˈstʌdid",
+        "trit ən ˌɪntərˈmidiət ˈmɛʒər æz pruːf əv ðə ˈfaɪnəl ˈaʊtˌkʌm",
+        "ˈlɪsən səˈpɔrtɪvli ænd ɪnˈkɝɪdʒ əˈsɛsmənt baɪ ə ˈkwɑləˌfaɪd kəˈlɪɡ"
+      ],
+      "optionTranslationsVi": [
+        "Nhầm lẫn mối liên hệ với tác động nhân quả đã được chứng minh.",
+        "Cho rằng kết quả có thể khái quát ra ngoài nhóm dân số được nghiên cứu.",
+        "Coi thước đo trung gian là bằng chứng cho kết quả cuối cùng.",
+        "Lắng nghe hỗ trợ và khuyến khích họ được chuyên gia đủ trình độ đánh giá."
+      ]
     },
     {
       "questionId": "c2-q056",
@@ -1559,7 +1619,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “Assess effectiveness alongside harms, trust, equity, and unintended consequences.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Assess effectiveness alongside harms, trust, equity, and unintended consequences.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Assess effectiveness alongside harms, trust, equity, and unintended consequences.”.",
+      "optionIpa": [
+        "əˈsɛs ɪˈfɛktɪvnəs əˈlɔŋˌsaɪd hɑrmz trʌst ˈɛkwəti ænd ˌʌnɪnˈtɛndɪd ˈkɑnsəˌkwɛnsɪz",
+        "əˈsum ə rɪˈzʌlt ˈdʒɛnərəˌlaɪzɪz bɪˈjɑnd ðə ˌpɑpjəˈleɪʃən ˈstʌdid",
+        "trit ən ˌɪntərˈmidiət ˈmɛʒər æz pruːf əv ðə ˈfaɪnəl ˈaʊtˌkʌm",
+        "kənˈfjuz əˌsoʊsiˈeɪʃən wɪð ə dɪˈmɑnˌstreɪtɪd ˈkɔzəl ɪˈfɛkt"
+      ],
+      "optionTranslationsVi": [
+        "Đánh giá hiệu quả cùng với tác hại, niềm tin, công bằng và hệ quả ngoài dự kiến.",
+        "Cho rằng kết quả có thể khái quát ra ngoài nhóm dân số được nghiên cứu.",
+        "Coi thước đo trung gian là bằng chứng cho kết quả cuối cùng.",
+        "Nhầm lẫn mối liên hệ với tác động nhân quả đã được chứng minh."
+      ]
     },
     {
       "questionId": "c2-q057",
@@ -1575,7 +1647,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “Applicability, contextual differences, and the need for individualized clinical judgment.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Applicability, contextual differences, and the need for individualized clinical judgment.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Applicability, contextual differences, and the need for individualized clinical judgment.”.",
+      "optionIpa": [
+        "əˈsum ə rɪˈzʌlt ˈdʒɛnərəˌlaɪzɪz bɪˈjɑnd ðə ˌpɑpjəˈleɪʃən ˈstʌdid",
+        "ˌæplɪkəˈbɪləti kənˈtɛkstʃuəl ˈdɪfərənsɪz ænd ðə nid fər ˌɪndəˈvɪdʒuəˌlaɪzd ˈklɪnɪkəl ˈdʒʌdʒmənt",
+        "trit ən ˌɪntərˈmidiət ˈmɛʒər æz pruːf əv ðə ˈfaɪnəl ˈaʊtˌkʌm",
+        "kənˈfjuz əˌsoʊsiˈeɪʃən wɪð ə dɪˈmɑnˌstreɪtɪd ˈkɔzəl ɪˈfɛkt"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng kết quả có thể khái quát ra ngoài nhóm dân số được nghiên cứu.",
+        "Khả năng áp dụng, khác biệt bối cảnh và nhu cầu phán đoán lâm sàng cho từng cá nhân.",
+        "Coi thước đo trung gian là bằng chứng cho kết quả cuối cùng.",
+        "Nhầm lẫn mối liên hệ với tác động nhân quả đã được chứng minh."
+      ]
     },
     {
       "questionId": "c2-q058",
@@ -1591,7 +1675,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Confidential feedback and indicators of health, workload, and recovery.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Confidential feedback and indicators of health, workload, and recovery.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Confidential feedback and indicators of health, workload, and recovery.”.",
+      "optionIpa": [
+        "əˈsum ə rɪˈzʌlt ˈdʒɛnərəˌlaɪzɪz bɪˈjɑnd ðə ˌpɑpjəˈleɪʃən ˈstʌdid",
+        "trit ən ˌɪntərˈmidiət ˈmɛʒər æz pruːf əv ðə ˈfaɪnəl ˈaʊtˌkʌm",
+        "ˌkɑnfəˈdɛnʃəl ˈfidˌbæk ænd ˈɪndəˌkeɪtərz əv hɛlθ ˈwɝkˌloʊd ænd rɪˈkʌvəri",
+        "kənˈfjuz əˌsoʊsiˈeɪʃən wɪð ə dɪˈmɑnˌstreɪtɪd ˈkɔzəl ɪˈfɛkt"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng kết quả có thể khái quát ra ngoài nhóm dân số được nghiên cứu.",
+        "Coi thước đo trung gian là bằng chứng cho kết quả cuối cùng.",
+        "Phản hồi bảo mật và các chỉ báo về sức khỏe, khối lượng công việc cùng khả năng hồi phục.",
+        "Nhầm lẫn mối liên hệ với tác động nhân quả đã được chứng minh."
+      ]
     },
     {
       "questionId": "c2-q059",
@@ -1607,7 +1703,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “As plausible but not established as an effective health outcome.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “As plausible but not established as an effective health outcome.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “As plausible but not established as an effective health outcome.”.",
+      "optionIpa": [
+        "əˈsum ə rɪˈzʌlt ˈdʒɛnərəˌlaɪzɪz bɪˈjɑnd ðə ˌpɑpjəˈleɪʃən ˈstʌdid",
+        "trit ən ˌɪntərˈmidiət ˈmɛʒər æz pruːf əv ðə ˈfaɪnəl ˈaʊtˌkʌm",
+        "kənˈfjuz əˌsoʊsiˈeɪʃən wɪð ə dɪˈmɑnˌstreɪtɪd ˈkɔzəl ɪˈfɛkt",
+        "æz ˈplɔzəbəl bət nɑt ɪˈstæblɪʃt æz ən ɪˈfɛktɪv hɛlθ ˈaʊtˌkʌm"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng kết quả có thể khái quát ra ngoài nhóm dân số được nghiên cứu.",
+        "Coi thước đo trung gian là bằng chứng cho kết quả cuối cùng.",
+        "Nhầm lẫn mối liên hệ với tác động nhân quả đã được chứng minh.",
+        "Coi đó là điều có vẻ hợp lý nhưng chưa được xác lập là kết quả sức khỏe hiệu quả."
+      ]
     },
     {
       "questionId": "c2-q060",
@@ -1623,7 +1731,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “Examine outcomes and risks across affected groups, not only the overall average.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Examine outcomes and risks across affected groups, not only the overall average.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Examine outcomes and risks across affected groups, not only the overall average.”.",
+      "optionIpa": [
+        "ɪɡˈzæmɪn ˈaʊtˌkʌmz ænd rɪsks əˈkrɔs əˈfɛktɪd ɡrups nɑt ˈoʊnli ði ˈoʊvərˌɔl ˈævərɪdʒ",
+        "trit ən ˌɪntərˈmidiət ˈmɛʒər æz pruːf əv ðə ˈfaɪnəl ˈaʊtˌkʌm",
+        "kənˈfjuz əˌsoʊsiˈeɪʃən wɪð ə dɪˈmɑnˌstreɪtɪd ˈkɔzəl ɪˈfɛkt",
+        "əˈsum ə rɪˈzʌlt ˈdʒɛnərəˌlaɪzɪz bɪˈjɑnd ðə ˌpɑpjəˈleɪʃən ˈstʌdid"
+      ],
+      "optionTranslationsVi": [
+        "Xem xét kết quả và rủi ro ở các nhóm chịu ảnh hưởng, không chỉ mức trung bình chung.",
+        "Coi thước đo trung gian là bằng chứng cho kết quả cuối cùng.",
+        "Nhầm lẫn mối liên hệ với tác động nhân quả đã được chứng minh.",
+        "Cho rằng kết quả có thể khái quát ra ngoài nhóm dân số được nghiên cứu."
+      ]
     },
     {
       "questionId": "c2-q061",
