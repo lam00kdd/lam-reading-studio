@@ -1,0 +1,421 @@
+{
+  "listeningSchemaVersion": "1.0.0",
+  "pack": {
+    "packId": "en-cefr-a1-listening-core",
+    "packVersion": "1.0.0",
+    "title": "English CEFR A1 · Core Listening",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languageId": "en",
+  "translationLanguageId": "vi",
+  "framework": {
+    "frameworkId": "CEFR",
+    "levelId": "A1",
+    "label": "CEFR · A1"
+  },
+  "categories": [
+    {
+      "id": "greetings",
+      "name": "Greetings & introductions"
+    },
+    {
+      "id": "daily-life",
+      "name": "Daily life"
+    },
+    {
+      "id": "food-shopping",
+      "name": "Food & shopping"
+    },
+    {
+      "id": "places-travel",
+      "name": "Places & transport"
+    },
+    {
+      "id": "plans-weather",
+      "name": "Plans & weather"
+    },
+    {
+      "id": "family-friends",
+      "name": "Family & friends"
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "hello-at-school",
+      "order": 1,
+      "categoryId": "greetings",
+      "title": "A New Classmate",
+      "description": "Two students meet before class.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Mia: Hi, I’m Mia. What’s your name? Ben: I’m Ben. Nice to meet you. Mia: Nice to meet you, too. Ben: Is this your first day here? Mia: Yes, it is.",
+      "translationVi": "Mia và Ben gặp nhau trước giờ học.",
+      "question": "What is Ben doing today?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "Meeting a new classmate"
+        },
+        {
+          "choiceId": "c2",
+          "text": "Buying lunch"
+        },
+        {
+          "choiceId": "c3",
+          "text": "Going home"
+        }
+      ],
+      "answerId": "c1",
+      "explanationVi": "Ben introduces himself to Mia, so he is meeting a new classmate.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "asking-the-way",
+      "order": 2,
+      "categoryId": "greetings",
+      "title": "Finding Room Two",
+      "description": "A student asks where the classroom is.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Leo: Excuse me, where is Room Two? Teacher: It is upstairs, next to the library. Leo: Thank you. Teacher: You’re welcome. Leo: I’m new here.",
+      "translationVi": "Leo hỏi đường đến lớp học.",
+      "question": "Where is Room Two?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "Downstairs by the door"
+        },
+        {
+          "choiceId": "c2",
+          "text": "Upstairs next to the library"
+        },
+        {
+          "choiceId": "c3",
+          "text": "Across from the store"
+        }
+      ],
+      "answerId": "c2",
+      "explanationVi": "The teacher says Room Two is upstairs, next to the library.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "morning-routine",
+      "order": 3,
+      "categoryId": "daily-life",
+      "title": "Before Work",
+      "description": "A short conversation about a morning routine.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Nina: What time do you get up? Omar: I get up at six thirty. Nina: Do you eat breakfast at home? Omar: Yes. I have tea and bread before work.",
+      "translationVi": "Nina và Omar nói về buổi sáng.",
+      "question": "What does Omar have for breakfast?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "Tea and bread"
+        },
+        {
+          "choiceId": "c2",
+          "text": "Rice and soup"
+        },
+        {
+          "choiceId": "c3",
+          "text": "Coffee and fruit"
+        }
+      ],
+      "answerId": "c1",
+      "explanationVi": "Omar says he has tea and bread.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "bus-to-work",
+      "order": 4,
+      "categoryId": "daily-life",
+      "title": "The Bus Is Late",
+      "description": "A passenger checks the bus time.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Passenger: Does this bus go to the city center? Driver: Yes, but it is ten minutes late. Passenger: What time will we arrive? Driver: Around nine o’clock.",
+      "translationVi": "Một hành khách hỏi về chuyến xe buýt.",
+      "question": "When will the bus arrive?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "At eight o’clock"
+        },
+        {
+          "choiceId": "c2",
+          "text": "Around nine o’clock"
+        },
+        {
+          "choiceId": "c3",
+          "text": "At ten o’clock"
+        }
+      ],
+      "answerId": "c2",
+      "explanationVi": "The driver says they will arrive around nine.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "buying-apples",
+      "order": 5,
+      "categoryId": "food-shopping",
+      "title": "At the Market",
+      "description": "A customer buys fruit.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Customer: How much are these apples? Seller: They are two dollars a bag. Customer: I’ll take one bag, please. Seller: Here you are. Customer: Thank you.",
+      "translationVi": "Khách mua một túi táo ở chợ.",
+      "question": "How many bags does the customer buy?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "One bag"
+        },
+        {
+          "choiceId": "c2",
+          "text": "Two bags"
+        },
+        {
+          "choiceId": "c3",
+          "text": "Three bags"
+        }
+      ],
+      "answerId": "c1",
+      "explanationVi": "The customer says, “I’ll take one bag.”",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "lunch-order",
+      "order": 6,
+      "categoryId": "food-shopping",
+      "title": "A Simple Lunch",
+      "description": "A customer orders lunch at a cafe.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Waiter: What would you like? Ana: A chicken sandwich, please. Waiter: Would you like a drink? Ana: Yes, a glass of water. Waiter: Anything else? Ana: No, thank you.",
+      "translationVi": "Ana gọi món ăn trưa tại quán cà phê.",
+      "question": "What does Ana order to drink?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "A glass of water"
+        },
+        {
+          "choiceId": "c2",
+          "text": "A cup of tea"
+        },
+        {
+          "choiceId": "c3",
+          "text": "Orange juice"
+        }
+      ],
+      "answerId": "c1",
+      "explanationVi": "Ana asks for a glass of water.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "at-the-library",
+      "order": 7,
+      "categoryId": "places-travel",
+      "title": "Borrowing a Book",
+      "description": "A child asks about borrowing a book.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Sam: Can I borrow this book? Librarian: Yes. Please bring it back next Friday. Sam: Is the library open on Saturday? Librarian: Yes, from nine to three.",
+      "translationVi": "Sam hỏi mượn sách ở thư viện.",
+      "question": "When should Sam bring the book back?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "Next Monday"
+        },
+        {
+          "choiceId": "c2",
+          "text": "Next Friday"
+        },
+        {
+          "choiceId": "c3",
+          "text": "Next Saturday"
+        }
+      ],
+      "answerId": "c2",
+      "explanationVi": "The librarian asks Sam to bring it back next Friday.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "train-platform",
+      "order": 8,
+      "categoryId": "places-travel",
+      "title": "At the Station",
+      "description": "A traveler checks the platform.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Traveler: Which platform is the train to Green Park? Worker: Platform four. Traveler: Is it the next train? Worker: Yes. It leaves in five minutes.",
+      "translationVi": "Một hành khách tìm sân ga đi Green Park.",
+      "question": "Where should the traveler go?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "Platform two"
+        },
+        {
+          "choiceId": "c2",
+          "text": "Platform three"
+        },
+        {
+          "choiceId": "c3",
+          "text": "Platform four"
+        }
+      ],
+      "answerId": "c3",
+      "explanationVi": "The station worker says platform four.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "rainy-afternoon",
+      "order": 9,
+      "categoryId": "plans-weather",
+      "title": "A Change of Plans",
+      "description": "Two friends change their afternoon plan.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Ella: It is raining. Let’s walk in the park tomorrow. Max: Good idea. What can we do today? Ella: We can watch a movie at my house. Max: Great. I’ll bring some snacks.",
+      "translationVi": "Ella và Max đổi kế hoạch vì trời mưa.",
+      "question": "What will they do today?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "Walk in the park"
+        },
+        {
+          "choiceId": "c2",
+          "text": "Watch a movie"
+        },
+        {
+          "choiceId": "c3",
+          "text": "Go swimming"
+        }
+      ],
+      "answerId": "c2",
+      "explanationVi": "They decide to watch a movie at Ella’s house.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "weekend-visit",
+      "order": 10,
+      "categoryId": "plans-weather",
+      "title": "Visiting Grandma",
+      "description": "A child makes a weekend plan with a parent.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Child: Can we visit Grandma on Sunday? Parent: Yes. Let’s go after lunch. Child: Can I take her some flowers? Parent: That’s kind. She will like them.",
+      "translationVi": "Một gia đình lên kế hoạch thăm bà vào Chủ nhật.",
+      "question": "When will they visit Grandma?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "Saturday morning"
+        },
+        {
+          "choiceId": "c2",
+          "text": "Sunday after lunch"
+        },
+        {
+          "choiceId": "c3",
+          "text": "Monday evening"
+        }
+      ],
+      "answerId": "c2",
+      "explanationVi": "They plan to go on Sunday after lunch.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "sisters-homework",
+      "order": 11,
+      "categoryId": "family-friends",
+      "title": "Help with Homework",
+      "description": "Two sisters work on homework together.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Lily: Can you help me with this math question? May: Sure. What is the question? Lily: I need to add twelve and eight. May: The answer is twenty. Lily: Thanks for helping me.",
+      "translationVi": "May giúp Lily làm bài toán.",
+      "question": "What answer does May give?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "Eighteen"
+        },
+        {
+          "choiceId": "c2",
+          "text": "Twenty"
+        },
+        {
+          "choiceId": "c3",
+          "text": "Twenty-two"
+        }
+      ],
+      "answerId": "c2",
+      "explanationVi": "May says twelve plus eight is twenty.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "birthday-call",
+      "order": 12,
+      "categoryId": "family-friends",
+      "title": "A Birthday Message",
+      "description": "A boy calls his cousin on her birthday.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Noah: Happy birthday, Emma! Emma: Thank you, Noah. Noah: How old are you today? Emma: I’m ten. We are having cake at four. Noah: I’ll see you then!",
+      "translationVi": "Noah gọi điện chúc mừng sinh nhật Emma.",
+      "question": "What time will they have cake?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "At three"
+        },
+        {
+          "choiceId": "c2",
+          "text": "At four"
+        },
+        {
+          "choiceId": "c3",
+          "text": "At five"
+        }
+      ],
+      "answerId": "c2",
+      "explanationVi": "Emma says they are having cake at four.",
+      "reviewStatus": "unreviewed"
+    }
+  ]
+}
