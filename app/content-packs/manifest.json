@@ -72,6 +72,38 @@
       "levelSystemId": "CEFR",
       "levelId": "B1",
       "file": "./en-cefr-b1-core.json"
+    },
+    {
+      "packId": "zh-hans-hsk3-core",
+      "title": "中文简体 HSK 3 Core Reading Pack",
+      "languageId": "zh-Hans",
+      "levelSystemId": "HSK",
+      "levelId": "HSK 3",
+      "file": "./zh-hans-hsk3-core.json"
+    },
+    {
+      "packId": "en-cefr-b2-core",
+      "title": "English B2 Core Reading Pack",
+      "languageId": "en",
+      "levelSystemId": "CEFR",
+      "levelId": "B2",
+      "file": "./en-cefr-b2-core.json"
+    },
+    {
+      "packId": "vi-knltv-bac3-core",
+      "title": "Tiếng Việt Bậc 3 Core Reading Pack",
+      "languageId": "vi",
+      "levelSystemId": "KNLTV-DNNN",
+      "levelId": "Bậc 3",
+      "file": "./vi-knltv-bac3-core.json"
+    },
+    {
+      "packId": "ja-jlpt-n3-core",
+      "title": "日本語 JLPT N3 Core Reading Pack",
+      "languageId": "ja",
+      "levelSystemId": "JLPT",
+      "levelId": "N3",
+      "file": "./ja-jlpt-n3-core.json"
     }
   ]
 }

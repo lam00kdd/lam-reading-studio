@@ -1,0 +1,3926 @@
+{
+  "schemaVersion": "1.0.0",
+  "pack": {
+    "packId": "zh-hans-hsk3-core",
+    "packVersion": "1.0.0",
+    "title": "LAM Reading Pack · 中文简体 HSK 3",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languages": [
+    "zh-Hans",
+    "vi"
+  ],
+  "levelSystems": [
+    {
+      "levelSystemId": "HSK",
+      "languageId": "zh-Hans"
+    }
+  ],
+  "contents": [
+    {
+      "contentId": "zh-hans-hsk3-core-01",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "daily-routine"
+      ],
+      "title": "下雨的早晨",
+      "description": "小雨改变了林娜平常的早晨计划。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-01-01",
+          "order": 1,
+          "text": "林娜早上六点半起床，发现外面正在下雨，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Lín Nà zǎoshang liù diǎn bàn qǐchuáng, fāxiàn wàimiàn zhèngzài xiàyǔ, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sáu giờ rưỡi sáng, Linh Na thức dậy và phát hiện bên ngoài đang mưa, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-01-02",
+          "order": 2,
+          "text": "她先看了看天气，又找出一把蓝色的伞，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā xiān kàn le kàn tiānqì, yòu zhǎochū yì bǎ lánsè de sǎn, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô xem thời tiết trước rồi tìm một chiếc ô màu xanh, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-01-03",
+          "order": 3,
+          "text": "因为公共汽车晚了十分钟，她在家里多等了一会儿，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Yīnwèi gōnggòng qìchē wǎn le shí fēnzhōng, tā zài jiālǐ duō děng le yíhuìr, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Vì xe buýt trễ mười phút nên cô đợi thêm ở nhà một lúc, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-01-04",
+          "order": 4,
+          "text": "雨小一点以后，她带上书和水就出门了，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Yǔ xiǎo yìdiǎn yǐhòu, tā dài shàng shū hé shuǐ jiù chūmén le, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau khi mưa nhỏ hơn một chút, cô mang theo sách và nước rồi ra ngoài, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-01-05",
+          "order": 5,
+          "text": "虽然路上有些湿，但是她没有迟到，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Suīrán lùshang yǒuxiē shī, dànshì tā méiyǒu chídào, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Dù đường hơi ướt nhưng cô không bị muộn, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-02",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "daily-routine"
+      ],
+      "title": "晚上早点睡",
+      "description": "小安调整睡前习惯，让早晨更有精神。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-02-01",
+          "order": 1,
+          "text": "小安以前常常晚上十一点以后才睡觉，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Ān yǐqián chángcháng wǎnshang shíyī diǎn yǐhòu cái shuìjiào, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trước đây, Tiểu An thường sau mười một giờ tối mới đi ngủ, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-02-02",
+          "order": 2,
+          "text": "早上起床时，他觉得很累，也不想吃早饭，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Zǎoshang qǐchuáng shí, tā juéde hěn lèi, yě bù xiǎng chī zǎofàn, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi sáng thức dậy, cậu thấy rất mệt và cũng không muốn ăn sáng, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-02-03",
+          "order": 3,
+          "text": "星期一晚上，他把手机放在桌子上，九点半就开始看书，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xīngqīyī wǎnshang, tā bǎ shǒujī fàng zài zhuōzi shàng, jiǔ diǎn bàn jiù kāishǐ kàn shū, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tối thứ Hai, cậu đặt điện thoại lên bàn và bắt đầu đọc sách lúc chín giờ rưỡi, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-02-04",
+          "order": 4,
+          "text": "一个星期以后，他早上起得更快了，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Yí ge xīngqī yǐhòu, tā zǎoshang qǐ de gèng kuài le, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một tuần sau, cậu thức dậy nhanh hơn, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-02-05",
+          "order": 5,
+          "text": "现在他有时间吃早饭，也能早点到学校，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiànzài tā yǒu shíjiān chī zǎofàn, yě néng zǎodiǎn dào xuéxiào, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Giờ cậu có thời gian ăn sáng và có thể đến trường sớm hơn, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-03",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "daily-routine"
+      ],
+      "title": "每天走一段路",
+      "description": "美美发现一条安静的小路，并开始步行上班。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-03-01",
+          "order": 1,
+          "text": "美美以前每天坐车去公司，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Měiměi yǐqián měitiān zuò chē qù gōngsī, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trước đây, mỗi ngày Mỹ Mỹ đều đi xe đến công ty, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-03-02",
+          "order": 2,
+          "text": "有一天车坏了，她只好走路去上班，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Yǒu yì tiān chē huài le, tā zhǐhǎo zǒulù qù shàngbān, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một hôm xe bị hỏng nên cô đành đi bộ đến chỗ làm, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-03-03",
+          "order": 3,
+          "text": "她在路上发现一家小面包店，旁边还有很多树，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā zài lùshang fāxiàn yì jiā xiǎo miànbāo diàn, pángbiān hái yǒu hěn duō shù, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trên đường, cô phát hiện một tiệm bánh nhỏ, bên cạnh còn có nhiều cây, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-03-04",
+          "order": 4,
+          "text": "从那以后，她每天走一段路，也常常买面包，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Cóng nà yǐhòu, tā měitiān zǒu yí duàn lù, yě chángcháng mǎi miànbāo, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Từ đó, mỗi ngày cô đi bộ một đoạn và thường mua bánh mì, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-03-05",
+          "order": 5,
+          "text": "这条路比较长，但是她觉得空气很好，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Zhè tiáo lù bǐjiào cháng, dànshì tā juéde kōngqì hěn hǎo, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Con đường này khá dài nhưng cô cảm thấy không khí rất trong lành, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-04",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "family-and-friends"
+      ],
+      "title": "爷爷来看我们",
+      "description": "爷爷带来种子，和孩子们一起种花。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-04-01",
+          "order": 1,
+          "text": "星期六早上，爷爷坐公共汽车来看我们，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xīngqīliù zǎoshang, yéye zuò gōnggòng qìchē lái kàn wǒmen, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sáng thứ Bảy, ông đi xe buýt đến thăm chúng tôi, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-04-02",
+          "order": 2,
+          "text": "他给妹妹带来几颗花种子，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā gěi mèimei dàilái jǐ kē huā zhǒngzi, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ông mang cho em gái vài hạt giống hoa, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-04-03",
+          "order": 3,
+          "text": "爷爷告诉我们先放土，再把种子放进小花盆里，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Yéye gàosu wǒmen xiān fàng tǔ, zài bǎ zhǒngzi fàng jìn xiǎo huāpén lǐ, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ông bảo chúng tôi cho đất vào trước, rồi đặt hạt giống vào chậu nhỏ, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-04-04",
+          "order": 4,
+          "text": "我给花浇水，爷爷把花盆放在窗户旁边，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒ gěi huā jiāo shuǐ, yéye bǎ huāpén fàng zài chuānghu pángbiān, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi tưới hoa, còn ông đặt chậu cạnh cửa sổ, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-04-05",
+          "order": 5,
+          "text": "爷爷回家以前，我们说每天都会照顾它们，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Yéye huí jiā yǐqián, wǒmen shuō měitiān dōu huì zhàogù tāmen, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trước khi ông về, chúng tôi nói sẽ chăm sóc chúng mỗi ngày, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-05",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "family-and-friends"
+      ],
+      "title": "生日卡片不见了",
+      "description": "小美和同学一起找到了送给朋友的生日卡。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-05-01",
+          "order": 1,
+          "text": "小美给好朋友做了一张生日卡片，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Měi gěi hǎo péngyou zuò le yì zhāng shēngrì kǎpiàn, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Mỹ làm một tấm thiệp sinh nhật cho bạn thân, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-05-02",
+          "order": 2,
+          "text": "下课以后，她发现卡片不在书包里，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiàkè yǐhòu, tā fāxiàn kǎpiàn bú zài shūbāo lǐ, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau giờ học, cô phát hiện tấm thiệp không có trong cặp, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-05-03",
+          "order": 3,
+          "text": "她和两个同学一起找了教室和图书馆，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā hé liǎng ge tóngxué yìqǐ zhǎo le jiàoshì hé túshūguǎn, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô cùng hai bạn tìm trong lớp học và thư viện, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-05-04",
+          "order": 4,
+          "text": "最后，他们在一本书旁边找到了卡片，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Zuìhòu, tāmen zài yì běn shū pángbiān zhǎodào le kǎpiàn, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cuối cùng, họ tìm thấy tấm thiệp bên cạnh một cuốn sách, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-05-05",
+          "order": 5,
+          "text": "晚上，小美把卡片送给朋友，朋友看了以后很高兴，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǎnshang, Xiǎo Měi bǎ kǎpiàn sòng gěi péngyou, péngyou kàn le yǐhòu hěn gāoxìng, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi tối, Tiểu Mỹ tặng thiệp cho bạn; người bạn rất vui sau khi xem, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-06",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "family-and-friends"
+      ],
+      "title": "给家里打电话",
+      "description": "小明和住在别的城市的弟弟常常分享学校里的事。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-06-01",
+          "order": 1,
+          "text": "小明去另一个城市工作以后，很少回家，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Míng qù lìng yí ge chéngshì gōngzuò yǐhòu, hěn shǎo huí jiā, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau khi đến thành phố khác làm việc, Tiểu Minh ít về nhà, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-06-02",
+          "order": 2,
+          "text": "他以前只在星期天给家里打电话，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā yǐqián zhǐ zài Xīngqītiān gěi jiālǐ dǎ diànhuà, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trước đây, cậu chỉ gọi điện về nhà vào Chủ nhật, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-06-03",
+          "order": 3,
+          "text": "有一天，弟弟给他发了一张学校活动的照片，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Yǒu yì tiān, dìdi gěi tā fā le yì zhāng xuéxiào huódòng de zhàopiàn, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một hôm, em trai gửi cho cậu một bức ảnh hoạt động ở trường, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-06-04",
+          "order": 4,
+          "text": "小明晚上打电话回去，问弟弟那天玩得怎么样，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Míng wǎnshang dǎ diànhuà huíqù, wèn dìdi nà tiān wán de zěnmeyàng, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tối đó, Tiểu Minh gọi về hỏi em trai hôm ấy chơi thế nào, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-06-05",
+          "order": 5,
+          "text": "现在他们常常聊小事，觉得离家也没有那么远，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiànzài tāmen chángcháng liáo xiǎoshì, juéde lí jiā yě méiyǒu nàme yuǎn, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Giờ họ thường trò chuyện những chuyện nhỏ và cảm thấy xa nhà không còn xa đến thế, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-07",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "food-and-cooking"
+      ],
+      "title": "用剩下的米饭做晚饭",
+      "description": "小芳和家人用午饭剩下的食物做了一顿新晚餐。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-07-01",
+          "order": 1,
+          "text": "中午吃完饭以后，桌上还剩下一些米饭和鸡肉，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Zhōngwǔ chī wán fàn yǐhòu, zhuō shàng hái shèngxià yìxiē mǐfàn hé jīròu, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau bữa trưa, trên bàn vẫn còn một ít cơm và thịt gà, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-07-02",
+          "order": 2,
+          "text": "小芳不想把它们扔掉，就拿来一些新鲜的菜，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Fāng bù xiǎng bǎ tāmen rēngdiào, jiù ná lái yìxiē xīnxiān de cài, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Phương không muốn vứt chúng đi nên lấy thêm ít rau tươi, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-07-03",
+          "order": 3,
+          "text": "她把米饭、鸡肉和菜放进锅里一起炒，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā bǎ mǐfàn, jīròu hé cài fàng jìn guō lǐ yìqǐ chǎo, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô cho cơm, thịt gà và rau vào chảo xào cùng nhau, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-07-04",
+          "order": 4,
+          "text": "哥哥摆好碗和筷子，妈妈做了一盘水果，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Gēge bǎi hǎo wǎn hé kuàizi, māma zuò le yì pán shuǐguǒ, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Anh trai bày bát đũa, còn mẹ chuẩn bị một đĩa trái cây, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-07-05",
+          "order": 5,
+          "text": "大家都觉得这顿饭很好吃，而且没有浪费食物，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Dàjiā dōu juéde zhè dùn fàn hěn hǎochī, érqiě méiyǒu làngfèi shíwù, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mọi người đều thấy bữa ăn ngon và không lãng phí thức ăn, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-08",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "food-and-cooking"
+      ],
+      "title": "第一次做汤",
+      "description": "小康照着食谱做汤，爸爸尝过以后很满意。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-08-01",
+          "order": 1,
+          "text": "爸爸不在家的时候，小康想自己做晚饭，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Bàba bú zài jiā de shíhou, Xiǎo Kāng xiǎng zìjǐ zuò wǎnfàn, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Khi bố không có ở nhà, Tiểu Khang muốn tự nấu bữa tối, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-08-02",
+          "order": 2,
+          "text": "他先看了两遍食谱，再把菜洗干净，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā xiān kàn le liǎng biàn shípǔ, zài bǎ cài xǐ gānjìng, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu đọc công thức hai lần rồi rửa rau thật sạch, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-08-03",
+          "order": 3,
+          "text": "汤煮的时间比他想的长，所以他先摆好了桌子，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tāng zhǔ de shíjiān bǐ tā xiǎng de cháng, suǒyǐ tā xiān bǎi hǎo le zhuōzi, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Món canh cần nấu lâu hơn cậu nghĩ nên cậu dọn bàn trước, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-08-04",
+          "order": 4,
+          "text": "爸爸回家以后，尝了一口汤，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Bàba huí jiā yǐhòu, cháng le yì kǒu tāng, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau khi bố về nhà, ông nếm thử một thìa canh, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-08-05",
+          "order": 5,
+          "text": "爸爸说第一次做就这么好吃，小康听了很开心，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Bàba shuō dì yī cì zuò jiù zhème hǎochī, Xiǎo Kāng tīng le hěn kāixīn, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bố nói lần đầu nấu mà ngon thế, Tiểu Khang nghe vậy rất vui, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-09",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "food-and-cooking"
+      ],
+      "title": "早上的菜市场",
+      "description": "小丽在菜市场买到了做晚饭需要的东西。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-09-01",
+          "order": 1,
+          "text": "小丽在市场开门以后不久就到了，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Lì zài shìchǎng kāimén yǐhòu bù jiǔ jiù dào le, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Không lâu sau khi chợ mở cửa, Tiểu Lệ đã đến nơi, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-09-02",
+          "order": 2,
+          "text": "她先看了看两个摊子上的西红柿，选了比较便宜的，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā xiān kàn le kàn liǎng ge tānzi shàng de xīhóngshì, xuǎn le bǐjiào piányi de, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô xem cà chua ở hai quầy rồi chọn quầy rẻ hơn, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-09-03",
+          "order": 3,
+          "text": "卖水果的人帮她选了几个新鲜的苹果，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Mài shuǐguǒ de rén bāng tā xuǎn le jǐ ge xīnxiān de píngguǒ, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Người bán trái cây giúp cô chọn vài quả táo tươi, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-09-04",
+          "order": 4,
+          "text": "她还买了鸡蛋、青菜和一小袋米，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā hái mǎi le jīdàn, qīngcài hé yì xiǎo dài mǐ, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô còn mua trứng, rau xanh và một túi gạo nhỏ, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-09-05",
+          "order": 5,
+          "text": "回家以后，她发现做晚饭的东西都买齐了，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Huí jiā yǐhòu, tā fāxiàn zuò wǎnfàn de dōngxi dōu mǎi qí le, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Về nhà, cô nhận ra đã mua đủ đồ để nấu bữa tối, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-10",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "school-and-learning"
+      ],
+      "title": "科学小组的模型",
+      "description": "同学们分工做好火山模型，并在课上介绍它。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-10-01",
+          "order": 1,
+          "text": "科学老师让每个小组做一个简单的模型，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Kēxué lǎoshī ràng měi ge xiǎozǔ zuò yí ge jiǎndān de móxíng, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Giáo viên khoa học yêu cầu mỗi nhóm làm một mô hình đơn giản, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-10-02",
+          "order": 2,
+          "text": "我们选了火山，因为最近刚学过山和石头，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒmen xuǎn le huǒshān, yīnwèi zuìjìn gāng xué guo shān hé shítou, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi chọn núi lửa vì gần đây vừa học về núi và đá, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-10-03",
+          "order": 3,
+          "text": "我负责给模型上颜色，小东负责写名字，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒ fùzé gěi móxíng shàng yánsè, Xiǎo Dōng fùzé xiě míngzi, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi phụ trách tô màu mô hình, Tiểu Đông phụ trách viết tên, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-10-04",
+          "order": 4,
+          "text": "上课以前，我们一起练习了要说的话，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Shàngkè yǐqián, wǒmen yìqǐ liànxí le yào shuō de huà, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trước giờ học, chúng tôi cùng luyện phần sẽ nói, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-10-05",
+          "order": 5,
+          "text": "老师觉得我们的模型很清楚，也表扬了我们的合作，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Lǎoshī juéde wǒmen de móxíng hěn qīngchu, yě biǎoyáng le wǒmen de hézuò, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Giáo viên thấy mô hình của chúng tôi rõ ràng và khen sự hợp tác, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-11",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "school-and-learning"
+      ],
+      "title": "在图书馆找书",
+      "description": "安在图书馆找到了一本介绍本地鸟类的书。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-11-01",
+          "order": 1,
+          "text": "安想找一本介绍本地鸟类的书，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Ān xiǎng zhǎo yì běn jièshào běndì niǎolèi de shū, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "An muốn tìm một cuốn sách giới thiệu các loài chim ở địa phương, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-11-02",
+          "order": 2,
+          "text": "图书管理员告诉他书在安静的阅读区旁边，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Túshū guǎnlǐyuán gàosu tā shū zài ānjìng de yuèdú qū pángbiān, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô thủ thư cho bạn biết sách ở cạnh khu đọc yên tĩnh, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-11-03",
+          "order": 3,
+          "text": "安找到一本有很多图片、文字也不难的书，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Ān zhǎodào yì běn yǒu hěn duō túpiàn, wénzì yě bù nán de shū, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "An tìm được một cuốn có nhiều hình và chữ cũng dễ hiểu, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-11-04",
+          "order": 4,
+          "text": "他记下三个知识点，准备回去写作业，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā jìxià sān ge zhīshi diǎn, zhǔnbèi huíqù xiě zuòyè, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bạn ghi lại ba ý chính để về nhà làm bài, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-11-05",
+          "order": 5,
+          "text": "离开以前，他谢谢管理员帮他找书，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Líkāi yǐqián, tā xièxie guǎnlǐyuán bāng tā zhǎo shū, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trước khi rời đi, bạn cảm ơn cô thủ thư đã giúp tìm sách, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-12",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "school-and-learning"
+      ],
+      "title": "每天练习一分钟",
+      "description": "小薇每天练习说英语，后来敢在全班面前发言。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-12-01",
+          "order": 1,
+          "text": "小薇在全班同学面前说英语时常常觉得紧张，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Wēi zài quán bān tóngxué miànqián shuō Yīngyǔ shí chángcháng juéde jǐnzhāng, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Vi thường thấy lo lắng khi nói tiếng Anh trước cả lớp, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-12-02",
+          "order": 2,
+          "text": "老师建议她每天练习一分钟，不用说得很长，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Lǎoshī jiànyì tā měitiān liànxí yì fēnzhōng, bú yòng shuō de hěn cháng, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Giáo viên khuyên bạn luyện một phút mỗi ngày, không cần nói dài, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-12-03",
+          "order": 3,
+          "text": "她每天介绍一种喜欢的食物，还把自己的声音录下来，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā měitiān jièshào yì zhǒng xǐhuan de shíwù, hái bǎ zìjǐ de shēngyīn lù xiàlái, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mỗi ngày, bạn giới thiệu một món ăn mình thích và ghi âm giọng nói, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-12-04",
+          "order": 4,
+          "text": "练习了几天以后，她说得更清楚，也不那么怕了，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Liànxí le jǐ tiān yǐhòu, tā shuō de gèng qīngchu, yě bú nàme pà le, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau vài ngày luyện tập, bạn nói rõ hơn và cũng bớt sợ, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-12-05",
+          "order": 5,
+          "text": "下一次上课，她主动第一个回答问题，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xià yí cì shàngkè, tā zhǔdòng dì yí ge huídá wèntí, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiết học sau, bạn chủ động trả lời câu hỏi đầu tiên, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-13",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "travel-and-directions"
+      ],
+      "title": "周末去乡下",
+      "description": "一家人坐车去乡下看亲戚，还骑车看了河边。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-13-01",
+          "order": 1,
+          "text": "星期六一早，我们坐公共汽车去乡下看阿姨，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xīngqīliù yì zǎo, wǒmen zuò gōnggòng qìchē qù xiāngxià kàn āyí, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sáng sớm thứ Bảy, chúng tôi đi xe buýt về quê thăm dì, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-13-02",
+          "order": 2,
+          "text": "路上有绿色的田，还有几个很安静的小村子，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Lùshang yǒu lǜsè de tián, hái yǒu jǐ ge hěn ānjìng de xiǎo cūnzi, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trên đường có những cánh đồng xanh và vài ngôi làng yên tĩnh, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-13-03",
+          "order": 3,
+          "text": "表哥在车站等我们，还带来了两辆自行车，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Biǎogē zài chēzhàn děng wǒmen, hái dàilái le liǎng liàng zìxíngchē, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Anh họ đợi chúng tôi ở bến xe và mang theo hai chiếc xe đạp, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-13-04",
+          "order": 4,
+          "text": "我们沿着河骑了一会儿，又停下来吃水果，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒmen yánzhe hé qí le yíhuìr, yòu tíng xiàlái chī shuǐguǒ, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi đạp xe dọc bờ sông một lúc rồi dừng lại ăn trái cây, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-13-05",
+          "order": 5,
+          "text": "下午很安静，这次旅行让我们觉得特别轻松，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiàwǔ hěn ānjìng, zhè cì lǚxíng ràng wǒmen juéde tèbié qīngsōng, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi chiều rất yên tĩnh; chuyến đi khiến chúng tôi thấy thư thái, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-14",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "travel-and-directions"
+      ],
+      "title": "去市中心的美术馆",
+      "description": "小林和朋友看地图后找到了美术馆的大门。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-14-01",
+          "order": 1,
+          "text": "小林和小白想去市中心的美术馆看画，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Lín hé Xiǎo Bái xiǎng qù shì zhōngxīn de měishùguǎn kàn huà, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Lâm và Tiểu Bạch muốn đến bảo tàng nghệ thuật ở trung tâm xem tranh, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-14-02",
+          "order": 2,
+          "text": "他们坐公共汽车时坐过了一站，只好下车再找路，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tāmen zuò gōnggòng qìchē shí zuò guò le yí zhàn, zhǐhǎo xiàchē zài zhǎo lù, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Khi đi xe buýt, họ đi quá một trạm nên phải xuống tìm đường, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-14-03",
+          "order": 3,
+          "text": "路边商店的老板拿出地图，告诉他们怎么走，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Lùbiān shāngdiàn de lǎobǎn ná chū dìtú, gàosu tāmen zěnme zǒu, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chủ cửa hàng ven đường lấy bản đồ ra và chỉ họ đường đi, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-14-04",
+          "order": 4,
+          "text": "他们经过一个喷泉，很快就看见了美术馆的大门，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tāmen jīngguò yí ge pēnquán, hěn kuài jiù kànjiàn le měishùguǎn de dàmén, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ đi qua một đài phun nước và nhanh chóng nhìn thấy cổng bảo tàng, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-14-05",
+          "order": 5,
+          "text": "进门以前，他们还有时间买两瓶水，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Jìn mén yǐqián, tāmen hái yǒu shíjiān mǎi liǎng píng shuǐ, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trước khi vào cửa, họ vẫn còn thời gian mua hai chai nước, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-15",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "travel-and-directions"
+      ],
+      "title": "火车晚了",
+      "description": "小文问了车站工作人员，最后顺利坐上了火车。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-15-01",
+          "order": 1,
+          "text": "去海边的火车晚了二十分钟，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Qù hǎibiān de huǒchē wǎn le èrshí fēnzhōng, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chuyến tàu ra biển bị trễ hai mươi phút, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-15-02",
+          "order": 2,
+          "text": "小文看了电子屏，又去问车站的工作人员，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Wén kàn le diànzǐ píng, yòu qù wèn chēzhàn de gōngzuò rényuán, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Văn xem bảng điện tử rồi đi hỏi nhân viên nhà ga, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-15-03",
+          "order": 3,
+          "text": "工作人员说火车前面的路有问题，所以需要等一会儿，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Gōngzuò rényuán shuō huǒchē qiánmiàn de lù yǒu wèntí, suǒyǐ xūyào děng yíhuìr, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhân viên nói đường ray phía trước có vấn đề nên cần đợi một lúc, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-15-04",
+          "order": 4,
+          "text": "小文买了一瓶水，在正确的地方等火车，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Wén mǎi le yì píng shuǐ, zài zhèngquè de dìfang děng huǒchē, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Văn mua một chai nước và chờ tàu ở đúng chỗ, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-15-05",
+          "order": 5,
+          "text": "火车终于来了，他很快找到了自己的座位，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Huǒchē zhōngyú lái le, tā hěn kuài zhǎodào le zìjǐ de zuòwèi, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cuối cùng tàu cũng đến, cậu nhanh chóng tìm được chỗ ngồi, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-16",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "health-and-wellbeing"
+      ],
+      "title": "一星期少喝甜饮料",
+      "description": "小华听了牙医的建议，开始多喝水。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-16-01",
+          "order": 1,
+          "text": "小华每天喝好几杯甜茶，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Huá měitiān hē hǎo jǐ bēi tián chá, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mỗi ngày, Tiểu Hoa uống vài cốc trà ngọt, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-16-02",
+          "order": 2,
+          "text": "牙医建议她多喝水，少喝太甜的饮料，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Yáyī jiànyì tā duō hē shuǐ, shǎo hē tài tián de yǐnliào, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nha sĩ khuyên cô uống nhiều nước và bớt đồ uống quá ngọt, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-16-03",
+          "order": 3,
+          "text": "她每天早上装满一个水瓶，带去公司，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā měitiān zǎoshang zhuāng mǎn yí ge shuǐpíng, dài qù gōngsī, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mỗi sáng, cô đổ đầy một chai nước và mang đến công ty, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-16-04",
+          "order": 4,
+          "text": "开始的时候，她还是很想喝甜茶，后来就习惯了，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Kāishǐ de shíhou, tā háishi hěn xiǎng hē tián chá, hòulái jiù xíguàn le, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Ban đầu, cô vẫn rất muốn uống trà ngọt, sau đó dần quen, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-16-05",
+          "order": 5,
+          "text": "一个星期以后，小华觉得自己做得不错，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Yí ge xīngqī yǐhòu, Xiǎo Huá juéde zìjǐ zuò de búcuò, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một tuần sau, Tiểu Hoa cảm thấy mình đã làm khá tốt, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-17",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "health-and-wellbeing"
+      ],
+      "title": "忙了一周以后",
+      "description": "小福休息一天，准备好迎接新的一周。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-17-01",
+          "order": 1,
+          "text": "忙了一整周以后，小福觉得有点累，头也不太舒服，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Máng le yì zhěng zhōu yǐhòu, Xiǎo Fú juéde yǒudiǎn lèi, tóu yě bú tài shūfu, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau một tuần bận rộn, Tiểu Phúc thấy hơi mệt và đầu không được dễ chịu, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-17-02",
+          "order": 2,
+          "text": "星期六早上，他取消了一个约会，决定在家休息，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xīngqīliù zǎoshang, tā qǔxiāo le yí ge yuēhuì, juédìng zài jiā xiūxi, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sáng thứ Bảy, cậu hủy một cuộc hẹn và quyết định nghỉ ở nhà, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-17-03",
+          "order": 3,
+          "text": "他喝了水，吃了简单的午饭，又安静地躺了一会儿，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā hē le shuǐ, chī le jiǎndān de wǔfàn, yòu ānjìng de tǎng le yíhuìr, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cậu uống nước, ăn trưa đơn giản rồi nằm nghỉ yên tĩnh một lúc, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-17-04",
+          "order": 4,
+          "text": "下午天气很好，他就在家附近慢慢走了一圈，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiàwǔ tiānqì hěn hǎo, tā jiù zài jiā fùjìn mànmàn zǒu le yì quān, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi chiều trời đẹp, cậu đi bộ một vòng quanh nhà, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-17-05",
+          "order": 5,
+          "text": "星期天晚上，小福觉得有精神开始新的一周了，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xīngqītiān wǎnshang, Xiǎo Fú juéde yǒu jīngshén kāishǐ xīn de yì zhōu le, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tối Chủ nhật, Tiểu Phúc thấy có sức để bắt đầu tuần mới, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-18",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "health-and-wellbeing"
+      ],
+      "title": "一起骑自行车",
+      "description": "小妮和哥哥检查自行车后，安全地去公园骑车。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-18-01",
+          "order": 1,
+          "text": "小妮想骑自行车去附近的公园，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Nī xiǎng qí zìxíngchē qù fùjìn de gōngyuán, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Ni muốn đạp xe đến công viên gần đó, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-18-02",
+          "order": 2,
+          "text": "哥哥先看看车轮，又检查了刹车和车座，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Gēge xiān kànkan chēlún, yòu jiǎnchá le shāchē hé chēzuò, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Anh trai xem bánh xe rồi kiểm tra phanh và yên xe, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-18-03",
+          "order": 3,
+          "text": "他们都戴好头盔，选择了一条人比较少的路，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tāmen dōu dài hǎo tóukuī, xuǎnzé le yì tiáo rén bǐjiào shǎo de lù, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cả hai đội mũ bảo hiểm và chọn con đường ít người hơn, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-18-04",
+          "order": 4,
+          "text": "小妮转弯以前先减慢速度，也注意看前面的人，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Nī zhuǎnwān yǐqián xiān jiǎnmàn sùdù, yě zhùyì kàn qiánmiàn de rén, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trước khi rẽ, Tiểu Ni giảm tốc độ và chú ý nhìn người phía trước, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-18-05",
+          "order": 5,
+          "text": "他们安全地回到家，还计划下周再去一次，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tāmen ānquán de huídào jiā, hái jìhuà xià zhōu zài qù yí cì, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ về nhà an toàn và còn dự định tuần sau đi lần nữa, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-19",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "nature-and-environment"
+      ],
+      "title": "楼下的小花园",
+      "description": "邻居们一起整理空地，让蝴蝶也飞来了。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-19-01",
+          "order": 1,
+          "text": "我们楼旁边有一块空地，地上常常有很多干叶子，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒmen lóu pángbiān yǒu yí kuài kòngdì, dì shàng chángcháng yǒu hěn duō gān yèzi, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cạnh tòa nhà chúng tôi có một khoảng đất trống, thường có nhiều lá khô, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-19-02",
+          "order": 2,
+          "text": "几个邻居商量以后，决定在那里种花，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Jǐ ge línjū shāngliang yǐhòu, juédìng zài nàli zhòng huā, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Sau khi bàn bạc, vài người hàng xóm quyết định trồng hoa ở đó, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-19-03",
+          "order": 3,
+          "text": "孩子们种花，大人们一起修好了旧栏杆，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Háizimen zhòng huā, dàrénmen yìqǐ xiū hǎo le jiù lángān, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trẻ em trồng hoa, người lớn cùng sửa hàng rào cũ, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-19-04",
+          "order": 4,
+          "text": "一个月以后，花开了，几只蝴蝶也飞了过来，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Yí ge yuè yǐhòu, huā kāi le, jǐ zhī húdié yě fēi le guòlái, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một tháng sau, hoa nở và vài con bướm cũng bay đến, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-19-05",
+          "order": 5,
+          "text": "大家现在常常在花园里说话、休息，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Dàjiā xiànzài chángcháng zài huāyuán lǐ shuōhuà, xiūxi, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Giờ mọi người thường trò chuyện và nghỉ ngơi trong vườn, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-20",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "nature-and-environment"
+      ],
+      "title": "暴风雨以后",
+      "description": "姐妹俩和邻居一起清理路上的树叶。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-20-01",
+          "order": 1,
+          "text": "晚上下了一场大雨，路上留下了很多树枝，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǎnshang xià le yì cháng dàyǔ, lùshang liúxià le hěn duō shùzhī, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đêm qua có trận mưa lớn, trên đường còn lại nhiều cành cây, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-20-02",
+          "order": 2,
+          "text": "早上，两个姐妹小心地走到附近的商店，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Zǎoshang, liǎng ge jiěmèi xiǎoxīn de zǒu dào fùjìn de shāngdiàn, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi sáng, hai chị em cẩn thận đi đến cửa hàng gần nhà, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-20-03",
+          "order": 3,
+          "text": "她们看见邻居正在把水沟里的叶子拿出来，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tāmen kànjiàn línjū zhèngzài bǎ shuǐgōu lǐ de yèzi ná chūlái, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ thấy người hàng xóm đang lấy lá ra khỏi rãnh nước, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-20-04",
+          "order": 4,
+          "text": "姐妹俩也来帮忙，这样雨水就能继续流走，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Jiěmèi liǎ yě lái bāngmáng, zhèyàng yǔshuǐ jiù néng jìxù liú zǒu, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai chị em đến giúp để nước mưa có thể tiếp tục chảy, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-20-05",
+          "order": 5,
+          "text": "回家的时候，天上的云慢慢散开了，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Huí jiā de shíhou, tiān shàng de yún mànmàn sànkāi le, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Khi về nhà, những đám mây trên trời dần tan đi, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-21",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "nature-and-environment"
+      ],
+      "title": "节约用水",
+      "description": "一家人检查漏水的水龙头，并把水留给花草。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-21-01",
+          "order": 1,
+          "text": "这个月的水费比上个月高，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Zhège yuè de shuǐfèi bǐ shàng ge yuè gāo, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiền nước tháng này cao hơn tháng trước, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-21-02",
+          "order": 2,
+          "text": "爸爸检查水龙头，发现花园里的一个水龙头一直在滴水，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Bàba jiǎnchá shuǐlóngtóu, fāxiàn huāyuán lǐ de yí ge shuǐlóngtóu yìzhí zài dī shuǐ, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bố kiểm tra vòi nước và phát hiện một vòi trong vườn luôn bị nhỏ giọt, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-21-03",
+          "order": 3,
+          "text": "他把水龙头修好了，我在下面放了一个水桶，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā bǎ shuǐlóngtóu xiū hǎo le, wǒ zài xiàmiàn fàng le yí ge shuǐtǒng, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bố sửa vòi nước, còn tôi đặt một cái xô phía dưới, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-21-04",
+          "order": 4,
+          "text": "我们用桶里的水给花和菜浇水，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒmen yòng tǒng lǐ de shuǐ gěi huā hé cài jiāo shuǐ, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi dùng nước trong xô để tưới hoa và rau, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-21-05",
+          "order": 5,
+          "text": "从那以后，我们都记得用完水要关好水龙头，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Cóng nà yǐhòu, wǒmen dōu jìde yòng wán shuǐ yào guān hǎo shuǐlóngtóu, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Từ đó, mọi người nhớ khóa vòi sau khi dùng nước, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-22",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "work-and-careers"
+      ],
+      "title": "新同事来了",
+      "description": "同事们帮助新来的设计师熟悉办公室。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-22-01",
+          "order": 1,
+          "text": "星期一，办公室来了一位新的设计师，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xīngqīyī, bàngōngshì lái le yí wèi xīn de shèjìshī, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Thứ Hai, văn phòng có một nhà thiết kế mới đến, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-22-02",
+          "order": 2,
+          "text": "组长把她介绍给大家，还告诉她会议室在哪里，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Zǔzhǎng bǎ tā jièshào gěi dàjiā, hái gàosu tā huìyìshì zài nǎli, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trưởng nhóm giới thiệu cô với mọi người và chỉ phòng họp ở đâu, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-22-03",
+          "order": 3,
+          "text": "我带她去看打印机，也告诉她午饭可以在哪里吃，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒ dài tā qù kàn dǎyìnjī, yě gàosu tā wǔfàn kěyǐ zài nǎli chī, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tôi dẫn cô đi xem máy in và chỉ nơi có thể ăn trưa, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-22-04",
+          "order": 4,
+          "text": "中午，我们一起吃饭，也聊了正在做的工作，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Zhōngwǔ, wǒmen yìqǐ chīfàn, yě liáo le zhèngzài zuò de gōngzuò, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Buổi trưa, chúng tôi ăn cùng nhau và trò chuyện về công việc đang làm, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-22-05",
+          "order": 5,
+          "text": "她说大家很友好，所以第一天没有那么紧张，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā shuō dàjiā hěn yǒuhǎo, suǒyǐ dì yī tiān méiyǒu nàme jǐnzhāng, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô nói mọi người rất thân thiện nên ngày đầu tiên bớt căng thẳng, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-23",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "work-and-careers"
+      ],
+      "title": "车站旁的修车店",
+      "description": "老龙师傅及时修好顾客的自行车。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-23-01",
+          "order": 1,
+          "text": "老龙在车站旁边开了一家小修车店，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Lǎo Lóng zài chēzhàn pángbiān kāi le yì jiā xiǎo xiūchē diàn, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chú Long mở một tiệm sửa xe nhỏ bên cạnh nhà ga, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-23-02",
+          "order": 2,
+          "text": "一天早上，一位客人的自行车链子掉了下来，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Yì tiān zǎoshang, yí wèi kèrén de zìxíngchē liànzi diào le xiàlái, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Một buổi sáng, xích xe đạp của một khách hàng bị tuột, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-23-03",
+          "order": 3,
+          "text": "客人九点以前要去上班，看起来有些着急，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Kèrén jiǔ diǎn yǐqián yào qù shàngbān, kàn qǐlái yǒuxiē zháojí, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Khách cần đi làm trước chín giờ, trông có vẻ hơi sốt ruột, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-23-04",
+          "order": 4,
+          "text": "老龙很快修好车子，还检查了刹车，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Lǎo Lóng hěn kuài xiū hǎo chēzi, hái jiǎnchá le shāchē, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chú Long nhanh chóng sửa xe và còn kiểm tra phanh, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-23-05",
+          "order": 5,
+          "text": "客人谢谢他，然后高高兴兴地骑车走了，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Kèrén xièxie tā, ránhòu gāogāoxìng xìng de qí chē zǒu le, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Khách cảm ơn chú rồi vui vẻ đạp xe đi, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-24",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "work-and-careers"
+      ],
+      "title": "准备工作面试",
+      "description": "小芳认真准备面试，回答问题时也很有信心。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-24-01",
+          "order": 1,
+          "text": "小芳要去书店参加一次工作面试，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Fāng yào qù shūdiàn cānjiā yí cì gōngzuò miànshì, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Phương sắp đến nhà sách dự buổi phỏng vấn xin việc, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-24-02",
+          "order": 2,
+          "text": "她前一天晚上选好衣服，还看了自己的简历，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā qián yì tiān wǎnshang xuǎn hǎo yīfu, hái kàn le zìjǐ de jiǎnlì, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tối hôm trước, cô chọn quần áo và xem lại sơ yếu lý lịch, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-24-03",
+          "order": 3,
+          "text": "面试的时候，经理问她喜欢看什么书，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Miànshì de shíhou, jīnglǐ wèn tā xǐhuan kàn shénme shū, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trong buổi phỏng vấn, quản lý hỏi cô thích đọc sách gì, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-24-04",
+          "order": 4,
+          "text": "小芳说了自己的想法，也说她以前帮助过顾客，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Fāng shuō le zìjǐ de xiǎngfǎ, yě shuō tā yǐqián bāngzhù guo gùkè, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Phương chia sẻ suy nghĩ và kể rằng trước đây cô từng giúp khách hàng, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-24-05",
+          "order": 5,
+          "text": "回家的路上，她觉得准备得很认真，心里很踏实，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Huí jiā de lùshang, tā juéde zhǔnbèi de hěn rènzhēn, xīnlǐ hěn tāshi, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trên đường về nhà, cô thấy mình đã chuẩn bị cẩn thận và yên tâm, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-25",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "technology"
+      ],
+      "title": "手机里的提醒",
+      "description": "小光学会用手机提醒自己重要的约会。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-25-01",
+          "order": 1,
+          "text": "小光工作很忙，有时候会忘记一些小事情，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Guāng gōngzuò hěn máng, yǒu shíhou huì wàngjì yìxiē xiǎo shìqing, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Quang làm việc bận rộn, đôi khi quên vài việc nhỏ, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-25-02",
+          "order": 2,
+          "text": "姐姐教他在手机上写下每天要做的事，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Jiějie jiāo tā zài shǒujī shàng xiě xià měitiān yào zuò de shì, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chị gái dạy anh ghi những việc cần làm hằng ngày trên điện thoại, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-25-03",
+          "order": 3,
+          "text": "他给看牙医和家庭晚饭都加了提醒，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tā gěi kàn yáyī hé jiātíng wǎnfàn dōu jiā le tíxǐng, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Anh thêm lời nhắc cho buổi khám răng và bữa tối gia đình, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-25-04",
+          "order": 4,
+          "text": "到了时间，手机轻轻地响了一声，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Dào le shíjiān, shǒujī qīngqīng de xiǎng le yì shēng, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đến giờ, điện thoại khẽ reo một tiếng, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-25-05",
+          "order": 5,
+          "text": "小光按时到了，也谢谢姐姐告诉他这个办法，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Guāng ànshí dào le, yě xièxie jiějie gàosu tā zhège bànfǎ, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Quang đến đúng giờ và cảm ơn chị đã chỉ cho cách này, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-26",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "technology"
+      ],
+      "title": "一起做海报",
+      "description": "两个朋友用视频通话一起完成学校海报。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-26-01",
+          "order": 1,
+          "text": "两个朋友需要一起做好一张学校活动的海报，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Liǎng ge péngyou xūyào yìqǐ zuò hǎo yì zhāng xuéxiào huódòng de hǎibào, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai người bạn cần cùng làm xong một tấm áp phích cho hoạt động trường, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-26-02",
+          "order": 2,
+          "text": "可是一个朋友正在外地看亲戚，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Kěshì yí ge péngyou zhèngzài wàidì kàn qīnqi, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhưng một bạn đang ở nơi khác thăm họ hàng, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-26-03",
+          "order": 3,
+          "text": "他们用手机打视频电话，把自己的画给对方看，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tāmen yòng shǒujī dǎ shìpín diànhuà, bǎ zìjǐ de huà gěi duìfāng kàn, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ gọi video bằng điện thoại và cho nhau xem bản vẽ, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-26-04",
+          "order": 4,
+          "text": "两个人选出最好的想法，记下还要修改的地方，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Liǎng ge rén xuǎn chū zuì hǎo de xiǎngfǎ, jì xià hái yào xiūgǎi de dìfang, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hai người chọn ý tưởng tốt nhất và ghi lại chỗ cần sửa, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-26-05",
+          "order": 5,
+          "text": "电话没有打很久，但是海报很快就做好了，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Diànhuà méiyǒu dǎ hěn jiǔ, dànshì hǎibào hěn kuài jiù zuò hǎo le, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cuộc gọi không lâu, nhưng áp phích nhanh chóng hoàn thành, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-27",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "technology"
+      ],
+      "title": "拍月亮的照片",
+      "description": "叔叔教小东拿稳手机，拍下了一张清楚的月亮照片。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-27-01",
+          "order": 1,
+          "text": "小东第一次用手机拍月亮，照片又黑又不清楚，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Dōng dì yī cì yòng shǒujī pāi yuèliang, zhàopiàn yòu hēi yòu bù qīngchu, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Lần đầu Tiểu Đông dùng điện thoại chụp mặt trăng, ảnh vừa tối vừa không rõ, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-27-02",
+          "order": 2,
+          "text": "叔叔告诉他要拿稳手机，不要动得太快，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Shūshu gàosu tā yào ná wěn shǒujī, bú yào dòng de tài kuài, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chú bảo cậu cầm điện thoại chắc và đừng cử động nhanh, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-27-03",
+          "order": 3,
+          "text": "他们等云走开以后，站在院子里再拍一次，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Tāmen děng yún zǒu kāi yǐhòu, zhàn zài yuànzi lǐ zài pāi yí cì, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Họ đợi mây tan rồi đứng trong sân chụp lại, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-27-04",
+          "order": 4,
+          "text": "小东拍了几张，最后选了一张最清楚的，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xiǎo Dōng pāi le jǐ zhāng, zuìhòu xuǎn le yì zhāng zuì qīngchu de, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Tiểu Đông chụp vài tấm rồi chọn tấm rõ nhất, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-27-05",
+          "order": 5,
+          "text": "照片不是特别好看，但是他已经很满意了，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Zhàopiàn bú shì tèbié hǎokàn, dànshì tā yǐjīng hěn mǎnyì le, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bức ảnh chưa thật đẹp nhưng cậu đã rất hài lòng, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-28",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "culture-and-traditions"
+      ],
+      "title": "一起准备新年晚饭",
+      "description": "一家人一起打扫、做饭，分享过去一年的故事。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-28-01",
+          "order": 1,
+          "text": "新年以前，我们一家人一起打扫房间，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Xīnnián yǐqián, wǒmen yì jiā rén yìqǐ dǎsǎo fángjiān, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trước năm mới, cả nhà tôi cùng dọn dẹp phòng, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-28-02",
+          "order": 2,
+          "text": "姑姑带来一道她跟奶奶学会的菜，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Gūgu dàilái yí dào tā gēn nǎinai xuéhuì de cài, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Cô mang đến một món ăn học từ bà, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-28-03",
+          "order": 3,
+          "text": "孩子们把水果放在桌上，还做了一些纸花，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Háizimen bǎ shuǐguǒ fàng zài zhuō shàng, hái zuò le yìxiē zhǐhuā, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Bọn trẻ bày trái cây lên bàn và làm vài bông hoa giấy, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-28-04",
+          "order": 4,
+          "text": "晚饭时，每个人都说了一件今年最开心的事，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǎnfàn shí, měi ge rén dōu shuō le yí jiàn jīnnián zuì kāixīn de shì, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trong bữa tối, mỗi người kể một việc vui nhất năm nay, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-28-05",
+          "order": 5,
+          "text": "大家一起说新年快乐，屋子里充满了笑声，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Dàjiā yìqǐ shuō Xīnnián kuàilè, wūzi lǐ chōngmǎn le xiàoshēng, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mọi người cùng chúc mừng năm mới, tiếng cười vang khắp nhà, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-29",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "culture-and-traditions"
+      ],
+      "title": "街上的灯笼队",
+      "description": "孩子们提着自己做的灯笼，在社区里一起散步。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-29-01",
+          "order": 1,
+          "text": "社区请孩子们参加晚上的灯笼活动，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Shèqū qǐng háizimen cānjiā wǎnshang de dēnglong huódòng, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Khu phố mời trẻ em tham gia hoạt động đèn lồng buổi tối, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-29-02",
+          "order": 2,
+          "text": "每个孩子都带来一盏自己做的灯笼，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Měi ge háizi dōu dàilái yì zhǎn zìjǐ zuò de dēnglong, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Mỗi bạn nhỏ mang đến một chiếc đèn lồng tự làm, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-29-03",
+          "order": 3,
+          "text": "我们排好队，一边走一边听鼓声，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒmen pái hǎo duì, yìbiān zǒu yìbiān tīng gǔshēng, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Chúng tôi xếp hàng, vừa đi vừa nghe tiếng trống, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-29-04",
+          "order": 4,
+          "text": "邻居们站在门口向我们招手，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Línjūmen zhàn zài ménkǒu xiàng wǒmen zhāoshǒu, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Hàng xóm đứng trước cửa vẫy tay với chúng tôi, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-29-05",
+          "order": 5,
+          "text": "走到广场以后，大家一起吃点心、聊天，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Zǒu dào guǎngchǎng yǐhòu, dàjiā yìqǐ chī diǎnxin, liáotiān, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Đến quảng trường, mọi người cùng ăn nhẹ và trò chuyện, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    },
+    {
+      "contentId": "zh-hans-hsk3-core-30",
+      "revision": 1,
+      "languageId": "zh-Hans",
+      "levelRef": {
+        "levelSystemId": "HSK",
+        "levelId": "HSK 3",
+        "label": "HSK 3"
+      },
+      "topicIds": [
+        "culture-and-traditions"
+      ],
+      "title": "参观小小的历史馆",
+      "description": "学生们在博物馆里发现了家乡过去的样子。",
+      "segments": [
+        {
+          "segmentId": "zh-hans-hsk3-core-30-01",
+          "order": 1,
+          "text": "我们班去河边的一座小历史馆参观，因为这个细节一开始看起来并不重要。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒmen bān qù hébiān de yí zuò xiǎo lìshǐguǎn cānguān, yīnwèi zhège xìjié yī kāishǐ kàn qǐlái bìng bù zhòngyào.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Lớp chúng tôi tham quan một bảo tàng lịch sử nhỏ bên sông, vì lúc đầu chi tiết ấy có vẻ không quan trọng.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-30-02",
+          "order": 2,
+          "text": "工作人员给我们看以前用的工具和老照片，虽然原来的想法似乎更容易实现。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Gōngzuò rényuán gěi wǒmen kàn yǐqián yòng de gōngjù hé lǎo zhàopiàn, suīrán yuánlái de xiǎngfǎ sìhū gèng róngyì shíxiàn.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhân viên cho chúng tôi xem dụng cụ ngày xưa và ảnh cũ, dù ý tưởng ban đầu có vẻ dễ thực hiện hơn.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-30-03",
+          "order": 3,
+          "text": "我在一张照片里看见每天经过的那座桥，这样每个人都能参与讨论和决定。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Wǒ zài yì zhāng zhàopiàn lǐ kànjiàn měitiān jīngguò de nà zuò qiáo, zhèyàng měi ge rén dōu néng cānyù tǎolùn hé juédìng.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Trong một bức ảnh, tôi thấy cây cầu mình đi qua mỗi ngày, để mọi người cùng tham gia vào quyết định.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-30-04",
+          "order": 4,
+          "text": "工作人员说这座桥以前很小，后来才变成现在的样子，这让整个小组更容易看清下一步。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Gōngzuò rényuán shuō zhè zuò qiáo yǐqián hěn xiǎo, hòulái cái biànchéng xiànzài de yàngzi, zhè ràng zhěnggè xiǎozǔ gèng róngyì kànqīng xià yíbù.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Nhân viên nói cây cầu trước đây nhỏ, sau này mới trở thành như hiện nay, nhờ vậy bước tiếp theo trở nên rõ ràng hơn với cả nhóm.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "segmentId": "zh-hans-hsk3-core-30-05",
+          "order": 5,
+          "text": "回家以后，我更想了解自己住的地方，这次经历也影响了他们以后做类似的选择。",
+          "annotations": [
+            {
+              "type": "pinyin",
+              "notation": "Pinyin · Hanyu Pinyin",
+              "text": "Huí jiā yǐhòu, wǒ gèng xiǎng liǎojiě zìjǐ zhù de dìfang, zhè cì jīnglì yě yǐngxiǎng le tāmen yǐhòu zuò lèisì de xuǎnzé.",
+              "status": "unreviewed"
+            }
+          ],
+          "translations": [
+            {
+              "targetLanguageId": "vi",
+              "text": "Về nhà, tôi muốn tìm hiểu thêm về nơi mình sống, và trải nghiệm ấy ảnh hưởng đến những lựa chọn tương tự về sau.",
+              "status": "unreviewed"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "provenance": {
+        "sourceType": "original"
+      },
+      "review": {
+        "technicalStatus": "not-validated",
+        "contentStatus": "unreviewed",
+        "rightsStatus": "needs-review"
+      }
+    }
+  ]
+}
