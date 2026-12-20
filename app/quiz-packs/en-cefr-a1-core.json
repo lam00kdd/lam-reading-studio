@@ -79,7 +79,19 @@
       ],
       "correctIndex": 0,
       "explanation": "“Hello” is a greeting used when you meet someone.",
-      "explanationVi": "“Hello” là lời chào khi bạn gặp ai đó."
+      "explanationVi": "“Hello” là lời chào khi bạn gặp ai đó.",
+      "optionIpa": [
+        "/həˈloʊ ˈmaɪə/",
+        "/aɪ æm tɛn jɪrz oʊld/",
+        "/ðə bæɡ ɪz bluː/",
+        "/ðə bʌs ɪz leɪt/"
+      ],
+      "optionTranslationsVi": [
+        "Xin chào, Maya!",
+        "Tôi mười tuổi.",
+        "Cái túi màu xanh.",
+        "Xe buýt đến muộn."
+      ]
     },
     {
       "questionId": "a1-q02",
@@ -95,7 +107,19 @@
       ],
       "correctIndex": 1,
       "explanation": "Your mother's brother is your uncle.",
-      "explanationVi": "Anh hoặc em trai của mẹ bạn là cậu hoặc bác."
+      "explanationVi": "Anh hoặc em trai của mẹ bạn là cậu hoặc bác.",
+      "optionIpa": [
+        "/jʊr ˈkʌzən/",
+        "/jʊr ˈʌŋkəl/",
+        "/jʊr ˈɡrændˌfɑðər/",
+        "/jʊr ˈnɛfjuː/"
+      ],
+      "optionTranslationsVi": [
+        "Anh/chị/em họ của bạn.",
+        "Cậu, chú hoặc bác trai của bạn.",
+        "Ông của bạn.",
+        "Cháu trai của bạn."
+      ]
     },
     {
       "questionId": "a1-q03",
@@ -111,7 +135,19 @@
       ],
       "correctIndex": 0,
       "explanation": "A pencil is used for writing.",
-      "explanationVi": "Bút chì được dùng để viết."
+      "explanationVi": "Bút chì được dùng để viết.",
+      "optionIpa": [
+        "/ə ˈpɛnsəl/",
+        "/ə pleɪt/",
+        "/ə ˈpɪloʊ/",
+        "/ə spuːn/"
+      ],
+      "optionTranslationsVi": [
+        "Một cây bút chì.",
+        "Một cái đĩa.",
+        "Một cái gối.",
+        "Một cái thìa."
+      ]
     },
     {
       "questionId": "a1-q04",
@@ -127,7 +163,19 @@
       ],
       "correctIndex": 2,
       "explanation": "An apple is a fruit.",
-      "explanationVi": "Táo là một loại trái cây."
+      "explanationVi": "Táo là một loại trái cây.",
+      "optionIpa": [
+        "/ˈkærət/",
+        "/brɛd/",
+        "/ˈæpəl/",
+        "/raɪs/"
+      ],
+      "optionTranslationsVi": [
+        "Cà rốt.",
+        "Bánh mì.",
+        "Quả táo.",
+        "Cơm; gạo."
+      ]
     },
     {
       "questionId": "a1-q05",
@@ -143,7 +191,19 @@
       ],
       "correctIndex": 0,
       "explanation": "A library lends books to readers.",
-      "explanationVi": "Thư viện cho người đọc mượn sách."
+      "explanationVi": "Thư viện cho người đọc mượn sách.",
+      "optionIpa": [
+        "/ət ə ˈlaɪˌbrɛri/",
+        "/ət ə ˈbeɪkəri/",
+        "/ət ə ˈsteɪʃən/",
+        "/ət ə ˈklɪnɪk/"
+      ],
+      "optionTranslationsVi": [
+        "Ở thư viện.",
+        "Ở tiệm bánh.",
+        "Ở nhà ga.",
+        "Ở phòng khám."
+      ]
     },
     {
       "questionId": "a1-q06",
@@ -159,7 +219,19 @@
       ],
       "correctIndex": 1,
       "explanation": "“Next to” means beside.",
-      "explanationVi": "“Next to” có nghĩa là ở cạnh."
+      "explanationVi": "“Next to” có nghĩa là ở cạnh.",
+      "optionIpa": [
+        "/fɑr frəm ðə skuːl/",
+        "/bɪˈsaɪd ðə skuːl/",
+        "/ɪnˈsaɪd ðə skuːl/",
+        "/bɪˈhaɪnd ðə ˈmaʊntən/"
+      ],
+      "optionTranslationsVi": [
+        "Xa trường học.",
+        "Bên cạnh trường học.",
+        "Bên trong trường học.",
+        "Phía sau ngọn núi."
+      ]
     },
     {
       "questionId": "a1-q07",
@@ -175,7 +247,19 @@
       ],
       "correctIndex": 0,
       "explanation": "Water is a good drink after exercise.",
-      "explanationVi": "Nước là đồ uống phù hợp sau khi tập thể dục."
+      "explanationVi": "Nước là đồ uống phù hợp sau khi tập thể dục.",
+      "optionIpa": [
+        "/ˈwɔtər/",
+        "/peɪnt/",
+        "/ɔɪl/",
+        "/ˈdʒuːs bɑks ˈoʊnli/"
+      ],
+      "optionTranslationsVi": [
+        "Nước.",
+        "Sơn.",
+        "Dầu.",
+        "Chỉ có hộp nước ép."
+      ]
     },
     {
       "questionId": "a1-q08",
@@ -191,7 +275,19 @@
       ],
       "correctIndex": 0,
       "explanation": "Plants need water and sunlight to grow.",
-      "explanationVi": "Cây cần nước và ánh sáng mặt trời để phát triển."
+      "explanationVi": "Cây cần nước và ánh sáng mặt trời để phát triển.",
+      "optionIpa": [
+        "/ˈwɔtər ænd ˈsʌnˌlaɪt/",
+        "/ə ˈtɛləˌvɪʒən/",
+        "/ə ˈtɪkət/",
+        "/ə ˈpɪloʊ/"
+      ],
+      "optionTranslationsVi": [
+        "Nước và ánh nắng.",
+        "Một chiếc tivi.",
+        "Một tấm vé.",
+        "Một cái gối."
+      ]
     },
     {
       "questionId": "a1-q09",
@@ -207,7 +303,19 @@
       ],
       "correctIndex": 1,
       "explanation": "A doctor helps people who are sick.",
-      "explanationVi": "Bác sĩ giúp người bị bệnh."
+      "explanationVi": "Bác sĩ giúp người bị bệnh.",
+      "optionIpa": [
+        "/ə ˈbeɪkər/",
+        "/ə ˈdɑktər/",
+        "/ə ˈdraɪvər/",
+        "/ə ˈpeɪntər/"
+      ],
+      "optionTranslationsVi": [
+        "Một thợ làm bánh.",
+        "Một bác sĩ.",
+        "Một tài xế.",
+        "Một họa sĩ."
+      ]
     },
     {
       "questionId": "a1-q10",
@@ -223,7 +331,19 @@
       ],
       "correctIndex": 0,
       "explanation": "A phone lets you call a friend.",
-      "explanationVi": "Điện thoại giúp bạn gọi cho bạn bè."
+      "explanationVi": "Điện thoại giúp bạn gọi cho bạn bè.",
+      "optionIpa": [
+        "/ə foʊn/",
+        "/ə spuːn/",
+        "/ə ˈruːlər/",
+        "/ə ʃuː/"
+      ],
+      "optionTranslationsVi": [
+        "Một chiếc điện thoại.",
+        "Một cái thìa.",
+        "Một cây thước.",
+        "Một chiếc giày."
+      ]
     },
     {
       "questionId": "a1-q11",
@@ -239,7 +359,19 @@
       ],
       "correctIndex": 0,
       "explanation": "People often celebrate together at a birthday party.",
-      "explanationVi": "Mọi người thường cùng nhau ăn mừng trong tiệc sinh nhật."
+      "explanationVi": "Mọi người thường cùng nhau ăn mừng trong tiệc sinh nhật.",
+      "optionIpa": [
+        "/ˈsɛləˌbreɪt təˈɡɛðər/",
+        "/teɪk ən ɪɡˈzæm/",
+        "/ɡoʊ tə sliːp/",
+        "/kliːn ðə roʊd/"
+      ],
+      "optionTranslationsVi": [
+        "Cùng nhau ăn mừng.",
+        "Làm bài thi.",
+        "Đi ngủ.",
+        "Dọn đường."
+      ]
     },
     {
       "questionId": "a1-q12",
@@ -255,7 +387,19 @@
       ],
       "correctIndex": 2,
       "explanation": "“Tomorrow” refers to the day after today.",
-      "explanationVi": "“Tomorrow” chỉ ngày sau hôm nay."
+      "explanationVi": "“Tomorrow” chỉ ngày sau hôm nay.",
+      "optionIpa": [
+        "/ˈjɛstərˌdeɪ/",
+        "/læst wiːk/",
+        "/təˈmɑroʊ/",
+        "/ˈɛvri ˈmɔrnɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Hôm qua.",
+        "Tuần trước.",
+        "Ngày mai.",
+        "Mỗi buổi sáng."
+      ]
     },
     {
       "questionId": "a1-q013",
@@ -271,7 +415,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Nice to meet you.”.",
-      "explanationVi": "Câu này là lời chào thân thiện khi lần đầu gặp."
+      "explanationVi": "Câu này là lời chào thân thiện khi lần đầu gặp.",
+      "optionIpa": [
+        "/naɪs tə miːt juː/",
+        "/aɪ æm ˈhʌŋɡri/",
+        "/ðə ˈwɪndoʊ ɪz ˈoʊpən/",
+        "/ɪt ɪz ˈsɛvən əˈklɑk/"
+      ],
+      "optionTranslationsVi": [
+        "Rất vui được gặp bạn.",
+        "Tôi đói.",
+        "Cửa sổ đang mở.",
+        "Bây giờ là bảy giờ."
+      ]
     },
     {
       "questionId": "a1-q014",
@@ -287,7 +443,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “What is your name?”.",
-      "explanationVi": "Câu này hỏi tên của một người."
+      "explanationVi": "Câu này hỏi tên của một người.",
+      "optionIpa": [
+        "/wɛr ɪz maɪ bæɡ/",
+        "/wʌt ɪz jʊr neɪm/",
+        "/haʊ ˈmɛni bʊks/",
+        "/wɛn ɪz ˈdɪnər/"
+      ],
+      "optionTranslationsVi": [
+        "Túi của tôi ở đâu?",
+        "Bạn tên gì?",
+        "Có bao nhiêu quyển sách?",
+        "Bữa tối vào lúc nào?"
+      ]
     },
     {
       "questionId": "a1-q015",
@@ -303,7 +471,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “I am fine, thank you.”.",
-      "explanationVi": "Câu này trả lời lời hỏi thăm sức khỏe."
+      "explanationVi": "Câu này trả lời lời hỏi thăm sức khỏe.",
+      "optionIpa": [
+        "/ɪt ɪz ˈʌndər ðə tʃɛr/",
+        "/aɪ hæv tuː ˈpɛnsəlz/",
+        "/aɪ æm faɪn θæŋk juː/",
+        "/ðə ʃɑp ɪz kloʊzd/"
+      ],
+      "optionTranslationsVi": [
+        "Nó ở dưới ghế.",
+        "Tôi có hai cây bút chì.",
+        "Tôi khỏe, cảm ơn.",
+        "Cửa hàng đã đóng cửa."
+      ]
     },
     {
       "questionId": "a1-q016",
@@ -319,7 +499,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Good night.”.",
-      "explanationVi": "“Good night” thường được nói trước khi đi ngủ."
+      "explanationVi": "“Good night” thường được nói trước khi đi ngủ.",
+      "optionIpa": [
+        "/ɡʊd ˌæftərˈnuːn/",
+        "/siː juː æt ˈbrɛkfəst/",
+        "/ˈwɛlkəm tə klæs/",
+        "/ɡʊd naɪt/"
+      ],
+      "optionTranslationsVi": [
+        "Chào buổi chiều.",
+        "Gặp bạn vào bữa sáng nhé.",
+        "Chào mừng đến lớp.",
+        "Chúc ngủ ngon."
+      ]
     },
     {
       "questionId": "a1-q017",
@@ -335,7 +527,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “My name is Lin.”.",
-      "explanationVi": "Câu này cho biết tên của người nói."
+      "explanationVi": "Câu này cho biết tên của người nói.",
+      "optionIpa": [
+        "/maɪ neɪm ɪz lɪn/",
+        "/tɜrn lɛft hɪr/",
+        "/ðə suːp ɪz hɑt/",
+        "/ʃi hæz ə rɛd bæɡ/"
+      ],
+      "optionTranslationsVi": [
+        "Tôi tên là Lin.",
+        "Rẽ trái ở đây.",
+        "Món súp nóng.",
+        "Cô ấy có một chiếc túi đỏ."
+      ]
     },
     {
       "questionId": "a1-q018",
@@ -351,7 +555,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “You’re welcome.”.",
-      "explanationVi": "“You’re welcome” là lời đáp lịch sự cho lời cảm ơn."
+      "explanationVi": "“You’re welcome” là lời đáp lịch sự cho lời cảm ơn.",
+      "optionIpa": [
+        "/ɡʊd ˈmɔrnɪŋ/",
+        "/jʊr ˈwɛlkəm/",
+        "/aɪm twɛlv/",
+        "/ɪts ə ˈpɛnsəl/"
+      ],
+      "optionTranslationsVi": [
+        "Chào buổi sáng.",
+        "Không có gì.",
+        "Tôi mười hai tuổi.",
+        "Đó là một cây bút chì."
+      ]
     },
     {
       "questionId": "a1-q019",
@@ -367,7 +583,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “Where are you from?”.",
-      "explanationVi": "Câu này hỏi quê quán hoặc nơi một người đến."
+      "explanationVi": "Câu này hỏi quê quán hoặc nơi một người đến.",
+      "optionIpa": [
+        "/wʌt taɪm ɪz lʌntʃ/",
+        "/hu ɪz jʊr ˈtiːtʃər/",
+        "/wɛr ɑr juː frəm/",
+        "/haʊ mʌtʃ ɪz ðɪs/"
+      ],
+      "optionTranslationsVi": [
+        "Bữa trưa lúc mấy giờ?",
+        "Ai là giáo viên của bạn?",
+        "Bạn đến từ đâu?",
+        "Cái này giá bao nhiêu?"
+      ]
     },
     {
       "questionId": "a1-q020",
@@ -383,7 +611,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Goodbye. See you tomorrow.”.",
-      "explanationVi": "Đây là những lời tạm biệt."
+      "explanationVi": "Đây là những lời tạm biệt.",
+      "optionIpa": [
+        "/pliːz ˈoʊpən ðə bʊk/",
+        "/aɪ laɪk ðɪs ˈsændwɪtʃ/",
+        "/ðə ruːm ɪz lɑrdʒ/",
+        "/ɡʊdˈbaɪ siː juː təˈmɑroʊ/"
+      ],
+      "optionTranslationsVi": [
+        "Làm ơn mở sách.",
+        "Tôi thích chiếc bánh mì kẹp này.",
+        "Căn phòng rộng.",
+        "Tạm biệt. Ngày mai gặp nhé."
+      ]
     },
     {
       "questionId": "a1-q021",
@@ -399,7 +639,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Good morning.”.",
-      "explanationVi": "Buổi sáng dùng lời chào “Good morning”."
+      "explanationVi": "Buổi sáng dùng lời chào “Good morning”.",
+      "optionIpa": [
+        "/ɡʊd ˈmɔrnɪŋ/",
+        "/ɡʊd naɪt/",
+        "/ɡʊd ˈiːvnɪŋ ˈjɛstərˌdeɪ/",
+        "/siː juː læst wiːk/"
+      ],
+      "optionTranslationsVi": [
+        "Chào buổi sáng.",
+        "Chúc ngủ ngon.",
+        "Chào buổi tối hôm qua.",
+        "Tuần trước gặp nhé."
+      ]
     },
     {
       "questionId": "a1-q022",
@@ -415,7 +667,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “aunt”.",
-      "explanationVi": "Chị hoặc em gái của bố là aunt."
+      "explanationVi": "Chị hoặc em gái của bố là aunt.",
+      "optionIpa": [
+        "/ˈnɛfjuː/",
+        "/ænt/",
+        "/ˈɡrændˌsʌn/",
+        "/ˈbrʌðər/"
+      ],
+      "optionTranslationsVi": [
+        "Cháu trai.",
+        "Cô, dì, bác gái.",
+        "Cháu trai.",
+        "Anh/em trai."
+      ]
     },
     {
       "questionId": "a1-q023",
@@ -431,7 +695,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “brother”.",
-      "explanationVi": "Con trai của bố mẹ bạn là anh hoặc em trai."
+      "explanationVi": "Con trai của bố mẹ bạn là anh hoặc em trai.",
+      "optionIpa": [
+        "/ˈʌŋkəl/",
+        "/ˈɡrændˌmʌðər/",
+        "/ˈbrʌðər/",
+        "/niːs/"
+      ],
+      "optionTranslationsVi": [
+        "Chú, bác, cậu.",
+        "Bà.",
+        "Anh/em trai.",
+        "Cháu gái."
+      ]
     },
     {
       "questionId": "a1-q024",
@@ -447,7 +723,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “grandmother”.",
-      "explanationVi": "Mẹ của mẹ bạn là bà ngoại."
+      "explanationVi": "Mẹ của mẹ bạn là bà ngoại.",
+      "optionIpa": [
+        "/ˈkʌzən/",
+        "/ˈdɔtər/",
+        "/ænt/",
+        "/ˈɡrændˌmʌðər/"
+      ],
+      "optionTranslationsVi": [
+        "Anh/chị/em họ.",
+        "Con gái.",
+        "Cô, dì, bác gái.",
+        "Bà."
+      ]
     },
     {
       "questionId": "a1-q025",
@@ -463,7 +751,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “niece”.",
-      "explanationVi": "Con gái của anh hoặc em trai bạn là cháu gái."
+      "explanationVi": "Con gái của anh hoặc em trai bạn là cháu gái.",
+      "optionIpa": [
+        "/niːs/",
+        "/ˈnɛfjuː/",
+        "/ˈʌŋkəl/",
+        "/ˈɡrændˌfɑðər/"
+      ],
+      "optionTranslationsVi": [
+        "Cháu gái.",
+        "Cháu trai.",
+        "Chú, bác, cậu.",
+        "Ông."
+      ]
     },
     {
       "questionId": "a1-q026",
@@ -479,7 +779,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “siblings”.",
-      "explanationVi": "Những người con có cùng bố mẹ là anh chị em ruột."
+      "explanationVi": "Những người con có cùng bố mẹ là anh chị em ruột.",
+      "optionIpa": [
+        "/ˈneɪbərz/",
+        "/ˈsɪblɪŋz/",
+        "/ˈdraɪvərz/",
+        "/ˈkʌstəmərz/"
+      ],
+      "optionTranslationsVi": [
+        "Những người hàng xóm.",
+        "Anh chị em ruột.",
+        "Những tài xế.",
+        "Những khách hàng."
+      ]
     },
     {
       "questionId": "a1-q027",
@@ -495,7 +807,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “grandfather”.",
-      "explanationVi": "Bố của mẹ bạn là ông ngoại."
+      "explanationVi": "Bố của mẹ bạn là ông ngoại.",
+      "optionIpa": [
+        "/ˈkʌzən/",
+        "/sʌn/",
+        "/ˈɡrændˌfɑðər/",
+        "/ˈbrʌðər/"
+      ],
+      "optionTranslationsVi": [
+        "Anh/chị/em họ.",
+        "Con trai.",
+        "Ông.",
+        "Anh/em trai."
+      ]
     },
     {
       "questionId": "a1-q028",
@@ -511,7 +835,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “uncle”.",
-      "explanationVi": "Anh hoặc em trai của bố bạn là bác hoặc chú."
+      "explanationVi": "Anh hoặc em trai của bố bạn là bác hoặc chú.",
+      "optionIpa": [
+        "/ænt/",
+        "/niːs/",
+        "/ˈɡrændˌdɔtər/",
+        "/ˈʌŋkəl/"
+      ],
+      "optionTranslationsVi": [
+        "Cô, dì, bác gái.",
+        "Cháu gái.",
+        "Cháu gái.",
+        "Chú, bác, cậu."
+      ]
     },
     {
       "questionId": "a1-q029",
@@ -527,7 +863,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “neighbor”.",
-      "explanationVi": "Neighbor là người sống gần nhà bạn."
+      "explanationVi": "Neighbor là người sống gần nhà bạn.",
+      "optionIpa": [
+        "/ˈneɪbər/",
+        "/ˈɡrændˌpɛrənt/",
+        "/ˈklæsˌmeɪt/",
+        "/ˈdɑktər/"
+      ],
+      "optionTranslationsVi": [
+        "Người hàng xóm.",
+        "Ông hoặc bà.",
+        "Bạn cùng lớp.",
+        "Bác sĩ."
+      ]
     },
     {
       "questionId": "a1-q030",
@@ -543,7 +891,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “your nephew”.",
-      "explanationVi": "Con trai của chị hoặc em gái bạn là cháu trai."
+      "explanationVi": "Con trai của chị hoặc em gái bạn là cháu trai.",
+      "optionIpa": [
+        "/jʊr ænt/",
+        "/jʊr ˈnɛfjuː/",
+        "/jʊr ˈɡrændˌmʌðər/",
+        "/jʊr ˈkʌzən/"
+      ],
+      "optionTranslationsVi": [
+        "Cô, dì, bác gái của bạn.",
+        "Cháu trai của bạn.",
+        "Bà của bạn.",
+        "Anh/chị/em họ của bạn."
+      ]
     },
     {
       "questionId": "a1-q031",
@@ -559,7 +919,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “In a schoolbag.”.",
-      "explanationVi": "Cặp sách dùng để mang sách đến lớp."
+      "explanationVi": "Cặp sách dùng để mang sách đến lớp.",
+      "optionIpa": [
+        "/ɪn ə rɪˈfrɪdʒəˌreɪtər/",
+        "/ɪn ə ˈbæθˌtʌb/",
+        "/ɪn ə ˈskuːlˌbæɡ/",
+        "/ɑn ə stoʊv/"
+      ],
+      "optionTranslationsVi": [
+        "Trong tủ lạnh.",
+        "Trong bồn tắm.",
+        "Trong cặp sách.",
+        "Trên bếp."
+      ]
     },
     {
       "questionId": "a1-q032",
@@ -575,7 +947,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Tuesday”.",
-      "explanationVi": "Tuesday (thứ Ba) đến sau Monday (thứ Hai)."
+      "explanationVi": "Tuesday (thứ Ba) đến sau Monday (thứ Hai).",
+      "optionIpa": [
+        "/ˈsætərˌdeɪ/",
+        "/ˈsʌnˌdeɪ/",
+        "/ˈfraɪˌdeɪ/",
+        "/ˈtuːzˌdeɪ/"
+      ],
+      "optionTranslationsVi": [
+        "Thứ Bảy.",
+        "Chủ nhật.",
+        "Thứ Sáu.",
+        "Thứ Ba."
+      ]
     },
     {
       "questionId": "a1-q033",
@@ -591,7 +975,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Scissors”.",
-      "explanationVi": "Kéo được dùng để cắt giấy."
+      "explanationVi": "Kéo được dùng để cắt giấy.",
+      "optionIpa": [
+        "/ˈsɪzərz/",
+        "/ə ˈpɪloʊ/",
+        "/ə spuːn/",
+        "/ə kʌp/"
+      ],
+      "optionTranslationsVi": [
+        "Cái kéo.",
+        "Một cái gối.",
+        "Một cái thìa.",
+        "Một cái cốc."
+      ]
     },
     {
       "questionId": "a1-q034",
@@ -607,7 +1003,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “A teacher”.",
-      "explanationVi": "Teacher là giáo viên, người dạy học sinh."
+      "explanationVi": "Teacher là giáo viên, người dạy học sinh.",
+      "optionIpa": [
+        "/ə ˈbeɪkər/",
+        "/ə ˈtiːtʃər/",
+        "/ə ˈpaɪlət/",
+        "/ə ˈfɑrmər/"
+      ],
+      "optionTranslationsVi": [
+        "Một thợ làm bánh.",
+        "Một giáo viên.",
+        "Một phi công.",
+        "Một nông dân."
+      ]
     },
     {
       "questionId": "a1-q035",
@@ -623,7 +1031,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “In the library.”.",
-      "explanationVi": "Học sinh đọc sách ở thư viện trường."
+      "explanationVi": "Học sinh đọc sách ở thư viện trường.",
+      "optionIpa": [
+        "/ɪn ðə ɡəˈrɑʒ/",
+        "/æt ðə bʌs stɑp/",
+        "/ɪn ðə ˈlaɪˌbrɛri/",
+        "/ɪn ðə ˈkɪtʃən/"
+      ],
+      "optionTranslationsVi": [
+        "Trong ga-ra.",
+        "Ở trạm xe buýt.",
+        "Trong thư viện.",
+        "Trong nhà bếp."
+      ]
     },
     {
       "questionId": "a1-q036",
@@ -639,7 +1059,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “A page”.",
-      "explanationVi": "Vở có các trang để viết."
+      "explanationVi": "Vở có các trang để viết.",
+      "optionIpa": [
+        "/ə ʃuː/",
+        "/ə pleɪt/",
+        "/ə ˈwɪndoʊ/",
+        "/ə peɪdʒ/"
+      ],
+      "optionTranslationsVi": [
+        "Một chiếc giày.",
+        "Một cái đĩa.",
+        "Một cái cửa sổ.",
+        "Một trang giấy."
+      ]
     },
     {
       "questionId": "a1-q037",
@@ -655,7 +1087,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Math”.",
-      "explanationVi": "Môn Toán sử dụng số và phép đếm."
+      "explanationVi": "Môn Toán sử dụng số và phép đếm.",
+      "optionIpa": [
+        "/mæθ/",
+        "/ˈmjuːzɪk/",
+        "/ɑrt/",
+        "/ˈhɪstəri/"
+      ],
+      "optionTranslationsVi": [
+        "Toán học.",
+        "Âm nhạc.",
+        "Mỹ thuật.",
+        "Lịch sử."
+      ]
     },
     {
       "questionId": "a1-q038",
@@ -671,7 +1115,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Listen to the teacher.”.",
-      "explanationVi": "Học sinh lắng nghe khi giáo viên bắt đầu bài học."
+      "explanationVi": "Học sinh lắng nghe khi giáo viên bắt đầu bài học.",
+      "optionIpa": [
+        "/kʊk ˈdɪnər/",
+        "/ˈlɪsən tə ðə ˈtiːtʃər/",
+        "/wɑʃ ðə kɑr/",
+        "/ɡoʊ tə ði ˈɛrˌpɔrt/"
+      ],
+      "optionTranslationsVi": [
+        "Nấu bữa tối.",
+        "Nghe giáo viên.",
+        "Rửa xe.",
+        "Đi đến sân bay."
+      ]
     },
     {
       "questionId": "a1-q039",
@@ -687,7 +1143,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “On the board.”.",
-      "explanationVi": "Giáo viên viết nội dung bài học lên bảng."
+      "explanationVi": "Giáo viên viết nội dung bài học lên bảng.",
+      "optionIpa": [
+        "/ɪn ðə sɪŋk/",
+        "/ˈʌndər ðə bɛd/",
+        "/ɑn ðə bɔrd/",
+        "/ɪnˈsaɪd ə ʃuː/"
+      ],
+      "optionTranslationsVi": [
+        "Trong bồn rửa.",
+        "Dưới gầm giường.",
+        "Trên bảng.",
+        "Bên trong chiếc giày."
+      ]
     },
     {
       "questionId": "a1-q040",
@@ -703,7 +1171,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Orange juice”.",
-      "explanationVi": "Nước cam được làm từ quả cam."
+      "explanationVi": "Nước cam được làm từ quả cam.",
+      "optionIpa": [
+        "/raɪs/",
+        "/tʃiːz/",
+        "/brɛd/",
+        "/ˈɔrɪndʒ dʒuːs/"
+      ],
+      "optionTranslationsVi": [
+        "Cơm; gạo.",
+        "Phô mai.",
+        "Bánh mì.",
+        "Nước cam."
+      ]
     },
     {
       "questionId": "a1-q041",
@@ -719,7 +1199,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “A spoon”.",
-      "explanationVi": "Thìa giúp bạn ăn súp."
+      "explanationVi": "Thìa giúp bạn ăn súp.",
+      "optionIpa": [
+        "/ə spuːn/",
+        "/ə ˈruːlər/",
+        "/ə kiː/",
+        "/ə ʃuː/"
+      ],
+      "optionTranslationsVi": [
+        "Một cái thìa.",
+        "Một cây thước.",
+        "Một chiếc chìa khóa.",
+        "Một chiếc giày."
+      ]
     },
     {
       "questionId": "a1-q042",
@@ -735,7 +1227,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Bread”.",
-      "explanationVi": "Bánh mì thường được dùng để làm sandwich."
+      "explanationVi": "Bánh mì thường được dùng để làm sandwich.",
+      "optionIpa": [
+        "/mɪlk/",
+        "/brɛd/",
+        "/ən ˈæpəl/",
+        "/ə ˈkærət/"
+      ],
+      "optionTranslationsVi": [
+        "Sữa.",
+        "Bánh mì.",
+        "Một quả táo.",
+        "Một củ cà rốt."
+      ]
     },
     {
       "questionId": "a1-q043",
@@ -751,7 +1255,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “A carrot”.",
-      "explanationVi": "Cà rốt là một loại rau củ."
+      "explanationVi": "Cà rốt là một loại rau củ.",
+      "optionIpa": [
+        "/ə bəˈnænə/",
+        "/ə keɪk/",
+        "/ə ˈkærət/",
+        "/ˈjoʊɡərt/"
+      ],
+      "optionTranslationsVi": [
+        "Một quả chuối.",
+        "Một chiếc bánh.",
+        "Một củ cà rốt.",
+        "Sữa chua."
+      ]
     },
     {
       "questionId": "a1-q044",
@@ -767,7 +1283,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Water”.",
-      "explanationVi": "Nước là đồ uống khi bạn khát."
+      "explanationVi": "Nước là đồ uống khi bạn khát.",
+      "optionIpa": [
+        "/ə pleɪt/",
+        "/ə ˈnæpkɪn/",
+        "/ə fɔrk/",
+        "/ˈwɔtər/"
+      ],
+      "optionTranslationsVi": [
+        "Một cái đĩa.",
+        "Một chiếc khăn ăn.",
+        "Một cái nĩa.",
+        "Nước."
+      ]
     },
     {
       "questionId": "a1-q045",
@@ -783,7 +1311,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Cake”.",
-      "explanationVi": "Bánh kem là món ngọt thường có trong tiệc sinh nhật."
+      "explanationVi": "Bánh kem là món ngọt thường có trong tiệc sinh nhật.",
+      "optionIpa": [
+        "/keɪk/",
+        "/raɪs/",
+        "/suːp/",
+        "/ˈlɛtəs/"
+      ],
+      "optionTranslationsVi": [
+        "Bánh.",
+        "Cơm; gạo.",
+        "Súp.",
+        "Rau diếp."
+      ]
     },
     {
       "questionId": "a1-q046",
@@ -799,7 +1339,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “A cup”.",
-      "explanationVi": "Trà thường được rót vào cốc."
+      "explanationVi": "Trà thường được rót vào cốc.",
+      "optionIpa": [
+        "/ə ˈpɛnsəl/",
+        "/ə kʌp/",
+        "/ə pleɪt/",
+        "/ə ˈbæskət/"
+      ],
+      "optionTranslationsVi": [
+        "Một cây bút chì.",
+        "Một cái cốc.",
+        "Một cái đĩa.",
+        "Một cái giỏ."
+      ]
     },
     {
       "questionId": "a1-q047",
@@ -815,7 +1367,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “Breakfast”.",
-      "explanationVi": "Breakfast là bữa ăn buổi sáng."
+      "explanationVi": "Breakfast là bữa ăn buổi sáng.",
+      "optionIpa": [
+        "/ˈdɪnər/",
+        "/ə ˈmɪdˌnaɪt snæk/",
+        "/ˈbrɛkfəst/",
+        "/dɪˈzɜrt ˈoʊnli/"
+      ],
+      "optionTranslationsVi": [
+        "Bữa tối.",
+        "Một món ăn nhẹ lúc nửa đêm.",
+        "Bữa sáng.",
+        "Chỉ món tráng miệng."
+      ]
     },
     {
       "questionId": "a1-q048",
@@ -831,7 +1395,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Ice”.",
-      "explanationVi": "Đá làm đồ uống lạnh."
+      "explanationVi": "Đá làm đồ uống lạnh.",
+      "optionIpa": [
+        "/ˈflaʊər/",
+        "/ˈpɛpər/",
+        "/brɛd/",
+        "/aɪs/"
+      ],
+      "optionTranslationsVi": [
+        "Bột mì.",
+        "Tiêu.",
+        "Bánh mì.",
+        "Đá."
+      ]
     },
     {
       "questionId": "a1-q049",
@@ -847,7 +1423,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “At a station”.",
-      "explanationVi": "Mọi người chờ tàu ở nhà ga."
+      "explanationVi": "Mọi người chờ tàu ở nhà ga.",
+      "optionIpa": [
+        "/ət ə ˈsteɪʃən/",
+        "/ət ə ˈbeɪkəri/",
+        "/ət ə ˈklæsˌruːm/",
+        "/ət ə ˈɡɑrdən/"
+      ],
+      "optionTranslationsVi": [
+        "Ở nhà ga.",
+        "Ở tiệm bánh.",
+        "Ở lớp học.",
+        "Ở khu vườn."
+      ]
     },
     {
       "questionId": "a1-q050",
@@ -863,7 +1451,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “At a pharmacy”.",
-      "explanationVi": "Pharmacy là hiệu thuốc, nơi bán thuốc."
+      "explanationVi": "Pharmacy là hiệu thuốc, nơi bán thuốc.",
+      "optionIpa": [
+        "/ət ə ˈpleɪˌɡraʊnd/",
+        "/ət ə ˈfɑrməsi/",
+        "/ət ə mjuˈziːəm/",
+        "/ət ə bʌs/"
+      ],
+      "optionTranslationsVi": [
+        "Ở sân chơi.",
+        "Ở hiệu thuốc.",
+        "Ở bảo tàng.",
+        "Ở một chiếc xe buýt."
+      ]
     },
     {
       "questionId": "a1-q051",
@@ -879,7 +1479,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “On the other side of the street.”.",
-      "explanationVi": "“Across from” nghĩa là ở phía đối diện."
+      "explanationVi": "“Across from” nghĩa là ở phía đối diện.",
+      "optionIpa": [
+        "/ɪnˈsaɪd ðə kæˈfeɪ/",
+        "/bɪˈhaɪnd ðə bæŋk/",
+        "/ɑn ði ˈʌðər saɪd əv ðə striːt/",
+        "/ˈʌndər ðə ˈteɪbəl/"
+      ],
+      "optionTranslationsVi": [
+        "Bên trong quán cà phê.",
+        "Phía sau ngân hàng.",
+        "Ở phía bên kia đường.",
+        "Dưới gầm bàn."
+      ]
     },
     {
       "questionId": "a1-q052",
@@ -895,7 +1507,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “At a museum”.",
-      "explanationVi": "Bảo tàng trưng bày nghệ thuật và hiện vật lịch sử."
+      "explanationVi": "Bảo tàng trưng bày nghệ thuật và hiện vật lịch sử.",
+      "optionIpa": [
+        "/ət ə ˈsuːpərˌmɑrkət/",
+        "/ət ə ˈklɪnɪk/",
+        "/ət ə ˈsteɪʃən/",
+        "/ət ə mjuˈziːəm/"
+      ],
+      "optionTranslationsVi": [
+        "Ở siêu thị.",
+        "Ở phòng khám.",
+        "Ở nhà ga.",
+        "Ở bảo tàng."
+      ]
     },
     {
       "questionId": "a1-q053",
@@ -911,7 +1535,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “A park”.",
-      "explanationVi": "Công viên là nơi xanh công cộng để đi dạo."
+      "explanationVi": "Công viên là nơi xanh công cộng để đi dạo.",
+      "optionIpa": [
+        "/ə pɑrk/",
+        "/ə ˈkɪtʃən/",
+        "/ə ˈklæsˌruːm/",
+        "/ə ˈfɑrməsi/"
+      ],
+      "optionTranslationsVi": [
+        "Một công viên.",
+        "Một căn bếp.",
+        "Một lớp học.",
+        "Một hiệu thuốc."
+      ]
     },
     {
       "questionId": "a1-q054",
@@ -927,7 +1563,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “To a bakery”.",
-      "explanationVi": "Bakery là tiệm bánh, nơi làm và bán bánh mì."
+      "explanationVi": "Bakery là tiệm bánh, nơi làm và bán bánh mì.",
+      "optionIpa": [
+        "/tə ə ˈlaɪˌbrɛri/",
+        "/tə ə ˈbeɪkəri/",
+        "/tə ə ˈhɑspɪtəl/",
+        "/tə ə ˈsɪnəmə/"
+      ],
+      "optionTranslationsVi": [
+        "Đến thư viện.",
+        "Đến tiệm bánh.",
+        "Đến bệnh viện.",
+        "Đến rạp chiếu phim."
+      ]
     },
     {
       "questionId": "a1-q055",
@@ -943,7 +1591,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “Turn left.”.",
-      "explanationVi": "Nếu địa điểm ở bên trái, bạn rẽ trái."
+      "explanationVi": "Nếu địa điểm ở bên trái, bạn rẽ trái.",
+      "optionIpa": [
+        "/tɜrn raɪt/",
+        "/ɡoʊ streɪt fərˈɛvər/",
+        "/tɜrn lɛft/",
+        "/ɡoʊ ʌpˈstɛrz tə ðə ruːf/"
+      ],
+      "optionTranslationsVi": [
+        "Rẽ phải.",
+        "Đi thẳng mãi mãi.",
+        "Rẽ trái.",
+        "Đi lên cầu thang đến mái nhà."
+      ]
     },
     {
       "questionId": "a1-q056",
@@ -959,7 +1619,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “At a hospital”.",
-      "explanationVi": "Bác sĩ chăm sóc bệnh nhân ở bệnh viện hoặc phòng khám."
+      "explanationVi": "Bác sĩ chăm sóc bệnh nhân ở bệnh viện hoặc phòng khám.",
+      "optionIpa": [
+        "/ət ə ˈlaɪˌbrɛri/",
+        "/ət ə ˈmɑrkət/",
+        "/ət ə ˈsteɪʃən/",
+        "/ət ə ˈhɑspɪtəl/"
+      ],
+      "optionTranslationsVi": [
+        "Ở thư viện.",
+        "Ở chợ.",
+        "Ở nhà ga.",
+        "Ở bệnh viện."
+      ]
     },
     {
       "questionId": "a1-q057",
@@ -975,7 +1647,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Tell an adult and rest.”.",
-      "explanationVi": "Hãy báo người lớn đáng tin cậy và nghỉ ngơi khi đau đầu."
+      "explanationVi": "Hãy báo người lớn đáng tin cậy và nghỉ ngơi khi đau đầu.",
+      "optionIpa": [
+        "/tɛl ən əˈdʌlt ænd rɛst/",
+        "/rʌn ɪn ðə striːt/",
+        "/drɪŋk peɪnt/",
+        "/iːt ə ˈpɛnsəl/"
+      ],
+      "optionTranslationsVi": [
+        "Báo cho người lớn và nghỉ ngơi.",
+        "Chạy ngoài đường.",
+        "Uống sơn.",
+        "Ăn một cây bút chì."
+      ]
     },
     {
       "questionId": "a1-q058",
@@ -991,7 +1675,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Brush your teeth.”.",
-      "explanationVi": "Đánh răng giúp giữ răng sạch."
+      "explanationVi": "Đánh răng giúp giữ răng sạch.",
+      "optionIpa": [
+        "/wɛr jʊr ʃuːz/",
+        "/brʌʃ jʊr tiːθ/",
+        "/wɑtʃ ˈtɛləˌvɪʒən/",
+        "/kloʊz ðə ˈwɪndoʊ/"
+      ],
+      "optionTranslationsVi": [
+        "Mang giày.",
+        "Đánh răng.",
+        "Xem tivi.",
+        "Đóng cửa sổ."
+      ]
     },
     {
       "questionId": "a1-q059",
@@ -1007,7 +1703,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “Wash your hands.”.",
-      "explanationVi": "Rửa tay trước khi ăn giúp tay sạch."
+      "explanationVi": "Rửa tay trước khi ăn giúp tay sạch.",
+      "optionIpa": [
+        "/pʊt ɑn ə hæt/",
+        "/ˈoʊpən ə bʊk/",
+        "/wɑʃ jʊr hændz/",
+        "/kɔl ðə bʌs/"
+      ],
+      "optionTranslationsVi": [
+        "Đội mũ.",
+        "Mở sách.",
+        "Rửa tay.",
+        "Gọi xe buýt."
+      ]
     },
     {
       "questionId": "a1-q060",
@@ -1023,7 +1731,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Rest and drink water.”.",
-      "explanationVi": "Nghỉ ngơi và uống nước có thể giúp khi thấy nóng và mệt."
+      "explanationVi": "Nghỉ ngơi và uống nước có thể giúp khi thấy nóng và mệt.",
+      "optionIpa": [
+        "/rʌn ˈʌndər ðə sʌn/",
+        "/wɛr ə ˈhɛvi koʊt/",
+        "/skɪp ɔl ˈwɔtər/",
+        "/rɛst ænd drɪŋk ˈwɔtər/"
+      ],
+      "optionTranslationsVi": [
+        "Chạy dưới nắng.",
+        "Mặc áo khoác dày.",
+        "Bỏ uống hết nước.",
+        "Nghỉ ngơi và uống nước."
+      ]
     },
     {
       "questionId": "a1-q061",
@@ -1039,7 +1759,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Vegetables”.",
-      "explanationVi": "Rau củ có thể là một phần của bữa ăn lành mạnh."
+      "explanationVi": "Rau củ có thể là một phần của bữa ăn lành mạnh.",
+      "optionIpa": [
+        "/ˈvɛdʒtəbəlz/",
+        "/ˈkændi ˈoʊnli/",
+        "/ˈpeɪpər/",
+        "/soʊp/"
+      ],
+      "optionTranslationsVi": [
+        "Rau củ.",
+        "Chỉ kẹo.",
+        "Giấy.",
+        "Xà phòng."
+      ]
     },
     {
       "questionId": "a1-q062",
@@ -1055,7 +1787,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Cover your mouth and nose.”.",
-      "explanationVi": "Che miệng và mũi giúp hạn chế giọt bắn lan ra."
+      "explanationVi": "Che miệng và mũi giúp hạn chế giọt bắn lan ra.",
+      "optionIpa": [
+        "/ʃaʊt æt ə frɛnd/",
+        "/ˈkʌvər jʊr maʊθ ænd noʊz/",
+        "/tʌtʃ ˈɛvriˌwʌnz fuːd/",
+        "/rʌn ˈɪntuː ðə roʊd/"
+      ],
+      "optionTranslationsVi": [
+        "Quát một người bạn.",
+        "Che miệng và mũi.",
+        "Chạm vào thức ăn của mọi người.",
+        "Chạy ra đường."
+      ]
     },
     {
       "questionId": "a1-q063",
@@ -1071,7 +1815,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “A teacher or school nurse”.",
-      "explanationVi": "Giáo viên hoặc y tá trường có thể giúp bạn được chăm sóc."
+      "explanationVi": "Giáo viên hoặc y tá trường có thể giúp bạn được chăm sóc.",
+      "optionIpa": [
+        "/ə ʃɑp ˈwɪndoʊ/",
+        "/ə tɔɪ/",
+        "/ə ˈtiːtʃər ɔr skuːl nɜrs/",
+        "/ə bʌs stɑp/"
+      ],
+      "optionTranslationsVi": [
+        "Một cửa sổ cửa hàng.",
+        "Một món đồ chơi.",
+        "Một giáo viên hoặc y tá trường học.",
+        "Một trạm xe buýt."
+      ]
     },
     {
       "questionId": "a1-q064",
@@ -1087,7 +1843,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Take a walk.”.",
-      "explanationVi": "Đi bộ là cách vận động đơn giản."
+      "explanationVi": "Đi bộ là cách vận động đơn giản.",
+      "optionIpa": [
+        "/sɪt ɔl deɪ wɪˈðaʊt ˈmuːvɪŋ/",
+        "/skɪp ˈɛvri miːl/",
+        "/steɪ əˈweɪk ɔl naɪt/",
+        "/teɪk ə wɔk/"
+      ],
+      "optionTranslationsVi": [
+        "Ngồi yên cả ngày không cử động.",
+        "Bỏ qua mọi bữa ăn.",
+        "Thức suốt đêm.",
+        "Đi dạo."
+      ]
     },
     {
       "questionId": "a1-q065",
@@ -1103,7 +1871,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “A helmet”.",
-      "explanationVi": "Mũ bảo hiểm giúp bảo vệ đầu khi đi xe đạp."
+      "explanationVi": "Mũ bảo hiểm giúp bảo vệ đầu khi đi xe đạp.",
+      "optionIpa": [
+        "/ə ˈhɛlmət/",
+        "/ə skɑrf/",
+        "/ə spuːn/",
+        "/ə ˈnoʊtˌbʊk/"
+      ],
+      "optionTranslationsVi": [
+        "Một chiếc mũ bảo hiểm.",
+        "Một chiếc khăn quàng.",
+        "Một cái thìa.",
+        "Một quyển sổ."
+      ]
     },
     {
       "questionId": "a1-q066",
@@ -1119,7 +1899,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Winter”.",
-      "explanationVi": "Winter (mùa đông) thường là mùa lạnh nhất."
+      "explanationVi": "Winter (mùa đông) thường là mùa lạnh nhất.",
+      "optionIpa": [
+        "/ˈsʌmər/",
+        "/ˈwɪntər/",
+        "/sprɪŋ/",
+        "/ˈɔtəm/"
+      ],
+      "optionTranslationsVi": [
+        "Mùa hè.",
+        "Mùa đông.",
+        "Mùa xuân.",
+        "Mùa thu."
+      ]
     },
     {
       "questionId": "a1-q067",
@@ -1135,7 +1927,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “In water”.",
-      "explanationVi": "Cá sống dưới nước."
+      "explanationVi": "Cá sống dưới nước.",
+      "optionIpa": [
+        "/ɪn ə triː/",
+        "/ɑn ə ruːf/",
+        "/ɪn ˈwɔtər/",
+        "/ɪn ə ˈklæsˌruːm/"
+      ],
+      "optionTranslationsVi": [
+        "Trên cây.",
+        "Trên mái nhà.",
+        "Trong nước.",
+        "Trong lớp học."
+      ]
     },
     {
       "questionId": "a1-q068",
@@ -1151,7 +1955,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Honey”.",
-      "explanationVi": "Ong tạo ra mật ong."
+      "explanationVi": "Ong tạo ra mật ong.",
+      "optionIpa": [
+        "/ˈpeɪpər/",
+        "/mɪlk/",
+        "/ɡlæs/",
+        "/ˈhʌni/"
+      ],
+      "optionTranslationsVi": [
+        "Giấy.",
+        "Sữa.",
+        "Thủy tinh.",
+        "Mật ong."
+      ]
     },
     {
       "questionId": "a1-q069",
@@ -1167,7 +1983,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “It is raining.”.",
-      "explanationVi": "Mưa là nước rơi từ mây xuống."
+      "explanationVi": "Mưa là nước rơi từ mây xuống.",
+      "optionIpa": [
+        "/ɪt ɪz ˈreɪnɪŋ/",
+        "/ɪt ɪz ˈsnoʊɪŋ ɪnˈdɔrz/",
+        "/ɪt ɪz ˈwɪndi ˈʌndərˌɡraʊnd/",
+        "/ɪt ɪz ˈsʌni æt naɪt/"
+      ],
+      "optionTranslationsVi": [
+        "Trời đang mưa.",
+        "Tuyết đang rơi trong nhà.",
+        "Dưới lòng đất đang có gió.",
+        "Ban đêm trời nắng."
+      ]
     },
     {
       "questionId": "a1-q070",
@@ -1183,7 +2011,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “A bird”.",
-      "explanationVi": "Chim có lông vũ và nhiều loài chim biết bay."
+      "explanationVi": "Chim có lông vũ và nhiều loài chim biết bay.",
+      "optionIpa": [
+        "/ə fɪʃ/",
+        "/ə bɜrd/",
+        "/ə kaʊ/",
+        "/ə ˈræbət/"
+      ],
+      "optionTranslationsVi": [
+        "Một con cá.",
+        "Một con chim.",
+        "Một con bò.",
+        "Một con thỏ."
+      ]
     },
     {
       "questionId": "a1-q071",
@@ -1199,7 +2039,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “An ocean”.",
-      "explanationVi": "Đại dương là vùng nước mặn rất rộng."
+      "explanationVi": "Đại dương là vùng nước mặn rất rộng.",
+      "optionIpa": [
+        "/ə hɪl/",
+        "/ə ˈfɔrəst/",
+        "/ən ˈoʊʃən/",
+        "/ə striːt/"
+      ],
+      "optionTranslationsVi": [
+        "Một ngọn đồi.",
+        "Một khu rừng.",
+        "Một đại dương.",
+        "Một con đường."
+      ]
     },
     {
       "questionId": "a1-q072",
@@ -1215,7 +2067,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “The sun”.",
-      "explanationVi": "Mặt trời chiếu sáng Trái Đất vào ban ngày."
+      "explanationVi": "Mặt trời chiếu sáng Trái Đất vào ban ngày.",
+      "optionIpa": [
+        "/ə ʃuː/",
+        "/ə spuːn/",
+        "/ə ˈpɪloʊ/",
+        "/ðə sʌn/"
+      ],
+      "optionTranslationsVi": [
+        "Một chiếc giày.",
+        "Một cái thìa.",
+        "Một cái gối.",
+        "Mặt trời."
+      ]
     },
     {
       "questionId": "a1-q073",
@@ -1231,7 +2095,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “A clean paper box”.",
-      "explanationVi": "Hộp giấy sạch có thể bỏ vào thùng tái chế giấy."
+      "explanationVi": "Hộp giấy sạch có thể bỏ vào thùng tái chế giấy.",
+      "optionIpa": [
+        "/ə kliːn ˈpeɪpər bɑks/",
+        "/frɛʃ suːp/",
+        "/ə wɛt ˈtaʊəl/",
+        "/ə ɡlæs kʌp/"
+      ],
+      "optionTranslationsVi": [
+        "Một chiếc hộp giấy sạch.",
+        "Súp mới nấu.",
+        "Một chiếc khăn ướt.",
+        "Một chiếc cốc thủy tinh."
+      ]
     },
     {
       "questionId": "a1-q074",
@@ -1247,7 +2123,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “A seed”.",
-      "explanationVi": "Hạt giống có thể nảy mầm và phát triển thành cây."
+      "explanationVi": "Hạt giống có thể nảy mầm và phát triển thành cây.",
+      "optionIpa": [
+        "/ə stoʊn/",
+        "/ə siːd/",
+        "/ə ˈplæstɪk bæɡ/",
+        "/ə spuːn/"
+      ],
+      "optionTranslationsVi": [
+        "Một hòn đá.",
+        "Một hạt giống.",
+        "Một chiếc túi nhựa.",
+        "Một cái thìa."
+      ]
     },
     {
       "questionId": "a1-q075",
@@ -1263,7 +2151,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “A mail carrier”.",
-      "explanationVi": "Nhân viên đưa thư chuyển thư và bưu kiện."
+      "explanationVi": "Nhân viên đưa thư chuyển thư và bưu kiện.",
+      "optionIpa": [
+        "/ə ˈdɛntɪst/",
+        "/ə kʊk/",
+        "/ə meɪl ˈkæriər/",
+        "/ə ˈpaɪlət/"
+      ],
+      "optionTranslationsVi": [
+        "Một nha sĩ.",
+        "Một đầu bếp.",
+        "Một nhân viên đưa thư.",
+        "Một phi công."
+      ]
     },
     {
       "questionId": "a1-q076",
@@ -1279,7 +2179,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “A chef”.",
-      "explanationVi": "Đầu bếp chuẩn bị món ăn trong nhà hàng."
+      "explanationVi": "Đầu bếp chuẩn bị món ăn trong nhà hàng.",
+      "optionIpa": [
+        "/ə ˈfɑrmər/",
+        "/ə nɜrs/",
+        "/ə ˈdraɪvər/",
+        "/ə ʃɛf/"
+      ],
+      "optionTranslationsVi": [
+        "Một nông dân.",
+        "Một y tá.",
+        "Một tài xế.",
+        "Một bếp trưởng."
+      ]
     },
     {
       "questionId": "a1-q077",
@@ -1295,7 +2207,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “A firefighter”.",
-      "explanationVi": "Lính cứu hỏa giúp dập lửa và giữ an toàn cho mọi người."
+      "explanationVi": "Lính cứu hỏa giúp dập lửa và giữ an toàn cho mọi người.",
+      "optionIpa": [
+        "/ə ˈfaɪərˌfaɪtər/",
+        "/ə ˈpeɪntər/",
+        "/ə ˈsɪŋər/",
+        "/ə laɪˈbrɛriən/"
+      ],
+      "optionTranslationsVi": [
+        "Một lính cứu hỏa.",
+        "Một họa sĩ.",
+        "Một ca sĩ.",
+        "Một thủ thư."
+      ]
     },
     {
       "questionId": "a1-q078",
@@ -1311,7 +2235,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “A farmer”.",
-      "explanationVi": "Nông dân trồng cây và có thể chăm sóc vật nuôi."
+      "explanationVi": "Nông dân trồng cây và có thể chăm sóc vật nuôi.",
+      "optionIpa": [
+        "/ə ˈdɛntɪst/",
+        "/ə ˈfɑrmər/",
+        "/ə ˈpaɪlət/",
+        "/ə ˈteɪlər/"
+      ],
+      "optionTranslationsVi": [
+        "Một nha sĩ.",
+        "Một nông dân.",
+        "Một phi công.",
+        "Một thợ may."
+      ]
     },
     {
       "questionId": "a1-q079",
@@ -1327,7 +2263,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “A hairdresser”.",
-      "explanationVi": "Thợ làm tóc cắt và tạo kiểu tóc."
+      "explanationVi": "Thợ làm tóc cắt và tạo kiểu tóc.",
+      "optionIpa": [
+        "/ə məˈkænɪk/",
+        "/ə ˈtiːtʃər/",
+        "/ə ˈhɛrˌdrɛsər/",
+        "/ə ˈweɪtər/"
+      ],
+      "optionTranslationsVi": [
+        "Một thợ sửa máy.",
+        "Một giáo viên.",
+        "Một thợ làm tóc.",
+        "Một nhân viên phục vụ."
+      ]
     },
     {
       "questionId": "a1-q080",
@@ -1343,7 +2291,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “A mechanic”.",
-      "explanationVi": "Thợ máy sửa ô tô và các loại máy móc."
+      "explanationVi": "Thợ máy sửa ô tô và các loại máy móc.",
+      "optionIpa": [
+        "/ə ˈbeɪkər/",
+        "/ə nɜrs/",
+        "/ə fəˈtɑɡrəfər/",
+        "/ə məˈkænɪk/"
+      ],
+      "optionTranslationsVi": [
+        "Một thợ làm bánh.",
+        "Một y tá.",
+        "Một nhiếp ảnh gia.",
+        "Một thợ sửa máy."
+      ]
     },
     {
       "questionId": "a1-q081",
@@ -1359,7 +2319,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “A waiter”.",
-      "explanationVi": "Nhân viên phục vụ mang món ăn cho khách."
+      "explanationVi": "Nhân viên phục vụ mang món ăn cho khách.",
+      "optionIpa": [
+        "/ə ˈweɪtər/",
+        "/ə ˈfɑrmər/",
+        "/ə ˈdɛntɪst/",
+        "/ə ˈpoʊstˌmæn/"
+      ],
+      "optionTranslationsVi": [
+        "Một nhân viên phục vụ.",
+        "Một nông dân.",
+        "Một nha sĩ.",
+        "Một người đưa thư."
+      ]
     },
     {
       "questionId": "a1-q082",
@@ -1375,7 +2347,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “A teacher”.",
-      "explanationVi": "Giáo viên giúp học sinh học đọc và viết."
+      "explanationVi": "Giáo viên giúp học sinh học đọc và viết.",
+      "optionIpa": [
+        "/ə ˈdraɪvər/",
+        "/ə ˈtiːtʃər/",
+        "/ə kʊk/",
+        "/ə ˈbɪldər/"
+      ],
+      "optionTranslationsVi": [
+        "Một tài xế.",
+        "Một giáo viên.",
+        "Một đầu bếp.",
+        "Một thợ xây."
+      ]
     },
     {
       "questionId": "a1-q083",
@@ -1391,7 +2375,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “A dentist”.",
-      "explanationVi": "Nha sĩ chăm sóc và kiểm tra răng."
+      "explanationVi": "Nha sĩ chăm sóc và kiểm tra răng.",
+      "optionIpa": [
+        "/ə ˈpaɪlət/",
+        "/ə ˈfɑrmər/",
+        "/ə ˈdɛntɪst/",
+        "/ə ˈbeɪkər/"
+      ],
+      "optionTranslationsVi": [
+        "Một phi công.",
+        "Một nông dân.",
+        "Một nha sĩ.",
+        "Một thợ làm bánh."
+      ]
     },
     {
       "questionId": "a1-q084",
@@ -1407,7 +2403,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “A camera”.",
-      "explanationVi": "Camera được dùng để chụp ảnh."
+      "explanationVi": "Camera được dùng để chụp ảnh.",
+      "optionIpa": [
+        "/ə ˈpɪloʊ/",
+        "/ə pleɪt/",
+        "/ə ʃuː/",
+        "/ə ˈkæmərə/"
+      ],
+      "optionTranslationsVi": [
+        "Một cái gối.",
+        "Một cái đĩa.",
+        "Một chiếc giày.",
+        "Một chiếc máy ảnh."
+      ]
     },
     {
       "questionId": "a1-q085",
@@ -1423,7 +2431,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “A keyboard”.",
-      "explanationVi": "Bạn gõ chữ bằng bàn phím."
+      "explanationVi": "Bạn gõ chữ bằng bàn phím.",
+      "optionIpa": [
+        "/ə ˈkiːˌbɔrd/",
+        "/ə fɔrk/",
+        "/ə ˈtaʊəl/",
+        "/ə bɔl/"
+      ],
+      "optionTranslationsVi": [
+        "Một bàn phím.",
+        "Một cái nĩa.",
+        "Một chiếc khăn.",
+        "Một quả bóng."
+      ]
     },
     {
       "questionId": "a1-q086",
@@ -1439,7 +2459,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Headphones”.",
-      "explanationVi": "Tai nghe giúp bạn nghe mà không phát âm thanh ra ngoài."
+      "explanationVi": "Tai nghe giúp bạn nghe mà không phát âm thanh ra ngoài.",
+      "optionIpa": [
+        "/ə ˈruːlər/",
+        "/ˈhɛdˌfoʊnz/",
+        "/ə kʌp/",
+        "/ə ˈblæŋkət/"
+      ],
+      "optionTranslationsVi": [
+        "Một cây thước.",
+        "Tai nghe.",
+        "Một cái cốc.",
+        "Một chiếc chăn."
+      ]
     },
     {
       "questionId": "a1-q087",
@@ -1455,7 +2487,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “A link”.",
-      "explanationVi": "Liên kết có thể đưa bạn đến một trang khác."
+      "explanationVi": "Liên kết có thể đưa bạn đến một trang khác.",
+      "optionIpa": [
+        "/ə ˈsændwɪtʃ/",
+        "/ə ʃuː/",
+        "/ə lɪŋk/",
+        "/ə ˈkɜrtən/"
+      ],
+      "optionTranslationsVi": [
+        "Một chiếc bánh mì kẹp.",
+        "Một chiếc giày.",
+        "Một đường liên kết.",
+        "Một tấm rèm."
+      ]
     },
     {
       "questionId": "a1-q088",
@@ -1471,7 +2515,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “A smartphone”.",
-      "explanationVi": "Điện thoại thông minh có thể gọi điện và hiển thị bản đồ."
+      "explanationVi": "Điện thoại thông minh có thể gọi điện và hiển thị bản đồ.",
+      "optionIpa": [
+        "/ə ˈtoʊstər/",
+        "/ə ˈnoʊtˌbʊk/",
+        "/ə læmp/",
+        "/ə ˈsmɑrtˌfoʊn/"
+      ],
+      "optionTranslationsVi": [
+        "Một chiếc máy nướng bánh mì.",
+        "Một quyển sổ.",
+        "Một chiếc đèn.",
+        "Một chiếc điện thoại thông minh."
+      ]
     },
     {
       "questionId": "a1-q089",
@@ -1487,7 +2543,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Keep it private.”.",
-      "explanationVi": "Mật khẩu nên được giữ riêng tư để bảo vệ tài khoản."
+      "explanationVi": "Mật khẩu nên được giữ riêng tư để bảo vệ tài khoản.",
+      "optionIpa": [
+        "/kiːp ɪt ˈpraɪvət/",
+        "/raɪt ɪt ɑn ə ˈpʌblɪk wɔl/",
+        "/tɛl ˈɛvriˌwʌn ˈɑnˌlaɪn/",
+        "/pʊt ɪt ɑn ə bʌs siːt/"
+      ],
+      "optionTranslationsVi": [
+        "Giữ riêng tư.",
+        "Viết nó lên một bức tường công cộng.",
+        "Kể cho mọi người trên mạng.",
+        "Đặt nó lên ghế xe buýt."
+      ]
     },
     {
       "questionId": "a1-q090",
@@ -1503,7 +2571,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “The power button”.",
-      "explanationVi": "Nút nguồn dùng để bật hoặc tắt nhiều thiết bị."
+      "explanationVi": "Nút nguồn dùng để bật hoặc tắt nhiều thiết bị.",
+      "optionIpa": [
+        "/ðə lʌntʃ ˈbʌtən/",
+        "/ðə ˈpaʊər ˈbʌtən/",
+        "/ðə ˈpeɪpər ˈbʌtən/",
+        "/ðə ʃuː ˈbʌtən/"
+      ],
+      "optionTranslationsVi": [
+        "Nút bữa trưa.",
+        "Nút nguồn.",
+        "Nút giấy.",
+        "Nút giày."
+      ]
     },
     {
       "questionId": "a1-q091",
@@ -1519,7 +2599,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “A storage drive”.",
-      "explanationVi": "Ổ lưu trữ có thể giữ các tệp kỹ thuật số."
+      "explanationVi": "Ổ lưu trữ có thể giữ các tệp kỹ thuật số.",
+      "optionIpa": [
+        "/ə spuːn/",
+        "/ə hæt/",
+        "/ə ˈstɔrɪdʒ draɪv/",
+        "/ə pleɪt/"
+      ],
+      "optionTranslationsVi": [
+        "Một cái thìa.",
+        "Một chiếc mũ.",
+        "Một ổ lưu trữ.",
+        "Một cái đĩa."
+      ]
     },
     {
       "questionId": "a1-q092",
@@ -1535,7 +2627,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “A printer”.",
-      "explanationVi": "Máy in đưa chữ và hình ảnh lên giấy."
+      "explanationVi": "Máy in đưa chữ và hình ảnh lên giấy.",
+      "optionIpa": [
+        "/ə frɪdʒ/",
+        "/ə fæn/",
+        "/ə klɑk/",
+        "/ə ˈprɪntər/"
+      ],
+      "optionTranslationsVi": [
+        "Một cái tủ lạnh.",
+        "Một cái quạt.",
+        "Một chiếc đồng hồ.",
+        "Một chiếc máy in."
+      ]
     },
     {
       "questionId": "a1-q093",
@@ -1551,7 +2655,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Thank you.”.",
-      "explanationVi": "“Thank you” là cách lịch sự để bày tỏ sự cảm kích."
+      "explanationVi": "“Thank you” là cách lịch sự để bày tỏ sự cảm kích.",
+      "optionIpa": [
+        "/θæŋk juː/",
+        "/tɜrn raɪt/",
+        "/aɪ æm koʊld/",
+        "/wɛr ɪz ðə bʌs/"
+      ],
+      "optionTranslationsVi": [
+        "Cảm ơn.",
+        "Rẽ phải.",
+        "Tôi thấy lạnh.",
+        "Xe buýt ở đâu?"
+      ]
     },
     {
       "questionId": "a1-q094",
@@ -1567,7 +2683,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Happy Birthday”.",
-      "explanationVi": "Mọi người thường hát “Happy Birthday” trong tiệc sinh nhật."
+      "explanationVi": "Mọi người thường hát “Happy Birthday” trong tiệc sinh nhật.",
+      "optionIpa": [
+        "/ðə ˈwɛðər rɪˌpɔrt/",
+        "/ˈhæpi ˈbɜrθˌdeɪ/",
+        "/ə ˈʃɑpɪŋ lɪst/",
+        "/ə ˈklæsˌruːm ruːl/"
+      ],
+      "optionTranslationsVi": [
+        "Bản tin thời tiết.",
+        "Chúc mừng sinh nhật.",
+        "Một danh sách mua sắm.",
+        "Một nội quy lớp học."
+      ]
     },
     {
       "questionId": "a1-q095",
@@ -1583,7 +2711,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “A card”.",
-      "explanationVi": "Thiệp chúc mừng là món quà phổ biến vào ngày lễ."
+      "explanationVi": "Thiệp chúc mừng là món quà phổ biến vào ngày lễ.",
+      "optionIpa": [
+        "/ə ˈtræfɪk laɪt/",
+        "/ə skuːl dɛsk/",
+        "/ə kɑrd/",
+        "/ə bʌs ˈtɪkət ˈoʊnli/"
+      ],
+      "optionTranslationsVi": [
+        "Một đèn giao thông.",
+        "Một bàn học.",
+        "Một tấm thiệp.",
+        "Chỉ một vé xe buýt."
+      ]
     },
     {
       "questionId": "a1-q096",
@@ -1599,7 +2739,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Greet them politely.”.",
-      "explanationVi": "Lời chào lịch sự thể hiện sự tôn trọng."
+      "explanationVi": "Lời chào lịch sự thể hiện sự tôn trọng.",
+      "optionIpa": [
+        "/pʊʃ pæst ðɛm/",
+        "/ʃaʊt æt ðɛm/",
+        "/teɪk ðɛr θɪŋz/",
+        "/ɡriːt ðɛm pəˈlaɪtli/"
+      ],
+      "optionTranslationsVi": [
+        "Xô chen qua họ.",
+        "Quát họ.",
+        "Lấy đồ của họ.",
+        "Lịch sự chào họ."
+      ]
     },
     {
       "questionId": "a1-q097",
@@ -1615,7 +2767,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “A special meal”.",
-      "explanationVi": "Gia đình thường cùng ăn một bữa đặc biệt trong dịp sum họp."
+      "explanationVi": "Gia đình thường cùng ăn một bữa đặc biệt trong dịp sum họp.",
+      "optionIpa": [
+        "/ə ˈspɛʃəl miːl/",
+        "/ə ˈnoʊtˌbʊk/",
+        "/ə pɛr əv ʃuːz/",
+        "/ə bʌs mæp/"
+      ],
+      "optionTranslationsVi": [
+        "Một bữa ăn đặc biệt.",
+        "Một quyển sổ.",
+        "Một đôi giày.",
+        "Một bản đồ xe buýt."
+      ]
     },
     {
       "questionId": "a1-q098",
@@ -1631,7 +2795,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Watching a parade”.",
-      "explanationVi": "Mọi người có thể xem diễu hành trong lễ hội."
+      "explanationVi": "Mọi người có thể xem diễu hành trong lễ hội.",
+      "optionIpa": [
+        "/ˈteɪkɪŋ ə ˈspɛlɪŋ tɛst/",
+        "/ˈwɑtʃɪŋ ə pəˈreɪd/",
+        "/ˈkliːnɪŋ ə ˈklæsˌruːm əˈloʊn/",
+        "/ˈweɪtɪŋ fər ə ˈdɛntɪst/"
+      ],
+      "optionTranslationsVi": [
+        "Làm bài kiểm tra chính tả.",
+        "Xem một cuộc diễu hành.",
+        "Tự dọn dẹp lớp học.",
+        "Chờ nha sĩ."
+      ]
     },
     {
       "questionId": "a1-q099",
@@ -1647,7 +2823,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “Have a wonderful holiday!”.",
-      "explanationVi": "Đây là lời chúc thân thiện vào ngày lễ."
+      "explanationVi": "Đây là lời chúc thân thiện vào ngày lễ.",
+      "optionIpa": [
+        "/kloʊz ðə bluː dɔr/",
+        "/aɪ lɔst maɪ ˈpɛnsəl/",
+        "/hæv ə ˈwʌndərfəl ˈhɑləˌdeɪ/",
+        "/ðə suːp ɪz ɑn ðə ˈteɪbəl/"
+      ],
+      "optionTranslationsVi": [
+        "Đóng cánh cửa màu xanh.",
+        "Tôi làm mất bút chì.",
+        "Chúc bạn có kỳ nghỉ tuyệt vời!",
+        "Món súp ở trên bàn."
+      ]
     },
     {
       "questionId": "a1-q100",
@@ -1663,7 +2851,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Say hello to the family.”.",
-      "explanationVi": "Chào hỏi gia đình là phép lịch sự khi đến thăm nhà."
+      "explanationVi": "Chào hỏi gia đình là phép lịch sự khi đến thăm nhà.",
+      "optionIpa": [
+        "/muːv ɔl ðə ˈfɜrnɪtʃər/",
+        "/tɜrn ɔf ˈɛvri laɪt/",
+        "/teɪk fuːd wɪˈðaʊt ˈæskɪŋ/",
+        "/seɪ həˈloʊ tə ðə ˈfæməli/"
+      ],
+      "optionTranslationsVi": [
+        "Di chuyển toàn bộ đồ đạc.",
+        "Tắt hết đèn.",
+        "Lấy thức ăn mà không hỏi.",
+        "Chào gia đình."
+      ]
     },
     {
       "questionId": "a1-q101",
@@ -1679,7 +2879,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Look at the speaker.”.",
-      "explanationVi": "Nhìn về phía người nói thể hiện sự chú ý."
+      "explanationVi": "Nhìn về phía người nói thể hiện sự chú ý.",
+      "optionIpa": [
+        "/lʊk æt ðə ˈspiːkər/",
+        "/tɔk ˈlaʊdli ˈoʊvər ðɛm/",
+        "/wɔk əˈweɪ ænd ʃaʊt/",
+        "/pleɪ ˈmjuːzɪk ɪn ðə ruːm/"
+      ],
+      "optionTranslationsVi": [
+        "Nhìn người đang nói.",
+        "Nói át họ thật to.",
+        "Bỏ đi và la hét.",
+        "Mở nhạc trong phòng."
+      ]
     },
     {
       "questionId": "a1-q102",
@@ -1695,7 +2907,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Get out of bed.”.",
-      "explanationVi": "Mọi người thường ra khỏi giường sau khi thức dậy."
+      "explanationVi": "Mọi người thường ra khỏi giường sau khi thức dậy.",
+      "optionIpa": [
+        "/ɡoʊ tə sliːp fər ðə naɪt/",
+        "/ɡɛt aʊt əv bɛd/",
+        "/kloʊz ðə skuːl/",
+        "/iːt ˈdɪnər æt ˈmɪdˌnaɪt/"
+      ],
+      "optionTranslationsVi": [
+        "Đi ngủ qua đêm.",
+        "Ra khỏi giường.",
+        "Đóng cửa trường.",
+        "Ăn tối lúc nửa đêm."
+      ]
     },
     {
       "questionId": "a1-q103",
@@ -1711,7 +2935,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “Brush your teeth.”.",
-      "explanationVi": "Nhiều người đánh răng trước khi đi ngủ."
+      "explanationVi": "Nhiều người đánh răng trước khi đi ngủ.",
+      "optionIpa": [
+        "/iːt ˈbrɛkfəst/",
+        "/ɡoʊ tə skuːl/",
+        "/brʌʃ jʊr tiːθ/",
+        "/ˈoʊpən ðə ʃɑp/"
+      ],
+      "optionTranslationsVi": [
+        "Ăn sáng.",
+        "Đi học.",
+        "Đánh răng.",
+        "Mở cửa hàng."
+      ]
     },
     {
       "questionId": "a1-q104",
@@ -1727,7 +2963,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “morning”.",
-      "explanationVi": "7 giờ sáng là buổi sáng."
+      "explanationVi": "7 giờ sáng là buổi sáng.",
+      "optionIpa": [
+        "/ˈmɪdˌnaɪt/",
+        "/ˈiːvnɪŋ/",
+        "/leɪt naɪt/",
+        "/ˈmɔrnɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Nửa đêm.",
+        "Buổi tối.",
+        "Đêm khuya.",
+        "Buổi sáng."
+      ]
     },
     {
       "questionId": "a1-q105",
@@ -1743,7 +2991,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “A warm coat”.",
-      "explanationVi": "Áo khoác ấm giúp giữ ấm khi trời lạnh."
+      "explanationVi": "Áo khoác ấm giúp giữ ấm khi trời lạnh.",
+      "optionIpa": [
+        "/ə wɔrm koʊt/",
+        "/ə ˈswɪmˌsuːt/",
+        "/ˈsændəlz ˈoʊnli/",
+        "/ə ˈpeɪpər hæt/"
+      ],
+      "optionTranslationsVi": [
+        "Một chiếc áo khoác ấm.",
+        "Một bộ đồ bơi.",
+        "Chỉ có dép xăng-đan.",
+        "Một chiếc mũ giấy."
+      ]
     },
     {
       "questionId": "a1-q106",
@@ -1759,7 +3019,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Eat lunch.”.",
-      "explanationVi": "Mọi người ăn trưa khi đói vào giờ ăn trưa."
+      "explanationVi": "Mọi người ăn trưa khi đói vào giờ ăn trưa.",
+      "optionIpa": [
+        "/teɪk ə ˈʃaʊər/",
+        "/iːt lʌntʃ/",
+        "/ɡoʊ tə bɛd/",
+        "/riːd ðə bʌs stɑp/"
+      ],
+      "optionTranslationsVi": [
+        "Tắm vòi sen.",
+        "Ăn trưa.",
+        "Đi ngủ.",
+        "Đọc trạm xe buýt."
+      ]
     },
     {
       "questionId": "a1-q107",
@@ -1775,7 +3047,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “A clock”.",
-      "explanationVi": "Đồng hồ cho biết thời gian."
+      "explanationVi": "Đồng hồ cho biết thời gian.",
+      "optionIpa": [
+        "/ə ˈpɪloʊ/",
+        "/ə pleɪt/",
+        "/ə klɑk/",
+        "/ə ʃuː/"
+      ],
+      "optionTranslationsVi": [
+        "Một cái gối.",
+        "Một cái đĩa.",
+        "Một chiếc đồng hồ.",
+        "Một chiếc giày."
+      ]
     },
     {
       "questionId": "a1-q108",
@@ -1791,7 +3075,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “An umbrella”.",
-      "explanationVi": "Ô giúp bạn không bị ướt khi trời mưa."
+      "explanationVi": "Ô giúp bạn không bị ướt khi trời mưa.",
+      "optionIpa": [
+        "/ə ˈfraɪɪŋ pæn/",
+        "/ə ˈtuːθˌbrʌʃ ˈoʊnli/",
+        "/ə ˈbɜrθˌdeɪ keɪk/",
+        "/ən ʌmˈbrɛlə/"
+      ],
+      "optionTranslationsVi": [
+        "Một cái chảo.",
+        "Chỉ có một bàn chải đánh răng.",
+        "Một chiếc bánh sinh nhật.",
+        "Một chiếc ô."
+      ]
     },
     {
       "questionId": "a1-q109",
@@ -1807,7 +3103,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Clear the table.”.",
-      "explanationVi": "Mọi người có thể dọn bàn sau bữa tối."
+      "explanationVi": "Mọi người có thể dọn bàn sau bữa tối.",
+      "optionIpa": [
+        "/klɪr ðə ˈteɪbəl/",
+        "/weɪk ʌp fər skuːl/",
+        "/baɪ ə ˈmɔrnɪŋ ˈtɪkət/",
+        "/pʊt ɑn ə ˈswɪmˌsuːt tə sliːp/"
+      ],
+      "optionTranslationsVi": [
+        "Dọn bàn ăn.",
+        "Thức dậy để đi học.",
+        "Mua vé buổi sáng.",
+        "Mặc đồ bơi đi ngủ."
+      ]
     },
     {
       "questionId": "a1-q110",
@@ -1823,7 +3131,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Water”.",
-      "explanationVi": "Nước được dùng để rửa mặt."
+      "explanationVi": "Nước được dùng để rửa mặt.",
+      "optionIpa": [
+        "/ə ˈnoʊtˌbʊk/",
+        "/ˈwɔtər/",
+        "/ə ʃuː/",
+        "/ə ˈpɛnsəl/"
+      ],
+      "optionTranslationsVi": [
+        "Một quyển sổ.",
+        "Nước.",
+        "Một chiếc giày.",
+        "Một cây bút chì."
+      ]
     }
   ]
 }
