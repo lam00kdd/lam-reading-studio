@@ -1,0 +1,229 @@
+{
+  "writingSchemaVersion": "1.0.0",
+  "pack": {
+    "packId": "en-cefr-a1-writing-core",
+    "packVersion": "1.0.0",
+    "title": "English CEFR A1 · Core Writing",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languageId": "en",
+  "supportLanguageId": "vi",
+  "framework": {
+    "frameworkId": "CEFR",
+    "levelId": "A1",
+    "label": "CEFR · A1"
+  },
+  "categories": [
+    {
+      "id": "personal",
+      "name": "About me & people"
+    },
+    {
+      "id": "school",
+      "name": "School life"
+    },
+    {
+      "id": "food",
+      "name": "Food & shopping"
+    },
+    {
+      "id": "places",
+      "name": "Places around me"
+    },
+    {
+      "id": "plans",
+      "name": "Plans & daily life"
+    },
+    {
+      "id": "community",
+      "name": "People & community"
+    }
+  ],
+  "tasks": [
+    {
+      "taskId": "introduce-yourself",
+      "order": 1,
+      "categoryId": "personal",
+      "title": "Introduce Yourself",
+      "prompt": "Write a short introduction for a new classmate.",
+      "steps": "Include your name, age, home, and one thing you like.",
+      "supportVi": "Xin chào bạn cùng lớp mới. Hãy giới thiệu bản thân.",
+      "modelAnswer": "My name is Alex. I am ten years old. I live in a small town. I like drawing and playing football.",
+      "checklist": [
+        "I wrote at least three clear sentences.",
+        "I used capital letters and full stops."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "my-family",
+      "order": 2,
+      "categoryId": "personal",
+      "title": "My Family",
+      "prompt": "Describe the people in your family.",
+      "steps": "Name two or three family members and say what one person likes.",
+      "supportVi": "Viết về gia đình và sở thích của một người thân.",
+      "modelAnswer": "There are four people in my family. I live with my parents and my sister. My sister likes music. We eat dinner together every evening.",
+      "checklist": [
+        "I named family members.",
+        "I wrote one detail about a person."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "my-friend",
+      "order": 3,
+      "categoryId": "personal",
+      "title": "A Good Friend",
+      "prompt": "Write about a friend and something you do together.",
+      "steps": "Say how you met and describe one shared activity.",
+      "supportVi": "Viết về một người bạn và việc hai bạn thường làm cùng nhau.",
+      "modelAnswer": "My friend is Ben. We are in the same class. After school, we sometimes play basketball. He is kind and funny.",
+      "checklist": [
+        "I described my friend.",
+        "I included an activity we do together."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "my-school-day",
+      "order": 4,
+      "categoryId": "school",
+      "title": "My School Day",
+      "prompt": "Write about a usual day at school.",
+      "steps": "Mention one lesson, one break-time activity, and how you feel.",
+      "supportVi": "Kể về một ngày đi học thường lệ.",
+      "modelAnswer": "I go to school at seven thirty. My favorite lesson is art. At break time, I talk with my friends. I feel happy at school.",
+      "checklist": [
+        "I wrote about a lesson.",
+        "I included an activity during a break."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "my-classroom",
+      "order": 5,
+      "categoryId": "school",
+      "title": "A Classroom I Like",
+      "prompt": "Describe a classroom or study place.",
+      "steps": "Use words for objects and where they are.",
+      "supportVi": "Miêu tả lớp học hoặc nơi em thích học.",
+      "modelAnswer": "My classroom is bright and clean. There are twenty desks. A clock is above the board. I like sitting near the window.",
+      "checklist": [
+        "I described the place.",
+        "I used words to say where things are."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "after-school",
+      "order": 6,
+      "categoryId": "school",
+      "title": "After School",
+      "prompt": "Explain what you do after lessons.",
+      "steps": "Write the activities in order using first, then, and after that.",
+      "supportVi": "Kể các việc em làm sau giờ học theo thứ tự.",
+      "modelAnswer": "First, I walk home with my brother. Then I have a snack. After that, I do my homework. In the evening, I read a story.",
+      "checklist": [
+        "I put my activities in order.",
+        "I used at least two sequence words."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "a-simple-meal",
+      "order": 7,
+      "categoryId": "food",
+      "title": "A Meal I Can Make",
+      "prompt": "Describe a simple snack or meal you can prepare.",
+      "steps": "Name the ingredients and give two or three steps.",
+      "supportVi": "Miêu tả một món ăn đơn giản em có thể tự chuẩn bị.",
+      "modelAnswer": "I can make a banana sandwich. I need bread, a banana, and a little honey. First, I cut the banana. Then I put it on the bread. It is sweet and easy to make.",
+      "checklist": [
+        "I named the ingredients.",
+        "I explained the steps in order."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "at-the-shop",
+      "order": 8,
+      "categoryId": "food",
+      "title": "At the Small Shop",
+      "prompt": "Write a short shopping dialogue.",
+      "steps": "Ask for an item, ask the price, and say thank you.",
+      "supportVi": "Viết hội thoại ngắn khi mua một món đồ ở cửa hàng.",
+      "modelAnswer": "“Hello. Can I have two apples, please?” “Sure. They are one dollar.” “Here you are.” “Thank you. Have a nice day!”",
+      "checklist": [
+        "I wrote both speakers’ words.",
+        "I included a polite request."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "a-place-near-home",
+      "order": 9,
+      "categoryId": "places",
+      "title": "A Place Near My Home",
+      "prompt": "Describe a place near where you live.",
+      "steps": "Say where it is and what people can do there.",
+      "supportVi": "Miêu tả một địa điểm gần nhà.",
+      "modelAnswer": "There is a small park near my home. It is next to the library. Children can play there, and people can walk under the trees. I go there with my dad on Sundays.",
+      "checklist": [
+        "I said where the place is.",
+        "I included something people do there."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "weekend-plan",
+      "order": 10,
+      "categoryId": "plans",
+      "title": "My Weekend Plan",
+      "prompt": "Write about a plan for the weekend.",
+      "steps": "Say when you will do it and who will go with you.",
+      "supportVi": "Viết về một kế hoạch cuối tuần.",
+      "modelAnswer": "On Saturday, I will visit my cousin. We will ride our bikes in the park. My mother will come with us. I hope the weather is sunny.",
+      "checklist": [
+        "I wrote when the plan will happen.",
+        "I named someone who will join me."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "rainy-day",
+      "order": 11,
+      "categoryId": "plans",
+      "title": "A Rainy Day",
+      "prompt": "Write about a rainy day and what you do indoors.",
+      "steps": "Describe the weather and two indoor activities.",
+      "supportVi": "Kể về một ngày mưa và các hoạt động trong nhà.",
+      "modelAnswer": "It is raining today, so I stay at home. I read a comic and build a tower with blocks. My little brother helps me. We have fun while we wait for the rain to stop.",
+      "checklist": [
+        "I described the weather.",
+        "I wrote about two indoor activities."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "a-kind-action",
+      "order": 12,
+      "categoryId": "community",
+      "title": "A Kind Thing I Did",
+      "prompt": "Write about a small helpful action.",
+      "steps": "Say what happened, how you helped, and how it felt.",
+      "supportVi": "Kể về một việc tốt nhỏ em đã làm.",
+      "modelAnswer": "Yesterday, I saw my neighbor carrying a heavy bag. I opened the gate and helped her take it inside. She smiled and said thank you. I felt glad that I could help.",
+      "checklist": [
+        "I explained what happened.",
+        "I wrote how I felt."
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ]
+}
