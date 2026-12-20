@@ -1759,7 +1759,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “Whether the claimed reductions would have occurred without the funding.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Whether the claimed reductions would have occurred without the funding.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Whether the claimed reductions would have occurred without the funding.”.",
+      "optionIpa": [
+        "əˈsum wʌn ɪkˈsɛpʃənəl ɪɡˈzæmpəl ɪˈstæblɪʃɪz ˈtɪpɪkəl pərˈfɔrməns",
+        "ˈwɛðər ðə kleɪmd rɪˈdʌkʃənz wʊd hæv əˈkɝd wɪˈðaʊt ðə ˈfʌndɪŋ",
+        "ˈɑptəˌmaɪz ə ˈvɪzəbəl ˈmɛtrɪk waɪl ˈlivɪŋ ðə ril əbˈdʒɛktɪv ˌʌndɪˈfaɪnd",
+        "trit pɑrˌtɪsəˈpeɪʃən æz kənˈsɛnt wɪˈðaʊt ˈtʃɛkɪŋ ˈæksɛs"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng một ví dụ đặc biệt chứng minh hiệu suất điển hình.",
+        "Liệu mức giảm được tuyên bố có xảy ra nếu không có nguồn tài trợ không?",
+        "Tối ưu hóa chỉ số dễ thấy trong khi chưa xác định mục tiêu thực.",
+        "Coi việc tham gia là sự đồng thuận mà không kiểm tra khả năng tiếp cận."
+      ]
     },
     {
       "questionId": "c2-q062",
@@ -1775,7 +1787,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “A composite index can mask important species-specific losses.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “A composite index can mask important species-specific losses.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “A composite index can mask important species-specific losses.”.",
+      "optionIpa": [
+        "əˈsum wʌn ɪkˈsɛpʃənəl ɪɡˈzæmpəl ɪˈstæblɪʃɪz ˈtɪpɪkəl pərˈfɔrməns",
+        "ˈɑptəˌmaɪz ə ˈvɪzəbəl ˈmɛtrɪk waɪl ˈlivɪŋ ðə ril əbˈdʒɛktɪv ˌʌndɪˈfaɪnd",
+        "ə kəmˈpɑzət ˈɪndɛks kæn mæsk ɪmˈpɔrtənt ˈspisiz spəˈsɪfɪk ˈlɔsɪz",
+        "trit pɑrˌtɪsəˈpeɪʃən æz kənˈsɛnt wɪˈðaʊt ˈtʃɛkɪŋ ˈæksɛs"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng một ví dụ đặc biệt chứng minh hiệu suất điển hình.",
+        "Tối ưu hóa chỉ số dễ thấy trong khi chưa xác định mục tiêu thực.",
+        "Chỉ số tổng hợp có thể che khuất tổn thất quan trọng ở từng loài cụ thể.",
+        "Coi việc tham gia là sự đồng thuận mà không kiểm tra khả năng tiếp cận."
+      ]
     },
     {
       "questionId": "c2-q063",
@@ -1791,7 +1815,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “Both intensity and absolute emissions, with clear system boundaries.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Both intensity and absolute emissions, with clear system boundaries.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Both intensity and absolute emissions, with clear system boundaries.”.",
+      "optionIpa": [
+        "əˈsum wʌn ɪkˈsɛpʃənəl ɪɡˈzæmpəl ɪˈstæblɪʃɪz ˈtɪpɪkəl pərˈfɔrməns",
+        "ˈɑptəˌmaɪz ə ˈvɪzəbəl ˈmɛtrɪk waɪl ˈlivɪŋ ðə ril əbˈdʒɛktɪv ˌʌndɪˈfaɪnd",
+        "trit pɑrˌtɪsəˈpeɪʃən æz kənˈsɛnt wɪˈðaʊt ˈtʃɛkɪŋ ˈæksɛs",
+        "boʊθ ɪnˈtɛnsəti ænd ˈæbsəˌlut ɪˈmɪʃənz wɪð klɪr ˈsɪstəm ˈbaʊndəriz"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng một ví dụ đặc biệt chứng minh hiệu suất điển hình.",
+        "Tối ưu hóa chỉ số dễ thấy trong khi chưa xác định mục tiêu thực.",
+        "Coi việc tham gia là sự đồng thuận mà không kiểm tra khả năng tiếp cận.",
+        "Cả cường độ lẫn tổng phát thải tuyệt đối, với ranh giới hệ thống rõ ràng."
+      ]
     },
     {
       "questionId": "c2-q064",
@@ -1807,7 +1843,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “Who benefits, who bears residual risk, and whether harm has merely shifted.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Who benefits, who bears residual risk, and whether harm has merely shifted.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Who benefits, who bears residual risk, and whether harm has merely shifted.”.",
+      "optionIpa": [
+        "hu ˈbɛnəˌfɪts hu bɛrz rɪˈzɪdʒuəl rɪsk ænd ˈwɛðər hɑrm hæz ˈmɪrli ʃɪftɪd",
+        "ˈɑptəˌmaɪz ə ˈvɪzəbəl ˈmɛtrɪk waɪl ˈlivɪŋ ðə ril əbˈdʒɛktɪv ˌʌndɪˈfaɪnd",
+        "trit pɑrˌtɪsəˈpeɪʃən æz kənˈsɛnt wɪˈðaʊt ˈtʃɛkɪŋ ˈæksɛs",
+        "əˈsum wʌn ɪkˈsɛpʃənəl ɪɡˈzæmpəl ɪˈstæblɪʃɪz ˈtɪpɪkəl pərˈfɔrməns"
+      ],
+      "optionTranslationsVi": [
+        "Ai được lợi, ai chịu rủi ro còn lại và liệu tác hại chỉ bị chuyển đi nơi khác.",
+        "Tối ưu hóa chỉ số dễ thấy trong khi chưa xác định mục tiêu thực.",
+        "Coi việc tham gia là sự đồng thuận mà không kiểm tra khả năng tiếp cận.",
+        "Cho rằng một ví dụ đặc biệt chứng minh hiệu suất điển hình."
+      ]
     },
     {
       "questionId": "c2-q065",
@@ -1823,7 +1871,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “Local ecological context matters; mechanisms and limits should be assessed before replication.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Local ecological context matters; mechanisms and limits should be assessed before replication.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Local ecological context matters; mechanisms and limits should be assessed before replication.”.",
+      "optionIpa": [
+        "ˈɑptəˌmaɪz ə ˈvɪzəbəl ˈmɛtrɪk waɪl ˈlivɪŋ ðə ril əbˈdʒɛktɪv ˌʌndɪˈfaɪnd",
+        "ˈloʊkəl ˌiːkəˈlɑdʒɪkəl ˈkɑntɛkst ˈmætərz ˈmɛkəˌnɪzəmz ænd ˈlɪməts ʃʊd bi əˈsɛst bɪˈfɔr ˌrɛplɪˈkeɪʃən",
+        "trit pɑrˌtɪsəˈpeɪʃən æz kənˈsɛnt wɪˈðaʊt ˈtʃɛkɪŋ ˈæksɛs",
+        "əˈsum wʌn ɪkˈsɛpʃənəl ɪɡˈzæmpəl ɪˈstæblɪʃɪz ˈtɪpɪkəl pərˈfɔrməns"
+      ],
+      "optionTranslationsVi": [
+        "Tối ưu hóa chỉ số dễ thấy trong khi chưa xác định mục tiêu thực.",
+        "Bối cảnh sinh thái địa phương rất quan trọng; cần đánh giá cơ chế và giới hạn trước khi nhân rộng.",
+        "Coi việc tham gia là sự đồng thuận mà không kiểm tra khả năng tiếp cận.",
+        "Cho rằng một ví dụ đặc biệt chứng minh hiệu suất điển hình."
+      ]
     },
     {
       "questionId": "c2-q066",
@@ -1839,7 +1899,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Collection is not equivalent to successful processing and recovery.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Collection is not equivalent to successful processing and recovery.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Collection is not equivalent to successful processing and recovery.”.",
+      "optionIpa": [
+        "ˈɑptəˌmaɪz ə ˈvɪzəbəl ˈmɛtrɪk waɪl ˈlivɪŋ ðə ril əbˈdʒɛktɪv ˌʌndɪˈfaɪnd",
+        "trit pɑrˌtɪsəˈpeɪʃən æz kənˈsɛnt wɪˈðaʊt ˈtʃɛkɪŋ ˈæksɛs",
+        "kəˈlɛkʃən ɪz nɑt ɪˈkwɪvələnt tə səkˈsɛsfəl ˈprɑsɛsɪŋ ænd rɪˈkʌvəri",
+        "əˈsum wʌn ɪkˈsɛpʃənəl ɪɡˈzæmpəl ɪˈstæblɪʃɪz ˈtɪpɪkəl pərˈfɔrməns"
+      ],
+      "optionTranslationsVi": [
+        "Tối ưu hóa chỉ số dễ thấy trong khi chưa xác định mục tiêu thực.",
+        "Coi việc tham gia là sự đồng thuận mà không kiểm tra khả năng tiếp cận.",
+        "Thu gom không đồng nghĩa với xử lý và thu hồi thành công.",
+        "Cho rằng một ví dụ đặc biệt chứng minh hiệu suất điển hình."
+      ]
     },
     {
       "questionId": "c2-q067",
@@ -1855,7 +1927,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “Compare siting alternatives, cumulative effects, and mitigation with affected communities.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Compare siting alternatives, cumulative effects, and mitigation with affected communities.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Compare siting alternatives, cumulative effects, and mitigation with affected communities.”.",
+      "optionIpa": [
+        "ˈɑptəˌmaɪz ə ˈvɪzəbəl ˈmɛtrɪk waɪl ˈlivɪŋ ðə ril əbˈdʒɛktɪv ˌʌndɪˈfaɪnd",
+        "trit pɑrˌtɪsəˈpeɪʃən æz kənˈsɛnt wɪˈðaʊt ˈtʃɛkɪŋ ˈæksɛs",
+        "əˈsum wʌn ɪkˈsɛpʃənəl ɪɡˈzæmpəl ɪˈstæblɪʃɪz ˈtɪpɪkəl pərˈfɔrməns",
+        "kəmˈpɛr ˈsaɪtɪŋ ɔlˈtɝnətɪvz ˈkjumjələtɪv ɪˈfɛkts ænd ˌmɪtəˈɡeɪʃən wɪð əˈfɛktɪd kəˈmjunətiz"
+      ],
+      "optionTranslationsVi": [
+        "Tối ưu hóa chỉ số dễ thấy trong khi chưa xác định mục tiêu thực.",
+        "Coi việc tham gia là sự đồng thuận mà không kiểm tra khả năng tiếp cận.",
+        "Cho rằng một ví dụ đặc biệt chứng minh hiệu suất điển hình.",
+        "So sánh các phương án địa điểm, tác động cộng dồn và biện pháp giảm thiểu cùng cộng đồng chịu ảnh hưởng."
+      ]
     },
     {
       "questionId": "c2-q068",
@@ -1871,7 +1955,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “Plausible ranges and decisions that remain robust across scenarios.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Plausible ranges and decisions that remain robust across scenarios.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Plausible ranges and decisions that remain robust across scenarios.”.",
+      "optionIpa": [
+        "ˈplɔzəbəl reɪndʒɪz ænd dɪˈsɪʒənz ðæt rɪˈmeɪn roʊˈbʌst əˈkrɔs səˈnɛrioʊz",
+        "trit pɑrˌtɪsəˈpeɪʃən æz kənˈsɛnt wɪˈðaʊt ˈtʃɛkɪŋ ˈæksɛs",
+        "əˈsum wʌn ɪkˈsɛpʃənəl ɪɡˈzæmpəl ɪˈstæblɪʃɪz ˈtɪpɪkəl pərˈfɔrməns",
+        "ˈɑptəˌmaɪz ə ˈvɪzəbəl ˈmɛtrɪk waɪl ˈlivɪŋ ðə ril əbˈdʒɛktɪv ˌʌndɪˈfaɪnd"
+      ],
+      "optionTranslationsVi": [
+        "Các khoảng ước lượng hợp lý và quyết định vẫn vững qua nhiều kịch bản.",
+        "Coi việc tham gia là sự đồng thuận mà không kiểm tra khả năng tiếp cận.",
+        "Cho rằng một ví dụ đặc biệt chứng minh hiệu suất điển hình.",
+        "Tối ưu hóa chỉ số dễ thấy trong khi chưa xác định mục tiêu thực."
+      ]
     },
     {
       "questionId": "c2-q069",
@@ -1887,7 +1983,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “The claim’s boundary is narrow and should be stated explicitly.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “The claim’s boundary is narrow and should be stated explicitly.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “The claim’s boundary is narrow and should be stated explicitly.”.",
+      "optionIpa": [
+        "trit pɑrˌtɪsəˈpeɪʃən æz kənˈsɛnt wɪˈðaʊt ˈtʃɛkɪŋ ˈæksɛs",
+        "ðə kleɪmz ˈbaʊndəri ɪz nɛroʊ ænd ʃʊd bi ˈsteɪtɪd ɪkˈsplɪsɪtli",
+        "əˈsum wʌn ɪkˈsɛpʃənəl ɪɡˈzæmpəl ɪˈstæblɪʃɪz ˈtɪpɪkəl pərˈfɔrməns",
+        "ˈɑptəˌmaɪz ə ˈvɪzəbəl ˈmɛtrɪk waɪl ˈlivɪŋ ðə ril əbˈdʒɛktɪv ˌʌndɪˈfaɪnd"
+      ],
+      "optionTranslationsVi": [
+        "Coi việc tham gia là sự đồng thuận mà không kiểm tra khả năng tiếp cận.",
+        "Ranh giới của tuyên bố còn hẹp và cần được nêu rõ.",
+        "Cho rằng một ví dụ đặc biệt chứng minh hiệu suất điển hình.",
+        "Tối ưu hóa chỉ số dễ thấy trong khi chưa xác định mục tiêu thực."
+      ]
     },
     {
       "questionId": "c2-q070",
@@ -1903,7 +2011,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Long-term survival and ecological function rather than initial activity alone.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Long-term survival and ecological function rather than initial activity alone.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Long-term survival and ecological function rather than initial activity alone.”.",
+      "optionIpa": [
+        "trit pɑrˌtɪsəˈpeɪʃən æz kənˈsɛnt wɪˈðaʊt ˈtʃɛkɪŋ ˈæksɛs",
+        "əˈsum wʌn ɪkˈsɛpʃənəl ɪɡˈzæmpəl ɪˈstæblɪʃɪz ˈtɪpɪkəl pərˈfɔrməns",
+        "ˈlɔŋˌtɝm sərˈvaɪvəl ænd ˌiːkəˈlɑdʒɪkəl ˈfʌŋkʃən ˈræðər ðæn ɪˈnɪʃəl ækˈtɪvəti əˈloʊn",
+        "ˈɑptəˌmaɪz ə ˈvɪzəbəl ˈmɛtrɪk waɪl ˈlivɪŋ ðə ril əbˈdʒɛktɪv ˌʌndɪˈfaɪnd"
+      ],
+      "optionTranslationsVi": [
+        "Coi việc tham gia là sự đồng thuận mà không kiểm tra khả năng tiếp cận.",
+        "Cho rằng một ví dụ đặc biệt chứng minh hiệu suất điển hình.",
+        "Khả năng tồn tại dài hạn và chức năng sinh thái, thay vì chỉ hoạt động ban đầu.",
+        "Tối ưu hóa chỉ số dễ thấy trong khi chưa xác định mục tiêu thực."
+      ]
     },
     {
       "questionId": "c2-q071",
