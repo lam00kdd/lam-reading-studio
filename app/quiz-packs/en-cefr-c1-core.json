@@ -1479,7 +1479,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “Ask them to explain the evidence and coordinate, or seek an appropriate second opinion.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Ask them to explain the evidence and coordinate, or seek an appropriate second opinion.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Ask them to explain the evidence and coordinate, or seek an appropriate second opinion.”.",
+      "optionIpa": [
+        "əˈsum wʌn kəˈlɪɡ mʌst bi ˈæktɪŋ dɪsˈɑnəstli",
+        "æsk ðɛm tə ɪkˈspleɪn ði ˈɛvədəns ænd koʊˈɔrdəˌneɪt ɔr sik ən əˈproʊpriət ˈsɛkənd əˈpɪnjən",
+        "stɑp ɔl ˈtritmənt wɪˈðaʊt dɪˈskʌsɪŋ ðə rɪsks",
+        "tʃuz ði ædˈvaɪs ðæt saʊndz ˈsɪmpləst"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng một bác sĩ phải đang hành động thiếu trung thực.",
+        "Đề nghị họ giải thích bằng chứng và phối hợp, hoặc tìm ý kiến chuyên môn thứ hai phù hợp.",
+        "Ngừng mọi điều trị mà không bàn về rủi ro.",
+        "Chọn lời khuyên nghe có vẻ đơn giản nhất."
+      ]
     },
     {
       "questionId": "c1-q052",
@@ -1495,7 +1507,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Treat it as a signal with uncertainty and investigate who may be underrepresented.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Treat it as a signal with uncertainty and investigate who may be underrepresented.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Treat it as a signal with uncertainty and investigate who may be underrepresented.”.",
+      "optionIpa": [
+        "trit ɪt æz ə ˈsɪɡnəl wɪð ʌnˈsɝtənti ænd ɪnˈvɛstəˌɡeɪt hu meɪ bi ˌʌndərˌrɛprɪˈzɛntɪd",
+        "əˈsum ˌnɑn rɪˈspɑndərz hæv noʊ kənˈsɝnz",
+        "prɪˈzɛnt ðə rɪˈzʌlts æz ˌrɛprɪˈzɛntətɪv əv ˈɛvriˌwʌn",
+        "dɪsˈkɑrd ðə ˈsɝveɪ bɪˈkɔz ɪt ɪz nɑt kəmˈplit"
+      ],
+      "optionTranslationsVi": [
+        "Coi đó là tín hiệu còn bất định và tìm hiểu nhóm nào có thể chưa được đại diện đầy đủ.",
+        "Cho rằng người không phản hồi không có mối lo ngại nào.",
+        "Trình bày kết quả như thể đại diện cho tất cả mọi người.",
+        "Bỏ khảo sát vì chưa hoàn chỉnh."
+      ]
     },
     {
       "questionId": "c1-q053",
@@ -1511,7 +1535,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Listen, encourage qualified support, and act if there is an immediate safety risk.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Listen, encourage qualified support, and act if there is an immediate safety risk.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Listen, encourage qualified support, and act if there is an immediate safety risk.”.",
+      "optionIpa": [
+        "ˈprɑmɪs ˈsikrəsi ivən ɪf ðeɪ meɪ bi ɪn ˈdeɪndʒər",
+        "ˌdaɪəɡˈnoʊz ðɛm beɪst ɑn wʌt ju hæv rɛd ˈɑnˌlaɪn",
+        "tɛl ðɛm ðɛr ˈfilɪŋz ɑr ˈsɪmpli ə læk əv ˈdɪsəplɪn",
+        "ˈlɪsən ɪnˈkɝɪdʒ ˈkwɑləˌfaɪd səˈpɔrt ænd ækt ɪf ðɛr ɪz ən ɪˈmidiət ˈseɪfti rɪsk"
+      ],
+      "optionTranslationsVi": [
+        "Hứa giữ bí mật ngay cả khi họ có thể gặp nguy hiểm.",
+        "Tự chẩn đoán họ dựa trên những gì bạn đọc trên mạng.",
+        "Nói cảm xúc của họ chỉ là thiếu kỷ luật.",
+        "Lắng nghe, khuyến khích tìm hỗ trợ chuyên môn và hành động nếu có nguy cơ an toàn trước mắt."
+      ]
     },
     {
       "questionId": "c1-q054",
@@ -1527,7 +1563,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “What the study design, sample, effect size, and broader evidence actually show.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “What the study design, sample, effect size, and broader evidence actually show.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “What the study design, sample, effect size, and broader evidence actually show.”.",
+      "optionIpa": [
+        "haʊ ˈkwɪkli ðə ˈprɑdʌkt kæn bi ˈpɝtʃəst",
+        "ˈwɛðər ðə kleɪm ɪz rɪˈpitɪd baɪ ˈɪnfluənsərz",
+        "wʌt ðə ˈstʌdi dɪˈzaɪn ˈsæmpəl ɪˈfɛkt saɪz ænd ˈbrɔdər ˈɛvədəns ˈæktʃuəli ʃoʊ",
+        "ˈwɛðər ðə ˈhɛdˌlaɪn ˈjuzɪz ən ɪkˌskləˈmeɪʃən mɑrk"
+      ],
+      "optionTranslationsVi": [
+        "Sản phẩm có thể mua nhanh đến mức nào.",
+        "Liệu người có sức ảnh hưởng có lặp lại tuyên bố đó không.",
+        "Thiết kế nghiên cứu, mẫu, cỡ ảnh hưởng và toàn bộ bằng chứng thực sự cho thấy điều gì.",
+        "Tiêu đề có dùng dấu chấm than không."
+      ]
     },
     {
       "questionId": "c1-q055",
@@ -1543,7 +1591,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “Discuss functional needs privately and explore reasonable options through the proper process.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Discuss functional needs privately and explore reasonable options through the proper process.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Discuss functional needs privately and explore reasonable options through the proper process.”.",
+      "optionIpa": [
+        "trit ðə rɪˈkwɛst æz ˈɛvədəns əv pʊr kəˈmɪtmənt",
+        "dɪˈskʌs ˈfʌŋkʃənəl nidz ˈpraɪvətli ænd ɪkˈsplɔr ˈrizənəbəl ˈɑpʃənz θru ðə ˈprɑpər ˈprɑsɛs",
+        "æsk ðɛm tə dɪsˈkloʊz ðɛr fʊl ˈmɛdɪkəl ˈhɪstəri tə ðə tim",
+        "rɪˈdʒɛkt ðə rɪˈkwɛst bɪˈfɔr ˌʌndərˈstændɪŋ ɪts ɪˈfɛkt"
+      ],
+      "optionTranslationsVi": [
+        "Coi yêu cầu là bằng chứng của sự thiếu tận tâm.",
+        "Trao đổi riêng về nhu cầu chức năng và tìm phương án hợp lý qua quy trình phù hợp.",
+        "Yêu cầu họ tiết lộ toàn bộ bệnh sử với nhóm.",
+        "Bác yêu cầu trước khi hiểu tác động của nó."
+      ]
     },
     {
       "questionId": "c1-q056",
@@ -1559,7 +1619,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Start gradually, monitor how you feel, and seek medical advice where appropriate.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Start gradually, monitor how you feel, and seek medical advice where appropriate.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Start gradually, monitor how you feel, and seek medical advice where appropriate.”.",
+      "optionIpa": [
+        "stɑrt ˈɡrædʒuəli ˈmɑnɪtər haʊ ju fil ænd sik ˈmɛdɪkəl ædˈvaɪs wɛr əˈproʊpriət",
+        "bɪˈɡɪn wɪð ˈmæksəməm ɪnˈtɛnsəti ˈɛvri deɪ",
+        "ɪɡˈnɔr peɪn bɪˈkɔz dɪsˈkʌmfərt ˈɔlweɪz ˈsɪɡnəlz ˈprɑɡrɛs",
+        "ˈkɑpi ən ɪˈlit ˈæθlits ˈskɛdʒuəl ɪɡˈzæktli"
+      ],
+      "optionTranslationsVi": [
+        "Bắt đầu từ từ, theo dõi cảm nhận và xin tư vấn y tế khi phù hợp.",
+        "Bắt đầu với cường độ tối đa mỗi ngày.",
+        "Bỏ qua cơn đau vì khó chịu luôn báo hiệu tiến bộ.",
+        "Sao chép chính xác lịch tập của vận động viên đỉnh cao."
+      ]
     },
     {
       "questionId": "c1-q057",
@@ -1575,7 +1647,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Offer flexible times and formats, then evaluate access across groups.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Offer flexible times and formats, then evaluate access across groups.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Offer flexible times and formats, then evaluate access across groups.”.",
+      "optionIpa": [
+        "rɪˈkwaɪər ʃɪft ˈwɝkərz tə əˈtɛnd ˌaʊtˈsaɪd wɝk ˈaʊərz",
+        "kənˈklud ðæt ði ɪkˈsk ludɪd ɡrup ɪz nɑt ˈɪntrəstɪd",
+        "kip ðə ˈproʊˌɡræm ʌnˈtʃeɪndʒd bɪˈkɔz ˈtoʊtəlz ɪmˈpruvd",
+        "ˈɔfər ˈflɛksəbəl taɪmz ænd ˈfɔrmæts ðɛn ɪˈvæljuˌeɪt ˈæksɛs əˈkrɔs ɡrups"
+      ],
+      "optionTranslationsVi": [
+        "Bắt nhân viên làm ca tham gia ngoài giờ làm.",
+        "Kết luận nhóm bị loại trừ không quan tâm.",
+        "Giữ nguyên chương trình vì tổng số người tham gia đã tăng.",
+        "Cung cấp thời gian và hình thức linh hoạt, rồi đánh giá khả năng tiếp cận ở các nhóm."
+      ]
     },
     {
       "questionId": "c1-q058",
@@ -1591,7 +1675,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Move them to a cooler place and seek urgent medical assistance.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Move them to a cooler place and seek urgent medical assistance.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Move them to a cooler place and seek urgent medical assistance.”.",
+      "optionIpa": [
+        "ɡɪv ðɛm ə ˈstɪmjələnt ænd sɛnd ðɛm hoʊm əˈloʊn",
+        "weɪt ˈsɛvərəl ˈaʊərz tə si ˈwɛðər kənˈfjuʒən pæsɪz",
+        "muv ðɛm tə ə ˈkulər pleɪs ænd sik ˈɝdʒənt ˈmɛdɪkəl əˈsɪstəns",
+        "æsk ðɛm tə ˈfɪnɪʃ ðə ˈsɛʃən fɝst"
+      ],
+      "optionTranslationsVi": [
+        "Cho họ dùng chất kích thích rồi để họ tự về nhà.",
+        "Đợi vài giờ xem tình trạng lú lẫn có hết không.",
+        "Đưa họ đến nơi mát hơn và tìm trợ giúp y tế khẩn cấp.",
+        "Bảo họ hoàn thành buổi tập trước."
+      ]
     },
     {
       "questionId": "c1-q059",
@@ -1607,7 +1703,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “Review workload and recovery time rather than relying on individual resilience alone.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Review workload and recovery time rather than relying on individual resilience alone.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Review workload and recovery time rather than relying on individual resilience alone.”.",
+      "optionIpa": [
+        "ˈmɛʒər ˈoʊnli əˈtɛndəns nɑt ˈɛrərz ɔr fəˈtig",
+        "rɪˈvju ˈwɝkˌloʊd ænd rɪˈkʌvəri taɪm ræðər ðæn rɪˈlaɪɪŋ ɑn ˌɪndəˈvɪdʒuəl rɪˈzɪljəns əˈloʊn",
+        "ˈɔfər ə ˈsloʊɡən waɪl ˈkipɪŋ ðə seɪm ˈskɛdʒuəl",
+        "ɪnˈkris ˈoʊvərˌtaɪm tə rɪˈstɔr ðə ˈpriviəs ˈaʊtˌpʊt"
+      ],
+      "optionTranslationsVi": [
+        "Chỉ đo số người có mặt, không đo lỗi hay mệt mỏi.",
+        "Xem xét khối lượng công việc và thời gian hồi phục, thay vì chỉ dựa vào sức bền cá nhân.",
+        "Đưa ra khẩu hiệu nhưng giữ nguyên lịch trình.",
+        "Tăng làm thêm giờ để khôi phục sản lượng trước đây."
+      ]
     },
     {
       "questionId": "c1-q060",
@@ -1623,7 +1731,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Retain accuracy while testing plain-language versions with the intended audience.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Retain accuracy while testing plain-language versions with the intended audience.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Retain accuracy while testing plain-language versions with the intended audience.”.",
+      "optionIpa": [
+        "rɪˈteɪn ˈækjərəsi waɪl ˈtɛstɪŋ ˌpleɪn ˈlæŋɡwɪdʒ ˈvɝʒənz wɪð ði ɪnˈtɛndɪd ˈɔdiəns",
+        "rɪˈmuv ɔl ɪmˈpɔrtənt ˌkwɑləfəˈkeɪʃənz",
+        "æd mɔr ˈspɛʃəlɪst voʊˈkæbjəˌlɛri tə ɪmˈpruv prɪˈsɪʒən",
+        "əˈsum ˈridərz wɪl æsk ˈsʌmˌwʌn ɛls tə ɪkˈspleɪn ɪt"
+      ],
+      "optionTranslationsVi": [
+        "Giữ tính chính xác đồng thời thử nghiệm phiên bản ngôn ngữ đơn giản với nhóm độc giả mục tiêu.",
+        "Bỏ mọi điều kiện quan trọng.",
+        "Thêm nhiều thuật ngữ chuyên ngành để tăng độ chính xác.",
+        "Cho rằng độc giả sẽ nhờ người khác giải thích."
+      ]
     },
     {
       "questionId": "c1-q061",
