@@ -1,0 +1,13 @@
+{
+  "manifestSchemaVersion": "1.0.0",
+  "packs": [
+    {
+      "packId": "en-cefr-a1-writing-core",
+      "title": "English CEFR A1 · Core Writing",
+      "languageId": "en",
+      "frameworkId": "CEFR",
+      "levelId": "A1",
+      "file": "./en-cefr-a1-core.json"
+    }
+  ]
+}
