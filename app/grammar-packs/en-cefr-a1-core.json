@@ -1,0 +1,807 @@
+{
+  "grammarSchemaVersion": "1.0.0",
+  "pack": {
+    "packId": "en-cefr-a1-grammar-core",
+    "packVersion": "1.0.0",
+    "title": "English CEFR A1 · Core Grammar",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  "languageId": "en",
+  "framework": {
+    "frameworkId": "CEFR",
+    "frameworkVersion": "2001",
+    "levelId": "A1",
+    "label": "CEFR · A1"
+  },
+  "categories": [
+    {
+      "id": "sentence-structure",
+      "name": "Cấu trúc câu cơ bản"
+    },
+    {
+      "id": "nouns-determiners",
+      "name": "Danh từ và từ hạn định"
+    },
+    {
+      "id": "pronouns-possessives",
+      "name": "Đại từ và sở hữu"
+    },
+    {
+      "id": "present-time",
+      "name": "Hiện tại và thói quen"
+    },
+    {
+      "id": "questions-negatives",
+      "name": "Câu hỏi và phủ định"
+    },
+    {
+      "id": "modals-actions",
+      "name": "Động từ khuyết thiếu và yêu cầu"
+    },
+    {
+      "id": "prepositions-connectors",
+      "name": "Giới từ và từ nối"
+    }
+  ],
+  "items": [
+    {
+      "itemId": "en-a1-grammar-01",
+      "order": 1,
+      "categoryId": "sentence-structure",
+      "title": "Trật tự câu S + V + O",
+      "pattern": "Subject + verb + object",
+      "function": "Dùng trật tự chủ ngữ, động từ, tân ngữ trong câu kể cơ bản.",
+      "explanation": "Dùng trật tự chủ ngữ, động từ, tân ngữ trong câu kể cơ bản.",
+      "examples": [
+        {
+          "text": "I read books.",
+          "translation": "Tôi đọc sách."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "A1 thường dùng trật tự S + V + O trong câu kể khẳng định."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Đặt từ theo thứ tự: She / tea / likes.",
+        "answer": "She likes tea.",
+        "explanation": "A1 thường dùng trật tự S + V + O trong câu kể khẳng định."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-02",
+      "order": 2,
+      "categoryId": "sentence-structure",
+      "title": "Động từ be: am, is, are",
+      "pattern": "Subject + am/is/are + complement",
+      "function": "Dùng be để nói tên, nghề nghiệp, trạng thái hoặc đặc điểm.",
+      "explanation": "Dùng be để nói tên, nghề nghiệp, trạng thái hoặc đặc điểm.",
+      "examples": [
+        {
+          "text": "They are students.",
+          "translation": "Họ là học sinh."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Dùng am với I, is với he/she/it, are với you/we/they."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Chọn dạng đúng: We ___ ready.",
+        "answer": "are",
+        "explanation": "Dùng am với I, is với he/she/it, are với you/we/they."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-03",
+      "order": 3,
+      "categoryId": "sentence-structure",
+      "title": "Câu kể khẳng định với động từ thường",
+      "pattern": "Subject + verb + object/complement",
+      "function": "Câu kể khẳng định thường đặt động từ sau chủ ngữ.",
+      "explanation": "Câu kể khẳng định thường đặt động từ sau chủ ngữ.",
+      "examples": [
+        {
+          "text": "We study English.",
+          "translation": "Chúng tôi học tiếng Anh."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Không đặt tân ngữ trước động từ trong câu kể cơ bản."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Chọn câu đúng: (A) They play football. (B) They football play.",
+        "answer": "They play football.",
+        "explanation": "Không đặt tân ngữ trước động từ trong câu kể cơ bản."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-04",
+      "order": 4,
+      "categoryId": "sentence-structure",
+      "title": "Mạo từ trong cụm danh từ đơn giản",
+      "pattern": "a/an/the + noun",
+      "function": "Mạo từ đứng trước danh từ đếm được số ít hoặc danh từ đã xác định.",
+      "explanation": "Mạo từ đứng trước danh từ đếm được số ít hoặc danh từ đã xác định.",
+      "examples": [
+        {
+          "text": "I have a book.",
+          "translation": "Tôi có một quyển sách."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Dùng a/an khi nhắc đến một người hoặc vật chưa xác định; chọn theo âm đầu."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Điền mạo từ: She has ___ umbrella.",
+        "answer": "an",
+        "explanation": "Dùng a/an khi nhắc đến một người hoặc vật chưa xác định; chọn theo âm đầu."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-05",
+      "order": 5,
+      "categoryId": "nouns-determiners",
+      "title": "A và an",
+      "pattern": "a + consonant sound; an + vowel sound",
+      "function": "Dùng a/an trước danh từ đếm được số ít khi nói chung hoặc nhắc lần đầu.",
+      "explanation": "Dùng a/an trước danh từ đếm được số ít khi nói chung hoặc nhắc lần đầu.",
+      "examples": [
+        {
+          "text": "He is an artist.",
+          "translation": "Anh ấy là một nghệ sĩ."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Chọn theo âm đầu, không chỉ theo chữ cái đầu."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Chọn: ___ university.",
+        "answer": "a",
+        "explanation": "Chọn theo âm đầu, không chỉ theo chữ cái đầu."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-06",
+      "order": 6,
+      "categoryId": "nouns-determiners",
+      "title": "Danh từ số nhiều thông thường",
+      "pattern": "noun + -s / -es",
+      "function": "Thêm -s hoặc -es để nói về nhiều danh từ đếm được.",
+      "explanation": "Thêm -s hoặc -es để nói về nhiều danh từ đếm được.",
+      "examples": [
+        {
+          "text": "The boxes are large.",
+          "translation": "Những chiếc hộp lớn."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Một số danh từ thêm -es sau các âm kết thúc như s, sh, ch, x."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Viết dạng số nhiều: one class, two ___.",
+        "answer": "classes",
+        "explanation": "Một số danh từ thêm -es sau các âm kết thúc như s, sh, ch, x."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-07",
+      "order": 7,
+      "categoryId": "nouns-determiners",
+      "title": "This và that",
+      "pattern": "this + singular near; that + singular far",
+      "function": "Dùng this cho vật số ít ở gần và that cho vật số ít ở xa.",
+      "explanation": "Dùng this cho vật số ít ở gần và that cho vật số ít ở xa.",
+      "examples": [
+        {
+          "text": "This is my cup.",
+          "translation": "Đây là chiếc cốc của tôi."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "This và that đi với danh từ số ít."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Chỉ vật ở xa: ___ is your bag.",
+        "answer": "That",
+        "explanation": "This và that đi với danh từ số ít."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-08",
+      "order": 8,
+      "categoryId": "nouns-determiners",
+      "title": "There is và there are",
+      "pattern": "There is + singular; There are + plural",
+      "function": "Dùng there is/are để giới thiệu sự tồn tại hoặc vị trí của vật.",
+      "explanation": "Dùng there is/are để giới thiệu sự tồn tại hoặc vị trí của vật.",
+      "examples": [
+        {
+          "text": "There are two chairs.",
+          "translation": "Có hai chiếc ghế."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Chọn is với danh từ số ít, are với danh từ số nhiều."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Điền: There ___ a lamp on the desk.",
+        "answer": "is",
+        "explanation": "Chọn is với danh từ số ít, are với danh từ số nhiều."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-09",
+      "order": 9,
+      "categoryId": "pronouns-possessives",
+      "title": "Đại từ chủ ngữ",
+      "pattern": "I, you, he, she, it, we, they + verb",
+      "function": "Đại từ chủ ngữ thay cho người hoặc vật làm chủ thể của câu.",
+      "explanation": "Đại từ chủ ngữ thay cho người hoặc vật làm chủ thể của câu.",
+      "examples": [
+        {
+          "text": "She works here.",
+          "translation": "Cô ấy làm việc ở đây."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Đại từ chủ ngữ thường đứng trước động từ."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Thay “Tom and I” bằng đại từ chủ ngữ.",
+        "answer": "we",
+        "explanation": "Đại từ chủ ngữ thường đứng trước động từ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-10",
+      "order": 10,
+      "categoryId": "pronouns-possessives",
+      "title": "Tính từ sở hữu",
+      "pattern": "my, your, his, her, its, our, their + noun",
+      "function": "Dùng tính từ sở hữu trước danh từ để nói vật thuộc về ai.",
+      "explanation": "Dùng tính từ sở hữu trước danh từ để nói vật thuộc về ai.",
+      "examples": [
+        {
+          "text": "Their house is small.",
+          "translation": "Nhà của họ nhỏ."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Tính từ sở hữu luôn đi cùng danh từ."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Điền: I like ___ new phone.",
+        "answer": "my",
+        "explanation": "Tính từ sở hữu luôn đi cùng danh từ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-11",
+      "order": 11,
+      "categoryId": "pronouns-possessives",
+      "title": "Tính từ sở hữu với be",
+      "pattern": "subject + be + possessive adjective + noun",
+      "function": "Kết hợp be và tính từ sở hữu để giới thiệu người hoặc vật thuộc về ai.",
+      "explanation": "Kết hợp be và tính từ sở hữu để giới thiệu người hoặc vật thuộc về ai.",
+      "examples": [
+        {
+          "text": "This is her teacher.",
+          "translation": "Đây là giáo viên của cô ấy."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "His là tính từ sở hữu; he là đại từ chủ ngữ."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Chọn: This is (he / his) sister.",
+        "answer": "his",
+        "explanation": "His là tính từ sở hữu; he là đại từ chủ ngữ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-12",
+      "order": 12,
+      "categoryId": "pronouns-possessives",
+      "title": "Đại từ tân ngữ cơ bản",
+      "pattern": "me, you, him, her, it, us, them",
+      "function": "Dùng đại từ tân ngữ sau động từ hoặc giới từ.",
+      "explanation": "Dùng đại từ tân ngữ sau động từ hoặc giới từ.",
+      "examples": [
+        {
+          "text": "Please help me.",
+          "translation": "Làm ơn giúp tôi."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Đại từ tân ngữ thường đứng sau động từ như know, see, help."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Chọn: I know (they / them).",
+        "answer": "them",
+        "explanation": "Đại từ tân ngữ thường đứng sau động từ như know, see, help."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-13",
+      "order": 13,
+      "categoryId": "present-time",
+      "title": "Hiện tại đơn: câu khẳng định",
+      "pattern": "I/you/we/they + base verb",
+      "function": "Dùng hiện tại đơn cho thói quen, lịch trình và sự thật đơn giản.",
+      "explanation": "Dùng hiện tại đơn cho thói quen, lịch trình và sự thật đơn giản.",
+      "examples": [
+        {
+          "text": "We walk to school.",
+          "translation": "Chúng tôi đi bộ đến trường."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Với I, you, we, they, dùng dạng động từ nguyên mẫu."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hoàn thành: I ___ breakfast at home. (eat)",
+        "answer": "eat",
+        "explanation": "Với I, you, we, they, dùng dạng động từ nguyên mẫu."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-14",
+      "order": 14,
+      "categoryId": "present-time",
+      "title": "Hiện tại đơn với he, she, it",
+      "pattern": "he/she/it + verb-s/es",
+      "function": "Thêm -s hoặc -es vào động từ với chủ ngữ ngôi thứ ba số ít.",
+      "explanation": "Thêm -s hoặc -es vào động từ với chủ ngữ ngôi thứ ba số ít.",
+      "examples": [
+        {
+          "text": "Mia reads every day.",
+          "translation": "Mia đọc sách mỗi ngày."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Động từ kết thúc bằng phụ âm + y thường đổi y thành ies."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hoàn thành: Ben ___ English. (study)",
+        "answer": "studies",
+        "explanation": "Động từ kết thúc bằng phụ âm + y thường đổi y thành ies."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-15",
+      "order": 15,
+      "categoryId": "present-time",
+      "title": "Trạng từ chỉ tần suất",
+      "pattern": "always/usually/often/sometimes/never + main verb",
+      "function": "Trạng từ chỉ tần suất thường đứng trước động từ thường.",
+      "explanation": "Trạng từ chỉ tần suất thường đứng trước động từ thường.",
+      "examples": [
+        {
+          "text": "I often cook dinner.",
+          "translation": "Tôi thường nấu bữa tối."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Với động từ be, trạng từ thường đứng sau be."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Đặt “usually” đúng chỗ: They / walk / to work.",
+        "answer": "They usually walk to work.",
+        "explanation": "Với động từ be, trạng từ thường đứng sau be."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-16",
+      "order": 16,
+      "categoryId": "present-time",
+      "title": "Be với tính từ",
+      "pattern": "subject + be + adjective",
+      "function": "Dùng be trước tính từ để miêu tả người hoặc vật.",
+      "explanation": "Dùng be trước tính từ để miêu tả người hoặc vật.",
+      "examples": [
+        {
+          "text": "The room is quiet.",
+          "translation": "Căn phòng yên tĩnh."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Không thêm trạng từ kiểu very vào giữa be và tính từ."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Điền: My friends ___ happy.",
+        "answer": "are",
+        "explanation": "Không thêm trạng từ kiểu very vào giữa be và tính từ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-17",
+      "order": 17,
+      "categoryId": "questions-negatives",
+      "title": "Câu hỏi Yes/No với be",
+      "pattern": "Am/Is/Are + subject + ...?",
+      "function": "Đưa am/is/are lên trước chủ ngữ để tạo câu hỏi Yes/No.",
+      "explanation": "Đưa am/is/are lên trước chủ ngữ để tạo câu hỏi Yes/No.",
+      "examples": [
+        {
+          "text": "Are you at home?",
+          "translation": "Bạn có ở nhà không?"
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Câu hỏi với be không cần thêm do/does."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Sắp xếp: she / Is / tired / ?",
+        "answer": "Is she tired?",
+        "explanation": "Câu hỏi với be không cần thêm do/does."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-18",
+      "order": 18,
+      "categoryId": "questions-negatives",
+      "title": "Câu hỏi với do và does",
+      "pattern": "Do/Does + subject + base verb?",
+      "function": "Dùng do/does để hỏi về thói quen hoặc sự thật với động từ thường.",
+      "explanation": "Dùng do/does để hỏi về thói quen hoặc sự thật với động từ thường.",
+      "examples": [
+        {
+          "text": "Does Leo play tennis?",
+          "translation": "Leo có chơi quần vợt không?"
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Sau does, động từ chính giữ dạng nguyên mẫu."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Chọn: (Do / Does) your sister work here?",
+        "answer": "Does",
+        "explanation": "Sau does, động từ chính giữ dạng nguyên mẫu."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-19",
+      "order": 19,
+      "categoryId": "questions-negatives",
+      "title": "Từ để hỏi What, Where, When",
+      "pattern": "Wh-word + do/does/be + subject ...?",
+      "function": "Dùng từ để hỏi để tìm thông tin cụ thể về vật, nơi chốn hoặc thời gian.",
+      "explanation": "Dùng từ để hỏi để tìm thông tin cụ thể về vật, nơi chốn hoặc thời gian.",
+      "examples": [
+        {
+          "text": "Where do they live?",
+          "translation": "Họ sống ở đâu?"
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Chọn từ để hỏi theo loại thông tin cần biết."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hỏi về địa điểm: ___ do you work?",
+        "answer": "Where",
+        "explanation": "Chọn từ để hỏi theo loại thông tin cần biết."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-20",
+      "order": 20,
+      "categoryId": "questions-negatives",
+      "title": "Phủ định với do not và does not",
+      "pattern": "subject + do/does not + base verb",
+      "function": "Dùng don't/doesn't để phủ định câu có động từ thường ở hiện tại đơn.",
+      "explanation": "Dùng don't/doesn't để phủ định câu có động từ thường ở hiện tại đơn.",
+      "examples": [
+        {
+          "text": "She does not drive.",
+          "translation": "Cô ấy không lái xe."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Sau doesn't, động từ chính không thêm -s."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hoàn thành: We ___ watch TV in the morning.",
+        "answer": "do not",
+        "explanation": "Sau doesn't, động từ chính không thêm -s."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-21",
+      "order": 21,
+      "categoryId": "questions-negatives",
+      "title": "Phủ định với be",
+      "pattern": "subject + am/is/are + not",
+      "function": "Thêm not sau be để tạo câu phủ định.",
+      "explanation": "Thêm not sau be để tạo câu phủ định.",
+      "examples": [
+        {
+          "text": "I am not busy.",
+          "translation": "Tôi không bận."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Không dùng do/does trước be trong cấu trúc này."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hoàn thành: They ___ at school today.",
+        "answer": "are not",
+        "explanation": "Không dùng do/does trước be trong cấu trúc này."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-22",
+      "order": 22,
+      "categoryId": "modals-actions",
+      "title": "Can để nói khả năng",
+      "pattern": "subject + can + base verb",
+      "function": "Dùng can để nói ai đó có thể hoặc biết làm việc gì.",
+      "explanation": "Dùng can để nói ai đó có thể hoặc biết làm việc gì.",
+      "examples": [
+        {
+          "text": "Nora can swim.",
+          "translation": "Nora biết bơi."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Sau can, dùng động từ nguyên mẫu không thêm to."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Chọn câu đúng: He can (cook / cooks).",
+        "answer": "cook",
+        "explanation": "Sau can, dùng động từ nguyên mẫu không thêm to."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-23",
+      "order": 23,
+      "categoryId": "modals-actions",
+      "title": "Can’t để nói không thể",
+      "pattern": "subject + cannot/can't + base verb",
+      "function": "Dùng can't để nói về điều ai đó không thể hoặc không biết làm.",
+      "explanation": "Dùng can't để nói về điều ai đó không thể hoặc không biết làm.",
+      "examples": [
+        {
+          "text": "I can't come today.",
+          "translation": "Hôm nay tôi không thể đến."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Cannot thường viết liền; can't là dạng rút gọn."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hoàn thành: A baby ___ read.",
+        "answer": "cannot",
+        "explanation": "Cannot thường viết liền; can't là dạng rút gọn."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-24",
+      "order": 24,
+      "categoryId": "modals-actions",
+      "title": "Câu mệnh lệnh",
+      "pattern": "base verb ... / Don't + base verb ...",
+      "function": "Dùng động từ nguyên mẫu để hướng dẫn hoặc yêu cầu; thêm don't để nhắc không làm.",
+      "explanation": "Dùng động từ nguyên mẫu để hướng dẫn hoặc yêu cầu; thêm don't để nhắc không làm.",
+      "examples": [
+        {
+          "text": "Please open the window.",
+          "translation": "Làm ơn mở cửa sổ."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Có thể thêm please để lời yêu cầu lịch sự hơn."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Viết lời nhắc không chạy: ___ run.",
+        "answer": "Don't",
+        "explanation": "Có thể thêm please để lời yêu cầu lịch sự hơn."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-25",
+      "order": 25,
+      "categoryId": "modals-actions",
+      "title": "Lời rủ với Let's",
+      "pattern": "Let's + base verb",
+      "function": "Dùng let's để đề xuất cùng làm một việc.",
+      "explanation": "Dùng let's để đề xuất cùng làm một việc.",
+      "examples": [
+        {
+          "text": "Let's have lunch.",
+          "translation": "Chúng ta ăn trưa nhé."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Sau let's dùng động từ nguyên mẫu."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hoàn thành: ___ go for a walk.",
+        "answer": "Let's",
+        "explanation": "Sau let's dùng động từ nguyên mẫu."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-26",
+      "order": 26,
+      "categoryId": "prepositions-connectors",
+      "title": "Giới từ thời gian in, on, at",
+      "pattern": "in + month/year; on + day/date; at + clock time",
+      "function": "Dùng in cho tháng/năm, on cho ngày, at cho giờ cụ thể.",
+      "explanation": "Dùng in cho tháng/năm, on cho ngày, at cho giờ cụ thể.",
+      "examples": [
+        {
+          "text": "The class starts at nine.",
+          "translation": "Lớp học bắt đầu lúc chín giờ."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Đây là cách dùng cơ bản; có một số cụm cố định cần học riêng."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Điền: My birthday is ___ May.",
+        "answer": "in",
+        "explanation": "Đây là cách dùng cơ bản; có một số cụm cố định cần học riêng."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-27",
+      "order": 27,
+      "categoryId": "prepositions-connectors",
+      "title": "Giới từ nơi chốn in, on, at",
+      "pattern": "in + area; on + surface; at + point/place",
+      "function": "Dùng in, on, at để mô tả vị trí theo không gian hoặc điểm cụ thể.",
+      "explanation": "Dùng in, on, at để mô tả vị trí theo không gian hoặc điểm cụ thể.",
+      "examples": [
+        {
+          "text": "The keys are on the table.",
+          "translation": "Chìa khóa ở trên bàn."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Các giới từ nơi chốn phụ thuộc cách nhìn vị trí; học qua cụm ví dụ."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Điền: The children are ___ the park.",
+        "answer": "in",
+        "explanation": "Các giới từ nơi chốn phụ thuộc cách nhìn vị trí; học qua cụm ví dụ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a1-grammar-28",
+      "order": 28,
+      "categoryId": "prepositions-connectors",
+      "title": "Nối ý với and, but, or",
+      "pattern": "clause + and/but/or + clause",
+      "function": "Dùng and để thêm ý, but để đối lập và or để đưa lựa chọn.",
+      "explanation": "Dùng and để thêm ý, but để đối lập và or để đưa lựa chọn.",
+      "examples": [
+        {
+          "text": "I like tea, but I don't like coffee.",
+          "translation": "Tôi thích trà, nhưng không thích cà phê."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Chọn từ nối dựa trên quan hệ ý nghĩa giữa hai phần."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Chọn từ nối chỉ lựa chọn: tea ___ coffee.",
+        "answer": "or",
+        "explanation": "Chọn từ nối dựa trên quan hệ ý nghĩa giữa hai phần."
+      },
+      "reviewStatus": "unreviewed"
+    }
+  ]
+}
