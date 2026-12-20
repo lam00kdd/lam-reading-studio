@@ -1,0 +1,261 @@
+{
+  "quizSchemaVersion": "1.0.0",
+  "pack": {
+    "packId": "en-cefr-a1-quiz-core",
+    "packVersion": "1.0.0",
+    "title": "English CEFR A1 · Core Quiz",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languageId": "en",
+  "supportLanguageId": "vi",
+  "framework": {
+    "frameworkId": "CEFR",
+    "levelId": "A1",
+    "label": "CEFR · A1"
+  },
+  "categories": [
+    {
+      "id": "greetings",
+      "name": "Greetings & introductions"
+    },
+    {
+      "id": "family",
+      "name": "Family & friends"
+    },
+    {
+      "id": "school",
+      "name": "School & learning"
+    },
+    {
+      "id": "food",
+      "name": "Food & cooking"
+    },
+    {
+      "id": "places",
+      "name": "Places & directions"
+    },
+    {
+      "id": "health",
+      "name": "Health & wellbeing"
+    },
+    {
+      "id": "nature",
+      "name": "Nature & environment"
+    },
+    {
+      "id": "work",
+      "name": "Work & community"
+    },
+    {
+      "id": "technology",
+      "name": "Technology"
+    },
+    {
+      "id": "culture",
+      "name": "Culture & traditions"
+    },
+    {
+      "id": "daily",
+      "name": "Daily life"
+    }
+  ],
+  "quizzes": [
+    {
+      "questionId": "a1-q01",
+      "order": 1,
+      "categoryId": "greetings",
+      "prompt": "Which sentence is a greeting?",
+      "supportVi": "Chọn câu chào hỏi.",
+      "options": [
+        "Hello, Maya!",
+        "I am ten years old.",
+        "The bag is blue.",
+        "The bus is late."
+      ],
+      "correctIndex": 0,
+      "explanation": "Review the question and compare the meaning of each option.",
+      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+    },
+    {
+      "questionId": "a1-q02",
+      "order": 2,
+      "categoryId": "family",
+      "prompt": "Who is your mother's brother?",
+      "supportVi": "Ai là anh hoặc em trai của mẹ?",
+      "options": [
+        "Your cousin",
+        "Your uncle",
+        "Your grandfather",
+        "Your nephew"
+      ],
+      "correctIndex": 1,
+      "explanation": "Review the question and compare the meaning of each option.",
+      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+    },
+    {
+      "questionId": "a1-q03",
+      "order": 3,
+      "categoryId": "school",
+      "prompt": "What do students write with?",
+      "supportVi": "Học sinh dùng gì để viết?",
+      "options": [
+        "A pencil",
+        "A plate",
+        "A pillow",
+        "A spoon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Review the question and compare the meaning of each option.",
+      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+    },
+    {
+      "questionId": "a1-q04",
+      "order": 4,
+      "categoryId": "food",
+      "prompt": "Which food is a fruit?",
+      "supportVi": "Món nào là trái cây?",
+      "options": [
+        "Carrot",
+        "Bread",
+        "Apple",
+        "Rice"
+      ],
+      "correctIndex": 2,
+      "explanation": "Review the question and compare the meaning of each option.",
+      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+    },
+    {
+      "questionId": "a1-q05",
+      "order": 5,
+      "categoryId": "places",
+      "prompt": "Where can you borrow a book?",
+      "supportVi": "Bạn có thể mượn sách ở đâu?",
+      "options": [
+        "At a library",
+        "At a bakery",
+        "At a station",
+        "At a clinic"
+      ],
+      "correctIndex": 0,
+      "explanation": "Review the question and compare the meaning of each option.",
+      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+    },
+    {
+      "questionId": "a1-q06",
+      "order": 6,
+      "categoryId": "directions",
+      "prompt": "If the park is next to the school, where is it?",
+      "supportVi": "Nếu công viên ở cạnh trường, nó ở đâu?",
+      "options": [
+        "Far from the school",
+        "Beside the school",
+        "Inside the school",
+        "Behind the mountain"
+      ],
+      "correctIndex": 1,
+      "explanation": "Review the question and compare the meaning of each option.",
+      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+    },
+    {
+      "questionId": "a1-q07",
+      "order": 7,
+      "categoryId": "health",
+      "prompt": "What should you drink after exercise?",
+      "supportVi": "Bạn nên uống gì sau khi tập thể dục?",
+      "options": [
+        "Water",
+        "Paint",
+        "Oil",
+        "Juice box only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Review the question and compare the meaning of each option.",
+      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+    },
+    {
+      "questionId": "a1-q08",
+      "order": 8,
+      "categoryId": "nature",
+      "prompt": "What do plants need to grow?",
+      "supportVi": "Cây cần gì để lớn lên?",
+      "options": [
+        "Water and sunlight",
+        "A television",
+        "A ticket",
+        "A pillow"
+      ],
+      "correctIndex": 0,
+      "explanation": "Review the question and compare the meaning of each option.",
+      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+    },
+    {
+      "questionId": "a1-q09",
+      "order": 9,
+      "categoryId": "work",
+      "prompt": "Who helps people when they are sick?",
+      "supportVi": "Ai giúp mọi người khi bị bệnh?",
+      "options": [
+        "A baker",
+        "A doctor",
+        "A driver",
+        "A painter"
+      ],
+      "correctIndex": 1,
+      "explanation": "Review the question and compare the meaning of each option.",
+      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+    },
+    {
+      "questionId": "a1-q10",
+      "order": 10,
+      "categoryId": "technology",
+      "prompt": "What can you use to call a friend?",
+      "supportVi": "Bạn có thể dùng gì để gọi bạn?",
+      "options": [
+        "A phone",
+        "A spoon",
+        "A ruler",
+        "A shoe"
+      ],
+      "correctIndex": 0,
+      "explanation": "Review the question and compare the meaning of each option.",
+      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+    },
+    {
+      "questionId": "a1-q11",
+      "order": 11,
+      "categoryId": "culture",
+      "prompt": "What do people often do at a birthday party?",
+      "supportVi": "Mọi người thường làm gì trong tiệc sinh nhật?",
+      "options": [
+        "Celebrate together",
+        "Take an exam",
+        "Go to sleep",
+        "Clean the road"
+      ],
+      "correctIndex": 0,
+      "explanation": "Review the question and compare the meaning of each option.",
+      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+    },
+    {
+      "questionId": "a1-q12",
+      "order": 12,
+      "categoryId": "daily",
+      "prompt": "Which phrase tells about the future?",
+      "supportVi": "Cụm nào nói về tương lai?",
+      "options": [
+        "Yesterday",
+        "Last week",
+        "Tomorrow",
+        "Every morning"
+      ],
+      "correctIndex": 2,
+      "explanation": "Review the question and compare the meaning of each option.",
+      "explanationVi": "Đọc lại câu hỏi và đối chiếu nghĩa của từng lựa chọn."
+    }
+  ]
+}
