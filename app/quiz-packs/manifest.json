@@ -32,6 +32,14 @@
       "frameworkId": "CEFR",
       "levelId": "B2",
       "file": "./en-cefr-b2-core.json"
+    },
+    {
+      "packId": "en-cefr-c1-quiz-core",
+      "title": "English CEFR C1 · Core Quiz",
+      "languageId": "en",
+      "frameworkId": "CEFR",
+      "levelId": "C1",
+      "file": "./en-cefr-c1-core.json"
     }
   ]
 }
