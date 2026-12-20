@@ -1,0 +1,920 @@
+{
+  "vocabularySchemaVersion": "1.0.0",
+  "pack": {
+    "packId": "en-cefr-a2-vocabulary-core",
+    "packVersion": "1.0.0",
+    "title": "English CEFR A2 · Core Vocabulary",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  "languageId": "en",
+  "translationLanguageId": "vi",
+  "framework": {
+    "frameworkId": "CEFR",
+    "frameworkVersion": "2001",
+    "levelId": "A2",
+    "label": "CEFR · A2"
+  },
+  "categories": [
+    {
+      "id": "travel-journeys",
+      "name": "Du lịch và hành trình"
+    },
+    {
+      "id": "health-habits",
+      "name": "Sức khỏe và thói quen"
+    },
+    {
+      "id": "work-learning",
+      "name": "Công việc và học tập"
+    },
+    {
+      "id": "shopping-services",
+      "name": "Mua sắm và dịch vụ"
+    },
+    {
+      "id": "home-technology",
+      "name": "Nhà ở và công nghệ"
+    },
+    {
+      "id": "weather-nature",
+      "name": "Thời tiết và thiên nhiên"
+    },
+    {
+      "id": "relationships-events",
+      "name": "Quan hệ và sự kiện"
+    },
+    {
+      "id": "experiences-feelings",
+      "name": "Trải nghiệm và cảm xúc"
+    }
+  ],
+  "entries": [
+    {
+      "entryId": "en-a2-vocab-001",
+      "order": 1,
+      "categoryId": "travel-journeys",
+      "term": "journey",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈdʒɝni/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "hành trình",
+      "example": {
+        "text": "Our journey took three hours.",
+        "translationVi": "Hành trình của chúng tôi mất ba giờ."
+      },
+      "usageNote": "A journey is travel from one place to another.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-002",
+      "order": 2,
+      "categoryId": "travel-journeys",
+      "term": "abroad",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/əˈbrɔd/"
+      },
+      "partOfSpeech": "adverb",
+      "meaningVi": "ở nước ngoài",
+      "example": {
+        "text": "She hopes to study abroad next year.",
+        "translationVi": "Cô ấy hy vọng năm sau sẽ du học."
+      },
+      "usageNote": "Go/travel/live abroad.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-003",
+      "order": 3,
+      "categoryId": "travel-journeys",
+      "term": "platform",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈplætˌfɔrm/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "sân ga",
+      "example": {
+        "text": "The train leaves from platform four.",
+        "translationVi": "Tàu khởi hành từ sân ga số bốn."
+      },
+      "usageNote": "At a station, a platform is where passengers wait for trains.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-004",
+      "order": 4,
+      "categoryId": "travel-journeys",
+      "term": "traffic",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈtræfɪk/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "giao thông; xe cộ",
+      "example": {
+        "text": "There was heavy traffic near the bridge.",
+        "translationVi": "Gần cây cầu có nhiều xe cộ."
+      },
+      "usageNote": "Traffic is usually uncountable.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-005",
+      "order": 5,
+      "categoryId": "travel-journeys",
+      "term": "reservation",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˌrɛzərˈveɪʃən/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "sự đặt chỗ",
+      "example": {
+        "text": "I made a reservation for two nights.",
+        "translationVi": "Tôi đã đặt phòng hai đêm."
+      },
+      "usageNote": "Make a reservation at a hotel or restaurant.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-006",
+      "order": 6,
+      "categoryId": "travel-journeys",
+      "term": "luggage",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈlʌɡɪdʒ/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "hành lý",
+      "example": {
+        "text": "Our luggage is waiting by the door.",
+        "translationVi": "Hành lý của chúng tôi đang chờ bên cửa."
+      },
+      "usageNote": "Luggage is uncountable; say a piece of luggage.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-007",
+      "order": 7,
+      "categoryId": "health-habits",
+      "term": "appointment",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/əˈpɔɪntmənt/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "cuộc hẹn",
+      "example": {
+        "text": "I have a dentist appointment at noon.",
+        "translationVi": "Tôi có lịch hẹn nha sĩ vào buổi trưa."
+      },
+      "usageNote": "Make or keep an appointment.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-008",
+      "order": 8,
+      "categoryId": "health-habits",
+      "term": "medicine",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈmɛdəsən/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "thuốc",
+      "example": {
+        "text": "Take this medicine after breakfast.",
+        "translationVi": "Hãy uống thuốc này sau bữa sáng."
+      },
+      "usageNote": "Medicine can mean a drug or the field of medical care.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-009",
+      "order": 9,
+      "categoryId": "health-habits",
+      "term": "symptom",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈsɪmptəm/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "triệu chứng",
+      "example": {
+        "text": "A fever can be a symptom of infection.",
+        "translationVi": "Sốt có thể là triệu chứng của nhiễm trùng."
+      },
+      "usageNote": "Often used with of: a symptom of something.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-010",
+      "order": 10,
+      "categoryId": "health-habits",
+      "term": "healthy",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈhɛlθi/"
+      },
+      "partOfSpeech": "adjective",
+      "meaningVi": "khỏe mạnh; có lợi cho sức khỏe",
+      "example": {
+        "text": "Walking every day is a healthy habit.",
+        "translationVi": "Đi bộ mỗi ngày là một thói quen tốt cho sức khỏe."
+      },
+      "usageNote": "Healthy describes people, food, or habits.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-011",
+      "order": 11,
+      "categoryId": "health-habits",
+      "term": "exercise",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈɛksərˌsaɪz/"
+      },
+      "partOfSpeech": "noun/verb",
+      "meaningVi": "tập thể dục; bài tập",
+      "example": {
+        "text": "He exercises before work.",
+        "translationVi": "Anh ấy tập thể dục trước giờ làm."
+      },
+      "usageNote": "As a verb, exercise can mean to do physical activity.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-012",
+      "order": 12,
+      "categoryId": "health-habits",
+      "term": "rest",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/rɛst/"
+      },
+      "partOfSpeech": "noun/verb",
+      "meaningVi": "sự nghỉ ngơi; nghỉ",
+      "example": {
+        "text": "You should rest if you feel tired.",
+        "translationVi": "Bạn nên nghỉ nếu cảm thấy mệt."
+      },
+      "usageNote": "Rest can be a noun or a verb.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-013",
+      "order": 13,
+      "categoryId": "work-learning",
+      "term": "colleague",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈkɑliɡ/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "đồng nghiệp",
+      "example": {
+        "text": "My colleague helped me prepare the report.",
+        "translationVi": "Đồng nghiệp đã giúp tôi chuẩn bị báo cáo."
+      },
+      "usageNote": "A person you work with.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-014",
+      "order": 14,
+      "categoryId": "work-learning",
+      "term": "meeting",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈmitɪŋ/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "cuộc họp",
+      "example": {
+        "text": "The meeting starts at half past nine.",
+        "translationVi": "Cuộc họp bắt đầu lúc chín giờ rưỡi."
+      },
+      "usageNote": "Have, attend, or arrange a meeting.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-015",
+      "order": 15,
+      "categoryId": "work-learning",
+      "term": "deadline",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈdɛdˌlaɪn/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "hạn chót",
+      "example": {
+        "text": "We need to finish before the deadline.",
+        "translationVi": "Chúng ta cần hoàn thành trước hạn chót."
+      },
+      "usageNote": "A deadline is the latest time for finishing a task.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-016",
+      "order": 16,
+      "categoryId": "work-learning",
+      "term": "skill",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/skɪl/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "kỹ năng",
+      "example": {
+        "text": "Writing clearly is an important skill.",
+        "translationVi": "Viết rõ ràng là một kỹ năng quan trọng."
+      },
+      "usageNote": "A skill is an ability learned through practice.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-017",
+      "order": 17,
+      "categoryId": "work-learning",
+      "term": "improve",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ɪmˈpruv/"
+      },
+      "partOfSpeech": "verb",
+      "meaningVi": "cải thiện",
+      "example": {
+        "text": "She practises daily to improve her English.",
+        "translationVi": "Cô ấy luyện tập hằng ngày để cải thiện tiếng Anh."
+      },
+      "usageNote": "Improve something or improve at something.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-018",
+      "order": 18,
+      "categoryId": "work-learning",
+      "term": "explain",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ɪkˈspleɪn/"
+      },
+      "partOfSpeech": "verb",
+      "meaningVi": "giải thích",
+      "example": {
+        "text": "Could you explain this question to me?",
+        "translationVi": "Bạn có thể giải thích câu hỏi này cho tôi không?"
+      },
+      "usageNote": "Explain something to someone.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-019",
+      "order": 19,
+      "categoryId": "shopping-services",
+      "term": "price",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/praɪs/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "giá",
+      "example": {
+        "text": "The price includes delivery.",
+        "translationVi": "Giá đã bao gồm giao hàng."
+      },
+      "usageNote": "Ask about the price or compare prices.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-020",
+      "order": 20,
+      "categoryId": "shopping-services",
+      "term": "receipt",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/rɪˈsit/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "hóa đơn; biên lai",
+      "example": {
+        "text": "Keep the receipt in case you return the item.",
+        "translationVi": "Hãy giữ biên lai phòng khi bạn trả lại món hàng."
+      },
+      "usageNote": "A receipt is proof of payment.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-021",
+      "order": 21,
+      "categoryId": "shopping-services",
+      "term": "customer",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈkʌstəmər/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "khách hàng",
+      "example": {
+        "text": "The shop assistant spoke politely to every customer.",
+        "translationVi": "Nhân viên cửa hàng nói chuyện lịch sự với mọi khách hàng."
+      },
+      "usageNote": "A customer buys goods or services.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-022",
+      "order": 22,
+      "categoryId": "shopping-services",
+      "term": "available",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/əˈveɪləbəl/"
+      },
+      "partOfSpeech": "adjective",
+      "meaningVi": "có sẵn; rảnh",
+      "example": {
+        "text": "Is this size available in blue?",
+        "translationVi": "Cỡ này có màu xanh không?"
+      },
+      "usageNote": "Available for sale, use, or a particular time.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-023",
+      "order": 23,
+      "categoryId": "shopping-services",
+      "term": "return",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/rɪˈtɝn/"
+      },
+      "partOfSpeech": "verb",
+      "meaningVi": "trả lại; hoàn trả",
+      "example": {
+        "text": "You can return the shoes within fourteen days.",
+        "translationVi": "Bạn có thể trả lại đôi giày trong vòng mười bốn ngày."
+      },
+      "usageNote": "Return an item to a shop; return to a place.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-024",
+      "order": 24,
+      "categoryId": "shopping-services",
+      "term": "expensive",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ɪkˈspɛnsɪv/"
+      },
+      "partOfSpeech": "adjective",
+      "meaningVi": "đắt",
+      "example": {
+        "text": "The central hotel is too expensive for us.",
+        "translationVi": "Khách sạn ở trung tâm quá đắt đối với chúng tôi."
+      },
+      "usageNote": "The opposite is inexpensive or cheap.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-025",
+      "order": 25,
+      "categoryId": "home-technology",
+      "term": "repair",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/rɪˈpɛr/"
+      },
+      "partOfSpeech": "noun/verb",
+      "meaningVi": "sửa chữa; sự sửa chữa",
+      "example": {
+        "text": "They repaired the washing machine yesterday.",
+        "translationVi": "Họ đã sửa máy giặt hôm qua."
+      },
+      "usageNote": "Repair something that is broken.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-026",
+      "order": 26,
+      "categoryId": "home-technology",
+      "term": "device",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/dɪˈvaɪs/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "thiết bị",
+      "example": {
+        "text": "This device measures the room temperature.",
+        "translationVi": "Thiết bị này đo nhiệt độ trong phòng."
+      },
+      "usageNote": "A device is a piece of equipment, often electronic.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-027",
+      "order": 27,
+      "categoryId": "home-technology",
+      "term": "screen",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/skrin/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "màn hình",
+      "example": {
+        "text": "The screen is difficult to read in bright sunlight.",
+        "translationVi": "Màn hình khó nhìn khi nắng gắt."
+      },
+      "usageNote": "A screen is the display on a phone, computer, or television.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-028",
+      "order": 28,
+      "categoryId": "home-technology",
+      "term": "charge",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/tʃɑrdʒ/"
+      },
+      "partOfSpeech": "verb",
+      "meaningVi": "sạc; tính phí",
+      "example": {
+        "text": "I need to charge my phone before we leave.",
+        "translationVi": "Tôi cần sạc điện thoại trước khi chúng ta đi."
+      },
+      "usageNote": "Charge a battery; charge someone money.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-029",
+      "order": 29,
+      "categoryId": "home-technology",
+      "term": "online",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈɑnˌlaɪn/"
+      },
+      "partOfSpeech": "adjective/adverb",
+      "meaningVi": "trực tuyến",
+      "example": {
+        "text": "You can book the tickets online.",
+        "translationVi": "Bạn có thể đặt vé trực tuyến."
+      },
+      "usageNote": "Connected to or using the internet.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-030",
+      "order": 30,
+      "categoryId": "home-technology",
+      "term": "quiet",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈkwaɪət/"
+      },
+      "partOfSpeech": "adjective",
+      "meaningVi": "yên tĩnh",
+      "example": {
+        "text": "We chose a quiet room away from the street.",
+        "translationVi": "Chúng tôi chọn phòng yên tĩnh, xa đường phố."
+      },
+      "usageNote": "Quiet describes little or no noise.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-031",
+      "order": 31,
+      "categoryId": "weather-nature",
+      "term": "forecast",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈfɔrˌkæst/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "dự báo",
+      "example": {
+        "text": "The forecast says it will rain tonight.",
+        "translationVi": "Dự báo cho biết tối nay trời sẽ mưa."
+      },
+      "usageNote": "A weather forecast predicts future weather.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-032",
+      "order": 32,
+      "categoryId": "weather-nature",
+      "term": "temperature",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈtɛmprətʃər/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "nhiệt độ",
+      "example": {
+        "text": "The temperature dropped after sunset.",
+        "translationVi": "Nhiệt độ giảm sau khi mặt trời lặn."
+      },
+      "usageNote": "Often used with rise, fall, or reach.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-033",
+      "order": 33,
+      "categoryId": "weather-nature",
+      "term": "cloudy",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈklaʊdi/"
+      },
+      "partOfSpeech": "adjective",
+      "meaningVi": "nhiều mây",
+      "example": {
+        "text": "It was cloudy but warm in the afternoon.",
+        "translationVi": "Buổi chiều trời nhiều mây nhưng ấm."
+      },
+      "usageNote": "Cloudy describes a sky covered with clouds.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-034",
+      "order": 34,
+      "categoryId": "weather-nature",
+      "term": "environment",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ɪnˈvaɪrənmənt/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "môi trường",
+      "example": {
+        "text": "We should protect the environment.",
+        "translationVi": "Chúng ta nên bảo vệ môi trường."
+      },
+      "usageNote": "The natural world around people, animals, and plants.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-035",
+      "order": 35,
+      "categoryId": "weather-nature",
+      "term": "recycle",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/riˈsaɪkəl/"
+      },
+      "partOfSpeech": "verb",
+      "meaningVi": "tái chế",
+      "example": {
+        "text": "Our school recycles paper and plastic.",
+        "translationVi": "Trường chúng tôi tái chế giấy và nhựa."
+      },
+      "usageNote": "Recycle materials so they can be used again.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-036",
+      "order": 36,
+      "categoryId": "weather-nature",
+      "term": "rainy",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈreɪni/"
+      },
+      "partOfSpeech": "adjective",
+      "meaningVi": "có mưa",
+      "example": {
+        "text": "Take an umbrella; it may be rainy later.",
+        "translationVi": "Hãy mang ô; lát nữa trời có thể mưa."
+      },
+      "usageNote": "Rainy describes weather with rain.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-037",
+      "order": 37,
+      "categoryId": "relationships-events",
+      "term": "invitation",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˌɪnvɪˈteɪʃən/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "lời mời",
+      "example": {
+        "text": "Thanks for the invitation to your party.",
+        "translationVi": "Cảm ơn lời mời đến bữa tiệc của bạn."
+      },
+      "usageNote": "Accept, decline, or send an invitation.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-038",
+      "order": 38,
+      "categoryId": "relationships-events",
+      "term": "celebrate",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈsɛləˌbreɪt/"
+      },
+      "partOfSpeech": "verb",
+      "meaningVi": "ăn mừng; kỷ niệm",
+      "example": {
+        "text": "They celebrated their anniversary at home.",
+        "translationVi": "Họ kỷ niệm ngày cưới ở nhà."
+      },
+      "usageNote": "Celebrate a birthday, success, or special occasion.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-039",
+      "order": 39,
+      "categoryId": "relationships-events",
+      "term": "guest",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ɡɛst/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "khách",
+      "example": {
+        "text": "Each guest received a small gift.",
+        "translationVi": "Mỗi vị khách nhận được một món quà nhỏ."
+      },
+      "usageNote": "A guest visits or stays with someone.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-040",
+      "order": 40,
+      "categoryId": "relationships-events",
+      "term": "relationship",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/rɪˈleɪʃənˌʃɪp/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "mối quan hệ",
+      "example": {
+        "text": "Good communication can strengthen a relationship.",
+        "translationVi": "Giao tiếp tốt có thể củng cố một mối quan hệ."
+      },
+      "usageNote": "A connection between people or groups.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-041",
+      "order": 41,
+      "categoryId": "relationships-events",
+      "term": "share",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ʃɛr/"
+      },
+      "partOfSpeech": "verb",
+      "meaningVi": "chia sẻ",
+      "example": {
+        "text": "We shared the cost of the taxi.",
+        "translationVi": "Chúng tôi chia nhau tiền taxi."
+      },
+      "usageNote": "Share something with someone.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-042",
+      "order": 42,
+      "categoryId": "relationships-events",
+      "term": "support",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/səˈpɔrt/"
+      },
+      "partOfSpeech": "noun/verb",
+      "meaningVi": "ủng hộ; hỗ trợ",
+      "example": {
+        "text": "Her friends supported her during the move.",
+        "translationVi": "Bạn bè đã hỗ trợ cô ấy trong lúc chuyển nhà."
+      },
+      "usageNote": "Support someone or give support.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-043",
+      "order": 43,
+      "categoryId": "experiences-feelings",
+      "term": "experience",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ɪkˈspɪriəns/"
+      },
+      "partOfSpeech": "noun",
+      "meaningVi": "trải nghiệm; kinh nghiệm",
+      "example": {
+        "text": "Travelling alone was a new experience for him.",
+        "translationVi": "Du lịch một mình là trải nghiệm mới đối với anh ấy."
+      },
+      "usageNote": "An experience is an event; experience can also mean knowledge from doing something.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-044",
+      "order": 44,
+      "categoryId": "experiences-feelings",
+      "term": "surprised",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/sərˈpraɪzd/"
+      },
+      "partOfSpeech": "adjective",
+      "meaningVi": "ngạc nhiên",
+      "example": {
+        "text": "I was surprised to see my old teacher.",
+        "translationVi": "Tôi ngạc nhiên khi gặp lại giáo viên cũ."
+      },
+      "usageNote": "Feel surprised at or by something.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-045",
+      "order": 45,
+      "categoryId": "experiences-feelings",
+      "term": "comfortable",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈkʌmfərtəbəl/"
+      },
+      "partOfSpeech": "adjective",
+      "meaningVi": "thoải mái",
+      "example": {
+        "text": "These shoes are comfortable for walking.",
+        "translationVi": "Đôi giày này thoải mái khi đi bộ."
+      },
+      "usageNote": "Comfortable can describe clothes, places, or feelings.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-046",
+      "order": 46,
+      "categoryId": "experiences-feelings",
+      "term": "prefer",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/prɪˈfɝ/"
+      },
+      "partOfSpeech": "verb",
+      "meaningVi": "thích hơn",
+      "example": {
+        "text": "I prefer tea to coffee in the evening.",
+        "translationVi": "Buổi tối tôi thích trà hơn cà phê."
+      },
+      "usageNote": "Prefer A to B.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-047",
+      "order": 47,
+      "categoryId": "experiences-feelings",
+      "term": "decide",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/dɪˈsaɪd/"
+      },
+      "partOfSpeech": "verb",
+      "meaningVi": "quyết định",
+      "example": {
+        "text": "We decided to take the earlier train.",
+        "translationVi": "Chúng tôi quyết định đi chuyến tàu sớm hơn."
+      },
+      "usageNote": "Decide to do something.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "entryId": "en-a2-vocab-048",
+      "order": 48,
+      "categoryId": "experiences-feelings",
+      "term": "probably",
+      "pronunciation": {
+        "notation": "IPA · General American",
+        "text": "/ˈprɑbəbli/"
+      },
+      "partOfSpeech": "adverb",
+      "meaningVi": "có lẽ; có khả năng",
+      "example": {
+        "text": "She will probably arrive before lunch.",
+        "translationVi": "Có lẽ cô ấy sẽ đến trước bữa trưa."
+      },
+      "usageNote": "Probably expresses that something is likely.",
+      "reviewStatus": "unreviewed"
+    }
+  ]
+}
