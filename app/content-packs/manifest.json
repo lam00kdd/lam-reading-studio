@@ -104,6 +104,86 @@
       "levelSystemId": "JLPT",
       "levelId": "N3",
       "file": "./ja-jlpt-n3-core.json"
+    },
+    {
+      "packId": "en-cefr-c1-core",
+      "title": "English C1 Core Reading Pack",
+      "languageId": "en",
+      "levelSystemId": "CEFR",
+      "levelId": "C1",
+      "file": "./en-cefr-c1-core.json"
+    },
+    {
+      "packId": "vi-knltv-bac6-core",
+      "title": "Tiếng Việt Bậc 6 Core Reading Pack",
+      "languageId": "vi",
+      "levelSystemId": "KNLTV-DNNN",
+      "levelId": "Bậc 6",
+      "file": "./vi-knltv-bac6-core.json"
+    },
+    {
+      "packId": "vi-knltv-bac5-core",
+      "title": "Tiếng Việt Bậc 5 Core Reading Pack",
+      "languageId": "vi",
+      "levelSystemId": "KNLTV-DNNN",
+      "levelId": "Bậc 5",
+      "file": "./vi-knltv-bac5-core.json"
+    },
+    {
+      "packId": "vi-knltv-bac4-core",
+      "title": "Tiếng Việt Bậc 4 Core Reading Pack",
+      "languageId": "vi",
+      "levelSystemId": "KNLTV-DNNN",
+      "levelId": "Bậc 4",
+      "file": "./vi-knltv-bac4-core.json"
+    },
+    {
+      "packId": "ja-jlpt-n1-core",
+      "title": "日本語 JLPT N1 Core Reading Pack",
+      "languageId": "ja",
+      "levelSystemId": "JLPT",
+      "levelId": "N1",
+      "file": "./ja-jlpt-n1-core.json"
+    },
+    {
+      "packId": "ja-jlpt-n2-core",
+      "title": "日本語 JLPT N2 Core Reading Pack",
+      "languageId": "ja",
+      "levelSystemId": "JLPT",
+      "levelId": "N2",
+      "file": "./ja-jlpt-n2-core.json"
+    },
+    {
+      "packId": "zh-hans-hsk6-core",
+      "title": "中文简体 HSK 6 Core Reading Pack",
+      "languageId": "zh-Hans",
+      "levelSystemId": "HSK",
+      "levelId": "HSK 6",
+      "file": "./zh-hans-hsk6-core.json"
+    },
+    {
+      "packId": "zh-hans-hsk5-core",
+      "title": "中文简体 HSK 5 Core Reading Pack",
+      "languageId": "zh-Hans",
+      "levelSystemId": "HSK",
+      "levelId": "HSK 5",
+      "file": "./zh-hans-hsk5-core.json"
+    },
+    {
+      "packId": "zh-hans-hsk4-core",
+      "title": "中文简体 HSK 4 Core Reading Pack",
+      "languageId": "zh-Hans",
+      "levelSystemId": "HSK",
+      "levelId": "HSK 4",
+      "file": "./zh-hans-hsk4-core.json"
+    },
+    {
+      "packId": "en-cefr-c2-core",
+      "title": "English C2 Core Reading Pack",
+      "languageId": "en",
+      "levelSystemId": "CEFR",
+      "levelId": "C2",
+      "file": "./en-cefr-c2-core.json"
     }
   ]
 }
