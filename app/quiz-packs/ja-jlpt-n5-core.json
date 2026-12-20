@@ -96,7 +96,13 @@
       "explanation": "「挨拶」は「あいさつ」と読みます。",
       "explanationFurigana": "「あいさつ」は「あいさつ」とよみます。",
       "explanationRomaji": "\"aisatsu\" wa \"aisatsu\" to yomimasu.",
-      "explanationVi": "「挨拶」đọc là 「あいさつ」 (aisatsu), nghĩa là “lời chào”."
+      "explanationVi": "「挨拶」đọc là 「あいさつ」 (aisatsu), nghĩa là “lời chào”.",
+      "optionTranslationsVi": [
+        "lời chào",
+        "xin chào",
+        "cảm ơn",
+        "tên"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q002",
@@ -128,7 +134,13 @@
       "explanation": "「こんにちは」は「こんにちは」と読みます。",
       "explanationFurigana": "「こんにちは」は「こんにちは」とよみます。",
       "explanationRomaji": "\"konnichiwa\" wa \"konnichiwa\" to yomimasu.",
-      "explanationVi": "「こんにちは」đọc là 「こんにちは」 (konnichiwa), nghĩa là “xin chào”."
+      "explanationVi": "「こんにちは」đọc là 「こんにちは」 (konnichiwa), nghĩa là “xin chào”.",
+      "optionTranslationsVi": [
+        "chào buổi tối",
+        "xin chào",
+        "xin lỗi; làm phiền",
+        "thầy/cô giáo"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q003",
@@ -160,7 +172,13 @@
       "explanation": "「こんばんは」は「こんばんは」と読みます。",
       "explanationFurigana": "「こんばんは」は「こんばんは」とよみます。",
       "explanationRomaji": "\"konbanwa\" wa \"konbanwa\" to yomimasu.",
-      "explanationVi": "「こんばんは」đọc là 「こんばんは」 (konbanwa), nghĩa là “chào buổi tối”."
+      "explanationVi": "「こんばんは」đọc là 「こんばんは」 (konbanwa), nghĩa là “chào buổi tối”.",
+      "optionTranslationsVi": [
+        "tạm biệt",
+        "rất vui được gặp bạn lần đầu",
+        "chào buổi tối",
+        "bạn bè"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q004",
@@ -192,7 +210,13 @@
       "explanation": "「さようなら」は「さようなら」と読みます。",
       "explanationFurigana": "「さようなら」は「さようなら」とよみます。",
       "explanationRomaji": "\"sayōnara\" wa \"sayōnara\" to yomimasu.",
-      "explanationVi": "「さようなら」đọc là 「さようなら」 (sayōnara), nghĩa là “tạm biệt”."
+      "explanationVi": "「さようなら」đọc là 「さようなら」 (sayōnara), nghĩa là “tạm biệt”.",
+      "optionTranslationsVi": [
+        "cảm ơn",
+        "tên",
+        "lời chào",
+        "tạm biệt"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q005",
@@ -224,7 +248,13 @@
       "explanation": "「ありがとう」は「ありがとう」と読みます。",
       "explanationFurigana": "「ありがとう」は「ありがとう」とよみます。",
       "explanationRomaji": "\"arigatō\" wa \"arigatō\" to yomimasu.",
-      "explanationVi": "「ありがとう」đọc là 「ありがとう」 (arigatō), nghĩa là “cảm ơn”."
+      "explanationVi": "「ありがとう」đọc là 「ありがとう」 (arigatō), nghĩa là “cảm ơn”.",
+      "optionTranslationsVi": [
+        "cảm ơn",
+        "xin lỗi; làm phiền",
+        "thầy/cô giáo",
+        "xin chào"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q006",
@@ -256,7 +286,13 @@
       "explanation": "「すみません」は「すみません」と読みます。",
       "explanationFurigana": "「すみません」は「すみません」とよみます。",
       "explanationRomaji": "\"sumimasen\" wa \"sumimasen\" to yomimasu.",
-      "explanationVi": "「すみません」đọc là 「すみません」 (sumimasen), nghĩa là “xin lỗi / làm phiền”."
+      "explanationVi": "「すみません」đọc là 「すみません」 (sumimasen), nghĩa là “xin lỗi / làm phiền”.",
+      "optionTranslationsVi": [
+        "rất vui được gặp bạn lần đầu",
+        "xin lỗi; làm phiền",
+        "bạn bè",
+        "chào buổi tối"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q007",
@@ -288,7 +324,13 @@
       "explanation": "「はじめまして」は「はじめまして」と読みます。",
       "explanationFurigana": "「はじめまして」は「はじめまして」とよみます。",
       "explanationRomaji": "\"hajimemashite\" wa \"hajimemashite\" to yomimasu.",
-      "explanationVi": "「はじめまして」đọc là 「はじめまして」 (hajimemashite), nghĩa là “rất vui được gặp”."
+      "explanationVi": "「はじめまして」đọc là 「はじめまして」 (hajimemashite), nghĩa là “rất vui được gặp”.",
+      "optionTranslationsVi": [
+        "tên",
+        "lời chào",
+        "rất vui được gặp bạn lần đầu",
+        "tạm biệt"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q008",
@@ -320,7 +362,13 @@
       "explanation": "「名前」は「なまえ」と読みます。",
       "explanationFurigana": "「なまえ」は「なまえ」とよみます。",
       "explanationRomaji": "\"namae\" wa \"namae\" to yomimasu.",
-      "explanationVi": "「名前」đọc là 「なまえ」 (namae), nghĩa là “tên”."
+      "explanationVi": "「名前」đọc là 「なまえ」 (namae), nghĩa là “tên”.",
+      "optionTranslationsVi": [
+        "thầy/cô giáo",
+        "xin chào",
+        "cảm ơn",
+        "tên"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q009",
@@ -352,7 +400,13 @@
       "explanation": "「先生」は「せんせい」と読みます。",
       "explanationFurigana": "「せんせい」は「せんせい」とよみます。",
       "explanationRomaji": "\"sensei\" wa \"sensei\" to yomimasu.",
-      "explanationVi": "「先生」đọc là 「せんせい」 (sensei), nghĩa là “thầy cô”."
+      "explanationVi": "「先生」đọc là 「せんせい」 (sensei), nghĩa là “thầy cô”.",
+      "optionTranslationsVi": [
+        "thầy/cô giáo",
+        "bạn bè",
+        "chào buổi tối",
+        "xin lỗi; làm phiền"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q010",
@@ -384,7 +438,13 @@
       "explanation": "「友達」は「ともだち」と読みます。",
       "explanationFurigana": "「ともだち」は「ともだち」とよみます。",
       "explanationRomaji": "\"tomodachi\" wa \"tomodachi\" to yomimasu.",
-      "explanationVi": "「友達」đọc là 「ともだち」 (tomodachi), nghĩa là “bạn bè”."
+      "explanationVi": "「友達」đọc là 「ともだち」 (tomodachi), nghĩa là “bạn bè”.",
+      "optionTranslationsVi": [
+        "lời chào",
+        "bạn bè",
+        "tạm biệt",
+        "rất vui được gặp bạn lần đầu"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q011",
@@ -416,7 +476,13 @@
       "explanation": "「家族」は「かぞく」と読みます。",
       "explanationFurigana": "「かぞく」は「かぞく」とよみます。",
       "explanationRomaji": "\"kazoku\" wa \"kazoku\" to yomimasu.",
-      "explanationVi": "「家族」đọc là 「かぞく」 (kazoku), nghĩa là “gia đình”."
+      "explanationVi": "「家族」đọc là 「かぞく」 (kazoku), nghĩa là “gia đình”.",
+      "optionTranslationsVi": [
+        "bố tôi",
+        "chị gái tôi",
+        "gia đình",
+        "trẻ em"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q012",
@@ -448,7 +514,13 @@
       "explanation": "「父」は「ちち」と読みます。",
       "explanationFurigana": "「ちち」は「ちち」とよみます。",
       "explanationRomaji": "\"chichi\" wa \"chichi\" to yomimasu.",
-      "explanationVi": "「父」đọc là 「ちち」 (chichi), nghĩa là “bố tôi”."
+      "explanationVi": "「父」đọc là 「ちち」 (chichi), nghĩa là “bố tôi”.",
+      "optionTranslationsVi": [
+        "mẹ tôi",
+        "em trai",
+        "chồng",
+        "bố tôi"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q013",
@@ -480,7 +552,13 @@
       "explanation": "「母」は「はは」と読みます。",
       "explanationFurigana": "「はは」は「はは」とよみます。",
       "explanationRomaji": "\"haha\" wa \"haha\" to yomimasu.",
-      "explanationVi": "「母」đọc là 「はは」 (haha), nghĩa là “mẹ tôi”."
+      "explanationVi": "「母」đọc là 「はは」 (haha), nghĩa là “mẹ tôi”.",
+      "optionTranslationsVi": [
+        "mẹ tôi",
+        "anh trai",
+        "em gái",
+        "vợ"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q014",
@@ -512,7 +590,13 @@
       "explanation": "「兄」は「あに」と読みます。",
       "explanationFurigana": "「あに」は「あに」とよみます。",
       "explanationRomaji": "\"ani\" wa \"ani\" to yomimasu.",
-      "explanationVi": "「兄」đọc là 「あに」 (ani), nghĩa là “anh trai tôi”."
+      "explanationVi": "「兄」đọc là 「あに」 (ani), nghĩa là “anh trai tôi”.",
+      "optionTranslationsVi": [
+        "chị gái tôi",
+        "anh trai",
+        "trẻ em",
+        "gia đình"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q015",
@@ -544,7 +628,13 @@
       "explanation": "「姉」は「あね」と読みます。",
       "explanationFurigana": "「あね」は「あね」とよみます。",
       "explanationRomaji": "\"ane\" wa \"ane\" to yomimasu.",
-      "explanationVi": "「姉」đọc là 「あね」 (ane), nghĩa là “chị gái tôi”."
+      "explanationVi": "「姉」đọc là 「あね」 (ane), nghĩa là “chị gái tôi”.",
+      "optionTranslationsVi": [
+        "em trai",
+        "chồng",
+        "chị gái tôi",
+        "bố tôi"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q016",
@@ -576,7 +666,13 @@
       "explanation": "「弟」は「おとうと」と読みます。",
       "explanationFurigana": "「おとうと」は「おとうと」とよみます。",
       "explanationRomaji": "\"otōto\" wa \"otōto\" to yomimasu.",
-      "explanationVi": "「弟」đọc là 「おとうと」 (otōto), nghĩa là “em trai”."
+      "explanationVi": "「弟」đọc là 「おとうと」 (otōto), nghĩa là “em trai”.",
+      "optionTranslationsVi": [
+        "em gái",
+        "vợ",
+        "mẹ tôi",
+        "em trai"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q017",
@@ -608,7 +704,13 @@
       "explanation": "「妹」は「いもうと」と読みます。",
       "explanationFurigana": "「いもうと」は「いもうと」とよみます。",
       "explanationRomaji": "\"imōto\" wa \"imōto\" to yomimasu.",
-      "explanationVi": "「妹」đọc là 「いもうと」 (imōto), nghĩa là “em gái”."
+      "explanationVi": "「妹」đọc là 「いもうと」 (imōto), nghĩa là “em gái”.",
+      "optionTranslationsVi": [
+        "em gái",
+        "trẻ em",
+        "gia đình",
+        "anh trai"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q018",
@@ -640,7 +742,13 @@
       "explanation": "「子供」は「こども」と読みます。",
       "explanationFurigana": "「こども」は「こども」とよみます。",
       "explanationRomaji": "\"kodomo\" wa \"kodomo\" to yomimasu.",
-      "explanationVi": "「子供」đọc là 「こども」 (kodomo), nghĩa là “trẻ em”."
+      "explanationVi": "「子供」đọc là 「こども」 (kodomo), nghĩa là “trẻ em”.",
+      "optionTranslationsVi": [
+        "chồng",
+        "trẻ em",
+        "bố tôi",
+        "chị gái tôi"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q019",
@@ -672,7 +780,13 @@
       "explanation": "「夫」は「おっと」と読みます。",
       "explanationFurigana": "「おっと」は「おっと」とよみます。",
       "explanationRomaji": "\"otto\" wa \"otto\" to yomimasu.",
-      "explanationVi": "「夫」đọc là 「おっと」 (otto), nghĩa là “chồng”."
+      "explanationVi": "「夫」đọc là 「おっと」 (otto), nghĩa là “chồng”.",
+      "optionTranslationsVi": [
+        "vợ",
+        "mẹ tôi",
+        "chồng",
+        "em trai"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q020",
@@ -704,7 +818,13 @@
       "explanation": "「妻」は「つま」と読みます。",
       "explanationFurigana": "「つま」は「つま」とよみます。",
       "explanationRomaji": "\"tsuma\" wa \"tsuma\" to yomimasu.",
-      "explanationVi": "「妻」đọc là 「つま」 (tsuma), nghĩa là “vợ”."
+      "explanationVi": "「妻」đọc là 「つま」 (tsuma), nghĩa là “vợ”.",
+      "optionTranslationsVi": [
+        "gia đình",
+        "anh trai",
+        "em gái",
+        "vợ"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q021",
@@ -736,7 +856,13 @@
       "explanation": "「学校」は「がっこう」と読みます。",
       "explanationFurigana": "「がっこう」は「がっこう」とよみます。",
       "explanationRomaji": "\"gakkō\" wa \"gakkō\" to yomimasu.",
-      "explanationVi": "「学校」đọc là 「がっこう」 (gakkō), nghĩa là “trường học”."
+      "explanationVi": "「学校」đọc là 「がっこう」 (gakkō), nghĩa là “trường học”.",
+      "optionTranslationsVi": [
+        "trường học",
+        "học sinh",
+        "bàn học",
+        "học tập"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q022",
@@ -768,7 +894,13 @@
       "explanation": "「学生」は「がくせい」と読みます。",
       "explanationFurigana": "「がくせい」は「がくせい」とよみます。",
       "explanationRomaji": "\"gakusei\" wa \"gakusei\" to yomimasu.",
-      "explanationVi": "「学生」đọc là 「がくせい」 (gakusei), nghĩa là “học sinh”."
+      "explanationVi": "「学生」đọc là 「がくせい」 (gakusei), nghĩa là “học sinh”.",
+      "optionTranslationsVi": [
+        "lớp học",
+        "học sinh",
+        "bút chì",
+        "bài tập về nhà"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q023",
@@ -800,7 +932,13 @@
       "explanation": "「教室」は「きょうしつ」と読みます。",
       "explanationFurigana": "「きょうしつ」は「きょうしつ」とよみます。",
       "explanationRomaji": "\"kyōshitsu\" wa \"kyōshitsu\" to yomimasu.",
-      "explanationVi": "「教室」đọc là 「きょうしつ」 (kyōshitsu), nghĩa là “phòng học”."
+      "explanationVi": "「教室」đọc là 「きょうしつ」 (kyōshitsu), nghĩa là “phòng học”.",
+      "optionTranslationsVi": [
+        "sách",
+        "giấy",
+        "lớp học",
+        "kỳ thi"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q024",
@@ -832,7 +970,13 @@
       "explanation": "「本」は「ほん」と読みます。",
       "explanationFurigana": "「ほん」は「ほん」とよみます。",
       "explanationRomaji": "\"hon\" wa \"hon\" to yomimasu.",
-      "explanationVi": "「本」đọc là 「ほん」 (hon), nghĩa là “sách”."
+      "explanationVi": "「本」đọc là 「ほん」 (hon), nghĩa là “sách”.",
+      "optionTranslationsVi": [
+        "bàn học",
+        "học tập",
+        "trường học",
+        "sách"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q025",
@@ -864,7 +1008,13 @@
       "explanation": "「机」は「つくえ」と読みます。",
       "explanationFurigana": "「つくえ」は「つくえ」とよみます。",
       "explanationRomaji": "\"tsukue\" wa \"tsukue\" to yomimasu.",
-      "explanationVi": "「机」đọc là 「つくえ」 (tsukue), nghĩa là “bàn”."
+      "explanationVi": "「机」đọc là 「つくえ」 (tsukue), nghĩa là “bàn”.",
+      "optionTranslationsVi": [
+        "bàn học",
+        "bút chì",
+        "bài tập về nhà",
+        "học sinh"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q026",
@@ -896,7 +1046,13 @@
       "explanation": "「鉛筆」は「えんぴつ」と読みます。",
       "explanationFurigana": "「えんぴつ」は「えんぴつ」とよみます。",
       "explanationRomaji": "\"enpitsu\" wa \"enpitsu\" to yomimasu.",
-      "explanationVi": "「鉛筆」đọc là 「えんぴつ」 (enpitsu), nghĩa là “bút chì”."
+      "explanationVi": "「鉛筆」đọc là 「えんぴつ」 (enpitsu), nghĩa là “bút chì”.",
+      "optionTranslationsVi": [
+        "giấy",
+        "bút chì",
+        "kỳ thi",
+        "lớp học"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q027",
@@ -928,7 +1084,13 @@
       "explanation": "「紙」は「かみ」と読みます。",
       "explanationFurigana": "「かみ」は「かみ」とよみます。",
       "explanationRomaji": "\"kami\" wa \"kami\" to yomimasu.",
-      "explanationVi": "「紙」đọc là 「かみ」 (kami), nghĩa là “giấy”."
+      "explanationVi": "「紙」đọc là 「かみ」 (kami), nghĩa là “giấy”.",
+      "optionTranslationsVi": [
+        "học tập",
+        "trường học",
+        "giấy",
+        "sách"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q028",
@@ -960,7 +1122,13 @@
       "explanation": "「勉強」は「べんきょう」と読みます。",
       "explanationFurigana": "「べんきょう」は「べんきょう」とよみます。",
       "explanationRomaji": "\"benkyō\" wa \"benkyō\" to yomimasu.",
-      "explanationVi": "「勉強」đọc là 「べんきょう」 (benkyō), nghĩa là “việc học”."
+      "explanationVi": "「勉強」đọc là 「べんきょう」 (benkyō), nghĩa là “việc học”.",
+      "optionTranslationsVi": [
+        "bài tập về nhà",
+        "học sinh",
+        "bàn học",
+        "học tập"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q029",
@@ -992,7 +1160,13 @@
       "explanation": "「宿題」は「しゅくだい」と読みます。",
       "explanationFurigana": "「しゅくだい」は「しゅくだい」とよみます。",
       "explanationRomaji": "\"shukudai\" wa \"shukudai\" to yomimasu.",
-      "explanationVi": "「宿題」đọc là 「しゅくだい」 (shukudai), nghĩa là “bài tập về nhà”."
+      "explanationVi": "「宿題」đọc là 「しゅくだい」 (shukudai), nghĩa là “bài tập về nhà”.",
+      "optionTranslationsVi": [
+        "bài tập về nhà",
+        "kỳ thi",
+        "lớp học",
+        "bút chì"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q030",
@@ -1024,7 +1198,13 @@
       "explanation": "「試験」は「しけん」と読みます。",
       "explanationFurigana": "「しけん」は「しけん」とよみます。",
       "explanationRomaji": "\"shiken\" wa \"shiken\" to yomimasu.",
-      "explanationVi": "「試験」đọc là 「しけん」 (shiken), nghĩa là “kỳ thi”."
+      "explanationVi": "「試験」đọc là 「しけん」 (shiken), nghĩa là “kỳ thi”.",
+      "optionTranslationsVi": [
+        "trường học",
+        "kỳ thi",
+        "sách",
+        "giấy"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q031",
@@ -1056,7 +1236,13 @@
       "explanation": "「食べ物」は「たべもの」と読みます。",
       "explanationFurigana": "「たべもの」は「たべもの」とよみます。",
       "explanationRomaji": "\"tabemono\" wa \"tabemono\" to yomimasu.",
-      "explanationVi": "「食べ物」đọc là 「たべもの」 (tabemono), nghĩa là “đồ ăn”."
+      "explanationVi": "「食べ物」đọc là 「たべもの」 (tabemono), nghĩa là “đồ ăn”.",
+      "optionTranslationsVi": [
+        "cơm; bữa ăn",
+        "bữa tối",
+        "đồ ăn",
+        "sữa"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q032",
@@ -1088,7 +1274,13 @@
       "explanation": "「ご飯」は「ごはん」と読みます。",
       "explanationFurigana": "「ごはん」は「ごはん」とよみます。",
       "explanationRomaji": "\"gohan\" wa \"gohan\" to yomimasu.",
-      "explanationVi": "「ご飯」đọc là 「ごはん」 (gohan), nghĩa là “cơm / bữa ăn”."
+      "explanationVi": "「ご飯」đọc là 「ごはん」 (gohan), nghĩa là “cơm / bữa ăn”.",
+      "optionTranslationsVi": [
+        "bữa sáng",
+        "nước",
+        "trái cây",
+        "cơm; bữa ăn"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q033",
@@ -1120,7 +1312,13 @@
       "explanation": "「朝ご飯」は「あさごはん」と読みます。",
       "explanationFurigana": "「あさごはん」は「あさごはん」とよみます。",
       "explanationRomaji": "\"asagohan\" wa \"asagohan\" to yomimasu.",
-      "explanationVi": "「朝ご飯」đọc là 「あさごはん」 (asagohan), nghĩa là “bữa sáng”."
+      "explanationVi": "「朝ご飯」đọc là 「あさごはん」 (asagohan), nghĩa là “bữa sáng”.",
+      "optionTranslationsVi": [
+        "bữa sáng",
+        "bữa trưa",
+        "trà",
+        "rau"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q034",
@@ -1152,7 +1350,13 @@
       "explanation": "「昼ご飯」は「ひるごはん」と読みます。",
       "explanationFurigana": "「ひるごはん」は「ひるごはん」とよみます。",
       "explanationRomaji": "\"hirugohan\" wa \"hirugohan\" to yomimasu.",
-      "explanationVi": "「昼ご飯」đọc là 「ひるごはん」 (hirugohan), nghĩa là “bữa trưa”."
+      "explanationVi": "「昼ご飯」đọc là 「ひるごはん」 (hirugohan), nghĩa là “bữa trưa”.",
+      "optionTranslationsVi": [
+        "bữa tối",
+        "bữa trưa",
+        "sữa",
+        "đồ ăn"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q035",
@@ -1184,7 +1388,13 @@
       "explanation": "「晩ご飯」は「ばんごはん」と読みます。",
       "explanationFurigana": "「ばんごはん」は「ばんごはん」とよみます。",
       "explanationRomaji": "\"bangohan\" wa \"bangohan\" to yomimasu.",
-      "explanationVi": "「晩ご飯」đọc là 「ばんごはん」 (bangohan), nghĩa là “bữa tối”."
+      "explanationVi": "「晩ご飯」đọc là 「ばんごはん」 (bangohan), nghĩa là “bữa tối”.",
+      "optionTranslationsVi": [
+        "nước",
+        "trái cây",
+        "bữa tối",
+        "cơm; bữa ăn"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q036",
@@ -1216,7 +1426,13 @@
       "explanation": "「水」は「みず」と読みます。",
       "explanationFurigana": "「みず」は「みず」とよみます。",
       "explanationRomaji": "\"mizu\" wa \"mizu\" to yomimasu.",
-      "explanationVi": "「水」đọc là 「みず」 (mizu), nghĩa là “nước”."
+      "explanationVi": "「水」đọc là 「みず」 (mizu), nghĩa là “nước”.",
+      "optionTranslationsVi": [
+        "trà",
+        "rau",
+        "bữa sáng",
+        "nước"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q037",
@@ -1248,7 +1464,13 @@
       "explanation": "「お茶」は「おちゃ」と読みます。",
       "explanationFurigana": "「おちゃ」は「おちゃ」とよみます。",
       "explanationRomaji": "\"ocha\" wa \"ocha\" to yomimasu.",
-      "explanationVi": "「お茶」đọc là 「おちゃ」 (ocha), nghĩa là “trà”."
+      "explanationVi": "「お茶」đọc là 「おちゃ」 (ocha), nghĩa là “trà”.",
+      "optionTranslationsVi": [
+        "trà",
+        "sữa",
+        "đồ ăn",
+        "bữa trưa"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q038",
@@ -1280,7 +1502,13 @@
       "explanation": "「牛乳」は「ぎゅうにゅう」と読みます。",
       "explanationFurigana": "「ぎゅうにゅう」は「ぎゅうにゅう」とよみます。",
       "explanationRomaji": "\"gyūnyū\" wa \"gyūnyū\" to yomimasu.",
-      "explanationVi": "「牛乳」đọc là 「ぎゅうにゅう」 (gyūnyū), nghĩa là “sữa”."
+      "explanationVi": "「牛乳」đọc là 「ぎゅうにゅう」 (gyūnyū), nghĩa là “sữa”.",
+      "optionTranslationsVi": [
+        "trái cây",
+        "sữa",
+        "cơm; bữa ăn",
+        "bữa tối"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q039",
@@ -1312,7 +1540,13 @@
       "explanation": "「果物」は「くだもの」と読みます。",
       "explanationFurigana": "「くだもの」は「くだもの」とよみます。",
       "explanationRomaji": "\"kudamono\" wa \"kudamono\" to yomimasu.",
-      "explanationVi": "「果物」đọc là 「くだもの」 (kudamono), nghĩa là “trái cây”."
+      "explanationVi": "「果物」đọc là 「くだもの」 (kudamono), nghĩa là “trái cây”.",
+      "optionTranslationsVi": [
+        "rau",
+        "bữa sáng",
+        "trái cây",
+        "nước"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q040",
@@ -1344,7 +1578,13 @@
       "explanation": "「野菜」は「やさい」と読みます。",
       "explanationFurigana": "「やさい」は「やさい」とよみます。",
       "explanationRomaji": "\"yasai\" wa \"yasai\" to yomimasu.",
-      "explanationVi": "「野菜」đọc là 「やさい」 (yasai), nghĩa là “rau củ”."
+      "explanationVi": "「野菜」đọc là 「やさい」 (yasai), nghĩa là “rau củ”.",
+      "optionTranslationsVi": [
+        "đồ ăn",
+        "bữa trưa",
+        "trà",
+        "rau"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q041",
@@ -1376,7 +1616,13 @@
       "explanation": "「駅」は「えき」と読みます。",
       "explanationFurigana": "「えき」は「えき」とよみます。",
       "explanationRomaji": "\"eki\" wa \"eki\" to yomimasu.",
-      "explanationVi": "「駅」đọc là 「えき」 (eki), nghĩa là “nhà ga”."
+      "explanationVi": "「駅」đọc là 「えき」 (eki), nghĩa là “nhà ga”.",
+      "optionTranslationsVi": [
+        "nhà ga",
+        "tàu điện",
+        "cửa hàng",
+        "nhà"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q042",
@@ -1408,7 +1654,13 @@
       "explanation": "「電車」は「でんしゃ」と読みます。",
       "explanationFurigana": "「でんしゃ」は「でんしゃ」とよみます。",
       "explanationRomaji": "\"densha\" wa \"densha\" to yomimasu.",
-      "explanationVi": "「電車」đọc là 「でんしゃ」 (densha), nghĩa là “tàu điện”."
+      "explanationVi": "「電車」đọc là 「でんしゃ」 (densha), nghĩa là “tàu điện”.",
+      "optionTranslationsVi": [
+        "thư viện",
+        "tàu điện",
+        "ngân hàng",
+        "công viên"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q043",
@@ -1440,7 +1692,13 @@
       "explanation": "「図書館」は「としょかん」と読みます。",
       "explanationFurigana": "「としょかん」は「としょかん」とよみます。",
       "explanationRomaji": "\"toshokan\" wa \"toshokan\" to yomimasu.",
-      "explanationVi": "「図書館」đọc là 「としょかん」 (toshokan), nghĩa là “thư viện”."
+      "explanationVi": "「図書館」đọc là 「としょかん」 (toshokan), nghĩa là “thư viện”.",
+      "optionTranslationsVi": [
+        "bệnh viện",
+        "công ty",
+        "thư viện",
+        "bưu điện"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q044",
@@ -1472,7 +1730,13 @@
       "explanation": "「病院」は「びょういん」と読みます。",
       "explanationFurigana": "「びょういん」は「びょういん」とよみます。",
       "explanationRomaji": "\"byōin\" wa \"byōin\" to yomimasu.",
-      "explanationVi": "「病院」đọc là 「びょういん」 (byōin), nghĩa là “bệnh viện”."
+      "explanationVi": "「病院」đọc là 「びょういん」 (byōin), nghĩa là “bệnh viện”.",
+      "optionTranslationsVi": [
+        "cửa hàng",
+        "nhà",
+        "nhà ga",
+        "bệnh viện"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q045",
@@ -1504,7 +1768,13 @@
       "explanation": "「店」は「みせ」と読みます。",
       "explanationFurigana": "「みせ」は「みせ」とよみます。",
       "explanationRomaji": "\"mise\" wa \"mise\" to yomimasu.",
-      "explanationVi": "「店」đọc là 「みせ」 (mise), nghĩa là “cửa hàng”."
+      "explanationVi": "「店」đọc là 「みせ」 (mise), nghĩa là “cửa hàng”.",
+      "optionTranslationsVi": [
+        "cửa hàng",
+        "ngân hàng",
+        "công viên",
+        "tàu điện"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q046",
@@ -1536,7 +1806,13 @@
       "explanation": "「銀行」は「ぎんこう」と読みます。",
       "explanationFurigana": "「ぎんこう」は「ぎんこう」とよみます。",
       "explanationRomaji": "\"ginkō\" wa \"ginkō\" to yomimasu.",
-      "explanationVi": "「銀行」đọc là 「ぎんこう」 (ginkō), nghĩa là “ngân hàng”."
+      "explanationVi": "「銀行」đọc là 「ぎんこう」 (ginkō), nghĩa là “ngân hàng”.",
+      "optionTranslationsVi": [
+        "công ty",
+        "ngân hàng",
+        "bưu điện",
+        "thư viện"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q047",
@@ -1568,7 +1844,13 @@
       "explanation": "「会社」は「かいしゃ」と読みます。",
       "explanationFurigana": "「かいしゃ」は「かいしゃ」とよみます。",
       "explanationRomaji": "\"kaisha\" wa \"kaisha\" to yomimasu.",
-      "explanationVi": "「会社」đọc là 「かいしゃ」 (kaisha), nghĩa là “công ty”."
+      "explanationVi": "「会社」đọc là 「かいしゃ」 (kaisha), nghĩa là “công ty”.",
+      "optionTranslationsVi": [
+        "nhà",
+        "nhà ga",
+        "công ty",
+        "bệnh viện"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q048",
@@ -1600,7 +1882,13 @@
       "explanation": "「家」は「いえ」と読みます。",
       "explanationFurigana": "「いえ」は「いえ」とよみます。",
       "explanationRomaji": "\"ie\" wa \"ie\" to yomimasu.",
-      "explanationVi": "「家」đọc là 「いえ」 (ie), nghĩa là “ngôi nhà”."
+      "explanationVi": "「家」đọc là 「いえ」 (ie), nghĩa là “ngôi nhà”.",
+      "optionTranslationsVi": [
+        "công viên",
+        "tàu điện",
+        "cửa hàng",
+        "nhà"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q049",
@@ -1632,7 +1920,13 @@
       "explanation": "「公園」は「こうえん」と読みます。",
       "explanationFurigana": "「こうえん」は「こうえん」とよみます。",
       "explanationRomaji": "\"kōen\" wa \"kōen\" to yomimasu.",
-      "explanationVi": "「公園」đọc là 「こうえん」 (kōen), nghĩa là “công viên”."
+      "explanationVi": "「公園」đọc là 「こうえん」 (kōen), nghĩa là “công viên”.",
+      "optionTranslationsVi": [
+        "công viên",
+        "bưu điện",
+        "thư viện",
+        "ngân hàng"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q050",
@@ -1664,7 +1958,13 @@
       "explanation": "「郵便局」は「ゆうびんきょく」と読みます。",
       "explanationFurigana": "「ゆうびんきょく」は「ゆうびんきょく」とよみます。",
       "explanationRomaji": "\"yūbinkyoku\" wa \"yūbinkyoku\" to yomimasu.",
-      "explanationVi": "「郵便局」đọc là 「ゆうびんきょく」 (yūbinkyoku), nghĩa là “bưu điện”."
+      "explanationVi": "「郵便局」đọc là 「ゆうびんきょく」 (yūbinkyoku), nghĩa là “bưu điện”.",
+      "optionTranslationsVi": [
+        "nhà ga",
+        "bưu điện",
+        "bệnh viện",
+        "công ty"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q051",
@@ -1696,7 +1996,13 @@
       "explanation": "「元気」は「げんき」と読みます。",
       "explanationFurigana": "「げんき」は「げんき」とよみます。",
       "explanationRomaji": "\"genki\" wa \"genki\" to yomimasu.",
-      "explanationVi": "「元気」đọc là 「げんき」 (genki), nghĩa là “khỏe mạnh”."
+      "explanationVi": "「元気」đọc là 「げんき」 (genki), nghĩa là “khỏe mạnh”.",
+      "optionTranslationsVi": [
+        "bệnh",
+        "đầu",
+        "khỏe mạnh; khỏe khoắn",
+        "nghỉ ngơi; ngày nghỉ"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q052",
@@ -1728,7 +2034,13 @@
       "explanation": "「病気」は「びょうき」と読みます。",
       "explanationFurigana": "「びょうき」は「びょうき」とよみます。",
       "explanationRomaji": "\"byōki\" wa \"byōki\" to yomimasu.",
-      "explanationVi": "「病気」đọc là 「びょうき」 (byōki), nghĩa là “ốm / bệnh”."
+      "explanationVi": "「病気」đọc là 「びょうき」 (byōki), nghĩa là “ốm / bệnh”.",
+      "optionTranslationsVi": [
+        "thuốc",
+        "tay",
+        "đau",
+        "bệnh"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q053",
@@ -1760,7 +2072,13 @@
       "explanation": "「薬」は「くすり」と読みます。",
       "explanationFurigana": "「くすり」は「くすり」とよみます。",
       "explanationRomaji": "\"kusuri\" wa \"kusuri\" to yomimasu.",
-      "explanationVi": "「薬」đọc là 「くすり」 (kusuri), nghĩa là “thuốc”."
+      "explanationVi": "「薬」đọc là 「くすり」 (kusuri), nghĩa là “thuốc”.",
+      "optionTranslationsVi": [
+        "thuốc",
+        "cơ thể",
+        "chân; bàn chân",
+        "bác sĩ"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q054",
@@ -1792,7 +2110,13 @@
       "explanation": "「体」は「からだ」と読みます。",
       "explanationFurigana": "「からだ」は「からだ」とよみます。",
       "explanationRomaji": "\"karada\" wa \"karada\" to yomimasu.",
-      "explanationVi": "「体」đọc là 「からだ」 (karada), nghĩa là “cơ thể”."
+      "explanationVi": "「体」đọc là 「からだ」 (karada), nghĩa là “cơ thể”.",
+      "optionTranslationsVi": [
+        "đầu",
+        "cơ thể",
+        "nghỉ ngơi; ngày nghỉ",
+        "khỏe mạnh; khỏe khoắn"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q055",
@@ -1824,7 +2148,13 @@
       "explanation": "「頭」は「あたま」と読みます。",
       "explanationFurigana": "「あたま」は「あたま」とよみます。",
       "explanationRomaji": "\"atama\" wa \"atama\" to yomimasu.",
-      "explanationVi": "「頭」đọc là 「あたま」 (atama), nghĩa là “đầu”."
+      "explanationVi": "「頭」đọc là 「あたま」 (atama), nghĩa là “đầu”.",
+      "optionTranslationsVi": [
+        "tay",
+        "đau",
+        "đầu",
+        "bệnh"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q056",
@@ -1856,7 +2186,13 @@
       "explanation": "「手」は「て」と読みます。",
       "explanationFurigana": "「て」は「て」とよみます。",
       "explanationRomaji": "\"te\" wa \"te\" to yomimasu.",
-      "explanationVi": "「手」đọc là 「て」 (te), nghĩa là “bàn tay”."
+      "explanationVi": "「手」đọc là 「て」 (te), nghĩa là “bàn tay”.",
+      "optionTranslationsVi": [
+        "chân; bàn chân",
+        "bác sĩ",
+        "thuốc",
+        "tay"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q057",
@@ -1888,7 +2224,13 @@
       "explanation": "「足」は「あし」と読みます。",
       "explanationFurigana": "「あし」は「あし」とよみます。",
       "explanationRomaji": "\"ashi\" wa \"ashi\" to yomimasu.",
-      "explanationVi": "「足」đọc là 「あし」 (ashi), nghĩa là “chân”."
+      "explanationVi": "「足」đọc là 「あし」 (ashi), nghĩa là “chân”.",
+      "optionTranslationsVi": [
+        "chân; bàn chân",
+        "nghỉ ngơi; ngày nghỉ",
+        "khỏe mạnh; khỏe khoắn",
+        "cơ thể"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q058",
@@ -1920,7 +2262,13 @@
       "explanation": "「休み」は「やすみ」と読みます。",
       "explanationFurigana": "「やすみ」は「やすみ」とよみます。",
       "explanationRomaji": "\"yasumi\" wa \"yasumi\" to yomimasu.",
-      "explanationVi": "「休み」đọc là 「やすみ」 (yasumi), nghĩa là “nghỉ ngơi”."
+      "explanationVi": "「休み」đọc là 「やすみ」 (yasumi), nghĩa là “nghỉ ngơi”.",
+      "optionTranslationsVi": [
+        "đau",
+        "nghỉ ngơi; ngày nghỉ",
+        "bệnh",
+        "đầu"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q059",
@@ -1952,7 +2300,13 @@
       "explanation": "「痛い」は「いたい」と読みます。",
       "explanationFurigana": "「いたい」は「いたい」とよみます。",
       "explanationRomaji": "\"itai\" wa \"itai\" to yomimasu.",
-      "explanationVi": "「痛い」đọc là 「いたい」 (itai), nghĩa là “đau”."
+      "explanationVi": "「痛い」đọc là 「いたい」 (itai), nghĩa là “đau”.",
+      "optionTranslationsVi": [
+        "bác sĩ",
+        "thuốc",
+        "đau",
+        "tay"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q060",
@@ -1984,7 +2338,13 @@
       "explanation": "「医者」は「いしゃ」と読みます。",
       "explanationFurigana": "「いしゃ」は「いしゃ」とよみます。",
       "explanationRomaji": "\"isha\" wa \"isha\" to yomimasu.",
-      "explanationVi": "「医者」đọc là 「いしゃ」 (isha), nghĩa là “bác sĩ”."
+      "explanationVi": "「医者」đọc là 「いしゃ」 (isha), nghĩa là “bác sĩ”.",
+      "optionTranslationsVi": [
+        "khỏe mạnh; khỏe khoắn",
+        "cơ thể",
+        "chân; bàn chân",
+        "bác sĩ"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q061",
@@ -2016,7 +2376,13 @@
       "explanation": "「天気」は「てんき」と読みます。",
       "explanationFurigana": "「てんき」は「てんき」とよみます。",
       "explanationRomaji": "\"tenki\" wa \"tenki\" to yomimasu.",
-      "explanationVi": "「天気」đọc là 「てんき」 (tenki), nghĩa là “thời tiết”."
+      "explanationVi": "「天気」đọc là 「てんき」 (tenki), nghĩa là “thời tiết”.",
+      "optionTranslationsVi": [
+        "thời tiết",
+        "mưa",
+        "núi",
+        "hoa"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q062",
@@ -2048,7 +2414,13 @@
       "explanation": "「雨」は「あめ」と読みます。",
       "explanationFurigana": "「あめ」は「あめ」とよみます。",
       "explanationRomaji": "\"ame\" wa \"ame\" to yomimasu.",
-      "explanationVi": "「雨」đọc là 「あめ」 (ame), nghĩa là “mưa”."
+      "explanationVi": "「雨」đọc là 「あめ」 (ame), nghĩa là “mưa”.",
+      "optionTranslationsVi": [
+        "tuyết",
+        "mưa",
+        "sông",
+        "cây"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q063",
@@ -2080,7 +2452,13 @@
       "explanation": "「雪」は「ゆき」と読みます。",
       "explanationFurigana": "「ゆき」は「ゆき」とよみます。",
       "explanationRomaji": "\"yuki\" wa \"yuki\" to yomimasu.",
-      "explanationVi": "「雪」đọc là 「ゆき」 (yuki), nghĩa là “tuyết”."
+      "explanationVi": "「雪」đọc là 「ゆき」 (yuki), nghĩa là “tuyết”.",
+      "optionTranslationsVi": [
+        "bầu trời",
+        "biển",
+        "tuyết",
+        "chó"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q064",
@@ -2112,7 +2490,13 @@
       "explanation": "「空」は「そら」と読みます。",
       "explanationFurigana": "「そら」は「そら」とよみます。",
       "explanationRomaji": "\"sora\" wa \"sora\" to yomimasu.",
-      "explanationVi": "「空」đọc là 「そら」 (sora), nghĩa là “bầu trời”."
+      "explanationVi": "「空」đọc là 「そら」 (sora), nghĩa là “bầu trời”.",
+      "optionTranslationsVi": [
+        "núi",
+        "hoa",
+        "thời tiết",
+        "bầu trời"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q065",
@@ -2144,7 +2528,13 @@
       "explanation": "「山」は「やま」と読みます。",
       "explanationFurigana": "「やま」は「やま」とよみます。",
       "explanationRomaji": "\"yama\" wa \"yama\" to yomimasu.",
-      "explanationVi": "「山」đọc là 「やま」 (yama), nghĩa là “núi”."
+      "explanationVi": "「山」đọc là 「やま」 (yama), nghĩa là “núi”.",
+      "optionTranslationsVi": [
+        "núi",
+        "sông",
+        "cây",
+        "mưa"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q066",
@@ -2176,7 +2566,13 @@
       "explanation": "「川」は「かわ」と読みます。",
       "explanationFurigana": "「かわ」は「かわ」とよみます。",
       "explanationRomaji": "\"kawa\" wa \"kawa\" to yomimasu.",
-      "explanationVi": "「川」đọc là 「かわ」 (kawa), nghĩa là “sông”."
+      "explanationVi": "「川」đọc là 「かわ」 (kawa), nghĩa là “sông”.",
+      "optionTranslationsVi": [
+        "biển",
+        "sông",
+        "chó",
+        "tuyết"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q067",
@@ -2208,7 +2604,13 @@
       "explanation": "「海」は「うみ」と読みます。",
       "explanationFurigana": "「うみ」は「うみ」とよみます。",
       "explanationRomaji": "\"umi\" wa \"umi\" to yomimasu.",
-      "explanationVi": "「海」đọc là 「うみ」 (umi), nghĩa là “biển”."
+      "explanationVi": "「海」đọc là 「うみ」 (umi), nghĩa là “biển”.",
+      "optionTranslationsVi": [
+        "hoa",
+        "thời tiết",
+        "biển",
+        "bầu trời"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q068",
@@ -2240,7 +2642,13 @@
       "explanation": "「花」は「はな」と読みます。",
       "explanationFurigana": "「はな」は「はな」とよみます。",
       "explanationRomaji": "\"hana\" wa \"hana\" to yomimasu.",
-      "explanationVi": "「花」đọc là 「はな」 (hana), nghĩa là “hoa”."
+      "explanationVi": "「花」đọc là 「はな」 (hana), nghĩa là “hoa”.",
+      "optionTranslationsVi": [
+        "cây",
+        "mưa",
+        "núi",
+        "hoa"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q069",
@@ -2272,7 +2680,13 @@
       "explanation": "「木」は「き」と読みます。",
       "explanationFurigana": "「き」は「き」とよみます。",
       "explanationRomaji": "\"ki\" wa \"ki\" to yomimasu.",
-      "explanationVi": "「木」đọc là 「き」 (ki), nghĩa là “cây”."
+      "explanationVi": "「木」đọc là 「き」 (ki), nghĩa là “cây”.",
+      "optionTranslationsVi": [
+        "cây",
+        "chó",
+        "tuyết",
+        "sông"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q070",
@@ -2304,7 +2718,13 @@
       "explanation": "「犬」は「いぬ」と読みます。",
       "explanationFurigana": "「いぬ」は「いぬ」とよみます。",
       "explanationRomaji": "\"inu\" wa \"inu\" to yomimasu.",
-      "explanationVi": "「犬」đọc là 「いぬ」 (inu), nghĩa là “chó”."
+      "explanationVi": "「犬」đọc là 「いぬ」 (inu), nghĩa là “chó”.",
+      "optionTranslationsVi": [
+        "thời tiết",
+        "chó",
+        "bầu trời",
+        "biển"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q071",
@@ -2336,7 +2756,13 @@
       "explanation": "「仕事」は「しごと」と読みます。",
       "explanationFurigana": "「しごと」は「しごと」とよみます。",
       "explanationRomaji": "\"shigoto\" wa \"shigoto\" to yomimasu.",
-      "explanationVi": "「仕事」đọc là 「しごと」 (shigoto), nghĩa là “công việc”."
+      "explanationVi": "「仕事」đọc là 「しごと」 (shigoto), nghĩa là “công việc”.",
+      "optionTranslationsVi": [
+        "nhân viên công ty",
+        "thầy/cô giáo",
+        "công việc",
+        "điện thoại"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q072",
@@ -2368,7 +2794,13 @@
       "explanation": "「会社員」は「かいしゃいん」と読みます。",
       "explanationFurigana": "「かいしゃいん」は「かいしゃいん」とよみます。",
       "explanationRomaji": "\"kaishain\" wa \"kaishain\" to yomimasu.",
-      "explanationVi": "「会社員」đọc là 「かいしゃいん」 (kaishain), nghĩa là “nhân viên công ty”."
+      "explanationVi": "「会社員」đọc là 「かいしゃいん」 (kaishain), nghĩa là “nhân viên công ty”.",
+      "optionTranslationsVi": [
+        "nhân viên cửa hàng",
+        "nhân viên nhà ga",
+        "cuộc họp",
+        "nhân viên công ty"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q073",
@@ -2400,7 +2832,13 @@
       "explanation": "「店員」は「てんいん」と読みます。",
       "explanationFurigana": "「てんいん」は「てんいん」とよみます。",
       "explanationRomaji": "\"ten'in\" wa \"ten'in\" to yomimasu.",
-      "explanationVi": "「店員」đọc là 「てんいん」 (ten'in), nghĩa là “nhân viên cửa hàng”."
+      "explanationVi": "「店員」đọc là 「てんいん」 (ten'in), nghĩa là “nhân viên cửa hàng”.",
+      "optionTranslationsVi": [
+        "nhân viên cửa hàng",
+        "bác sĩ",
+        "món ăn; nấu ăn",
+        "làm việc"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q074",
@@ -2432,7 +2870,13 @@
       "explanation": "「医者」は「いしゃ」と読みます。",
       "explanationFurigana": "「いしゃ」は「いしゃ」とよみます。",
       "explanationRomaji": "\"isha\" wa \"isha\" to yomimasu.",
-      "explanationVi": "「医者」đọc là 「いしゃ」 (isha), nghĩa là “bác sĩ”."
+      "explanationVi": "「医者」đọc là 「いしゃ」 (isha), nghĩa là “bác sĩ”.",
+      "optionTranslationsVi": [
+        "thầy/cô giáo",
+        "bác sĩ",
+        "điện thoại",
+        "công việc"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q075",
@@ -2464,7 +2908,13 @@
       "explanation": "「先生」は「せんせい」と読みます。",
       "explanationFurigana": "「せんせい」は「せんせい」とよみます。",
       "explanationRomaji": "\"sensei\" wa \"sensei\" to yomimasu.",
-      "explanationVi": "「先生」đọc là 「せんせい」 (sensei), nghĩa là “giáo viên”."
+      "explanationVi": "「先生」đọc là 「せんせい」 (sensei), nghĩa là “giáo viên”.",
+      "optionTranslationsVi": [
+        "nhân viên nhà ga",
+        "cuộc họp",
+        "thầy/cô giáo",
+        "nhân viên công ty"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q076",
@@ -2496,7 +2946,13 @@
       "explanation": "「駅員」は「えきいん」と読みます。",
       "explanationFurigana": "「えきいん」は「えきいん」とよみます。",
       "explanationRomaji": "\"ekiin\" wa \"ekiin\" to yomimasu.",
-      "explanationVi": "「駅員」đọc là 「えきいん」 (ekiin), nghĩa là “nhân viên nhà ga”."
+      "explanationVi": "「駅員」đọc là 「えきいん」 (ekiin), nghĩa là “nhân viên nhà ga”.",
+      "optionTranslationsVi": [
+        "món ăn; nấu ăn",
+        "làm việc",
+        "nhân viên cửa hàng",
+        "nhân viên nhà ga"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q077",
@@ -2528,7 +2984,13 @@
       "explanation": "「料理」は「りょうり」と読みます。",
       "explanationFurigana": "「りょうり」は「りょうり」とよみます。",
       "explanationRomaji": "\"ryōri\" wa \"ryōri\" to yomimasu.",
-      "explanationVi": "「料理」đọc là 「りょうり」 (ryōri), nghĩa là “món ăn / nấu ăn”."
+      "explanationVi": "「料理」đọc là 「りょうり」 (ryōri), nghĩa là “món ăn / nấu ăn”.",
+      "optionTranslationsVi": [
+        "món ăn; nấu ăn",
+        "điện thoại",
+        "công việc",
+        "bác sĩ"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q078",
@@ -2560,7 +3022,13 @@
       "explanation": "「電話」は「でんわ」と読みます。",
       "explanationFurigana": "「でんわ」は「でんわ」とよみます。",
       "explanationRomaji": "\"denwa\" wa \"denwa\" to yomimasu.",
-      "explanationVi": "「電話」đọc là 「でんわ」 (denwa), nghĩa là “điện thoại”."
+      "explanationVi": "「電話」đọc là 「でんわ」 (denwa), nghĩa là “điện thoại”.",
+      "optionTranslationsVi": [
+        "cuộc họp",
+        "điện thoại",
+        "nhân viên công ty",
+        "thầy/cô giáo"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q079",
@@ -2592,7 +3060,13 @@
       "explanation": "「会議」は「かいぎ」と読みます。",
       "explanationFurigana": "「かいぎ」は「かいぎ」とよみます。",
       "explanationRomaji": "\"kaigi\" wa \"kaigi\" to yomimasu.",
-      "explanationVi": "「会議」đọc là 「かいぎ」 (kaigi), nghĩa là “cuộc họp”."
+      "explanationVi": "「会議」đọc là 「かいぎ」 (kaigi), nghĩa là “cuộc họp”.",
+      "optionTranslationsVi": [
+        "làm việc",
+        "nhân viên cửa hàng",
+        "cuộc họp",
+        "nhân viên nhà ga"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q080",
@@ -2624,7 +3098,13 @@
       "explanation": "「働く」は「はたらく」と読みます。",
       "explanationFurigana": "「はたらく」は「はたらく」とよみます。",
       "explanationRomaji": "\"hataraku\" wa \"hataraku\" to yomimasu.",
-      "explanationVi": "「働く」đọc là 「はたらく」 (hataraku), nghĩa là “làm việc”."
+      "explanationVi": "「働く」đọc là 「はたらく」 (hataraku), nghĩa là “làm việc”.",
+      "optionTranslationsVi": [
+        "công việc",
+        "bác sĩ",
+        "món ăn; nấu ăn",
+        "làm việc"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q081",
@@ -2656,7 +3136,13 @@
       "explanation": "「電話」は「でんわ」と読みます。",
       "explanationFurigana": "「でんわ」は「でんわ」とよみます。",
       "explanationRomaji": "\"denwa\" wa \"denwa\" to yomimasu.",
-      "explanationVi": "「電話」đọc là 「でんわ」 (denwa), nghĩa là “điện thoại”."
+      "explanationVi": "「電話」đọc là 「でんわ」 (denwa), nghĩa là “điện thoại”.",
+      "optionTranslationsVi": [
+        "điện thoại",
+        "điện thoại di động",
+        "ảnh",
+        "ô tô"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q082",
@@ -2688,7 +3174,13 @@
       "explanation": "「携帯電話」は「けいたいでんわ」と読みます。",
       "explanationFurigana": "「けいたいでんわ」は「けいたいでんわ」とよみます。",
       "explanationRomaji": "\"keitai denwa\" wa \"keitai denwa\" to yomimasu.",
-      "explanationVi": "「携帯電話」đọc là 「けいたいでんわ」 (keitai denwa), nghĩa là “điện thoại di động”."
+      "explanationVi": "「携帯電話」đọc là 「けいたいでんわ」 (keitai denwa), nghĩa là “điện thoại di động”.",
+      "optionTranslationsVi": [
+        "tivi",
+        "điện thoại di động",
+        "âm nhạc",
+        "xe đạp"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q083",
@@ -2720,7 +3212,13 @@
       "explanation": "「テレビ」は「テレビ」と読みます。",
       "explanationFurigana": "「テレビ」は「テレビ」とよみます。",
       "explanationRomaji": "\"terebi\" wa \"terebi\" to yomimasu.",
-      "explanationVi": "「テレビ」đọc là 「テレビ」 (terebi), nghĩa là “ti vi”."
+      "explanationVi": "「テレビ」đọc là 「テレビ」 (terebi), nghĩa là “ti vi”.",
+      "optionTranslationsVi": [
+        "đồng hồ",
+        "thư",
+        "tivi",
+        "báo"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q084",
@@ -2752,7 +3250,13 @@
       "explanation": "「時計」は「とけい」と読みます。",
       "explanationFurigana": "「とけい」は「とけい」とよみます。",
       "explanationRomaji": "\"tokei\" wa \"tokei\" to yomimasu.",
-      "explanationVi": "「時計」đọc là 「とけい」 (tokei), nghĩa là “đồng hồ”."
+      "explanationVi": "「時計」đọc là 「とけい」 (tokei), nghĩa là “đồng hồ”.",
+      "optionTranslationsVi": [
+        "ảnh",
+        "ô tô",
+        "điện thoại",
+        "đồng hồ"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q085",
@@ -2784,7 +3288,13 @@
       "explanation": "「写真」は「しゃしん」と読みます。",
       "explanationFurigana": "「しゃしん」は「しゃしん」とよみます。",
       "explanationRomaji": "\"shashin\" wa \"shashin\" to yomimasu.",
-      "explanationVi": "「写真」đọc là 「しゃしん」 (shashin), nghĩa là “ảnh”."
+      "explanationVi": "「写真」đọc là 「しゃしん」 (shashin), nghĩa là “ảnh”.",
+      "optionTranslationsVi": [
+        "ảnh",
+        "âm nhạc",
+        "xe đạp",
+        "điện thoại di động"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q086",
@@ -2816,7 +3326,13 @@
       "explanation": "「音楽」は「おんがく」と読みます。",
       "explanationFurigana": "「おんがく」は「おんがく」とよみます。",
       "explanationRomaji": "\"ongaku\" wa \"ongaku\" to yomimasu.",
-      "explanationVi": "「音楽」đọc là 「おんがく」 (ongaku), nghĩa là “âm nhạc”."
+      "explanationVi": "「音楽」đọc là 「おんがく」 (ongaku), nghĩa là “âm nhạc”.",
+      "optionTranslationsVi": [
+        "thư",
+        "âm nhạc",
+        "báo",
+        "tivi"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q087",
@@ -2848,7 +3364,13 @@
       "explanation": "「手紙」は「てがみ」と読みます。",
       "explanationFurigana": "「てがみ」は「てがみ」とよみます。",
       "explanationRomaji": "\"tegami\" wa \"tegami\" to yomimasu.",
-      "explanationVi": "「手紙」đọc là 「てがみ」 (tegami), nghĩa là “lá thư”."
+      "explanationVi": "「手紙」đọc là 「てがみ」 (tegami), nghĩa là “lá thư”.",
+      "optionTranslationsVi": [
+        "ô tô",
+        "điện thoại",
+        "thư",
+        "đồng hồ"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q088",
@@ -2880,7 +3402,13 @@
       "explanation": "「車」は「くるま」と読みます。",
       "explanationFurigana": "「くるま」は「くるま」とよみます。",
       "explanationRomaji": "\"kuruma\" wa \"kuruma\" to yomimasu.",
-      "explanationVi": "「車」đọc là 「くるま」 (kuruma), nghĩa là “ô tô”."
+      "explanationVi": "「車」đọc là 「くるま」 (kuruma), nghĩa là “ô tô”.",
+      "optionTranslationsVi": [
+        "xe đạp",
+        "điện thoại di động",
+        "ảnh",
+        "ô tô"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q089",
@@ -2912,7 +3440,13 @@
       "explanation": "「自転車」は「じてんしゃ」と読みます。",
       "explanationFurigana": "「じてんしゃ」は「じてんしゃ」とよみます。",
       "explanationRomaji": "\"jitensha\" wa \"jitensha\" to yomimasu.",
-      "explanationVi": "「自転車」đọc là 「じてんしゃ」 (jitensha), nghĩa là “xe đạp”."
+      "explanationVi": "「自転車」đọc là 「じてんしゃ」 (jitensha), nghĩa là “xe đạp”.",
+      "optionTranslationsVi": [
+        "xe đạp",
+        "báo",
+        "tivi",
+        "âm nhạc"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q090",
@@ -2944,7 +3478,13 @@
       "explanation": "「新聞」は「しんぶん」と読みます。",
       "explanationFurigana": "「しんぶん」は「しんぶん」とよみます。",
       "explanationRomaji": "\"shinbun\" wa \"shinbun\" to yomimasu.",
-      "explanationVi": "「新聞」đọc là 「しんぶん」 (shinbun), nghĩa là “báo”."
+      "explanationVi": "「新聞」đọc là 「しんぶん」 (shinbun), nghĩa là “báo”.",
+      "optionTranslationsVi": [
+        "điện thoại",
+        "báo",
+        "đồng hồ",
+        "thư"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q091",
@@ -2976,7 +3516,13 @@
       "explanation": "「誕生日」は「たんじょうび」と読みます。",
       "explanationFurigana": "「たんじょうび」は「たんじょうび」とよみます。",
       "explanationRomaji": "\"tanjōbi\" wa \"tanjōbi\" to yomimasu.",
-      "explanationVi": "「誕生日」đọc là 「たんじょうび」 (tanjōbi), nghĩa là “sinh nhật”."
+      "explanationVi": "「誕生日」đọc là 「たんじょうび」 (tanjōbi), nghĩa là “sinh nhật”.",
+      "optionTranslationsVi": [
+        "lễ hội",
+        "Chủ nhật",
+        "sinh nhật",
+        "năm sau"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q092",
@@ -3008,7 +3554,13 @@
       "explanation": "「祭り」は「まつり」と読みます。",
       "explanationFurigana": "「まつり」は「まつり」とよみます。",
       "explanationRomaji": "\"matsuri\" wa \"matsuri\" to yomimasu.",
-      "explanationVi": "「祭り」đọc là 「まつり」 (matsuri), nghĩa là “lễ hội”."
+      "explanationVi": "「祭り」đọc là 「まつり」 (matsuri), nghĩa là “lễ hội”.",
+      "optionTranslationsVi": [
+        "cuối tuần",
+        "năm nay",
+        "mùa xuân",
+        "lễ hội"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q093",
@@ -3040,7 +3592,13 @@
       "explanation": "「週末」は「しゅうまつ」と読みます。",
       "explanationFurigana": "「しゅうまつ」は「しゅうまつ」とよみます。",
       "explanationRomaji": "\"shūmatsu\" wa \"shūmatsu\" to yomimasu.",
-      "explanationVi": "「週末」đọc là 「しゅうまつ」 (shūmatsu), nghĩa là “cuối tuần”."
+      "explanationVi": "「週末」đọc là 「しゅうまつ」 (shūmatsu), nghĩa là “cuối tuần”.",
+      "optionTranslationsVi": [
+        "cuối tuần",
+        "thứ Hai",
+        "năm ngoái",
+        "mùa hè"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q094",
@@ -3072,7 +3630,13 @@
       "explanation": "「月曜日」は「げつようび」と読みます。",
       "explanationFurigana": "「げつようび」は「げつようび」とよみます。",
       "explanationRomaji": "\"getsuyōbi\" wa \"getsuyōbi\" to yomimasu.",
-      "explanationVi": "「月曜日」đọc là 「げつようび」 (getsuyōbi), nghĩa là “thứ Hai”."
+      "explanationVi": "「月曜日」đọc là 「げつようび」 (getsuyōbi), nghĩa là “thứ Hai”.",
+      "optionTranslationsVi": [
+        "Chủ nhật",
+        "thứ Hai",
+        "năm sau",
+        "sinh nhật"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q095",
@@ -3104,7 +3668,13 @@
       "explanation": "「日曜日」は「にちようび」と読みます。",
       "explanationFurigana": "「にちようび」は「にちようび」とよみます。",
       "explanationRomaji": "\"nichiyōbi\" wa \"nichiyōbi\" to yomimasu.",
-      "explanationVi": "「日曜日」đọc là 「にちようび」 (nichiyōbi), nghĩa là “Chủ nhật”."
+      "explanationVi": "「日曜日」đọc là 「にちようび」 (nichiyōbi), nghĩa là “Chủ nhật”.",
+      "optionTranslationsVi": [
+        "năm nay",
+        "mùa xuân",
+        "Chủ nhật",
+        "lễ hội"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q096",
@@ -3136,7 +3706,13 @@
       "explanation": "「今年」は「ことし」と読みます。",
       "explanationFurigana": "「ことし」は「ことし」とよみます。",
       "explanationRomaji": "\"kotoshi\" wa \"kotoshi\" to yomimasu.",
-      "explanationVi": "「今年」đọc là 「ことし」 (kotoshi), nghĩa là “năm nay”."
+      "explanationVi": "「今年」đọc là 「ことし」 (kotoshi), nghĩa là “năm nay”.",
+      "optionTranslationsVi": [
+        "năm ngoái",
+        "mùa hè",
+        "cuối tuần",
+        "năm nay"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q097",
@@ -3168,7 +3744,13 @@
       "explanation": "「去年」は「きょねん」と読みます。",
       "explanationFurigana": "「きょねん」は「きょねん」とよみます。",
       "explanationRomaji": "\"kyonen\" wa \"kyonen\" to yomimasu.",
-      "explanationVi": "「去年」đọc là 「きょねん」 (kyonen), nghĩa là “năm ngoái”."
+      "explanationVi": "「去年」đọc là 「きょねん」 (kyonen), nghĩa là “năm ngoái”.",
+      "optionTranslationsVi": [
+        "năm ngoái",
+        "năm sau",
+        "sinh nhật",
+        "thứ Hai"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q098",
@@ -3200,7 +3782,13 @@
       "explanation": "「来年」は「らいねん」と読みます。",
       "explanationFurigana": "「らいねん」は「らいねん」とよみます。",
       "explanationRomaji": "\"rainen\" wa \"rainen\" to yomimasu.",
-      "explanationVi": "「来年」đọc là 「らいねん」 (rainen), nghĩa là “năm sau”."
+      "explanationVi": "「来年」đọc là 「らいねん」 (rainen), nghĩa là “năm sau”.",
+      "optionTranslationsVi": [
+        "mùa xuân",
+        "năm sau",
+        "lễ hội",
+        "Chủ nhật"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q099",
@@ -3232,7 +3820,13 @@
       "explanation": "「春」は「はる」と読みます。",
       "explanationFurigana": "「はる」は「はる」とよみます。",
       "explanationRomaji": "\"haru\" wa \"haru\" to yomimasu.",
-      "explanationVi": "「春」đọc là 「はる」 (haru), nghĩa là “mùa xuân”."
+      "explanationVi": "「春」đọc là 「はる」 (haru), nghĩa là “mùa xuân”.",
+      "optionTranslationsVi": [
+        "mùa hè",
+        "cuối tuần",
+        "mùa xuân",
+        "năm nay"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q100",
@@ -3264,7 +3858,13 @@
       "explanation": "「夏」は「なつ」と読みます。",
       "explanationFurigana": "「なつ」は「なつ」とよみます。",
       "explanationRomaji": "\"natsu\" wa \"natsu\" to yomimasu.",
-      "explanationVi": "「夏」đọc là 「なつ」 (natsu), nghĩa là “mùa hè”."
+      "explanationVi": "「夏」đọc là 「なつ」 (natsu), nghĩa là “mùa hè”.",
+      "optionTranslationsVi": [
+        "sinh nhật",
+        "thứ Hai",
+        "năm ngoái",
+        "mùa hè"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q101",
@@ -3296,7 +3896,13 @@
       "explanation": "「起きる」は「おきる」と読みます。",
       "explanationFurigana": "「おきる」は「おきる」とよみます。",
       "explanationRomaji": "\"okiru\" wa \"okiru\" to yomimasu.",
-      "explanationVi": "「起きる」đọc là 「おきる」 (okiru), nghĩa là “thức dậy”."
+      "explanationVi": "「起きる」đọc là 「おきる」 (okiru), nghĩa là “thức dậy”.",
+      "optionTranslationsVi": [
+        "thức dậy",
+        "ngủ",
+        "đi",
+        "đọc"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q102",
@@ -3328,7 +3934,13 @@
       "explanation": "「寝る」は「ねる」と読みます。",
       "explanationFurigana": "「ねる」は「ねる」とよみます。",
       "explanationRomaji": "\"neru\" wa \"neru\" to yomimasu.",
-      "explanationVi": "「寝る」đọc là 「ねる」 (neru), nghĩa là “ngủ”."
+      "explanationVi": "「寝る」đọc là 「ねる」 (neru), nghĩa là “ngủ”.",
+      "optionTranslationsVi": [
+        "ăn",
+        "ngủ",
+        "đến",
+        "viết"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q103",
@@ -3360,7 +3972,13 @@
       "explanation": "「食べる」は「たべる」と読みます。",
       "explanationFurigana": "「たべる」は「たべる」とよみます。",
       "explanationRomaji": "\"taberu\" wa \"taberu\" to yomimasu.",
-      "explanationVi": "「食べる」đọc là 「たべる」 (taberu), nghĩa là “ăn”."
+      "explanationVi": "「食べる」đọc là 「たべる」 (taberu), nghĩa là “ăn”.",
+      "optionTranslationsVi": [
+        "uống",
+        "trở về; về nhà",
+        "ăn",
+        "xem; nhìn"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q104",
@@ -3392,7 +4010,13 @@
       "explanation": "「飲む」は「のむ」と読みます。",
       "explanationFurigana": "「のむ」は「のむ」とよみます。",
       "explanationRomaji": "\"nomu\" wa \"nomu\" to yomimasu.",
-      "explanationVi": "「飲む」đọc là 「のむ」 (nomu), nghĩa là “uống”."
+      "explanationVi": "「飲む」đọc là 「のむ」 (nomu), nghĩa là “uống”.",
+      "optionTranslationsVi": [
+        "đi",
+        "đọc",
+        "thức dậy",
+        "uống"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q105",
@@ -3424,7 +4048,13 @@
       "explanation": "「行く」は「いく」と読みます。",
       "explanationFurigana": "「いく」は「いく」とよみます。",
       "explanationRomaji": "\"iku\" wa \"iku\" to yomimasu.",
-      "explanationVi": "「行く」đọc là 「いく」 (iku), nghĩa là “đi”."
+      "explanationVi": "「行く」đọc là 「いく」 (iku), nghĩa là “đi”.",
+      "optionTranslationsVi": [
+        "đi",
+        "đến",
+        "viết",
+        "ngủ"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q106",
@@ -3456,7 +4086,13 @@
       "explanation": "「来る」は「くる」と読みます。",
       "explanationFurigana": "「くる」は「くる」とよみます。",
       "explanationRomaji": "\"kuru\" wa \"kuru\" to yomimasu.",
-      "explanationVi": "「来る」đọc là 「くる」 (kuru), nghĩa là “đến”."
+      "explanationVi": "「来る」đọc là 「くる」 (kuru), nghĩa là “đến”.",
+      "optionTranslationsVi": [
+        "trở về; về nhà",
+        "đến",
+        "xem; nhìn",
+        "ăn"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q107",
@@ -3488,7 +4124,13 @@
       "explanation": "「帰る」は「かえる」と読みます。",
       "explanationFurigana": "「かえる」は「かえる」とよみます。",
       "explanationRomaji": "\"kaeru\" wa \"kaeru\" to yomimasu.",
-      "explanationVi": "「帰る」đọc là 「かえる」 (kaeru), nghĩa là “trở về”."
+      "explanationVi": "「帰る」đọc là 「かえる」 (kaeru), nghĩa là “trở về”.",
+      "optionTranslationsVi": [
+        "đọc",
+        "thức dậy",
+        "trở về; về nhà",
+        "uống"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q108",
@@ -3520,7 +4162,13 @@
       "explanation": "「読む」は「よむ」と読みます。",
       "explanationFurigana": "「よむ」は「よむ」とよみます。",
       "explanationRomaji": "\"yomu\" wa \"yomu\" to yomimasu.",
-      "explanationVi": "「読む」đọc là 「よむ」 (yomu), nghĩa là “đọc”."
+      "explanationVi": "「読む」đọc là 「よむ」 (yomu), nghĩa là “đọc”.",
+      "optionTranslationsVi": [
+        "viết",
+        "ngủ",
+        "đi",
+        "đọc"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q109",
@@ -3552,7 +4200,13 @@
       "explanation": "「書く」は「かく」と読みます。",
       "explanationFurigana": "「かく」は「かく」とよみます。",
       "explanationRomaji": "\"kaku\" wa \"kaku\" to yomimasu.",
-      "explanationVi": "「書く」đọc là 「かく」 (kaku), nghĩa là “viết”."
+      "explanationVi": "「書く」đọc là 「かく」 (kaku), nghĩa là “viết”.",
+      "optionTranslationsVi": [
+        "viết",
+        "xem; nhìn",
+        "ăn",
+        "đến"
+      ]
     },
     {
       "questionId": "ja-jlptn5-q110",
@@ -3584,7 +4238,13 @@
       "explanation": "「見る」は「みる」と読みます。",
       "explanationFurigana": "「みる」は「みる」とよみます。",
       "explanationRomaji": "\"miru\" wa \"miru\" to yomimasu.",
-      "explanationVi": "「見る」đọc là 「みる」 (miru), nghĩa là “xem / nhìn”."
+      "explanationVi": "「見る」đọc là 「みる」 (miru), nghĩa là “xem / nhìn”.",
+      "optionTranslationsVi": [
+        "thức dậy",
+        "xem; nhìn",
+        "uống",
+        "trở về; về nhà"
+      ]
     }
   ]
 }

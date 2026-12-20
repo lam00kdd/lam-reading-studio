@@ -88,7 +88,13 @@
         "wǒ shì xué shēng。",
         "zài jiàn。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ jiào lǐ míng。”。"
+      "explanationPinyin": "dá àn shì “wǒ jiào lǐ míng。”。",
+      "optionTranslationsVi": [
+        "Tôi tên là Lý Minh.",
+        "Tôi khỏe.",
+        "Tôi là học sinh.",
+        "Tạm biệt."
+      ]
     },
     {
       "questionId": "zh-hsk1-q002",
@@ -112,7 +118,13 @@
         "wǒ jiào wáng lǎo shī。",
         "wǒ zài xué xiào。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ hěn hǎo， xiè xiè。”。"
+      "explanationPinyin": "dá àn shì “wǒ hěn hǎo， xiè xiè。”。",
+      "optionTranslationsVi": [
+        "Hôm nay là thứ Hai.",
+        "Tôi khỏe, cảm ơn.",
+        "Tôi tên là thầy Vương.",
+        "Tôi đang ở trường."
+      ]
     },
     {
       "questionId": "zh-hsk1-q003",
@@ -136,7 +148,13 @@
         "wǒ shì zhōng guó rén。",
         "wǒ èr shí suì。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ shì zhōng guó rén。”。"
+      "explanationPinyin": "dá àn shì “wǒ shì zhōng guó rén。”。",
+      "optionTranslationsVi": [
+        "Nhà tôi có ba người.",
+        "Bây giờ là tám giờ.",
+        "Tôi là người Trung Quốc.",
+        "Tôi hai mươi tuổi."
+      ]
     },
     {
       "questionId": "zh-hsk1-q004",
@@ -160,7 +178,13 @@
         "tā zài jiā。",
         "lǎo shī hǎo！"
       ],
-      "explanationPinyin": "dá àn shì “lǎo shī hǎo！”。"
+      "explanationPinyin": "dá àn shì “lǎo shī hǎo！”。",
+      "optionTranslationsVi": [
+        "Tôi không uống trà.",
+        "Hôm nay trời nóng.",
+        "Anh ấy ở nhà.",
+        "Chào thầy/cô!"
+      ]
     },
     {
       "questionId": "zh-hsk1-q005",
@@ -184,7 +208,13 @@
         "zhè shì wǒ de shū。",
         "tā shì yī shēng。"
       ],
-      "explanationPinyin": "dá àn shì “zài jiàn！”。"
+      "explanationPinyin": "dá àn shì “zài jiàn！”。",
+      "optionTranslationsVi": [
+        "Tạm biệt!",
+        "Tôi ăn cơm.",
+        "Đây là sách của tôi.",
+        "Cô ấy là bác sĩ."
+      ]
     },
     {
       "questionId": "zh-hsk1-q006",
@@ -208,7 +238,13 @@
         "wǒ xìng wáng。",
         "tā zài xué xiào。"
       ],
-      "explanationPinyin": "dá àn shì “bú kè qì。”。"
+      "explanationPinyin": "dá àn shì “bú kè qì。”。",
+      "optionTranslationsVi": [
+        "Tôi uống nước.",
+        "Không có gì.",
+        "Tôi họ Vương.",
+        "Anh ấy ở trường."
+      ]
     },
     {
       "questionId": "zh-hsk1-q007",
@@ -232,7 +268,13 @@
         "lǎo shī， nín guì xìng？",
         "nǐ jǐ suì？"
       ],
-      "explanationPinyin": "dá àn shì “lǎo shī， nín guì xìng？”。"
+      "explanationPinyin": "dá àn shì “lǎo shī， nín guì xìng？”。",
+      "optionTranslationsVi": [
+        "Bạn đi đâu?",
+        "Bạn ăn gì?",
+        "Thưa thầy/cô, thầy/cô họ gì?",
+        "Bạn mấy tuổi?"
+      ]
     },
     {
       "questionId": "zh-hsk1-q008",
@@ -256,7 +298,13 @@
         "zhè bēi shuǐ hěn rè。",
         "zǎo shàng hǎo！"
       ],
-      "explanationPinyin": "dá àn shì “zǎo shàng hǎo！”。"
+      "explanationPinyin": "dá àn shì “zǎo shàng hǎo！”。",
+      "optionTranslationsVi": [
+        "Buổi tối tôi đọc sách.",
+        "Nhà tôi có ba người.",
+        "Ly nước này nóng.",
+        "Chào buổi sáng!"
+      ]
     },
     {
       "questionId": "zh-hsk1-q009",
@@ -280,7 +328,13 @@
         "nǐ xiǎng chī shén me？",
         "nǐ yǒu jǐ běn shū？"
       ],
-      "explanationPinyin": "dá àn shì “nǐ jiào shén me míng zì？”。"
+      "explanationPinyin": "dá àn shì “nǐ jiào shén me míng zì？”。",
+      "optionTranslationsVi": [
+        "Bạn tên gì?",
+        "Bạn làm việc ở đâu?",
+        "Bạn muốn ăn gì?",
+        "Bạn có mấy quyển sách?"
+      ]
     },
     {
       "questionId": "zh-hsk1-q010",
@@ -304,7 +358,13 @@
         "wǒ bù rèn shí tā。",
         "xiàn zài shì sān diǎn。"
       ],
-      "explanationPinyin": "dá àn shì “míng tiān jiàn！”。"
+      "explanationPinyin": "dá àn shì “míng tiān jiàn！”。",
+      "optionTranslationsVi": [
+        "Tôi đã mua táo.",
+        "Ngày mai gặp nhé!",
+        "Tôi không quen anh ấy.",
+        "Bây giờ là ba giờ."
+      ]
     },
     {
       "questionId": "zh-hsk1-q011",
@@ -328,7 +388,13 @@
         "shì， tā shì wǒ mā mā。",
         "bù， wǒ zài xué xiào。"
       ],
-      "explanationPinyin": "dá àn shì “shì， tā shì wǒ mā mā。”。"
+      "explanationPinyin": "dá àn shì “shì， tā shì wǒ mā mā。”。",
+      "optionTranslationsVi": [
+        "Tôi muốn uống trà.",
+        "Hôm nay là thứ Tư.",
+        "Đúng, cô ấy là mẹ tôi.",
+        "Không, tôi đang ở trường."
+      ]
     },
     {
       "questionId": "zh-hsk1-q012",
@@ -352,7 +418,13 @@
         "wǒ měi tiān hē shuǐ。",
         "wǒ jiā yǒu sì kǒu rén。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ jiā yǒu sì kǒu rén。”。"
+      "explanationPinyin": "dá àn shì “wǒ jiā yǒu sì kǒu rén。”。",
+      "optionTranslationsVi": [
+        "Nhà tôi ở trường.",
+        "Năm nay tôi mười tám tuổi.",
+        "Ngày nào tôi cũng uống nước.",
+        "Nhà tôi có bốn người."
+      ]
     },
     {
       "questionId": "zh-hsk1-q013",
@@ -376,7 +448,13 @@
         "tā hē le niú nǎi。",
         "tā xīng qī wǔ qù。"
       ],
-      "explanationPinyin": "dá àn shì “tā shì yī shēng。”。"
+      "explanationPinyin": "dá àn shì “tā shì yī shēng。”。",
+      "optionTranslationsVi": [
+        "Anh ấy là bác sĩ.",
+        "Anh ấy ở trên bàn.",
+        "Anh ấy đã uống sữa.",
+        "Anh ấy đi vào thứ Sáu."
+      ]
     },
     {
       "questionId": "zh-hsk1-q014",
@@ -400,7 +478,13 @@
         "tā jiào yī bēi chá。",
         "tā zài yī yuàn páng biān。"
       ],
-      "explanationPinyin": "dá àn shì “tā jīn nián bā suì。”。"
+      "explanationPinyin": "dá àn shì “tā jīn nián bā suì。”。",
+      "optionTranslationsVi": [
+        "Cô ấy là Chủ nhật.",
+        "Năm nay cô ấy tám tuổi.",
+        "Cô ấy gọi một ly trà.",
+        "Cô ấy ở cạnh bệnh viện."
+      ]
     },
     {
       "questionId": "zh-hsk1-q015",
@@ -424,7 +508,13 @@
         "yǒu， wǒ yǒu yí gè gē gē。",
         "yǒu， wǒ hē yī bēi shuǐ。"
       ],
-      "explanationPinyin": "dá àn shì “yǒu， wǒ yǒu yí gè gē gē。”。"
+      "explanationPinyin": "dá àn shì “yǒu， wǒ yǒu yí gè gē gē。”。",
+      "optionTranslationsVi": [
+        "Không, tôi ở Bắc Kinh.",
+        "Anh trai tôi có màu đỏ.",
+        "Có, tôi có một anh trai.",
+        "Có, tôi uống một cốc nước."
+      ]
     },
     {
       "questionId": "zh-hsk1-q016",
@@ -448,7 +538,13 @@
         "wǒ zài kàn diàn shì。",
         "tā shì wǒ de wài pó。"
       ],
-      "explanationPinyin": "dá àn shì “tā shì wǒ de wài pó。”。"
+      "explanationPinyin": "dá àn shì “tā shì wǒ de wài pó。”。",
+      "optionTranslationsVi": [
+        "Anh ấy là thầy giáo của tôi.",
+        "Đây là quả táo của tôi.",
+        "Tôi đang xem tivi.",
+        "Cô ấy là bà ngoại của tôi."
+      ]
     },
     {
       "questionId": "zh-hsk1-q017",
@@ -472,7 +568,13 @@
         "wǒ men jiào xiǎo míng。",
         "wǒ men shì xīng qī yī。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ men qù xué xiào。”。"
+      "explanationPinyin": "dá àn shì “wǒ men qù xué xiào。”。",
+      "optionTranslationsVi": [
+        "Chúng tôi đi đến trường.",
+        "Chúng tôi uống một cái bàn.",
+        "Chúng tôi tên là Tiểu Minh.",
+        "Chúng tôi là thứ Hai."
+      ]
     },
     {
       "questionId": "zh-hsk1-q018",
@@ -496,7 +598,13 @@
         "shì， tā zài shū lǐ。",
         "bú shì， wǒ chī mǐ fàn。"
       ],
-      "explanationPinyin": "dá àn shì “shì， tā shì wǒ de péng yǒu。”。"
+      "explanationPinyin": "dá àn shì “shì， tā shì wǒ de péng yǒu。”。",
+      "optionTranslationsVi": [
+        "Tôi có hai cốc nước.",
+        "Đúng, anh ấy là bạn tôi.",
+        "Đúng, anh ấy ở trong sách.",
+        "Không, tôi ăn cơm."
+      ]
     },
     {
       "questionId": "zh-hsk1-q019",
@@ -520,7 +628,13 @@
         "tā zài jiā。",
         "tā shì shí kuài qián。"
       ],
-      "explanationPinyin": "dá àn shì “tā zài jiā。”。"
+      "explanationPinyin": "dá àn shì “tā zài jiā。”。",
+      "optionTranslationsVi": [
+        "Cô ấy đã ăn trong một tuần.",
+        "Cô ấy rất số tám.",
+        "Cô ấy ở nhà.",
+        "Cô ấy là mười đồng."
+      ]
     },
     {
       "questionId": "zh-hsk1-q020",
@@ -544,7 +658,13 @@
         "wǒ men xiǎng mǎi yí gè yī shēng。",
         "wǒ men xiǎng kàn diàn yǐng。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ men xiǎng kàn diàn yǐng。”。"
+      "explanationPinyin": "dá àn shì “wǒ men xiǎng kàn diàn yǐng。”。",
+      "optionTranslationsVi": [
+        "Chúng tôi muốn uống một người.",
+        "Chúng tôi muốn đi vào thứ Năm.",
+        "Chúng tôi muốn mua một bác sĩ.",
+        "Chúng tôi muốn xem phim."
+      ]
     },
     {
       "questionId": "zh-hsk1-q021",
@@ -568,7 +688,13 @@
         "wǒ xué xí yī bēi shuǐ。",
         "wǒ xué xí xīng qī tiān。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ zài xué xiào xué xí。”。"
+      "explanationPinyin": "dá àn shì “wǒ zài xué xiào xué xí。”。",
+      "optionTranslationsVi": [
+        "Tôi học ở trường.",
+        "Tôi học trong quả táo.",
+        "Tôi học một cốc nước.",
+        "Tôi học Chủ nhật."
+      ]
     },
     {
       "questionId": "zh-hsk1-q022",
@@ -592,7 +718,13 @@
         "lǎo shī zài chī zhuō zi。",
         "lǎo shī zài sān diǎn zhōng。"
       ],
-      "explanationPinyin": "dá àn shì “lǎo shī zài xiě zì。”。"
+      "explanationPinyin": "dá àn shì “lǎo shī zài xiě zì。”。",
+      "optionTranslationsVi": [
+        "Thầy giáo đang rất vui.",
+        "Thầy giáo đang viết chữ.",
+        "Thầy giáo đang ăn cái bàn.",
+        "Thầy giáo ở lúc ba giờ."
+      ]
     },
     {
       "questionId": "zh-hsk1-q023",
@@ -616,7 +748,13 @@
         "wǒ yòng bǐ xiě zì。",
         "wǒ yòng mǐ fàn xiě zì。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ yòng bǐ xiě zì。”。"
+      "explanationPinyin": "dá àn shì “wǒ yòng bǐ xiě zì。”。",
+      "optionTranslationsVi": [
+        "Tôi dùng thứ Ba để viết.",
+        "Tôi dùng thầy giáo để viết.",
+        "Tôi dùng bút để viết.",
+        "Tôi dùng cơm để viết."
+      ]
     },
     {
       "questionId": "zh-hsk1-q024",
@@ -640,7 +778,13 @@
         "jīn tiān zài yī yuàn。",
         "jīn tiān xīng qī sān。"
       ],
-      "explanationPinyin": "dá àn shì “jīn tiān xīng qī sān。”。"
+      "explanationPinyin": "dá àn shì “jīn tiān xīng qī sān。”。",
+      "optionTranslationsVi": [
+        "Hôm nay có ba người.",
+        "Hôm nay có một cốc trà.",
+        "Hôm nay ở bệnh viện.",
+        "Hôm nay là thứ Tư."
+      ]
     },
     {
       "questionId": "zh-hsk1-q025",
@@ -664,7 +808,13 @@
         "shū shì sān diǎn zhōng。",
         "shū jiào wáng lǎo shī。"
       ],
-      "explanationPinyin": "dá àn shì “shū zài zhuō zi shàng。”。"
+      "explanationPinyin": "dá àn shì “shū zài zhuō zi shàng。”。",
+      "optionTranslationsVi": [
+        "Sách ở trên bàn.",
+        "Sách đang uống nước.",
+        "Sách là ba giờ.",
+        "Sách tên là thầy Vương."
+      ]
     },
     {
       "questionId": "zh-hsk1-q026",
@@ -688,7 +838,13 @@
         "wǒ bā diǎn píng guǒ。",
         "wǒ zài bā gè lǎo shī。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ bā diǎn shàng kè。”。"
+      "explanationPinyin": "dá àn shì “wǒ bā diǎn shàng kè。”。",
+      "optionTranslationsVi": [
+        "Tôi học vào thứ Tư nước.",
+        "Tôi học lúc tám giờ.",
+        "Tôi tám giờ quả táo.",
+        "Tôi ở tám giáo viên."
+      ]
     },
     {
       "questionId": "zh-hsk1-q027",
@@ -712,7 +868,13 @@
         "wǒ xué xí hàn yǔ。",
         "wǒ xué xí yī bēi niú nǎi。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ xué xí hàn yǔ。”。"
+      "explanationPinyin": "dá àn shì “wǒ xué xí hàn yǔ。”。",
+      "optionTranslationsVi": [
+        "Tôi học lúc ba giờ rưỡi.",
+        "Tôi học một bác sĩ.",
+        "Tôi học tiếng Trung.",
+        "Tôi học một cốc sữa."
+      ]
     },
     {
       "questionId": "zh-hsk1-q028",
@@ -736,7 +898,13 @@
         "wǒ zuò yí gè xué xiào。",
         "wǒ huí jiā kàn shū。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ huí jiā kàn shū。”。"
+      "explanationPinyin": "dá àn shì “wǒ huí jiā kàn shū。”。",
+      "optionTranslationsVi": [
+        "Tôi về nhà uống cái bàn.",
+        "Tôi đọc sách vào thứ Sáu.",
+        "Tôi làm ra một ngôi trường.",
+        "Tôi về nhà đọc sách."
+      ]
     },
     {
       "questionId": "zh-hsk1-q029",
@@ -760,7 +928,13 @@
         "zhè shì xīng qī sì de。",
         "zhè shì lǎo shī zài。"
       ],
-      "explanationPinyin": "dá àn shì “zhè shì wǒ de shū。”。"
+      "explanationPinyin": "dá àn shì “zhè shì wǒ de shū。”。",
+      "optionTranslationsVi": [
+        "Đây là sách của tôi.",
+        "Đây là việc uống nước của tôi.",
+        "Đây là của thứ Năm.",
+        "Đây là giáo viên đang ở."
+      ]
     },
     {
       "questionId": "zh-hsk1-q030",
@@ -784,7 +958,13 @@
         "wǒ jīn tiān yǒu sì gè shuǐ。",
         "wǒ jīn tiān zài sì suì。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ jīn tiān yǒu sì jié kè。”。"
+      "explanationPinyin": "dá àn shì “wǒ jīn tiān yǒu sì jié kè。”。",
+      "optionTranslationsVi": [
+        "Hôm nay tôi tên là tháng Tư.",
+        "Hôm nay tôi có bốn tiết học.",
+        "Hôm nay tôi có bốn nước.",
+        "Hôm nay tôi ở bốn tuổi."
+      ]
     },
     {
       "questionId": "zh-hsk1-q031",
@@ -808,7 +988,13 @@
         "wǒ chī jī dàn huó miàn bāo。",
         "wǒ chī yī zhāng zhuō zi。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ chī jī dàn huó miàn bāo。”。"
+      "explanationPinyin": "dá àn shì “wǒ chī jī dàn huó miàn bāo。”。",
+      "optionTranslationsVi": [
+        "Tôi ăn thứ Hai.",
+        "Tôi ăn một giáo viên.",
+        "Tôi ăn trứng và bánh mì.",
+        "Tôi ăn một cái bàn."
+      ]
     },
     {
       "questionId": "zh-hsk1-q032",
@@ -832,7 +1018,13 @@
         "wǒ xiǎng hē xīng qī tiān。",
         "wǒ xiǎng hē shuǐ。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ xiǎng hē shuǐ。”。"
+      "explanationPinyin": "dá àn shì “wǒ xiǎng hē shuǐ。”。",
+      "optionTranslationsVi": [
+        "Tôi muốn uống sách.",
+        "Tôi muốn uống thầy giáo.",
+        "Tôi muốn uống Chủ nhật.",
+        "Tôi muốn uống nước."
+      ]
     },
     {
       "questionId": "zh-hsk1-q033",
@@ -856,7 +1048,13 @@
         "píng guǒ shì yí gè rén。",
         "píng guǒ zài xué xí。"
       ],
-      "explanationPinyin": "dá àn shì “píng guǒ shì hóng sè de。”。"
+      "explanationPinyin": "dá àn shì “píng guǒ shì hóng sè de。”。",
+      "optionTranslationsVi": [
+        "Táo màu đỏ.",
+        "Táo là tám giờ.",
+        "Táo là một người.",
+        "Táo đang học."
+      ]
     },
     {
       "questionId": "zh-hsk1-q034",
@@ -880,7 +1078,13 @@
         "xǐ huān， wǒ cháng cháng chī zhuō zi。",
         "bù， wǒ zài xīng qī wǔ。"
       ],
-      "explanationPinyin": "dá àn shì “xǐ huān， wǒ cháng cháng chī mǐ fàn。”。"
+      "explanationPinyin": "dá àn shì “xǐ huān， wǒ cháng cháng chī mǐ fàn。”。",
+      "optionTranslationsVi": [
+        "Thích, tôi mười tuổi.",
+        "Thích, tôi thường ăn cơm.",
+        "Thích, tôi thường ăn cái bàn.",
+        "Không, tôi ở thứ Sáu."
+      ]
     },
     {
       "questionId": "zh-hsk1-q035",
@@ -904,7 +1108,13 @@
         "zhè bēi chá hěn hǎo hē。",
         "zhè bēi chá hěn xué xí。"
       ],
-      "explanationPinyin": "dá àn shì “zhè bēi chá hěn hǎo hē。”。"
+      "explanationPinyin": "dá àn shì “zhè bēi chá hěn hǎo hē。”。",
+      "optionTranslationsVi": [
+        "Cốc trà này là ba người.",
+        "Cốc trà này ở thứ Hai.",
+        "Cốc trà này rất ngon.",
+        "Cốc trà này rất học."
+      ]
     },
     {
       "questionId": "zh-hsk1-q036",
@@ -928,7 +1138,13 @@
         "wǒ yào liǎng běn píng guǒ。",
         "wǒ yào liǎng gè píng guǒ。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ yào liǎng gè píng guǒ。”。"
+      "explanationPinyin": "dá àn shì “wǒ yào liǎng gè píng guǒ。”。",
+      "optionTranslationsVi": [
+        "Tôi muốn hai quả táo (dùng lượng từ cho người).",
+        "Tôi muốn hai giờ táo.",
+        "Tôi muốn hai quyển táo.",
+        "Tôi muốn hai quả táo."
+      ]
     },
     {
       "questionId": "zh-hsk1-q037",
@@ -952,7 +1168,13 @@
         "wǒ zài xīng qī èr chī wǔ fàn。",
         "wǒ zài bā suì chī wǔ fàn。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ zài xué xiào chī wǔ fàn。”。"
+      "explanationPinyin": "dá àn shì “wǒ zài xué xiào chī wǔ fàn。”。",
+      "optionTranslationsVi": [
+        "Tôi ăn trưa ở trường.",
+        "Tôi ăn trưa trên sách.",
+        "Tôi ăn trưa vào thứ Ba.",
+        "Tôi ăn trưa lúc tám tuổi."
+      ]
     },
     {
       "questionId": "zh-hsk1-q038",
@@ -976,7 +1198,13 @@
         "wǒ xiǎng mǎi yí gè xīng qī。",
         "wǒ xiǎng mǎi lǎo shī hěn gāo xìng。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ xiǎng mǎi yī xiē shuǐ guǒ。”。"
+      "explanationPinyin": "dá àn shì “wǒ xiǎng mǎi yī xiē shuǐ guǒ。”。",
+      "optionTranslationsVi": [
+        "Tôi muốn mua ba giờ.",
+        "Tôi muốn mua một ít trái cây.",
+        "Tôi muốn mua một tuần.",
+        "Tôi muốn mua thầy giáo rất vui."
+      ]
     },
     {
       "questionId": "zh-hsk1-q039",
@@ -1000,7 +1228,13 @@
         "shì， zhè bēi niú nǎi hěn rè。",
         "shì， zhè bēi niú nǎi hěn xīng qī。"
       ],
-      "explanationPinyin": "dá àn shì “shì， zhè bēi niú nǎi hěn rè。”。"
+      "explanationPinyin": "dá àn shì “shì， zhè bēi niú nǎi hěn rè。”。",
+      "optionTranslationsVi": [
+        "Không, cốc sữa này là thầy giáo.",
+        "Đúng, cốc sữa này năm tuổi.",
+        "Đúng, cốc sữa này nóng.",
+        "Đúng, cốc sữa này rất thứ."
+      ]
     },
     {
       "questionId": "zh-hsk1-q040",
@@ -1024,7 +1258,13 @@
         "shì， wǒ men yì qǐ yǒu bā suì。",
         "shì， wǒ men yì qǐ chī fàn。"
       ],
-      "explanationPinyin": "dá àn shì “shì， wǒ men yì qǐ chī fàn。”。"
+      "explanationPinyin": "dá àn shì “shì， wǒ men yì qǐ chī fàn。”。",
+      "optionTranslationsVi": [
+        "Đúng, chúng tôi cùng ăn sách.",
+        "Không, chúng tôi cùng thứ Tư.",
+        "Đúng, chúng tôi cùng tám tuổi.",
+        "Đúng, chúng tôi cùng ăn cơm."
+      ]
     },
     {
       "questionId": "zh-hsk1-q041",
@@ -1048,7 +1288,13 @@
         "wǒ zài xīng qī yī。",
         "wǒ zài sān suì。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ zài jiā。”。"
+      "explanationPinyin": "dá àn shì “wǒ zài jiā。”。",
+      "optionTranslationsVi": [
+        "Tôi ở nhà.",
+        "Tôi ở trong quả táo.",
+        "Tôi ở vào thứ Hai.",
+        "Tôi ở ba tuổi."
+      ]
     },
     {
       "questionId": "zh-hsk1-q042",
@@ -1072,7 +1318,13 @@
         "yín háng zài hē chá。",
         "yín háng zài bā diǎn zhōng。"
       ],
-      "explanationPinyin": "dá àn shì “yín háng zài xué xiào páng biān。”。"
+      "explanationPinyin": "dá àn shì “yín háng zài xué xiào páng biān。”。",
+      "optionTranslationsVi": [
+        "Ngân hàng rất vui.",
+        "Ngân hàng ở cạnh trường.",
+        "Ngân hàng đang uống trà.",
+        "Ngân hàng ở lúc tám giờ."
+      ]
     },
     {
       "questionId": "zh-hsk1-q043",
@@ -1096,7 +1348,13 @@
         "wǒ zuò gōng gòng qì chē qù。",
         "wǒ chī gōng gòng qì chē qù。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ zuò gōng gòng qì chē qù。”。"
+      "explanationPinyin": "dá àn shì “wǒ zuò gōng gòng qì chē qù。”。",
+      "optionTranslationsVi": [
+        "Tôi uống xe buýt rồi đi.",
+        "Tôi viết xe buýt rồi đi.",
+        "Tôi đi bằng xe buýt.",
+        "Tôi ăn xe buýt rồi đi."
+      ]
     },
     {
       "questionId": "zh-hsk1-q044",
@@ -1120,7 +1378,13 @@
         "bù yuǎn， hē liǎng běn。",
         "bù yuǎn， zǒu lù shí fēn zhōng。"
       ],
-      "explanationPinyin": "dá àn shì “bù yuǎn， zǒu lù shí fēn zhōng。”。"
+      "explanationPinyin": "dá àn shì “bù yuǎn， zǒu lù shí fēn zhōng。”。",
+      "optionTranslationsVi": [
+        "Không xa, ăn mười thầy giáo.",
+        "Không xa, thứ Tư rất sách.",
+        "Không xa, uống hai quyển sách.",
+        "Không xa, đi bộ mười phút."
+      ]
     },
     {
       "questionId": "zh-hsk1-q045",
@@ -1144,7 +1408,13 @@
         "zài hē shuǐ， lǎo shī。",
         "zài hóng sè， mǐ fàn。"
       ],
-      "explanationPinyin": "dá àn shì “zài qián miàn， zuǒ biān。”。"
+      "explanationPinyin": "dá àn shì “zài qián miàn， zuǒ biān。”。",
+      "optionTranslationsVi": [
+        "Ở phía trước, bên trái.",
+        "Ở hôm qua, ba tuổi.",
+        "Ở uống nước, thầy giáo.",
+        "Ở màu đỏ, cơm."
+      ]
     },
     {
       "questionId": "zh-hsk1-q046",
@@ -1168,7 +1438,13 @@
         "xiǎng， wǒ míng tiān chī běi jīng。",
         "bù xiǎng， wǒ běi jīng yī bēi chá。"
       ],
-      "explanationPinyin": "dá àn shì “xiǎng， wǒ míng tiān qù běi jīng。”。"
+      "explanationPinyin": "dá àn shì “xiǎng， wǒ míng tiān qù běi jīng。”。",
+      "optionTranslationsVi": [
+        "Muốn, Bắc Kinh rất tám giờ.",
+        "Muốn, ngày mai tôi đi Bắc Kinh.",
+        "Muốn, ngày mai tôi ăn Bắc Kinh.",
+        "Không muốn, tôi Bắc Kinh một cốc trà."
+      ]
     },
     {
       "questionId": "zh-hsk1-q047",
@@ -1192,7 +1468,13 @@
         "hěn jìn， wǒ zǒu lù qù。",
         "hěn jìn， wǒ chī lù qù。"
       ],
-      "explanationPinyin": "dá àn shì “hěn jìn， wǒ zǒu lù qù。”。"
+      "explanationPinyin": "dá àn shì “hěn jìn， wǒ zǒu lù qù。”。",
+      "optionTranslationsVi": [
+        "Rất gần, tôi là thứ.",
+        "Rất gần, tôi có hai quyển sách.",
+        "Rất gần, tôi đi bộ đến đó.",
+        "Rất gần, tôi ăn con đường."
+      ]
     },
     {
       "questionId": "zh-hsk1-q048",
@@ -1216,7 +1498,13 @@
         "wǒ zài sān suì mǎi shū。",
         "wǒ zài shū diàn mǎi shū。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ zài shū diàn mǎi shū。”。"
+      "explanationPinyin": "dá àn shì “wǒ zài shū diàn mǎi shū。”。",
+      "optionTranslationsVi": [
+        "Tôi uống sách ở bệnh viện.",
+        "Tôi mua sách vào thứ Hai.",
+        "Tôi mua sách lúc ba tuổi.",
+        "Tôi mua sách ở hiệu sách."
+      ]
     },
     {
       "questionId": "zh-hsk1-q049",
@@ -1240,7 +1528,13 @@
         "yì zhí kàn， rán hòu xīng qī èr。",
         "yì zhí xiě， rán hòu sān suì。"
       ],
-      "explanationPinyin": "dá àn shì “yì zhí zǒu， rán hòu xiàng yòu。”。"
+      "explanationPinyin": "dá àn shì “yì zhí zǒu， rán hòu xiàng yòu。”。",
+      "optionTranslationsVi": [
+        "Đi thẳng, sau đó rẽ phải.",
+        "Cứ ăn, sau đó uống nước.",
+        "Cứ xem, sau đó thứ Ba.",
+        "Cứ viết, sau đó ba tuổi."
+      ]
     },
     {
       "questionId": "zh-hsk1-q050",
@@ -1264,7 +1558,13 @@
         "bù zài chī fàn， zài sān diǎn。",
         "bú shì xīng qī tiān， zài shuǐ lǐ。"
       ],
-      "explanationPinyin": "dá àn shì “bù zài qián miàn， zài hòu miàn。”。"
+      "explanationPinyin": "dá àn shì “bù zài qián miàn， zài hòu miàn。”。",
+      "optionTranslationsVi": [
+        "Không ở tuổi mười, ở màu đỏ.",
+        "Không ở phía trước, ở phía sau.",
+        "Không ăn cơm, ở lúc ba giờ.",
+        "Không phải Chủ nhật, ở trong nước."
+      ]
     },
     {
       "questionId": "zh-hsk1-q051",
@@ -1288,7 +1588,13 @@
         "wǒ hěn hǎo， xiè xiè。",
         "wǒ hěn zhuō zi。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ hěn hǎo， xiè xiè。”。"
+      "explanationPinyin": "dá àn shì “wǒ hěn hǎo， xiè xiè。”。",
+      "optionTranslationsVi": [
+        "Tôi khỏe, có ba quyển sách.",
+        "Tôi khỏe, thứ Sáu.",
+        "Tôi khỏe, cảm ơn.",
+        "Tôi rất cái bàn."
+      ]
     },
     {
       "questionId": "zh-hsk1-q052",
@@ -1312,7 +1618,13 @@
         "yǒu yì diǎn ér， wǒ zài sān suì。",
         "yǒu yì diǎn ér， wǒ xiǎng xiū xī。"
       ],
-      "explanationPinyin": "dá àn shì “yǒu yì diǎn ér， wǒ xiǎng xiū xī。”。"
+      "explanationPinyin": "dá àn shì “yǒu yì diǎn ér， wǒ xiǎng xiū xī。”。",
+      "optionTranslationsVi": [
+        "Có một chút, tôi muốn ăn sách.",
+        "Không có, tôi là thứ.",
+        "Có một chút, tôi ở ba tuổi.",
+        "Có một chút, tôi muốn nghỉ ngơi."
+      ]
     },
     {
       "questionId": "zh-hsk1-q053",
@@ -1336,7 +1648,13 @@
         "wǒ měi tiān hē hěn duō lǎo shī。",
         "wǒ měi tiān hē hěn duō xīng qī。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ měi tiān hē hěn duō shuǐ。”。"
+      "explanationPinyin": "dá àn shì “wǒ měi tiān hē hěn duō shuǐ。”。",
+      "optionTranslationsVi": [
+        "Ngày nào tôi cũng uống nhiều nước.",
+        "Ngày nào tôi cũng uống nhiều sách.",
+        "Ngày nào tôi cũng uống nhiều thầy giáo.",
+        "Ngày nào tôi cũng uống nhiều thứ."
+      ]
     },
     {
       "questionId": "zh-hsk1-q054",
@@ -1360,7 +1678,13 @@
         "yào， wǒ jīn tiān shì hóng sè。",
         "bù， wǒ jīn tiān hē zhuō zi。"
       ],
-      "explanationPinyin": "dá àn shì “yào， wǒ jīn tiān bù shū fú。”。"
+      "explanationPinyin": "dá àn shì “yào， wǒ jīn tiān bù shū fú。”。",
+      "optionTranslationsVi": [
+        "Muốn, hôm nay tôi ba giờ sách.",
+        "Muốn, hôm nay tôi không khỏe.",
+        "Muốn, hôm nay tôi màu đỏ.",
+        "Không, hôm nay tôi uống cái bàn."
+      ]
     },
     {
       "questionId": "zh-hsk1-q055",
@@ -1384,7 +1708,13 @@
         "zài， tā zài yī yuàn。",
         "zài， tā zài píng guǒ。"
       ],
-      "explanationPinyin": "dá àn shì “zài， tā zài yī yuàn。”。"
+      "explanationPinyin": "dá àn shì “zài， tā zài yī yuàn。”。",
+      "optionTranslationsVi": [
+        "Không ở đó, anh ấy là thứ Ba.",
+        "Ở đó, anh ấy uống một quyển sách.",
+        "Ở đó, anh ấy ở bệnh viện.",
+        "Ở đó, anh ấy ở trong quả táo."
+      ]
     },
     {
       "questionId": "zh-hsk1-q056",
@@ -1408,7 +1738,13 @@
         "wǒ shuì jiào yí gè xīng qī。",
         "wǒ shí diǎn shuì jiào。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ shí diǎn shuì jiào。”。"
+      "explanationPinyin": "dá àn shì “wǒ shí diǎn shuì jiào。”。",
+      "optionTranslationsVi": [
+        "Tôi ăn lúc mười giờ rồi ngủ.",
+        "Tôi ở mười bác sĩ.",
+        "Tôi ngủ một tuần.",
+        "Tôi đi ngủ lúc mười giờ."
+      ]
     },
     {
       "questionId": "zh-hsk1-q057",
@@ -1432,7 +1768,13 @@
         "bù， wǒ pǎo xīng qī yī。",
         "xǐ huān， wǒ yǒu bā diǎn。"
       ],
-      "explanationPinyin": "dá àn shì “xǐ huān， wǒ cháng cháng pǎo bù。”。"
+      "explanationPinyin": "dá àn shì “xǐ huān， wǒ cháng cháng pǎo bù。”。",
+      "optionTranslationsVi": [
+        "Thích, tôi thường chạy bộ.",
+        "Thích, tôi thường chạy sách.",
+        "Không, tôi chạy vào thứ Hai.",
+        "Thích, tôi có tám giờ."
+      ]
     },
     {
       "questionId": "zh-hsk1-q058",
@@ -1456,7 +1798,13 @@
         "tā hē shēng bìng。",
         "tā zài xīng qī sān。"
       ],
-      "explanationPinyin": "dá àn shì “tā shēng bìng le。”。"
+      "explanationPinyin": "dá àn shì “tā shēng bìng le。”。",
+      "optionTranslationsVi": [
+        "Anh ấy là ba cốc nước.",
+        "Anh ấy bị ốm rồi.",
+        "Anh ấy uống sự ốm đau.",
+        "Anh ấy ở thứ Tư."
+      ]
     },
     {
       "questionId": "zh-hsk1-q059",
@@ -1480,7 +1828,13 @@
         "yǒu yì diǎn ér， wǒ xiǎng chuān yī fú。",
         "yǒu yì diǎn ér， wǒ xiǎng chī yī fú。"
       ],
-      "explanationPinyin": "dá àn shì “yǒu yì diǎn ér， wǒ xiǎng chuān yī fú。”。"
+      "explanationPinyin": "dá àn shì “yǒu yì diǎn ér， wǒ xiǎng chuān yī fú。”。",
+      "optionTranslationsVi": [
+        "Không, tôi ở sáu tuổi.",
+        "Có một chút, quần áo uống nước.",
+        "Có một chút, tôi muốn mặc quần áo.",
+        "Có một chút, tôi muốn ăn quần áo."
+      ]
     },
     {
       "questionId": "zh-hsk1-q060",
@@ -1504,7 +1858,13 @@
         "sān diǎn de shí hòu kàn píng guǒ。",
         "lèi de shí hòu kě yǐ xiū xī。"
       ],
-      "explanationPinyin": "dá àn shì “lèi de shí hòu kě yǐ xiū xī。”。"
+      "explanationPinyin": "dá àn shì “lèi de shí hòu kě yǐ xiū xī。”。",
+      "optionTranslationsVi": [
+        "Khi mệt có thể ăn cái bàn.",
+        "Vào thứ Ba thì uống thầy giáo.",
+        "Lúc ba giờ thì xem quả táo.",
+        "Khi mệt có thể nghỉ ngơi."
+      ]
     },
     {
       "questionId": "zh-hsk1-q061",
@@ -1528,7 +1888,13 @@
         "jīn tiān shì sān gè rén。",
         "jīn tiān hē niú nǎi。"
       ],
-      "explanationPinyin": "dá àn shì “jīn tiān hěn rè。”。"
+      "explanationPinyin": "dá àn shì “jīn tiān hěn rè。”。",
+      "optionTranslationsVi": [
+        "Hôm nay trời nóng.",
+        "Hôm nay rất sách.",
+        "Hôm nay là ba người.",
+        "Hôm nay uống sữa."
+      ]
     },
     {
       "questionId": "zh-hsk1-q062",
@@ -1552,7 +1918,13 @@
         "xià yǔ le， chī bǐ ba。",
         "méi yǒu， yǔ zài shū lǐ。"
       ],
-      "explanationPinyin": "dá àn shì “xià yǔ le， dài sǎn ba。”。"
+      "explanationPinyin": "dá àn shì “xià yǔ le， dài sǎn ba。”。",
+      "optionTranslationsVi": [
+        "Trời mưa rồi, chắc là ba giờ nhé.",
+        "Trời mưa rồi, mang ô nhé.",
+        "Trời mưa rồi, ăn bút nhé.",
+        "Không có, mưa ở trong sách."
+      ]
     },
     {
       "questionId": "zh-hsk1-q063",
@@ -1576,7 +1948,13 @@
         "wǒ xǐ huān māo。",
         "wǒ xǐ huān xīng qī sān。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ xǐ huān māo。”。"
+      "explanationPinyin": "dá àn shì “wǒ xǐ huān māo。”。",
+      "optionTranslationsVi": [
+        "Tôi thích hai giờ.",
+        "Tôi thích một cốc trà.",
+        "Tôi thích mèo.",
+        "Tôi thích thứ Tư."
+      ]
     },
     {
       "questionId": "zh-hsk1-q064",
@@ -1600,7 +1978,13 @@
         "shù shàng yǒu hěn duō mǐ fàn。",
         "shù shàng yǒu hěn duō yè zi。"
       ],
-      "explanationPinyin": "dá àn shì “shù shàng yǒu hěn duō yè zi。”。"
+      "explanationPinyin": "dá àn shì “shù shàng yǒu hěn duō yè zi。”。",
+      "optionTranslationsVi": [
+        "Trên cây có nhiều giáo viên.",
+        "Trên cây có nhiều thời gian.",
+        "Trên cây có nhiều cơm.",
+        "Trên cây có nhiều lá."
+      ]
     },
     {
       "questionId": "zh-hsk1-q065",
@@ -1624,7 +2008,13 @@
         "méi yǒu， tā hē píng guǒ。",
         "kàn jiàn le， tā shì xīng qī yī。"
       ],
-      "explanationPinyin": "dá àn shì “kàn jiàn le， tā zài mén kǒu。”。"
+      "explanationPinyin": "dá àn shì “kàn jiàn le， tā zài mén kǒu。”。",
+      "optionTranslationsVi": [
+        "Nhìn thấy rồi, nó ở cửa.",
+        "Nhìn thấy rồi, nó ở lúc ba giờ.",
+        "Không có, nó uống táo.",
+        "Nhìn thấy rồi, nó là thứ Hai."
+      ]
     },
     {
       "questionId": "zh-hsk1-q066",
@@ -1648,7 +2038,13 @@
         "hěn lěng， yào chī xīng qī。",
         "bù lěng， yī fú zài sān gè rén。"
       ],
-      "explanationPinyin": "dá àn shì “hěn lěng， yào chuān yī fú。”。"
+      "explanationPinyin": "dá àn shì “hěn lěng， yào chuān yī fú。”。",
+      "optionTranslationsVi": [
+        "Trời rất lạnh, uống hai quyển sách.",
+        "Trời rất lạnh, phải mặc quần áo.",
+        "Trời rất lạnh, phải ăn thứ.",
+        "Không lạnh, quần áo ở ba người."
+      ]
     },
     {
       "questionId": "zh-hsk1-q067",
@@ -1672,7 +2068,13 @@
         "xǐ huān， zhè xiē huā hěn piào liàng。",
         "xǐ huān， zhè xiē huā huì shuō huà。"
       ],
-      "explanationPinyin": "dá àn shì “xǐ huān， zhè xiē huā hěn piào liàng。”。"
+      "explanationPinyin": "dá àn shì “xǐ huān， zhè xiē huā hěn piào liàng。”。",
+      "optionTranslationsVi": [
+        "Không thích, hoa là ba giờ.",
+        "Thích, hoa ở Chủ nhật.",
+        "Thích, những bông hoa này rất đẹp.",
+        "Thích, những bông hoa này biết nói."
+      ]
     },
     {
       "questionId": "zh-hsk1-q068",
@@ -1696,7 +2098,13 @@
         "gōng yuán lǐ yǒu shí běn shù。",
         "gōng yuán lǐ yǒu shí kē shù。"
       ],
-      "explanationPinyin": "dá àn shì “gōng yuán lǐ yǒu shí kē shù。”。"
+      "explanationPinyin": "dá àn shì “gōng yuán lǐ yǒu shí kē shù。”。",
+      "optionTranslationsVi": [
+        "Trong công viên có mười nước.",
+        "Trong công viên có mười giờ cây.",
+        "Trong công viên có mười quyển cây.",
+        "Trong công viên có mười cây."
+      ]
     },
     {
       "questionId": "zh-hsk1-q069",
@@ -1720,7 +2128,13 @@
         "méi yǒu， tài yáng zài shū lǐ。",
         "chū lái le， jīn tiān sān suì。"
       ],
-      "explanationPinyin": "dá àn shì “chū lái le， wài miàn hěn liàng。”。"
+      "explanationPinyin": "dá àn shì “chū lái le， wài miàn hěn liàng。”。",
+      "optionTranslationsVi": [
+        "Mặt trời ló ra, bên ngoài rất sáng.",
+        "Mặt trời ló ra, mặt trời uống trà.",
+        "Không có, mặt trời ở trong sách.",
+        "Mặt trời ló ra, hôm nay ba tuổi."
+      ]
     },
     {
       "questionId": "zh-hsk1-q070",
@@ -1744,7 +2158,13 @@
         "xiǎo niǎo zài niú nǎi lǐ。",
         "xiǎo niǎo zài xīng qī sì。"
       ],
-      "explanationPinyin": "dá àn shì “xiǎo niǎo zài shù shàng。”。"
+      "explanationPinyin": "dá àn shì “xiǎo niǎo zài shù shàng。”。",
+      "optionTranslationsVi": [
+        "Chim nhỏ là tám giờ.",
+        "Chim nhỏ ở trên cây.",
+        "Chim nhỏ ở trong sữa.",
+        "Chim nhỏ ở thứ Năm."
+      ]
     },
     {
       "questionId": "zh-hsk1-q071",
@@ -1768,7 +2188,13 @@
         "tā zài yī yuàn gōng zuò。",
         "tā zài píng guǒ gōng zuò。"
       ],
-      "explanationPinyin": "dá àn shì “tā zài yī yuàn gōng zuò。”。"
+      "explanationPinyin": "dá àn shì “tā zài yī yuàn gōng zuò。”。",
+      "optionTranslationsVi": [
+        "Anh ấy làm việc vào thứ Sáu.",
+        "Anh ấy làm việc khi ba tuổi.",
+        "Anh ấy làm việc ở bệnh viện.",
+        "Anh ấy làm việc trong quả táo."
+      ]
     },
     {
       "questionId": "zh-hsk1-q072",
@@ -1792,7 +2218,13 @@
         "wáng lǎo shī shì shí diǎn zhōng。",
         "wáng lǎo shī jiào wǒ hàn yǔ。"
       ],
-      "explanationPinyin": "dá àn shì “wáng lǎo shī jiào wǒ hàn yǔ。”。"
+      "explanationPinyin": "dá àn shì “wáng lǎo shī jiào wǒ hàn yǔ。”。",
+      "optionTranslationsVi": [
+        "Thầy Vương uống tiếng Trung của tôi.",
+        "Thầy Vương ở thứ Hai.",
+        "Thầy Vương là mười giờ.",
+        "Thầy Vương dạy tôi tiếng Trung."
+      ]
     },
     {
       "questionId": "zh-hsk1-q073",
@@ -1816,7 +2248,13 @@
         "shì， tā zài xīng qī sān。",
         "bú shì， tā yǒu sān diǎn。"
       ],
-      "explanationPinyin": "dá àn shì “bú shì， tā shì lǎo shī。”。"
+      "explanationPinyin": "dá àn shì “bú shì， tā shì lǎo shī。”。",
+      "optionTranslationsVi": [
+        "Không phải, cô ấy là giáo viên.",
+        "Không phải, cô ấy là cái bàn.",
+        "Đúng, cô ấy ở thứ Tư.",
+        "Không phải, cô ấy có ba giờ."
+      ]
     },
     {
       "questionId": "zh-hsk1-q074",
@@ -1840,7 +2278,13 @@
         "bù kě yǐ， wǒ shì xīng qī。",
         "kě yǐ， chī yī zhī bǐ。"
       ],
-      "explanationPinyin": "dá àn shì “kě yǐ， gěi nǐ。”。"
+      "explanationPinyin": "dá àn shì “kě yǐ， gěi nǐ。”。",
+      "optionTranslationsVi": [
+        "Cho bạn này, ba tuổi.",
+        "Được, đưa bạn đây.",
+        "Không được, tôi rất thứ.",
+        "Được, ăn một cây bút."
+      ]
     },
     {
       "questionId": "zh-hsk1-q075",
@@ -1864,7 +2308,13 @@
         "rèn shí， tā shì wǒ de lǎo shī。",
         "rèn shí， tā shì wǒ de píng guǒ。"
       ],
-      "explanationPinyin": "dá àn shì “rèn shí， tā shì wǒ de lǎo shī。”。"
+      "explanationPinyin": "dá àn shì “rèn shí， tā shì wǒ de lǎo shī。”。",
+      "optionTranslationsVi": [
+        "Không quen, anh ấy ở tám giờ.",
+        "Quen, anh ấy uống thứ.",
+        "Quen, anh ấy là thầy giáo của tôi.",
+        "Quen, anh ấy là quả táo của tôi."
+      ]
     },
     {
       "questionId": "zh-hsk1-q076",
@@ -1888,7 +2338,13 @@
         "wǒ xiǎng zuò bā diǎn zhōng。",
         "wǒ xiǎng zuò yī shēng。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ xiǎng zuò yī shēng。”。"
+      "explanationPinyin": "dá àn shì “wǒ xiǎng zuò yī shēng。”。",
+      "optionTranslationsVi": [
+        "Tôi muốn làm Chủ nhật.",
+        "Tôi muốn làm một cốc nước.",
+        "Tôi muốn làm tám giờ.",
+        "Tôi muốn làm bác sĩ."
+      ]
     },
     {
       "questionId": "zh-hsk1-q077",
@@ -1912,7 +2368,13 @@
         "yī shēng zài xīng qī sān gōng zuò。",
         "lǎo shī zài yī bēi shuǐ gōng zuò。"
       ],
-      "explanationPinyin": "dá àn shì “chú shī zài fàn diàn gōng zuò。”。"
+      "explanationPinyin": "dá àn shì “chú shī zài fàn diàn gōng zuò。”。",
+      "optionTranslationsVi": [
+        "Đầu bếp làm việc ở nhà hàng.",
+        "Học sinh làm việc trong cơm.",
+        "Bác sĩ làm việc vào thứ Tư.",
+        "Giáo viên làm việc trong một cốc nước."
+      ]
     },
     {
       "questionId": "zh-hsk1-q078",
@@ -1936,7 +2398,13 @@
         "shì， wǒ zài píng guǒ shàng bān。",
         "bù， wǒ shàng bān xīng qī wǔ。"
       ],
-      "explanationPinyin": "dá àn shì “shì， wǒ zài gōng sī shàng bān。”。"
+      "explanationPinyin": "dá àn shì “shì， wǒ zài gōng sī shàng bān。”。",
+      "optionTranslationsVi": [
+        "Đúng, tôi đi làm khi ba tuổi.",
+        "Đúng, tôi làm việc ở công ty.",
+        "Đúng, tôi làm việc trên quả táo.",
+        "Không, tôi làm việc vào thứ Sáu."
+      ]
     },
     {
       "questionId": "zh-hsk1-q079",
@@ -1960,7 +2428,13 @@
         "tā shì wǒ de tóng shì。",
         "tā shì wǒ de shí jiān。"
       ],
-      "explanationPinyin": "dá àn shì “tā shì wǒ de tóng shì。”。"
+      "explanationPinyin": "dá àn shì “tā shì wǒ de tóng shì。”。",
+      "optionTranslationsVi": [
+        "Anh ấy là thứ Năm.",
+        "Anh ấy là một nước.",
+        "Anh ấy là đồng nghiệp của tôi.",
+        "Anh ấy là thời gian của tôi."
+      ]
     },
     {
       "questionId": "zh-hsk1-q080",
@@ -1984,7 +2458,13 @@
         "kě yǐ， zhuō zi hěn hǎo。",
         "kě yǐ， nǐ zěn me le？"
       ],
-      "explanationPinyin": "dá àn shì “kě yǐ， nǐ zěn me le？”。"
+      "explanationPinyin": "dá àn shì “kě yǐ， nǐ zěn me le？”。",
+      "optionTranslationsVi": [
+        "Được, bạn tháng mấy?",
+        "Không được, tôi rất thứ.",
+        "Được, cái bàn rất tốt.",
+        "Được, bạn bị sao vậy?"
+      ]
     },
     {
       "questionId": "zh-hsk1-q081",
@@ -2008,7 +2488,13 @@
         "wǒ yòng xīng qī yī dǎ diàn huà。",
         "wǒ yòng yī bēi shuǐ dǎ diàn huà。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ yòng shǒu jī dǎ diàn huà。”。"
+      "explanationPinyin": "dá àn shì “wǒ yòng shǒu jī dǎ diàn huà。”。",
+      "optionTranslationsVi": [
+        "Tôi dùng điện thoại di động để gọi điện.",
+        "Tôi dùng cơm để gọi điện.",
+        "Tôi dùng thứ Hai để gọi điện.",
+        "Tôi dùng một cốc nước để gọi điện."
+      ]
     },
     {
       "questionId": "zh-hsk1-q082",
@@ -2032,7 +2518,13 @@
         "zhè shì xīng qī sān。",
         "zhè shì bā diǎn zhōng。"
       ],
-      "explanationPinyin": "dá àn shì “zhè shì diàn nǎo。”。"
+      "explanationPinyin": "dá àn shì “zhè shì diàn nǎo。”。",
+      "optionTranslationsVi": [
+        "Đây là tôi uống.",
+        "Đây là máy tính.",
+        "Đây là thứ Tư.",
+        "Đây là tám giờ."
+      ]
     },
     {
       "questionId": "zh-hsk1-q083",
@@ -2056,7 +2548,13 @@
         "huì， wǒ huì dǎ zì。",
         "huì， wǒ huì hē diàn nǎo。"
       ],
-      "explanationPinyin": "dá àn shì “huì， wǒ huì dǎ zì。”。"
+      "explanationPinyin": "dá àn shì “huì， wǒ huì dǎ zì。”。",
+      "optionTranslationsVi": [
+        "Không biết, tôi ở thứ Năm.",
+        "Biết, tôi là ba giờ.",
+        "Biết, tôi biết đánh máy.",
+        "Biết, tôi biết uống máy tính."
+      ]
     },
     {
       "questionId": "zh-hsk1-q084",
@@ -2080,7 +2578,13 @@
         "zài hē niú nǎi。",
         "zài zhuō zi shàng。"
       ],
-      "explanationPinyin": "dá àn shì “zài zhuō zi shàng。”。"
+      "explanationPinyin": "dá àn shì “zài zhuō zi shàng。”。",
+      "optionTranslationsVi": [
+        "Ở thứ Ba.",
+        "Ở một tuổi.",
+        "Ở uống sữa.",
+        "Ở trên bàn."
+      ]
     },
     {
       "questionId": "zh-hsk1-q085",
@@ -2104,7 +2608,13 @@
         "wǒ zài kàn xīng qī sān。",
         "wǒ zài kàn hē shuǐ。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ zài kàn diàn shì。”。"
+      "explanationPinyin": "dá àn shì “wǒ zài kàn diàn shì。”。",
+      "optionTranslationsVi": [
+        "Tôi đang xem tivi.",
+        "Tôi đang xem cơm.",
+        "Tôi đang xem thứ Tư.",
+        "Tôi đang xem uống nước."
+      ]
     },
     {
       "questionId": "zh-hsk1-q086",
@@ -2128,7 +2638,13 @@
         "qǐng yòng niú nǎi xiě。",
         "qǐng zài xīng qī yī xiě。"
       ],
-      "explanationPinyin": "dá àn shì “qǐng yòng bǐ xiě。”。"
+      "explanationPinyin": "dá àn shì “qǐng yòng bǐ xiě。”。",
+      "optionTranslationsVi": [
+        "Xin hãy viết bằng bác sĩ.",
+        "Xin hãy viết bằng bút.",
+        "Xin hãy viết bằng sữa.",
+        "Xin hãy viết vào thứ Hai."
+      ]
     },
     {
       "questionId": "zh-hsk1-q087",
@@ -2152,7 +2668,13 @@
         "wǒ yòng diàn nǎo kàn diàn yǐng。",
         "wǒ yòng diàn nǎo chī píng guǒ。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ yòng diàn nǎo kàn diàn yǐng。”。"
+      "explanationPinyin": "dá àn shì “wǒ yòng diàn nǎo kàn diàn yǐng。”。",
+      "optionTranslationsVi": [
+        "Tôi dùng máy tính uống trà.",
+        "Tôi dùng máy tính ngủ.",
+        "Tôi dùng máy tính xem phim.",
+        "Tôi dùng máy tính ăn táo."
+      ]
     },
     {
       "questionId": "zh-hsk1-q088",
@@ -2176,7 +2698,13 @@
         "kāi zhe， diàn shì sān suì。",
         "kāi zhe， wǒ men zài kàn diàn shì。"
       ],
-      "explanationPinyin": "dá àn shì “kāi zhe， wǒ men zài kàn diàn shì。”。"
+      "explanationPinyin": "dá àn shì “kāi zhe， wǒ men zài kàn diàn shì。”。",
+      "optionTranslationsVi": [
+        "Đang bật, chúng tôi đang ăn tivi.",
+        "Không có, tivi là Chủ nhật.",
+        "Đang bật, tivi ba tuổi.",
+        "Đang bật, chúng tôi đang xem tivi."
+      ]
     },
     {
       "questionId": "zh-hsk1-q089",
@@ -2200,7 +2728,13 @@
         "wǒ kàn zhuō zi shàng de xīng qī。",
         "wǒ hē shí jiān。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ kàn shǒu jī shàng de shí jiān。”。"
+      "explanationPinyin": "dá àn shì “wǒ kàn shǒu jī shàng de shí jiān。”。",
+      "optionTranslationsVi": [
+        "Tôi xem giờ trên điện thoại.",
+        "Tôi ăn giờ trên điện thoại.",
+        "Tôi xem thứ trên bàn.",
+        "Tôi uống thời gian."
+      ]
     },
     {
       "questionId": "zh-hsk1-q090",
@@ -2224,7 +2758,13 @@
         "yǒu yì diǎn ér xīng qī。",
         "bù guì， diàn nǎo zài sān suì。"
       ],
-      "explanationPinyin": "dá àn shì “yǒu yì diǎn ér guì。”。"
+      "explanationPinyin": "dá àn shì “yǒu yì diǎn ér guì。”。",
+      "optionTranslationsVi": [
+        "Có một chút nước.",
+        "Hơi đắt.",
+        "Có một chút thứ.",
+        "Không đắt, máy tính ở ba tuổi."
+      ]
     },
     {
       "questionId": "zh-hsk1-q091",
@@ -2248,7 +2788,13 @@
         "jīn tiān shì wǔ yuè shí hào。",
         "jīn tiān shì wǔ gè rén。"
       ],
-      "explanationPinyin": "dá àn shì “jīn tiān shì wǔ yuè shí hào。”。"
+      "explanationPinyin": "dá àn shì “jīn tiān shì wǔ yuè shí hào。”。",
+      "optionTranslationsVi": [
+        "Hôm nay là năm giờ nước.",
+        "Hôm nay là năm quyển sách.",
+        "Hôm nay là ngày mười tháng Năm.",
+        "Hôm nay là năm người."
+      ]
     },
     {
       "questionId": "zh-hsk1-q092",
@@ -2272,7 +2818,13 @@
         "wǒ de shēng rì shì lǎo shī。",
         "wǒ de shēng rì shì liù yuè sān hào。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ de shēng rì shì liù yuè sān hào。”。"
+      "explanationPinyin": "dá àn shì “wǒ de shēng rì shì liù yuè sān hào。”。",
+      "optionTranslationsVi": [
+        "Sinh nhật tôi là sáu cốc nước.",
+        "Sinh nhật tôi ở trên sách.",
+        "Sinh nhật tôi là giáo viên.",
+        "Sinh nhật tôi là ngày ba tháng Sáu."
+      ]
     },
     {
       "questionId": "zh-hsk1-q093",
@@ -2296,7 +2848,13 @@
         "wǒ jīn nián èr shí xīng qī。",
         "wǒ jīn nián èr shí běn shū。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ jīn nián èr shí suì。”。"
+      "explanationPinyin": "dá àn shì “wǒ jīn nián èr shí suì。”。",
+      "optionTranslationsVi": [
+        "Năm nay tôi hai mươi tuổi.",
+        "Năm nay tôi hai mươi cốc trà.",
+        "Năm nay tôi hai mươi tuần.",
+        "Năm nay tôi hai mươi quyển sách."
+      ]
     },
     {
       "questionId": "zh-hsk1-q094",
@@ -2320,7 +2878,13 @@
         "wǒ hé jiā rén yì qǐ chī xīng qī。",
         "wǒ hé jiā rén yì qǐ zài sān suì。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ hé jiā rén yì qǐ chī fàn。”。"
+      "explanationPinyin": "dá àn shì “wǒ hé jiā rén yì qǐ chī fàn。”。",
+      "optionTranslationsVi": [
+        "Tôi và gia đình cùng uống sách.",
+        "Tôi và gia đình cùng ăn cơm.",
+        "Tôi và gia đình cùng ăn thứ.",
+        "Tôi và gia đình cùng ở ba tuổi."
+      ]
     },
     {
       "questionId": "zh-hsk1-q095",
@@ -2344,7 +2908,13 @@
         "wǒ cháng cháng hé péng yǒu kàn diàn yǐng。",
         "wǒ cháng cháng hé péng yǒu chī zhuō zi。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ cháng cháng hé péng yǒu kàn diàn yǐng。”。"
+      "explanationPinyin": "dá àn shì “wǒ cháng cháng hé péng yǒu kàn diàn yǐng。”。",
+      "optionTranslationsVi": [
+        "Tôi thường ở thứ cùng bạn bè.",
+        "Tôi thường uống thầy giáo cùng bạn bè.",
+        "Tôi thường xem phim cùng bạn bè.",
+        "Tôi thường ăn cái bàn cùng bạn bè."
+      ]
     },
     {
       "questionId": "zh-hsk1-q096",
@@ -2368,7 +2938,13 @@
         "tā men cháng cháng chī yí gè lǎo shī。",
         "tā men cháng cháng chī shēng rì dàn gāo。"
       ],
-      "explanationPinyin": "dá àn shì “tā men cháng cháng chī shēng rì dàn gāo。”。"
+      "explanationPinyin": "dá àn shì “tā men cháng cháng chī shēng rì dàn gāo。”。",
+      "optionTranslationsVi": [
+        "Họ thường ăn một quyển sách.",
+        "Họ thường ăn thứ Ba.",
+        "Họ thường ăn một giáo viên.",
+        "Họ thường ăn bánh sinh nhật."
+      ]
     },
     {
       "questionId": "zh-hsk1-q097",
@@ -2392,7 +2968,13 @@
         "wǒ hé mèi mèi xīng qī gōng yuán。",
         "wǒ hé mèi mèi bā diǎn gōng yuán。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ hé mèi mèi qù gōng yuán。”。"
+      "explanationPinyin": "dá àn shì “wǒ hé mèi mèi qù gōng yuán。”。",
+      "optionTranslationsVi": [
+        "Tôi và em gái đi công viên.",
+        "Tôi và em gái uống công viên.",
+        "Tôi và em gái thứ công viên.",
+        "Tôi và em gái tám giờ công viên."
+      ]
     },
     {
       "questionId": "zh-hsk1-q098",
@@ -2416,7 +2998,13 @@
         "wǒ bù rèn shí shū。",
         "jīn tiān shì sān diǎn。"
       ],
-      "explanationPinyin": "dá àn shì “xīn nián hǎo！”。"
+      "explanationPinyin": "dá àn shì “xīn nián hǎo！”。",
+      "optionTranslationsVi": [
+        "Tôi đã mua sữa.",
+        "Chúc mừng năm mới!",
+        "Tôi không quen sách.",
+        "Hôm nay là ba giờ."
+      ]
     },
     {
       "questionId": "zh-hsk1-q099",
@@ -2440,7 +3028,13 @@
         "xǐ huān， wǒ cháng cháng kàn。",
         "xǐ huān， wǒ cháng cháng chī diàn yǐng。"
       ],
-      "explanationPinyin": "dá àn shì “xǐ huān， wǒ cháng cháng kàn。”。"
+      "explanationPinyin": "dá àn shì “xǐ huān， wǒ cháng cháng kàn。”。",
+      "optionTranslationsVi": [
+        "Không, tôi ở thứ Tư.",
+        "Thích, tôi mười tuổi.",
+        "Thích, tôi thường xem.",
+        "Thích, tôi thường ăn phim."
+      ]
     },
     {
       "questionId": "zh-hsk1-q100",
@@ -2464,7 +3058,13 @@
         "dà jiā yì qǐ hē lǎo shī。",
         "dà jiā yì qǐ chī fàn、 liáo tiān。"
       ],
-      "explanationPinyin": "dá àn shì “dà jiā yì qǐ chī fàn、 liáo tiān。”。"
+      "explanationPinyin": "dá àn shì “dà jiā yì qǐ chī fàn、 liáo tiān。”。",
+      "optionTranslationsVi": [
+        "Mọi người cùng ăn thứ.",
+        "Mọi người cùng ở lúc ba giờ.",
+        "Mọi người cùng uống thầy giáo.",
+        "Mọi người cùng ăn cơm và trò chuyện."
+      ]
     },
     {
       "questionId": "zh-hsk1-q101",
@@ -2488,7 +3088,13 @@
         "wǒ zài qī suì qǐ chuáng。",
         "wǒ qǐ chuáng xīng qī yī。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ zǎo shàng qī diǎn qǐ chuáng。”。"
+      "explanationPinyin": "dá àn shì “wǒ zǎo shàng qī diǎn qǐ chuáng。”。",
+      "optionTranslationsVi": [
+        "Tôi thức dậy lúc bảy giờ sáng.",
+        "Tôi thức dậy lúc bảy nước buổi sáng.",
+        "Tôi thức dậy khi bảy tuổi.",
+        "Tôi thức dậy vào thứ Hai."
+      ]
     },
     {
       "questionId": "zh-hsk1-q102",
@@ -2512,7 +3118,13 @@
         "yǒu yì diǎn ér shū。",
         "wǒ máng sān gè lǎo shī。"
       ],
-      "explanationPinyin": "dá àn shì “yǒu yì diǎn ér máng。”。"
+      "explanationPinyin": "dá àn shì “yǒu yì diǎn ér máng。”。",
+      "optionTranslationsVi": [
+        "Bận vào Chủ nhật.",
+        "Hơi bận.",
+        "Có một chút sách.",
+        "Tôi bận ba thầy giáo."
+      ]
     },
     {
       "questionId": "zh-hsk1-q103",
@@ -2536,7 +3148,13 @@
         "xiàn zài jiǔ diǎn bàn。",
         "xiàn zài jiǔ gè rén bàn。"
       ],
-      "explanationPinyin": "dá àn shì “xiàn zài jiǔ diǎn bàn。”。"
+      "explanationPinyin": "dá àn shì “xiàn zài jiǔ diǎn bàn。”。",
+      "optionTranslationsVi": [
+        "Bây giờ là thứ Chín.",
+        "Bây giờ là chín quyển sách.",
+        "Bây giờ là chín giờ rưỡi.",
+        "Bây giờ là chín người rưỡi."
+      ]
     },
     {
       "questionId": "zh-hsk1-q104",
@@ -2560,7 +3178,13 @@
         "wǒ xià wǔ wǔ suì huí jiā。",
         "wǒ xià wǔ wǔ diǎn huí jiā。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ xià wǔ wǔ diǎn huí jiā。”。"
+      "explanationPinyin": "dá àn shì “wǒ xià wǔ wǔ diǎn huí jiā。”。",
+      "optionTranslationsVi": [
+        "Buổi chiều tôi năm cốc nước về nhà.",
+        "Tôi về nhà vào thứ Sáu.",
+        "Buổi chiều tôi năm tuổi về nhà.",
+        "Buổi chiều tôi về nhà lúc năm giờ."
+      ]
     },
     {
       "questionId": "zh-hsk1-q105",
@@ -2584,7 +3208,13 @@
         "jīn tiān shì liǎng diǎn shū。",
         "jīn tiān shì èr yuè shuǐ。"
       ],
-      "explanationPinyin": "dá àn shì “jīn tiān shì xīng qī èr。”。"
+      "explanationPinyin": "dá àn shì “jīn tiān shì xīng qī èr。”。",
+      "optionTranslationsVi": [
+        "Hôm nay là thứ Ba.",
+        "Hôm nay là hai người.",
+        "Hôm nay là hai giờ sách.",
+        "Hôm nay là tháng Hai nước."
+      ]
     },
     {
       "questionId": "zh-hsk1-q106",
@@ -2608,7 +3238,13 @@
         "wǒ zài jiā chī shū。",
         "wǒ zài jiā xīng qī sān。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ zài jiā kàn shū。”。"
+      "explanationPinyin": "dá àn shì “wǒ zài jiā kàn shū。”。",
+      "optionTranslationsVi": [
+        "Tôi ở nhà uống thầy giáo.",
+        "Tôi ở nhà đọc sách.",
+        "Tôi ở nhà ăn sách.",
+        "Tôi ở nhà thứ Tư."
+      ]
     },
     {
       "questionId": "zh-hsk1-q107",
@@ -2632,7 +3268,13 @@
         "yǒu， xià wǔ wǒ yǒu shí jiān。",
         "yǒu， xià wǔ wǒ yǒu zhuō zi。"
       ],
-      "explanationPinyin": "dá àn shì “yǒu， xià wǔ wǒ yǒu shí jiān。”。"
+      "explanationPinyin": "dá àn shì “yǒu， xià wǔ wǒ yǒu shí jiān。”。",
+      "optionTranslationsVi": [
+        "Không có, buổi chiều tôi có thứ.",
+        "Có, buổi chiều tôi uống thời gian.",
+        "Có, buổi chiều tôi có thời gian.",
+        "Có, buổi chiều tôi có cái bàn."
+      ]
     },
     {
       "questionId": "zh-hsk1-q108",
@@ -2656,7 +3298,13 @@
         "wǒ shuì gōng gòng qì chē qù。",
         "wǒ zuò gōng gòng qì chē qù。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ zuò gōng gòng qì chē qù。”。"
+      "explanationPinyin": "dá àn shì “wǒ zuò gōng gòng qì chē qù。”。",
+      "optionTranslationsVi": [
+        "Tôi ăn xe buýt rồi đi.",
+        "Tôi uống xe buýt rồi đi.",
+        "Tôi ngủ rồi đi xe buýt.",
+        "Tôi đi bằng xe buýt."
+      ]
     },
     {
       "questionId": "zh-hsk1-q109",
@@ -2680,7 +3328,13 @@
         "wǒ shàng wǔ shì sān suì。",
         "wǒ shàng wǔ hē lǎo shī。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ shàng wǔ gōng zuò。”。"
+      "explanationPinyin": "dá àn shì “wǒ shàng wǔ gōng zuò。”。",
+      "optionTranslationsVi": [
+        "Buổi sáng tôi làm việc.",
+        "Buổi sáng tôi ăn thứ.",
+        "Buổi sáng tôi ba tuổi.",
+        "Buổi sáng tôi uống thầy giáo."
+      ]
     },
     {
       "questionId": "zh-hsk1-q110",
@@ -2704,7 +3358,13 @@
         "wǒ xiān chī liǎn， zài shuì jiào。",
         "wǒ xiān hē shū， zài xīng qī。"
       ],
-      "explanationPinyin": "dá àn shì “wǒ xiān xǐ liǎn， zài shuì jiào。”。"
+      "explanationPinyin": "dá àn shì “wǒ xiān xǐ liǎn， zài shuì jiào。”。",
+      "optionTranslationsVi": [
+        "Đầu tiên tôi làm việc giáo viên, rồi đi ngủ.",
+        "Đầu tiên tôi rửa mặt, rồi đi ngủ.",
+        "Đầu tiên tôi ăn mặt, rồi đi ngủ.",
+        "Đầu tiên tôi uống sách, rồi thứ."
+      ]
     }
   ]
 }
