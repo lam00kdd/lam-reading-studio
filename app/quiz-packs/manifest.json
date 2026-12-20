@@ -48,6 +48,14 @@
       "frameworkId": "CEFR",
       "levelId": "C2",
       "file": "./en-cefr-c2-core.json"
+    },
+    {
+      "packId": "zh-hsk-1-quiz-core",
+      "title": "中文简体 HSK 1 · Core Quiz",
+      "languageId": "zh-Hans",
+      "frameworkId": "HSK",
+      "levelId": "HSK 1",
+      "file": "./zh-hsk-1-core.json"
     }
   ]
 }
