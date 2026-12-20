@@ -359,7 +359,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “Seek suitable help while limiting disclosure to what is necessary.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Seek suitable help while limiting disclosure to what is necessary.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Seek suitable help while limiting disclosure to what is necessary.”.",
+      "optionIpa": [
+        "meɪk səˈpɔrt kənˈdɪʃənəl ɑn əˈɡriɪŋ wɪð jʊr ɪnˌtɝprɪˈteɪʃən",
+        "trit ʌnˈikwəl ˌsɝkəmˌstænsɪz æz ˈɛvədəns əv ʌnˈikwəl əˈfɛkʃən",
+        "kənˈfjuz ˌriəˈʃʊrəns wɪð ə ˌɡærənˈti ðæt noʊ ˈdɪfɪˌkʌlti rɪˈmeɪnz",
+        "sik ˈsutəbəl hɛlp waɪl ˈlɪmətɪŋ dɪsˈkloʊʒər tə wʌt ɪz ˈnɛsəˌsɛri"
+      ],
+      "optionTranslationsVi": [
+        "Đặt điều kiện hỗ trợ là người kia phải đồng ý với cách diễn giải của bạn.",
+        "Coi hoàn cảnh không ngang bằng là bằng chứng tình cảm không ngang bằng.",
+        "Nhầm lẫn giữa lời trấn an và sự đảm bảo rằng không còn khó khăn nào.",
+        "Tìm sự trợ giúp phù hợp, đồng thời chỉ tiết lộ những gì cần thiết."
+      ]
     },
     {
       "questionId": "c2-q012",
@@ -375,7 +387,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “Compare time, resources, constraints, and the care recipient’s preferences.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Compare time, resources, constraints, and the care recipient’s preferences.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Compare time, resources, constraints, and the care recipient’s preferences.”.",
+      "optionIpa": [
+        "kəmˈpɛr taɪm rɪˈsɔrsɪz kənˈstreɪnts ænd ðə kɛr rɪˈsɪpiənts ˈprɛfərənsɪz",
+        "trit ʌnˈikwəl ˌsɝkəmˌstænsɪz æz ˈɛvədəns əv ʌnˈikwəl əˈfɛkʃən",
+        "kənˈfjuz ˌriəˈʃʊrəns wɪð ə ˌɡærənˈti ðæt noʊ ˈdɪfɪˌkʌlti rɪˈmeɪnz",
+        "meɪk səˈpɔrt kənˈdɪʃənəl ɑn əˈɡriɪŋ wɪð jʊr ɪnˌtɝprɪˈteɪʃən"
+      ],
+      "optionTranslationsVi": [
+        "So sánh thời gian, nguồn lực, hạn chế và mong muốn của người được chăm sóc.",
+        "Coi hoàn cảnh không ngang bằng là bằng chứng tình cảm không ngang bằng.",
+        "Nhầm lẫn giữa lời trấn an và sự đảm bảo rằng không còn khó khăn nào.",
+        "Đặt điều kiện hỗ trợ là người kia phải đồng ý với cách diễn giải của bạn."
+      ]
     },
     {
       "questionId": "c2-q013",
@@ -391,7 +415,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “Ask whether they want suggestions, practical help, or simply someone to listen.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Ask whether they want suggestions, practical help, or simply someone to listen.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Ask whether they want suggestions, practical help, or simply someone to listen.”.",
+      "optionIpa": [
+        "trit ʌnˈikwəl ˌsɝkəmˌstænsɪz æz ˈɛvədəns əv ʌnˈikwəl əˈfɛkʃən",
+        "æsk ˈwɛðər ðeɪ wɑnt səˈdʒɛstʃənz ˈpræktɪkəl hɛlp ɔr ˈsɪmpli ˈsʌmˌwʌn tə ˈlɪsən",
+        "kənˈfjuz ˌriəˈʃʊrəns wɪð ə ˌɡærənˈti ðæt noʊ ˈdɪfɪˌkʌlti rɪˈmeɪnz",
+        "meɪk səˈpɔrt kənˈdɪʃənəl ɑn əˈɡriɪŋ wɪð jʊr ɪnˌtɝprɪˈteɪʃən"
+      ],
+      "optionTranslationsVi": [
+        "Coi hoàn cảnh không ngang bằng là bằng chứng tình cảm không ngang bằng.",
+        "Hỏi họ muốn nghe gợi ý, cần giúp đỡ thực tế hay chỉ cần ai đó lắng nghe.",
+        "Nhầm lẫn giữa lời trấn an và sự đảm bảo rằng không còn khó khăn nào.",
+        "Đặt điều kiện hỗ trợ là người kia phải đồng ý với cách diễn giải của bạn."
+      ]
     },
     {
       "questionId": "c2-q014",
@@ -407,7 +443,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Treat both memories as partial and compare details without equating confidence with accuracy.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Treat both memories as partial and compare details without equating confidence with accuracy.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Treat both memories as partial and compare details without equating confidence with accuracy.”.",
+      "optionIpa": [
+        "trit ʌnˈikwəl ˌsɝkəmˌstænsɪz æz ˈɛvədəns əv ʌnˈikwəl əˈfɛkʃən",
+        "kənˈfjuz ˌriəˈʃʊrəns wɪð ə ˌɡærənˈti ðæt noʊ ˈdɪfɪˌkʌlti rɪˈmeɪnz",
+        "trit boʊθ ˈmɛməriz æz ˈpɑrʃəl ænd kəmˈpɛr dɪˈteɪlz wɪˈðaʊt ɪˈkweɪtɪŋ ˈkɑnfədəns wɪð ˈækjərəsi",
+        "meɪk səˈpɔrt kənˈdɪʃənəl ɑn əˈɡriɪŋ wɪð jʊr ɪnˌtɝprɪˈteɪʃən"
+      ],
+      "optionTranslationsVi": [
+        "Coi hoàn cảnh không ngang bằng là bằng chứng tình cảm không ngang bằng.",
+        "Nhầm lẫn giữa lời trấn an và sự đảm bảo rằng không còn khó khăn nào.",
+        "Coi ký ức của cả hai là chưa đầy đủ và so sánh chi tiết, không đánh đồng sự tự tin với độ chính xác.",
+        "Đặt điều kiện hỗ trợ là người kia phải đồng ý với cách diễn giải của bạn."
+      ]
     },
     {
       "questionId": "c2-q015",
@@ -423,7 +471,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “Explore the meanings involved and negotiate a form both can accept.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Explore the meanings involved and negotiate a form both can accept.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Explore the meanings involved and negotiate a form both can accept.”.",
+      "optionIpa": [
+        "trit ʌnˈikwəl ˌsɝkəmˌstænsɪz æz ˈɛvədəns əv ʌnˈikwəl əˈfɛkʃən",
+        "kənˈfjuz ˌriəˈʃʊrəns wɪð ə ˌɡærənˈti ðæt noʊ ˈdɪfɪˌkʌlti rɪˈmeɪnz",
+        "meɪk səˈpɔrt kənˈdɪʃənəl ɑn əˈɡriɪŋ wɪð jʊr ɪnˌtɝprɪˈteɪʃən",
+        "ɪkˈsplɔr ðə ˈminɪŋz ɪnˈvɑlvd ænd nəˈɡoʊʃiˌeɪt ə fɔrm boʊθ kæn ækˈsɛpt"
+      ],
+      "optionTranslationsVi": [
+        "Coi hoàn cảnh không ngang bằng là bằng chứng tình cảm không ngang bằng.",
+        "Nhầm lẫn giữa lời trấn an và sự đảm bảo rằng không còn khó khăn nào.",
+        "Đặt điều kiện hỗ trợ là người kia phải đồng ý với cách diễn giải của bạn.",
+        "Tìm hiểu ý nghĩa liên quan và thương lượng một hình thức mà cả hai đều chấp nhận."
+      ]
     },
     {
       "questionId": "c2-q016",
@@ -439,7 +499,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “Ask permission before advising and respect their choice if they decline.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Ask permission before advising and respect their choice if they decline.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Ask permission before advising and respect their choice if they decline.”.",
+      "optionIpa": [
+        "æsk pərˈmɪʃən bɪˈfɔr ædˈvaɪzɪŋ ænd rɪˈspɛkt ðɛr tʃɔɪs ɪf ðeɪ dɪˈklaɪn",
+        "kənˈfjuz ˌriəˈʃʊrəns wɪð ə ˌɡærənˈti ðæt noʊ ˈdɪfɪˌkʌlti rɪˈmeɪnz",
+        "meɪk səˈpɔrt kənˈdɪʃənəl ɑn əˈɡriɪŋ wɪð jʊr ɪnˌtɝprɪˈteɪʃən",
+        "trit ʌnˈikwəl ˌsɝkəmˌstænsɪz æz ˈɛvədəns əv ʌnˈikwəl əˈfɛkʃən"
+      ],
+      "optionTranslationsVi": [
+        "Xin phép trước khi đưa lời khuyên và tôn trọng lựa chọn của họ nếu họ từ chối.",
+        "Nhầm lẫn giữa lời trấn an và sự đảm bảo rằng không còn khó khăn nào.",
+        "Đặt điều kiện hỗ trợ là người kia phải đồng ý với cách diễn giải của bạn.",
+        "Coi hoàn cảnh không ngang bằng là bằng chứng tình cảm không ngang bằng."
+      ]
     },
     {
       "questionId": "c2-q017",
@@ -455,7 +527,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “Congratulate them sincerely and reflect privately on your own unmet goals.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Congratulate them sincerely and reflect privately on your own unmet goals.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Congratulate them sincerely and reflect privately on your own unmet goals.”.",
+      "optionIpa": [
+        "kənˈfjuz ˌriəˈʃʊrəns wɪð ə ˌɡærənˈti ðæt noʊ ˈdɪfɪˌkʌlti rɪˈmeɪnz",
+        "kənˈɡrætʃəˌleɪt ðɛm sɪnˈsɪrli ænd rɪˈflɛkt ˈpraɪvətli ɑn jʊr oʊn ʌnˈmɛt ɡoʊlz",
+        "meɪk səˈpɔrt kənˈdɪʃənəl ɑn əˈɡriɪŋ wɪð jʊr ɪnˌtɝprɪˈteɪʃən",
+        "trit ʌnˈikwəl ˌsɝkəmˌstænsɪz æz ˈɛvədəns əv ʌnˈikwəl əˈfɛkʃən"
+      ],
+      "optionTranslationsVi": [
+        "Nhầm lẫn giữa lời trấn an và sự đảm bảo rằng không còn khó khăn nào.",
+        "Chân thành chúc mừng họ và riêng mình suy ngẫm về những mục tiêu chưa đạt.",
+        "Đặt điều kiện hỗ trợ là người kia phải đồng ý với cách diễn giải của bạn.",
+        "Coi hoàn cảnh không ngang bằng là bằng chứng tình cảm không ngang bằng."
+      ]
     },
     {
       "questionId": "c2-q018",
@@ -471,7 +555,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Share relevant information and clarify who has authority over each part of the decision.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Share relevant information and clarify who has authority over each part of the decision.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Share relevant information and clarify who has authority over each part of the decision.”.",
+      "optionIpa": [
+        "kənˈfjuz ˌriəˈʃʊrəns wɪð ə ˌɡærənˈti ðæt noʊ ˈdɪfɪˌkʌlti rɪˈmeɪnz",
+        "meɪk səˈpɔrt kənˈdɪʃənəl ɑn əˈɡriɪŋ wɪð jʊr ɪnˌtɝprɪˈteɪʃən",
+        "ʃɛr ˈrɛləvənt ˌɪnfərˈmeɪʃən ænd ˈklɛrəˌfaɪ hu hæz əˈθɔrəti ˈoʊvər itʃ pɑrt əv ðə dɪˈsɪʒən",
+        "trit ʌnˈikwəl ˌsɝkəmˌstænsɪz æz ˈɛvədəns əv ʌnˈikwəl əˈfɛkʃən"
+      ],
+      "optionTranslationsVi": [
+        "Nhầm lẫn giữa lời trấn an và sự đảm bảo rằng không còn khó khăn nào.",
+        "Đặt điều kiện hỗ trợ là người kia phải đồng ý với cách diễn giải của bạn.",
+        "Chia sẻ thông tin liên quan và làm rõ ai có thẩm quyền với từng phần quyết định.",
+        "Coi hoàn cảnh không ngang bằng là bằng chứng tình cảm không ngang bằng."
+      ]
     },
     {
       "questionId": "c2-q019",
@@ -487,7 +583,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “Acknowledge their situation and agree on plans that are realistic for both of you.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Acknowledge their situation and agree on plans that are realistic for both of you.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Acknowledge their situation and agree on plans that are realistic for both of you.”.",
+      "optionIpa": [
+        "kənˈfjuz ˌriəˈʃʊrəns wɪð ə ˌɡærənˈti ðæt noʊ ˈdɪfɪˌkʌlti rɪˈmeɪnz",
+        "meɪk səˈpɔrt kənˈdɪʃənəl ɑn əˈɡriɪŋ wɪð jʊr ɪnˌtɝprɪˈteɪʃən",
+        "trit ʌnˈikwəl ˌsɝkəmˌstænsɪz æz ˈɛvədəns əv ʌnˈikwəl əˈfɛkʃən",
+        "ækˈnɑlɪdʒ ðɛr ˌsɪtʃuˈeɪʃən ænd əˈɡri ɑn plænz ðæt ɑr ˌriəˈlɪstɪk fər boʊθ əv ju"
+      ],
+      "optionTranslationsVi": [
+        "Nhầm lẫn giữa lời trấn an và sự đảm bảo rằng không còn khó khăn nào.",
+        "Đặt điều kiện hỗ trợ là người kia phải đồng ý với cách diễn giải của bạn.",
+        "Coi hoàn cảnh không ngang bằng là bằng chứng tình cảm không ngang bằng.",
+        "Thừa nhận hoàn cảnh của họ và thống nhất kế hoạch thực tế cho cả hai."
+      ]
     },
     {
       "questionId": "c2-q020",
@@ -503,7 +611,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “Explain that mediation requires both accounts and set that condition before proceeding.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Explain that mediation requires both accounts and set that condition before proceeding.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Explain that mediation requires both accounts and set that condition before proceeding.”.",
+      "optionIpa": [
+        "ɪkˈspleɪn ðæt ˌmidiˈeɪʃən rɪˈkwaɪərz boʊθ əˈkaʊnts ænd sɛt ðæt kənˈdɪʃən bɪˈfɔr prəˈsidɪŋ",
+        "meɪk səˈpɔrt kənˈdɪʃənəl ɑn əˈɡriɪŋ wɪð jʊr ɪnˌtɝprɪˈteɪʃən",
+        "trit ʌnˈikwəl ˌsɝkəmˌstænsɪz æz ˈɛvədəns əv ʌnˈikwəl əˈfɛkʃən",
+        "kənˈfjuz ˌriəˈʃʊrəns wɪð ə ˌɡærənˈti ðæt noʊ ˈdɪfɪˌkʌlti rɪˈmeɪnz"
+      ],
+      "optionTranslationsVi": [
+        "Giải thích rằng hòa giải cần lắng nghe cả hai bên và đặt điều kiện đó trước khi tiến hành.",
+        "Đặt điều kiện hỗ trợ là người kia phải đồng ý với cách diễn giải của bạn.",
+        "Coi hoàn cảnh không ngang bằng là bằng chứng tình cảm không ngang bằng.",
+        "Nhầm lẫn giữa lời trấn an và sự đảm bảo rằng không còn khó khăn nào."
+      ]
     },
     {
       "questionId": "c2-q021",
