@@ -1759,7 +1759,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “The claim depends on system boundaries and should disclose excluded lifecycle impacts.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “The claim depends on system boundaries and should disclose excluded lifecycle impacts.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “The claim depends on system boundaries and should disclose excluded lifecycle impacts.”.",
+      "optionIpa": [
+        "ðə ˈpɑləsi hæz noʊ ɪˈmɪʃənz bɪˈkɔz ɪt ɪz ˈleɪbəld ˈnutrəl",
+        "kənˈstrʌkʃən ɪˈmɪʃənz ɑr ˈɔlweɪz ˈnɛɡlɪdʒəbəl",
+        "ðə kleɪm ɪz ˈvælɪd ɪf ðə ˈpɑləsi ɪz ˈpɑpjələr",
+        "ðə kleɪm dɪˈpɛndz ɑn ˈsɪstəm ˈbaʊndəriz ænd ʃʊd dɪsˈkloʊz ɪkˈsk ludɪd ˈlaɪfˌsaɪkəl ˈɪmpækts"
+      ],
+      "optionTranslationsVi": [
+        "Chính sách không phát thải vì được dán nhãn trung hòa.",
+        "Phát thải từ xây dựng luôn không đáng kể.",
+        "Tuyên bố đó đúng nếu chính sách được ưa chuộng.",
+        "Tuyên bố phụ thuộc vào ranh giới hệ thống và cần công khai những tác động vòng đời bị loại trừ."
+      ]
     },
     {
       "questionId": "c1-q062",
@@ -1775,7 +1787,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Ecological outcomes alongside rights, livelihoods, consent, and distribution of costs.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Ecological outcomes alongside rights, livelihoods, consent, and distribution of costs.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Ecological outcomes alongside rights, livelihoods, consent, and distribution of costs.”.",
+      "optionIpa": [
+        "ˈwɛðər ðə ˈprɑdʒɛkt hæz ə ˈmɛmərəbəl neɪm",
+        "haʊ tə ˈpʌblɪʃ rɪˈzʌlts bɪˈfɔr ˌkɑnsəlˈteɪʃən",
+        "ˌiːkoʊˈlɑdʒɪkəl ˈaʊtˌkʌmz əˈlɔŋˌsaɪd raɪts ˈlaɪvliˌhʊdz kənˈsɛnt ænd ˌdɪstrɪˈbjuʃən əv kɔsts",
+        "ˈoʊnli ðə ˈnʌmbər əv triz ˈplæntɪd"
+      ],
+      "optionTranslationsVi": [
+        "Dự án có tên dễ nhớ hay không.",
+        "Cách công bố kết quả trước khi tham vấn.",
+        "Kết quả sinh thái cùng với quyền lợi, sinh kế, sự đồng thuận và việc phân bổ chi phí.",
+        "Chỉ số cây được trồng."
+      ]
     },
     {
       "questionId": "c1-q063",
@@ -1791,7 +1815,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “Explain the range, uncertainties, and decisions robust across scenarios.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Explain the range, uncertainties, and decisions robust across scenarios.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Explain the range, uncertainties, and decisions robust across scenarios.”.",
+      "optionIpa": [
+        "ɪɡˈnɔr boʊθ bɪˈkɔz ðeɪ ɑr nɑt aɪˈdɛntɪkəl",
+        "ɪkˈspleɪn ðə reɪndʒ ʌnˈsɝtəntiz ænd dɪˈsɪʒənz roʊˈbʌst əˈkrɔs səˈnɛrioʊz",
+        "səˈlɛkt ðə moʊst drəˈmætɪk prəˈdɪkʃən æz ˈsɝtən",
+        "ˈævərɪdʒ ðə ˈnʌmbərz wɪˈðaʊt ɪkˈspleɪnɪŋ əˈsʌmpʃənz"
+      ],
+      "optionTranslationsVi": [
+        "Bỏ qua cả hai vì chúng không giống hệt nhau.",
+        "Giải thích phạm vi, độ bất định và những quyết định vẫn vững vàng qua các kịch bản.",
+        "Chọn dự báo gây ấn tượng nhất như thể chắc chắn.",
+        "Tính trung bình các con số mà không giải thích giả định."
+      ]
     },
     {
       "questionId": "c1-q064",
@@ -1807,7 +1843,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Recovery may lag, and habitat, migration, and other pressures also matter.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Recovery may lag, and habitat, migration, and other pressures also matter.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Recovery may lag, and habitat, migration, and other pressures also matter.”.",
+      "optionIpa": [
+        "rɪˈkʌvəri meɪ læɡ ænd ˈhæbɪˌtæt maɪˈɡreɪʃən ænd ˈʌðər ˈprɛʃərz ˈɔlsoʊ ˈmætər",
+        "ðə ˌrɛɡjəˈleɪʃən mʌst hæv feɪld kəmˈplitli",
+        "fɪʃ ˈnʌmbərz ɑr ˌʌnrɪˈleɪtɪd tə ˈrɪvər kənˈdɪʃənz",
+        "wʌn ˈmɛʒər ɪz ɪˈnʌf tə ɪkˈspleɪn ði ɪnˈtaɪər ˈiːkoʊˌsɪstəm"
+      ],
+      "optionTranslationsVi": [
+        "Quá trình phục hồi có thể chậm và môi trường sống, di cư cùng các áp lực khác cũng quan trọng.",
+        "Quy định chắc chắn đã thất bại hoàn toàn.",
+        "Số lượng cá không liên quan đến tình trạng dòng sông.",
+        "Một thước đo đủ giải thích toàn bộ hệ sinh thái."
+      ]
     },
     {
       "questionId": "c1-q065",
@@ -1823,7 +1871,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Under what conditions and time frame does it degrade, and where can it be processed?”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Under what conditions and time frame does it degrade, and where can it be processed?”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Under what conditions and time frame does it degrade, and where can it be processed?”.",
+      "optionIpa": [
+        "ˈwɛðər ðə ˈpækɪdʒɪŋ filz ˈnætʃərəl",
+        "waɪ ðə ˈkʌmpəni tʃoʊz ə lif ˈloʊɡoʊ",
+        "ˈwɛðər ˌbaɪoʊdɪˈɡreɪdəbəl minz ɪt dɪsəˈpɪrz ˈɛniˌwɛr",
+        "ˈʌndər wʌt kənˈdɪʃənz ænd taɪm freɪm dəz ɪt dɪˈɡreɪd ænd wɛr kæn ɪt bi ˈprɑˌsɛst"
+      ],
+      "optionTranslationsVi": [
+        "Bao bì có cảm giác tự nhiên hay không.",
+        "Vì sao công ty chọn logo chiếc lá.",
+        "“Có thể phân hủy sinh học” có nghĩa là nó biến mất ở bất cứ đâu hay không.",
+        "Nó phân hủy trong điều kiện và thời gian nào, và có thể được xử lý ở đâu?"
+      ]
     },
     {
       "questionId": "c1-q066",
@@ -1839,7 +1899,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Assess equity and provide targeted support while reducing unnecessary use.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Assess equity and provide targeted support while reducing unnecessary use.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Assess equity and provide targeted support while reducing unnecessary use.”.",
+      "optionIpa": [
+        "ɪkˈsklud ˈhaʊsˌhoʊld jus frəm ɔl ˌkɑnsərˈveɪʃən ˈɛfərts",
+        "æsk əˈfɛktɪd ˈrɛzɪdənts tə sɑlv ði ˈɪʃu əˈloʊn",
+        "əˈsɛs ˈɛkwəti ænd prəˈvaɪd ˈtɑrɡətɪd səˈpɔrt waɪl rɪˈdus ʌnˈnɛsəˌsɛri jus",
+        "əˈplaɪ aɪˈdɛntɪkəl ˈpɛnəltiz wɪˈðaʊt kənˈsɪdərɪŋ ˈsɝkəmˌstænsɪz"
+      ],
+      "optionTranslationsVi": [
+        "Loại việc sử dụng trong hộ gia đình khỏi mọi nỗ lực bảo tồn.",
+        "Yêu cầu cư dân bị ảnh hưởng tự giải quyết vấn đề.",
+        "Đánh giá công bằng và hỗ trợ có mục tiêu trong khi giảm mức sử dụng không cần thiết.",
+        "Áp dụng hình phạt giống nhau mà không xét hoàn cảnh."
+      ]
     },
     {
       "questionId": "c1-q067",
@@ -1855,7 +1927,17 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “Risk reduction, ecological effects, alternatives, and long-term monitoring.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Risk reduction, ecological effects, alternatives, and long-term monitoring.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Risk reduction, ecological effects, alternatives, and long-term monitoring.”.",
+      "optionIpa": [
+        "rɪsk rɪˈdʌkʃən ˌiːkoʊˈlɑdʒɪkəl ɪˈfɛkts ɔlˈtɝnətɪvz ænd ˈlɔŋˌtɝm ˈmɑnɪtərɪŋ",
+        "ˈoʊnli ðə ˈnʌmbər əv triz rɪˈmuvd",
+        "ˈwɛðər ðə ˈstrætədʒi ɪz ˈizi tə dɪˈskraɪb"
+      ],
+      "optionTranslationsVi": [
+        "Giảm rủi ro, tác động sinh thái, phương án thay thế và giám sát dài hạn.",
+        "Chỉ số cây bị chặt.",
+        "Chiến lược có dễ mô tả hay không."
+      ]
     },
     {
       "questionId": "c1-q068",
@@ -1871,7 +1953,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Intensity has fallen, but absolute emissions may still have risen.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Intensity has fallen, but absolute emissions may still have risen.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Intensity has fallen, but absolute emissions may still have risen.”.",
+      "optionIpa": [
+        "ɪnˈtɛnsəti hæz fɔlən bət ˈæbsəˌlut ɪˈmɪʃənz meɪ stɪl hæv ˈrɪzən",
+        "boʊθ ˈmɛʒərz mʌst hæv dɪˈkrist təˈɡɛðər",
+        "pərˈprɑdʌkt ˈfɪɡjərz ˈɔlweɪz ikwəl ˈtoʊtəl ˈɪmpækt",
+        "prəˈdʌkʃən ˈvɑljum dəz nɑt əˈfɛkt ɪˈmɪʃənz"
+      ],
+      "optionTranslationsVi": [
+        "Cường độ đã giảm, nhưng tổng phát thải tuyệt đối vẫn có thể tăng.",
+        "Cả hai thước đo chắc chắn phải cùng giảm.",
+        "Số liệu trên mỗi sản phẩm luôn bằng tổng tác động.",
+        "Khối lượng sản xuất không ảnh hưởng đến phát thải."
+      ]
     },
     {
       "questionId": "c1-q069",
@@ -1887,7 +1981,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Engage early on siting, impacts, benefits, and alternatives with transparent evidence.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Engage early on siting, impacts, benefits, and alternatives with transparent evidence.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Engage early on siting, impacts, benefits, and alternatives with transparent evidence.”.",
+      "optionIpa": [
+        "trit əˈpoʊˈzɪʃən æz pruːf ðæt ˈrɛzɪdənts rɪˈdʒɛkt klin ˈɛnərdʒi",
+        "əˈpruv ðə ˈprɑdʒɛkt bɪˈfɔr ˈhɪrɪŋ kənˈsɝnz",
+        "ˈɔfər noʊ ˈloʊkəl ˌɪnfərˈmeɪʃən tə əˈvɔɪd ˈkɑnflɪkt",
+        "ɪnˈɡeɪdʒ ˈɝli ɑn ˈsaɪtɪŋ ˈɪmpækts ˈbɛnəfɪts ænd ɔlˈtɝnətɪvz wɪð trænsˈpɛrənt ˈɛvədəns"
+      ],
+      "optionTranslationsVi": [
+        "Coi sự phản đối là bằng chứng cư dân từ chối năng lượng sạch.",
+        "Phê duyệt dự án trước khi lắng nghe lo ngại.",
+        "Không cung cấp thông tin địa phương để tránh xung đột.",
+        "Tham vấn sớm về địa điểm, tác động, lợi ích và phương án khác bằng bằng chứng minh bạch."
+      ]
     },
     {
       "questionId": "c1-q070",
@@ -1903,7 +2009,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Connect the species’ story to broader habitat pressures and measurable actions.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Connect the species’ story to broader habitat pressures and measurable actions.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Connect the species’ story to broader habitat pressures and measurable actions.”.",
+      "optionIpa": [
+        "əˈvɔɪd ˈdeɪtə bɪˈkɔz ˈstɔriz ɑr ˈizi tə rɪˈmɛmbər",
+        "ˈfoʊkəs ˈoʊnli ɑn ˈfʌndˌreɪzɪŋ ænd əˈmɪt ðə ˈkɔzɪz",
+        "kəˈnɛkt ðə ˈspisiz ˈstɔri tə ˈbrɔdər ˈhæbɪˌtæt ˈprɛʃərz ænd ˈmɛʒərəbəl ˈækʃənz",
+        "juz ðə ˈspisiz æz pruːf ðæt ˈɛvri ˈiːkoʊˌsɪstəm ɪz kəˈlæpsɪŋ"
+      ],
+      "optionTranslationsVi": [
+        "Tránh dữ liệu vì câu chuyện dễ nhớ hơn.",
+        "Chỉ tập trung gây quỹ và bỏ qua nguyên nhân.",
+        "Kết nối câu chuyện về loài đó với áp lực lên môi trường sống rộng hơn và các hành động đo lường được.",
+        "Dùng loài đó làm bằng chứng rằng mọi hệ sinh thái đều đang sụp đổ."
+      ]
     },
     {
       "questionId": "c1-q071",
