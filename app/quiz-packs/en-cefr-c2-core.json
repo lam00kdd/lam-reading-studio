@@ -639,7 +639,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “An overall effect may exist, but applicability and size depend on context.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “An overall effect may exist, but applicability and size depend on context.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “An overall effect may exist, but applicability and size depend on context.”.",
+      "optionIpa": [
+        "dɪsˈmɪs ə ˈkaʊntərˌɛɡzæmpəl ˈsoʊli bɪˈkɔz ɪt ɪz ɪnˈkʌnvinjənt",
+        "ən ˈoʊvərˌɔl ɪˈfɛkt meɪ ɪɡˈzɪst bət ˌæplɪkəˈbɪləti ænd saɪz dɪˈpɛnd ɑn ˈkɑntɛkst",
+        "trit ə ˌmɛθəˈdɑlədʒɪkəl tʃɛk æz pruːf ðæt ðə kənˈkluːʒən ɪz kəˈrɛkt",
+        "meɪk ðə ˈstrɔŋɡəst ˈpɑsəbəl kleɪm ˈivən wɛn ði ˈɛvədəns ɪz ˈkwɑləˌfaɪd"
+      ],
+      "optionTranslationsVi": [
+        "Bác bỏ ví dụ phản chứng chỉ vì nó bất tiện.",
+        "Có thể tồn tại hiệu ứng tổng thể, nhưng mức độ áp dụng và quy mô tùy thuộc bối cảnh.",
+        "Coi việc kiểm tra phương pháp là bằng chứng kết luận đúng.",
+        "Đưa ra khẳng định mạnh nhất có thể ngay cả khi bằng chứng còn có điều kiện."
+      ]
     },
     {
       "questionId": "c2-q022",
@@ -655,7 +667,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Peer review does not remove the need to assess whether the design supports causation.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Peer review does not remove the need to assess whether the design supports causation.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Peer review does not remove the need to assess whether the design supports causation.”.",
+      "optionIpa": [
+        "dɪsˈmɪs ə ˈkaʊntərˌɛɡzæmpəl ˈsoʊli bɪˈkɔz ɪt ɪz ɪnˈkʌnvinjənt",
+        "trit ə ˌmɛθəˈdɑlədʒɪkəl tʃɛk æz pruːf ðæt ðə kənˈkluːʒən ɪz kəˈrɛkt",
+        "pɪr rɪˈvju dəz nɑt rɪˈmuv ðə nid tə əˈsɛs ˈwɛðər ðə dɪˈzaɪn səˈpɔrts kɔˈzeɪʃən",
+        "meɪk ðə ˈstrɔŋɡəst ˈpɑsəbəl kleɪm ˈivən wɛn ði ˈɛvədəns ɪz ˈkwɑləˌfaɪd"
+      ],
+      "optionTranslationsVi": [
+        "Bác bỏ ví dụ phản chứng chỉ vì nó bất tiện.",
+        "Coi việc kiểm tra phương pháp là bằng chứng kết luận đúng.",
+        "Việc bình duyệt không loại bỏ nhu cầu đánh giá liệu thiết kế có hỗ trợ kết luận nhân quả hay không.",
+        "Đưa ra khẳng định mạnh nhất có thể ngay cả khi bằng chứng còn có điều kiện."
+      ]
     },
     {
       "questionId": "c2-q023",
@@ -671,7 +695,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “Narrow the thesis so the conclusion matches the evidence presented.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Narrow the thesis so the conclusion matches the evidence presented.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Narrow the thesis so the conclusion matches the evidence presented.”.",
+      "optionIpa": [
+        "dɪsˈmɪs ə ˈkaʊntərˌɛɡzæmpəl ˈsoʊli bɪˈkɔz ɪt ɪz ɪnˈkʌnvinjənt",
+        "trit ə ˌmɛθəˈdɑlədʒɪkəl tʃɛk æz pruːf ðæt ðə kənˈkluːʒən ɪz kəˈrɛkt",
+        "meɪk ðə ˈstrɔŋɡəst ˈpɑsəbəl kleɪm ˈivən wɛn ði ˈɛvədəns ɪz ˈkwɑləˌfaɪd",
+        "ˈnɛroʊ ðə ˈθisɪs soʊ ðə kənˈkluːʒən mætʃɪz ði ˈɛvədəns prɪˈzɛntɪd"
+      ],
+      "optionTranslationsVi": [
+        "Bác bỏ ví dụ phản chứng chỉ vì nó bất tiện.",
+        "Coi việc kiểm tra phương pháp là bằng chứng kết luận đúng.",
+        "Đưa ra khẳng định mạnh nhất có thể ngay cả khi bằng chứng còn có điều kiện.",
+        "Thu hẹp luận đề để kết luận phù hợp với bằng chứng đã trình bày."
+      ]
     },
     {
       "questionId": "c2-q024",
@@ -687,7 +723,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “Whether the magnitude matters for the decision or population in question.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Whether the magnitude matters for the decision or population in question.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Whether the magnitude matters for the decision or population in question.”.",
+      "optionIpa": [
+        "ˈwɛðər ðə ˈmæɡnəˌtud ˈmætərz fər ðə dɪˈsɪʒən ɔr ˌpɑpjəˈleɪʃən ɪn ˈkwɛstʃən",
+        "trit ə ˌmɛθəˈdɑlədʒɪkəl tʃɛk æz pruːf ðæt ðə kənˈkluːʒən ɪz kəˈrɛkt",
+        "meɪk ðə ˈstrɔŋɡəst ˈpɑsəbəl kleɪm ˈivən wɛn ði ˈɛvədəns ɪz ˈkwɑləˌfaɪd",
+        "dɪsˈmɪs ə ˈkaʊntərˌɛɡzæmpəl ˈsoʊli bɪˈkɔz ɪt ɪz ɪnˈkʌnvinjənt"
+      ],
+      "optionTranslationsVi": [
+        "Mức độ ảnh hưởng có quan trọng đối với quyết định hoặc nhóm dân số đang xét không?",
+        "Coi việc kiểm tra phương pháp là bằng chứng kết luận đúng.",
+        "Đưa ra khẳng định mạnh nhất có thể ngay cả khi bằng chứng còn có điều kiện.",
+        "Bác bỏ ví dụ phản chứng chỉ vì nó bất tiện."
+      ]
     },
     {
       "questionId": "c2-q025",
@@ -703,7 +751,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “Examine the methods consistently and revise your claim if the evidence warrants it.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Examine the methods consistently and revise your claim if the evidence warrants it.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Examine the methods consistently and revise your claim if the evidence warrants it.”.",
+      "optionIpa": [
+        "trit ə ˌmɛθəˈdɑlədʒɪkəl tʃɛk æz pruːf ðæt ðə kənˈkluːʒən ɪz kəˈrɛkt",
+        "ɪɡˈzæmɪn ðə ˈmɛθədz kənˈsɪstəntli ænd rɪˈvaɪz jʊr kleɪm ɪf ði ˈɛvədəns ˈwɔrənts ɪt",
+        "meɪk ðə ˈstrɔŋɡəst ˈpɑsəbəl kleɪm ˈivən wɛn ði ˈɛvədəns ɪz ˈkwɑləˌfaɪd",
+        "dɪsˈmɪs ə ˈkaʊntərˌɛɡzæmpəl ˈsoʊli bɪˈkɔz ɪt ɪz ɪnˈkʌnvinjənt"
+      ],
+      "optionTranslationsVi": [
+        "Coi việc kiểm tra phương pháp là bằng chứng kết luận đúng.",
+        "Xem xét phương pháp nhất quán và điều chỉnh khẳng định nếu bằng chứng cho thấy cần thiết.",
+        "Đưa ra khẳng định mạnh nhất có thể ngay cả khi bằng chứng còn có điều kiện.",
+        "Bác bỏ ví dụ phản chứng chỉ vì nó bất tiện."
+      ]
     },
     {
       "questionId": "c2-q026",
@@ -719,7 +779,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Synthesis that compares methods, findings, tensions, and implications.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Synthesis that compares methods, findings, tensions, and implications.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Synthesis that compares methods, findings, tensions, and implications.”.",
+      "optionIpa": [
+        "trit ə ˌmɛθəˈdɑlədʒɪkəl tʃɛk æz pruːf ðæt ðə kənˈkluːʒən ɪz kəˈrɛkt",
+        "meɪk ðə ˈstrɔŋɡəst ˈpɑsəbəl kleɪm ˈivən wɛn ði ˈɛvədəns ɪz ˈkwɑləˌfaɪd",
+        "ˈsɪnθəsɪs ðæt kəmˈpɛrz ˈmɛθədz ˈfaɪndɪŋz ˈtɛnʃənz ænd ˌɪmpləˈkeɪʃənz",
+        "dɪsˈmɪs ə ˈkaʊntərˌɛɡzæmpəl ˈsoʊli bɪˈkɔz ɪt ɪz ɪnˈkʌnvinjənt"
+      ],
+      "optionTranslationsVi": [
+        "Coi việc kiểm tra phương pháp là bằng chứng kết luận đúng.",
+        "Đưa ra khẳng định mạnh nhất có thể ngay cả khi bằng chứng còn có điều kiện.",
+        "Tổng hợp bằng cách so sánh phương pháp, phát hiện, điểm căng thẳng và hệ quả.",
+        "Bác bỏ ví dụ phản chứng chỉ vì nó bất tiện."
+      ]
     },
     {
       "questionId": "c2-q027",
@@ -735,7 +807,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “Whether the framing excludes credible alternatives and creates a false dilemma.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Whether the framing excludes credible alternatives and creates a false dilemma.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Whether the framing excludes credible alternatives and creates a false dilemma.”.",
+      "optionIpa": [
+        "trit ə ˌmɛθəˈdɑlədʒɪkəl tʃɛk æz pruːf ðæt ðə kənˈkluːʒən ɪz kəˈrɛkt",
+        "meɪk ðə ˈstrɔŋɡəst ˈpɑsəbəl kleɪm ˈivən wɛn ði ˈɛvədəns ɪz ˈkwɑləˌfaɪd",
+        "dɪsˈmɪs ə ˈkaʊntərˌɛɡzæmpəl ˈsoʊli bɪˈkɔz ɪt ɪz ɪnˈkʌnvinjənt",
+        "ˈwɛðər ðə ˈfreɪmɪŋ ɪkˈskludz ˈkrɛdəbəl ɔlˈtɝnətɪvz ænd kriˈeɪts ə fɔls dɪˈlɛmə"
+      ],
+      "optionTranslationsVi": [
+        "Coi việc kiểm tra phương pháp là bằng chứng kết luận đúng.",
+        "Đưa ra khẳng định mạnh nhất có thể ngay cả khi bằng chứng còn có điều kiện.",
+        "Bác bỏ ví dụ phản chứng chỉ vì nó bất tiện.",
+        "Cách đóng khung có loại trừ các phương án đáng tin và tạo ra thế lưỡng nan giả không?"
+      ]
     },
     {
       "questionId": "c2-q028",
@@ -751,7 +835,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “Investigate boundary conditions and determine whether the theory needs revision.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Investigate boundary conditions and determine whether the theory needs revision.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Investigate boundary conditions and determine whether the theory needs revision.”.",
+      "optionIpa": [
+        "ɪnˈvɛstəˌɡeɪt ˈbaʊndəri kənˈdɪʃənz ænd dɪˈtɝmɪn ˈwɛðər ðə ˈθɪri nidz rɪˈvɪʒən",
+        "meɪk ðə ˈstrɔŋɡəst ˈpɑsəbəl kleɪm ˈivən wɛn ði ˈɛvədəns ɪz ˈkwɑləˌfaɪd",
+        "dɪsˈmɪs ə ˈkaʊntərˌɛɡzæmpəl ˈsoʊli bɪˈkɔz ɪt ɪz ɪnˈkʌnvinjənt",
+        "trit ə ˌmɛθəˈdɑlədʒɪkəl tʃɛk æz pruːf ðæt ðə kənˈkluːʒən ɪz kəˈrɛkt"
+      ],
+      "optionTranslationsVi": [
+        "Tìm hiểu điều kiện biên và xác định liệu lý thuyết có cần điều chỉnh.",
+        "Đưa ra khẳng định mạnh nhất có thể ngay cả khi bằng chứng còn có điều kiện.",
+        "Bác bỏ ví dụ phản chứng chỉ vì nó bất tiện.",
+        "Coi việc kiểm tra phương pháp là bằng chứng kết luận đúng."
+      ]
     },
     {
       "questionId": "c2-q029",
@@ -767,7 +863,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “Review whether multiple readings are defensible and apply consistent grading.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Review whether multiple readings are defensible and apply consistent grading.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Review whether multiple readings are defensible and apply consistent grading.”.",
+      "optionIpa": [
+        "meɪk ðə ˈstrɔŋɡəst ˈpɑsəbəl kleɪm ˈivən wɛn ði ˈɛvədəns ɪz ˈkwɑləˌfaɪd",
+        "rɪˈvju ˈwɛðər ˈmʌltəpəl ˈridɪŋz ɑr dɪˈfɛnsəbəl ænd əˈplaɪ kənˈsɪstənt ˈɡreɪdɪŋ",
+        "dɪsˈmɪs ə ˈkaʊntərˌɛɡzæmpəl ˈsoʊli bɪˈkɔz ɪt ɪz ɪnˈkʌnvinjənt",
+        "trit ə ˌmɛθəˈdɑlədʒɪkəl tʃɛk æz pruːf ðæt ðə kənˈkluːʒən ɪz kəˈrɛkt"
+      ],
+      "optionTranslationsVi": [
+        "Đưa ra khẳng định mạnh nhất có thể ngay cả khi bằng chứng còn có điều kiện.",
+        "Xem có nhiều cách diễn giải hợp lý hay không và chấm điểm nhất quán.",
+        "Bác bỏ ví dụ phản chứng chỉ vì nó bất tiện.",
+        "Coi việc kiểm tra phương pháp là bằng chứng kết luận đúng."
+      ]
     },
     {
       "questionId": "c2-q030",
@@ -783,7 +891,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Practise unfamiliar problems and justify how principles apply to each case.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Practise unfamiliar problems and justify how principles apply to each case.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Practise unfamiliar problems and justify how principles apply to each case.”.",
+      "optionIpa": [
+        "meɪk ðə ˈstrɔŋɡəst ˈpɑsəbəl kleɪm ˈivən wɛn ði ˈɛvədəns ɪz ˈkwɑləˌfaɪd",
+        "dɪsˈmɪs ə ˈkaʊntərˌɛɡzæmpəl ˈsoʊli bɪˈkɔz ɪt ɪz ɪnˈkʌnvinjənt",
+        "ˈpræktɪs ˌʌnfəˈmɪljər ˈprɑbləmz ænd ˈdʒʌstəˌfaɪ haʊ ˈprɪnsəpəlz əˈplaɪ tə itʃ keɪs",
+        "trit ə ˌmɛθəˈdɑlədʒɪkəl tʃɛk æz pruːf ðæt ðə kənˈkluːʒən ɪz kəˈrɛkt"
+      ],
+      "optionTranslationsVi": [
+        "Đưa ra khẳng định mạnh nhất có thể ngay cả khi bằng chứng còn có điều kiện.",
+        "Bác bỏ ví dụ phản chứng chỉ vì nó bất tiện.",
+        "Luyện các vấn đề mới lạ và giải thích nguyên lý áp dụng vào từng trường hợp thế nào.",
+        "Coi việc kiểm tra phương pháp là bằng chứng kết luận đúng."
+      ]
     },
     {
       "questionId": "c2-q031",
