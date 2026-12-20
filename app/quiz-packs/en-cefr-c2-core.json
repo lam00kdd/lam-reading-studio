@@ -2039,7 +2039,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “Revisit the metrics and include user experience before recommending scale-up.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Revisit the metrics and include user experience before recommending scale-up.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Revisit the metrics and include user experience before recommending scale-up.”.",
+      "optionIpa": [
+        "trit ə ˈsɪŋɡəl ˈæɡrɪɡət ˈmɛʒər æz ə kəmˈplit əˈkaʊnt əv ˌdɪfəˈrɛnʃəl rɪsk",
+        "əˈsum ə ˈdʒɛnəˌreɪtɪd ˌɛkspləˈneɪʃən ɪz ˈfeɪθfəl wɪˈðaʊt ˈtɛstɪŋ ɪt",
+        "kənˈfjuz ˈdeɪtə ˈvɑljum wɪð ˌrɛprɪˈzɛntətɪv ˈkʌvərɪdʒ",
+        "rɪˈvɪzɪt ðə ˈmɛtrɪks ænd ɪnˈklud ˈjuzər ɪkˈspɪriəns bɪˈfɔr ˌrɛkəˈmɛndɪŋ skeɪl ʌp"
+      ],
+      "optionTranslationsVi": [
+        "Coi một thước đo tổng hợp duy nhất là mô tả đầy đủ về rủi ro khác biệt.",
+        "Cho rằng lời giải thích do máy tạo ra là trung thực mà không kiểm tra.",
+        "Nhầm lẫn lượng dữ liệu với mức độ bao phủ đại diện.",
+        "Xem xét lại các chỉ số và bổ sung trải nghiệm người dùng trước khi đề xuất mở rộng."
+      ]
     },
     {
       "questionId": "c2-q072",
@@ -2055,7 +2067,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “Recommend a course, name the pivotal uncertainty, and specify a review trigger.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Recommend a course, name the pivotal uncertainty, and specify a review trigger.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Recommend a course, name the pivotal uncertainty, and specify a review trigger.”.",
+      "optionIpa": [
+        "ˌrɛkəˈmɛnd ə kɔrs neɪm ðə ˈpɪvətəl ʌnˈsɝtənti ænd ˈspɛsəˌfaɪ ə rɪˈvju ˈtrɪɡər",
+        "əˈsum ə ˈdʒɛnəˌreɪtɪd ˌɛkspləˈneɪʃən ɪz ˈfeɪθfəl wɪˈðaʊt ˈtɛstɪŋ ɪt",
+        "kənˈfjuz ˈdeɪtə ˈvɑljum wɪð ˌrɛprɪˈzɛntətɪv ˈkʌvərɪdʒ",
+        "trit ə ˈsɪŋɡəl ˈæɡrɪɡət ˈmɛʒər æz ə kəmˈplit əˈkaʊnt əv ˌdɪfəˈrɛnʃəl rɪsk"
+      ],
+      "optionTranslationsVi": [
+        "Đề xuất một hướng xử lý, nêu điểm bất định then chốt và xác định điều kiện cần xem xét lại.",
+        "Cho rằng lời giải thích do máy tạo ra là trung thực mà không kiểm tra.",
+        "Nhầm lẫn lượng dữ liệu với mức độ bao phủ đại diện.",
+        "Coi một thước đo tổng hợp duy nhất là mô tả đầy đủ về rủi ro khác biệt."
+      ]
     },
     {
       "questionId": "c2-q073",
@@ -2071,7 +2095,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “The incentive may optimize a proxy at the expense of the actual objective.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “The incentive may optimize a proxy at the expense of the actual objective.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “The incentive may optimize a proxy at the expense of the actual objective.”.",
+      "optionIpa": [
+        "əˈsum ə ˈdʒɛnəˌreɪtɪd ˌɛkspləˈneɪʃən ɪz ˈfeɪθfəl wɪˈðaʊt ˈtɛstɪŋ ɪt",
+        "ði ɪnˈsɛntɪv meɪ ˈɑptəˌmaɪz ə ˈprɑksi æt ði ɪkˈspɛns əv ði ˈæktʃuəl əbˈdʒɛktɪv",
+        "kənˈfjuz ˈdeɪtə ˈvɑljum wɪð ˌrɛprɪˈzɛntətɪv ˈkʌvərɪdʒ",
+        "trit ə ˈsɪŋɡəl ˈæɡrɪɡət ˈmɛʒər æz ə kəmˈplit əˈkaʊnt əv ˌdɪfəˈrɛnʃəl rɪsk"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng lời giải thích do máy tạo ra là trung thực mà không kiểm tra.",
+        "Cơ chế khuyến khích có thể tối ưu chỉ số đại diện nhưng làm tổn hại mục tiêu thực.",
+        "Nhầm lẫn lượng dữ liệu với mức độ bao phủ đại diện.",
+        "Coi một thước đo tổng hợp duy nhất là mô tả đầy đủ về rủi ro khác biệt."
+      ]
     },
     {
       "questionId": "c2-q074",
@@ -2087,7 +2123,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “Review assumptions, disclose interests, and seek independent scrutiny where warranted.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Review assumptions, disclose interests, and seek independent scrutiny where warranted.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Review assumptions, disclose interests, and seek independent scrutiny where warranted.”.",
+      "optionIpa": [
+        "əˈsum ə ˈdʒɛnəˌreɪtɪd ˌɛkspləˈneɪʃən ɪz ˈfeɪθfəl wɪˈðaʊt ˈtɛstɪŋ ɪt",
+        "kənˈfjuz ˈdeɪtə ˈvɑljum wɪð ˌrɛprɪˈzɛntətɪv ˈkʌvərɪdʒ",
+        "rɪˈvju əˈsʌmpʃənz dɪsˈkloʊz ˈɪntrəsts ænd sik ˌɪndɪˈpɛndənt ˈskrutəni wɛr ˈwɔrəntɪd",
+        "trit ə ˈsɪŋɡəl ˈæɡrɪɡət ˈmɛʒər æz ə kəmˈplit əˈkaʊnt əv ˌdɪfəˈrɛnʃəl rɪsk"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng lời giải thích do máy tạo ra là trung thực mà không kiểm tra.",
+        "Nhầm lẫn lượng dữ liệu với mức độ bao phủ đại diện.",
+        "Rà soát giả định, công khai lợi ích liên quan và tìm đánh giá độc lập khi cần.",
+        "Coi một thước đo tổng hợp duy nhất là mô tả đầy đủ về rủi ro khác biệt."
+      ]
     },
     {
       "questionId": "c2-q075",
@@ -2103,7 +2151,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “It cannot be treated as consent without considering access barriers.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “It cannot be treated as consent without considering access barriers.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “It cannot be treated as consent without considering access barriers.”.",
+      "optionIpa": [
+        "əˈsum ə ˈdʒɛnəˌreɪtɪd ˌɛkspləˈneɪʃən ɪz ˈfeɪθfəl wɪˈðaʊt ˈtɛstɪŋ ɪt",
+        "kənˈfjuz ˈdeɪtə ˈvɑljum wɪð ˌrɛprɪˈzɛntətɪv ˈkʌvərɪdʒ",
+        "trit ə ˈsɪŋɡəl ˈæɡrɪɡət ˈmɛʒər æz ə kəmˈplit əˈkaʊnt əv ˌdɪfəˈrɛnʃəl rɪsk",
+        "ɪt ˈkænɑt bi ˈtritɪd æz kənˈsɛnt wɪˈðaʊt kənˈsɪdərɪŋ ˈæksɛs ˈbæriərz"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng lời giải thích do máy tạo ra là trung thực mà không kiểm tra.",
+        "Nhầm lẫn lượng dữ liệu với mức độ bao phủ đại diện.",
+        "Coi một thước đo tổng hợp duy nhất là mô tả đầy đủ về rủi ro khác biệt.",
+        "Không thể coi đó là sự đồng thuận nếu chưa xét đến rào cản tiếp cận."
+      ]
     },
     {
       "questionId": "c2-q076",
@@ -2119,7 +2179,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “Handoffs, approvals, capacity constraints, and external dependencies.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Handoffs, approvals, capacity constraints, and external dependencies.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Handoffs, approvals, capacity constraints, and external dependencies.”.",
+      "optionIpa": [
+        "ˈhændˌɔfs əˈpruvəlz kəˈpæsəti kənˈstreɪnts ænd ɪkˈstɝnəl dɪˈpɛndənsiz",
+        "kənˈfjuz ˈdeɪtə ˈvɑljum wɪð ˌrɛprɪˈzɛntətɪv ˈkʌvərɪdʒ",
+        "trit ə ˈsɪŋɡəl ˈæɡrɪɡət ˈmɛʒər æz ə kəmˈplit əˈkaʊnt əv ˌdɪfəˈrɛnʃəl rɪsk",
+        "əˈsum ə ˈdʒɛnəˌreɪtɪd ˌɛkspləˈneɪʃən ɪz ˈfeɪθfəl wɪˈðaʊt ˈtɛstɪŋ ɪt"
+      ],
+      "optionTranslationsVi": [
+        "Các bước bàn giao, phê duyệt, hạn chế năng lực và phụ thuộc bên ngoài.",
+        "Nhầm lẫn lượng dữ liệu với mức độ bao phủ đại diện.",
+        "Coi một thước đo tổng hợp duy nhất là mô tả đầy đủ về rủi ro khác biệt.",
+        "Cho rằng lời giải thích do máy tạo ra là trung thực mà không kiểm tra."
+      ]
     },
     {
       "questionId": "c2-q077",
@@ -2135,7 +2207,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most defensible answer is “Risk-adjusted total cost, service obligations, remedies, and exit options.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Risk-adjusted total cost, service obligations, remedies, and exit options.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Risk-adjusted total cost, service obligations, remedies, and exit options.”.",
+      "optionIpa": [
+        "kənˈfjuz ˈdeɪtə ˈvɑljum wɪð ˌrɛprɪˈzɛntətɪv ˈkʌvərɪdʒ",
+        "rɪsk əˈdʒʌstɪd ˈtoʊtəl kɔst ˈsɝvɪs əˌblɪˈɡeɪʃənz ˈrɛmədiz ænd ˈɛɡzɪt ˈɑpʃənz",
+        "trit ə ˈsɪŋɡəl ˈæɡrɪɡət ˈmɛʒər æz ə kəmˈplit əˈkaʊnt əv ˌdɪfəˈrɛnʃəl rɪsk",
+        "əˈsum ə ˈdʒɛnəˌreɪtɪd ˌɛkspləˈneɪʃən ɪz ˈfeɪθfəl wɪˈðaʊt ˈtɛstɪŋ ɪt"
+      ],
+      "optionTranslationsVi": [
+        "Nhầm lẫn lượng dữ liệu với mức độ bao phủ đại diện.",
+        "Tổng chi phí đã điều chỉnh theo rủi ro, nghĩa vụ dịch vụ, biện pháp khắc phục và lựa chọn chấm dứt.",
+        "Coi một thước đo tổng hợp duy nhất là mô tả đầy đủ về rủi ro khác biệt.",
+        "Cho rằng lời giải thích do máy tạo ra là trung thực mà không kiểm tra."
+      ]
     },
     {
       "questionId": "c2-q078",
@@ -2151,7 +2235,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most defensible answer is “As illustrative, separate from evidence about typical outcomes.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “As illustrative, separate from evidence about typical outcomes.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “As illustrative, separate from evidence about typical outcomes.”.",
+      "optionIpa": [
+        "kənˈfjuz ˈdeɪtə ˈvɑljum wɪð ˌrɛprɪˈzɛntətɪv ˈkʌvərɪdʒ",
+        "trit ə ˈsɪŋɡəl ˈæɡrɪɡət ˈmɛʒər æz ə kəmˈplit əˈkaʊnt əv ˌdɪfəˈrɛnʃəl rɪsk",
+        "æz ɪˈlʌstrətɪv ˈsɛpəˌreɪt frəm ˈɛvədəns əˈbaʊt ˈtɪpɪkəl ˈaʊtˌkʌmz",
+        "əˈsum ə ˈdʒɛnəˌreɪtɪd ˌɛkspləˈneɪʃən ɪz ˈfeɪθfəl wɪˈðaʊt ˈtɛstɪŋ ɪt"
+      ],
+      "optionTranslationsVi": [
+        "Nhầm lẫn lượng dữ liệu với mức độ bao phủ đại diện.",
+        "Coi một thước đo tổng hợp duy nhất là mô tả đầy đủ về rủi ro khác biệt.",
+        "Chỉ mang tính minh họa, tách biệt với bằng chứng về kết quả điển hình.",
+        "Cho rằng lời giải thích do máy tạo ra là trung thực mà không kiểm tra."
+      ]
     },
     {
       "questionId": "c2-q079",
@@ -2167,7 +2263,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most defensible answer is “Timing, uncertainty, discounting assumptions, and interim risks transparently.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Timing, uncertainty, discounting assumptions, and interim risks transparently.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Timing, uncertainty, discounting assumptions, and interim risks transparently.”.",
+      "optionIpa": [
+        "kənˈfjuz ˈdeɪtə ˈvɑljum wɪð ˌrɛprɪˈzɛntətɪv ˈkʌvərɪdʒ",
+        "trit ə ˈsɪŋɡəl ˈæɡrɪɡət ˈmɛʒər æz ə kəmˈplit əˈkaʊnt əv ˌdɪfəˈrɛnʃəl rɪsk",
+        "əˈsum ə ˈdʒɛnəˌreɪtɪd ˌɛkspləˈneɪʃən ɪz ˈfeɪθfəl wɪˈðaʊt ˈtɛstɪŋ ɪt",
+        "ˈtaɪmɪŋ ʌnˈsɝtənti ˈdɪsˌkaʊntɪŋ əˈsʌmpʃənz ænd ˈɪntərəm rɪsks trænsˈpɛrəntli"
+      ],
+      "optionTranslationsVi": [
+        "Nhầm lẫn lượng dữ liệu với mức độ bao phủ đại diện.",
+        "Coi một thước đo tổng hợp duy nhất là mô tả đầy đủ về rủi ro khác biệt.",
+        "Cho rằng lời giải thích do máy tạo ra là trung thực mà không kiểm tra.",
+        "Trình bày minh bạch thời điểm, độ bất định, giả định chiết khấu và rủi ro tạm thời."
+      ]
     },
     {
       "questionId": "c2-q080",
@@ -2183,7 +2291,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most defensible answer is “Map the process end to end and assign ownership at each handoff.”.",
-      "explanationVi": "Đáp án có cơ sở nhất là “Map the process end to end and assign ownership at each handoff.”."
+      "explanationVi": "Đáp án có cơ sở nhất là “Map the process end to end and assign ownership at each handoff.”.",
+      "optionIpa": [
+        "mæp ðə ˈprɑsɛs ɛnd tə ɛnd ænd əˈsaɪn ˈoʊnərˌʃɪp æt itʃ ˈhændˌɔf",
+        "trit ə ˈsɪŋɡəl ˈæɡrɪɡət ˈmɛʒər æz ə kəmˈplit əˈkaʊnt əv ˌdɪfəˈrɛnʃəl rɪsk",
+        "əˈsum ə ˈdʒɛnəˌreɪtɪd ˌɛkspləˈneɪʃən ɪz ˈfeɪθfəl wɪˈðaʊt ˈtɛstɪŋ ɪt",
+        "kənˈfjuz ˈdeɪtə ˈvɑljum wɪð ˌrɛprɪˈzɛntətɪv ˈkʌvərɪdʒ"
+      ],
+      "optionTranslationsVi": [
+        "Lập bản đồ quy trình từ đầu đến cuối và phân công trách nhiệm ở từng bước bàn giao.",
+        "Coi một thước đo tổng hợp duy nhất là mô tả đầy đủ về rủi ro khác biệt.",
+        "Cho rằng lời giải thích do máy tạo ra là trung thực mà không kiểm tra.",
+        "Nhầm lẫn lượng dữ liệu với mức độ bao phủ đại diện."
+      ]
     },
     {
       "questionId": "c2-q081",
