@@ -1,0 +1,1830 @@
+{
+  "quizSchemaVersion": "1.0.0",
+  "pack": {
+    "packId": "zh-hsk-1-quiz-core",
+    "packVersion": "1.0.0",
+    "title": "中文简体 HSK 1 · Core Quiz",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languageId": "zh-Hans",
+  "languageLabel": "中文简体",
+  "supportLanguageId": "vi",
+  "framework": {
+    "frameworkId": "HSK",
+    "levelId": "HSK 1",
+    "label": "HSK · HSK 1"
+  },
+  "categories": [
+    {
+      "id": "greetings",
+      "name": "Greetings & introductions"
+    },
+    {
+      "id": "family",
+      "name": "Family & friends"
+    },
+    {
+      "id": "school",
+      "name": "School & learning"
+    },
+    {
+      "id": "food",
+      "name": "Food & cooking"
+    },
+    {
+      "id": "places",
+      "name": "Places & directions"
+    },
+    {
+      "id": "health",
+      "name": "Health & wellbeing"
+    },
+    {
+      "id": "nature",
+      "name": "Nature & environment"
+    },
+    {
+      "id": "work",
+      "name": "Work & community"
+    },
+    {
+      "id": "technology",
+      "name": "Technology"
+    },
+    {
+      "id": "culture",
+      "name": "Culture & traditions"
+    },
+    {
+      "id": "daily",
+      "name": "Daily life"
+    }
+  ],
+  "quizzes": [
+    {
+      "questionId": "zh-hsk1-q001",
+      "order": 1,
+      "categoryId": "greetings",
+      "prompt": "你叫什么名字？(Nǐ jiào shénme míngzi?)",
+      "supportVi": "Bạn tên là gì？",
+      "options": [
+        "我叫李明。",
+        "我很好。",
+        "我是学生。",
+        "再见。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“我叫李明。”。",
+      "explanationVi": "Đáp án đúng là “我叫李明。”."
+    },
+    {
+      "questionId": "zh-hsk1-q002",
+      "order": 2,
+      "categoryId": "greetings",
+      "prompt": "你好吗？(Nǐ hǎo ma?)",
+      "supportVi": "Bạn khỏe không？",
+      "options": [
+        "今天星期一。",
+        "我很好，谢谢。",
+        "我叫王老师。",
+        "我在学校。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“我很好，谢谢。”。",
+      "explanationVi": "Đáp án đúng là “我很好，谢谢。”."
+    },
+    {
+      "questionId": "zh-hsk1-q003",
+      "order": 3,
+      "categoryId": "greetings",
+      "prompt": "你是哪国人？(Nǐ shì nǎ guó rén?)",
+      "supportVi": "Bạn là người nước nào？",
+      "options": [
+        "我家有三口人。",
+        "现在八点。",
+        "我是中国人。",
+        "我二十岁。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“我是中国人。”。",
+      "explanationVi": "Đáp án đúng là “我是中国人。”."
+    },
+    {
+      "questionId": "zh-hsk1-q004",
+      "order": 4,
+      "categoryId": "greetings",
+      "prompt": "老师来了，你可以说什么？(Lǎoshī lái le, nǐ kěyǐ shuō shénme?)",
+      "supportVi": "Thầy cô đến, bạn có thể nói gì？",
+      "options": [
+        "我不喝茶。",
+        "今天很热。",
+        "他在家。",
+        "老师好！"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“老师好！”。",
+      "explanationVi": "Đáp án đúng là “老师好！”."
+    },
+    {
+      "questionId": "zh-hsk1-q005",
+      "order": 5,
+      "categoryId": "greetings",
+      "prompt": "你要离开朋友，可以说什么？(Nǐ yào líkāi péngyou, kěyǐ shuō shénme?)",
+      "supportVi": "Bạn sắp rời bạn, có thể nói gì？",
+      "options": [
+        "再见！",
+        "我吃米饭。",
+        "这是我的书。",
+        "她是医生。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“再见！”。",
+      "explanationVi": "Đáp án đúng là “再见！”."
+    },
+    {
+      "questionId": "zh-hsk1-q006",
+      "order": 6,
+      "categoryId": "greetings",
+      "prompt": "别人说“谢谢”，你怎么回答？(Biérén shuō “xièxie”, nǐ zěnme huídá?)",
+      "supportVi": "Người khác nói “cảm ơn”, bạn trả lời sao？",
+      "options": [
+        "我喝水。",
+        "不客气。",
+        "我姓王。",
+        "他在学校。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“不客气。”。",
+      "explanationVi": "Đáp án đúng là “不客气。”."
+    },
+    {
+      "questionId": "zh-hsk1-q007",
+      "order": 7,
+      "categoryId": "greetings",
+      "prompt": "你想问老师的姓，可以说什么？(Nǐ xiǎng wèn lǎoshī de xìng, kěyǐ shuō shénme?)",
+      "supportVi": "Bạn muốn hỏi họ của thầy cô, có thể nói gì？",
+      "options": [
+        "你去哪儿？",
+        "你吃什么？",
+        "老师，您贵姓？",
+        "你几岁？"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“老师，您贵姓？”。",
+      "explanationVi": "Đáp án đúng là “老师，您贵姓？”."
+    },
+    {
+      "questionId": "zh-hsk1-q008",
+      "order": 8,
+      "categoryId": "greetings",
+      "prompt": "早上见到朋友，你可以说什么？(Zǎoshang jiàndào péngyou, nǐ kěyǐ shuō shénme?)",
+      "supportVi": "Buổi sáng gặp bạn, bạn có thể nói gì？",
+      "options": [
+        "晚上我看书。",
+        "我家有三个人。",
+        "这杯水很热。",
+        "早上好！"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“早上好！”。",
+      "explanationVi": "Đáp án đúng là “早上好！”."
+    },
+    {
+      "questionId": "zh-hsk1-q009",
+      "order": 9,
+      "categoryId": "greetings",
+      "prompt": "你想知道同学的名字，应该问什么？(Nǐ xiǎng zhīdào tóngxué de míngzi, yīnggāi wèn shénme?)",
+      "supportVi": "Bạn muốn biết tên bạn học, nên hỏi gì？",
+      "options": [
+        "你叫什么名字？",
+        "你在哪儿工作？",
+        "你想吃什么？",
+        "你有几本书？"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“你叫什么名字？”。",
+      "explanationVi": "Đáp án đúng là “你叫什么名字？”."
+    },
+    {
+      "questionId": "zh-hsk1-q010",
+      "order": 10,
+      "categoryId": "greetings",
+      "prompt": "朋友说“明天见”，你可以回答什么？(Péngyou shuō “míngtiān jiàn”, nǐ kěyǐ huídá shénme?)",
+      "supportVi": "Bạn nói “mai gặp”, bạn có thể trả lời gì？",
+      "options": [
+        "我买了苹果。",
+        "明天见！",
+        "我不认识他。",
+        "现在是三点。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“明天见！”。",
+      "explanationVi": "Đáp án đúng là “明天见！”."
+    },
+    {
+      "questionId": "zh-hsk1-q011",
+      "order": 11,
+      "categoryId": "family",
+      "prompt": "这是你的妈妈吗？(Zhè shì nǐ de māma ma?)",
+      "supportVi": "Đây có phải mẹ bạn không？",
+      "options": [
+        "我想喝茶。",
+        "今天星期三。",
+        "是，她是我妈妈。",
+        "不，我在学校。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“是，她是我妈妈。”。",
+      "explanationVi": "Đáp án đúng là “是，她是我妈妈。”."
+    },
+    {
+      "questionId": "zh-hsk1-q012",
+      "order": 12,
+      "categoryId": "family",
+      "prompt": "你家有几口人？(Nǐ jiā yǒu jǐ kǒu rén?)",
+      "supportVi": "Nhà bạn có mấy người？",
+      "options": [
+        "我家在学校。",
+        "我今年十八岁。",
+        "我每天喝水。",
+        "我家有四口人。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“我家有四口人。”。",
+      "explanationVi": "Đáp án đúng là “我家有四口人。”."
+    },
+    {
+      "questionId": "zh-hsk1-q013",
+      "order": 13,
+      "categoryId": "family",
+      "prompt": "你爸爸做什么工作？(Nǐ bàba zuò shénme gōngzuò?)",
+      "supportVi": "Bố bạn làm nghề gì？",
+      "options": [
+        "他是医生。",
+        "他在桌子上。",
+        "他喝了牛奶。",
+        "他星期五去。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“他是医生。”。",
+      "explanationVi": "Đáp án đúng là “他是医生。”."
+    },
+    {
+      "questionId": "zh-hsk1-q014",
+      "order": 14,
+      "categoryId": "family",
+      "prompt": "你的妹妹几岁？(Nǐ de mèimei jǐ suì?)",
+      "supportVi": "Em gái bạn mấy tuổi？",
+      "options": [
+        "她是星期天。",
+        "她今年八岁。",
+        "她叫一杯茶。",
+        "她在医院旁边。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“她今年八岁。”。",
+      "explanationVi": "Đáp án đúng là “她今年八岁。”."
+    },
+    {
+      "questionId": "zh-hsk1-q015",
+      "order": 15,
+      "categoryId": "family",
+      "prompt": "你有哥哥吗？(Nǐ yǒu gēge ma?)",
+      "supportVi": "Bạn có anh trai không？",
+      "options": [
+        "没有，我在北京。",
+        "我哥哥是红色的。",
+        "有，我有一个哥哥。",
+        "有，我喝一杯水。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“有，我有一个哥哥。”。",
+      "explanationVi": "Đáp án đúng là “有，我有一个哥哥。”."
+    },
+    {
+      "questionId": "zh-hsk1-q016",
+      "order": 16,
+      "categoryId": "family",
+      "prompt": "谁是你妈妈的妈妈？(Shéi shì nǐ māma de māma?)",
+      "supportVi": "Ai là mẹ của mẹ bạn？",
+      "options": [
+        "他是我的老师。",
+        "这是我的苹果。",
+        "我在看电视。",
+        "她是我的外婆。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“她是我的外婆。”。",
+      "explanationVi": "Đáp án đúng là “她是我的外婆。”."
+    },
+    {
+      "questionId": "zh-hsk1-q017",
+      "order": 17,
+      "categoryId": "family",
+      "prompt": "你和朋友去哪儿？(Nǐ hé péngyou qù nǎr?)",
+      "supportVi": "Bạn và bạn bè đi đâu？",
+      "options": [
+        "我们去学校。",
+        "我们喝一张桌子。",
+        "我们叫小明。",
+        "我们是星期一。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“我们去学校。”。",
+      "explanationVi": "Đáp án đúng là “我们去学校。”."
+    },
+    {
+      "questionId": "zh-hsk1-q018",
+      "order": 18,
+      "categoryId": "family",
+      "prompt": "这是你的朋友吗？(Zhè shì nǐ de péngyou ma?)",
+      "supportVi": "Đây là bạn của bạn phải không？",
+      "options": [
+        "我有两杯水。",
+        "是，他是我的朋友。",
+        "是，他在书里。",
+        "不是，我吃米饭。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“是，他是我的朋友。”。",
+      "explanationVi": "Đáp án đúng là “是，他是我的朋友。”."
+    },
+    {
+      "questionId": "zh-hsk1-q019",
+      "order": 19,
+      "categoryId": "family",
+      "prompt": "你姐姐在哪儿？(Nǐ jiějie zài nǎr?)",
+      "supportVi": "Chị gái bạn ở đâu？",
+      "options": [
+        "她吃了一个星期。",
+        "她很八。",
+        "她在家。",
+        "她是十块钱。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“她在家。”。",
+      "explanationVi": "Đáp án đúng là “她在家。”."
+    },
+    {
+      "questionId": "zh-hsk1-q020",
+      "order": 20,
+      "categoryId": "family",
+      "prompt": "周末你想和朋友做什么？(Zhōumò nǐ xiǎng hé péngyou zuò shénme?)",
+      "supportVi": "Cuối tuần bạn muốn làm gì với bạn？",
+      "options": [
+        "我们想喝一个人。",
+        "我们想去星期四。",
+        "我们想买一个医生。",
+        "我们想看电影。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“我们想看电影。”。",
+      "explanationVi": "Đáp án đúng là “我们想看电影。”."
+    },
+    {
+      "questionId": "zh-hsk1-q021",
+      "order": 21,
+      "categoryId": "school",
+      "prompt": "你在哪儿学习？(Nǐ zài nǎr xuéxí?)",
+      "supportVi": "Bạn học ở đâu？",
+      "options": [
+        "我在学校学习。",
+        "我在苹果学习。",
+        "我学习一杯水。",
+        "我学习星期天。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“我在学校学习。”。",
+      "explanationVi": "Đáp án đúng là “我在学校学习。”."
+    },
+    {
+      "questionId": "zh-hsk1-q022",
+      "order": 22,
+      "categoryId": "school",
+      "prompt": "老师在做什么？(Lǎoshī zài zuò shénme?)",
+      "supportVi": "Thầy cô đang làm gì？",
+      "options": [
+        "老师在很高兴。",
+        "老师在写字。",
+        "老师在吃桌子。",
+        "老师在三点钟。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“老师在写字。”。",
+      "explanationVi": "Đáp án đúng là “老师在写字。”."
+    },
+    {
+      "questionId": "zh-hsk1-q023",
+      "order": 23,
+      "categoryId": "school",
+      "prompt": "你用什么写字？(Nǐ yòng shénme xiězì?)",
+      "supportVi": "Bạn dùng gì để viết chữ？",
+      "options": [
+        "我用星期二写字。",
+        "我用老师写字。",
+        "我用笔写字。",
+        "我用米饭写字。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“我用笔写字。”。",
+      "explanationVi": "Đáp án đúng là “我用笔写字。”."
+    },
+    {
+      "questionId": "zh-hsk1-q024",
+      "order": 24,
+      "categoryId": "school",
+      "prompt": "今天星期几？(Jīntiān xīngqī jǐ?)",
+      "supportVi": "Hôm nay thứ mấy？",
+      "options": [
+        "今天三个人。",
+        "今天一杯茶。",
+        "今天在医院。",
+        "今天星期三。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“今天星期三。”。",
+      "explanationVi": "Đáp án đúng là “今天星期三。”."
+    },
+    {
+      "questionId": "zh-hsk1-q025",
+      "order": 25,
+      "categoryId": "school",
+      "prompt": "你的书在哪儿？(Nǐ de shū zài nǎr?)",
+      "supportVi": "Sách của bạn ở đâu？",
+      "options": [
+        "书在桌子上。",
+        "书在喝水。",
+        "书是三点钟。",
+        "书叫王老师。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“书在桌子上。”。",
+      "explanationVi": "Đáp án đúng là “书在桌子上。”."
+    },
+    {
+      "questionId": "zh-hsk1-q026",
+      "order": 26,
+      "categoryId": "school",
+      "prompt": "你上午几点上课？(Nǐ shàngwǔ jǐ diǎn shàngkè?)",
+      "supportVi": "Buổi sáng bạn học lúc mấy giờ？",
+      "options": [
+        "我上课星期水。",
+        "我八点上课。",
+        "我八点苹果。",
+        "我在八个老师。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“我八点上课。”。",
+      "explanationVi": "Đáp án đúng là “我八点上课。”."
+    },
+    {
+      "questionId": "zh-hsk1-q027",
+      "order": 27,
+      "categoryId": "school",
+      "prompt": "你学什么？(Nǐ xué shénme?)",
+      "supportVi": "Bạn học gì？",
+      "options": [
+        "我学习三点半。",
+        "我学习一位医生。",
+        "我学习汉语。",
+        "我学习一杯牛奶。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“我学习汉语。”。",
+      "explanationVi": "Đáp án đúng là “我学习汉语。”."
+    },
+    {
+      "questionId": "zh-hsk1-q028",
+      "order": 28,
+      "categoryId": "school",
+      "prompt": "下课以后你做什么？(Xiàkè yǐhòu nǐ zuò shénme?)",
+      "supportVi": "Sau giờ học bạn làm gì？",
+      "options": [
+        "我回家喝桌子。",
+        "我看书星期五。",
+        "我做一个学校。",
+        "我回家看书。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“我回家看书。”。",
+      "explanationVi": "Đáp án đúng là “我回家看书。”."
+    },
+    {
+      "questionId": "zh-hsk1-q029",
+      "order": 29,
+      "categoryId": "school",
+      "prompt": "这是谁的书？(Zhè shì shéi de shū?)",
+      "supportVi": "Đây là sách của ai？",
+      "options": [
+        "这是我的书。",
+        "这是我的喝水。",
+        "这是星期四的。",
+        "这是老师在。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“这是我的书。”。",
+      "explanationVi": "Đáp án đúng là “这是我的书。”."
+    },
+    {
+      "questionId": "zh-hsk1-q030",
+      "order": 30,
+      "categoryId": "school",
+      "prompt": "你今天有几节课？(Nǐ jīntiān yǒu jǐ jié kè?)",
+      "supportVi": "Hôm nay bạn có mấy tiết học？",
+      "options": [
+        "我今天叫四月。",
+        "我今天有四节课。",
+        "我今天有四个水。",
+        "我今天在四岁。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“我今天有四节课。”。",
+      "explanationVi": "Đáp án đúng là “我今天有四节课。”."
+    },
+    {
+      "questionId": "zh-hsk1-q031",
+      "order": 31,
+      "categoryId": "food",
+      "prompt": "你早饭吃什么？(Nǐ zǎofàn chī shénme?)",
+      "supportVi": "Bạn ăn gì vào bữa sáng？",
+      "options": [
+        "我吃星期一。",
+        "我吃一个老师。",
+        "我吃鸡蛋和面包。",
+        "我吃一张桌子。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“我吃鸡蛋和面包。”。",
+      "explanationVi": "Đáp án đúng là “我吃鸡蛋和面包。”."
+    },
+    {
+      "questionId": "zh-hsk1-q032",
+      "order": 32,
+      "categoryId": "food",
+      "prompt": "你想喝什么？(Nǐ xiǎng hē shénme?)",
+      "supportVi": "Bạn muốn uống gì？",
+      "options": [
+        "我想喝书。",
+        "我想喝老师。",
+        "我想喝星期天。",
+        "我想喝水。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“我想喝水。”。",
+      "explanationVi": "Đáp án đúng là “我想喝水。”."
+    },
+    {
+      "questionId": "zh-hsk1-q033",
+      "order": 33,
+      "categoryId": "food",
+      "prompt": "苹果是什么颜色？(Píngguǒ shì shénme yánsè?)",
+      "supportVi": "Táo màu gì？",
+      "options": [
+        "苹果是红色的。",
+        "苹果是八点钟。",
+        "苹果是一个人。",
+        "苹果在学习。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“苹果是红色的。”。",
+      "explanationVi": "Đáp án đúng là “苹果是红色的。”."
+    },
+    {
+      "questionId": "zh-hsk1-q034",
+      "order": 34,
+      "categoryId": "food",
+      "prompt": "你喜欢吃米饭吗？(Nǐ xǐhuan chī mǐfàn ma?)",
+      "supportVi": "Bạn thích ăn cơm không？",
+      "options": [
+        "喜欢，我有十岁。",
+        "喜欢，我常常吃米饭。",
+        "喜欢，我常常吃桌子。",
+        "不，我在星期五。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“喜欢，我常常吃米饭。”。",
+      "explanationVi": "Đáp án đúng là “喜欢，我常常吃米饭。”."
+    },
+    {
+      "questionId": "zh-hsk1-q035",
+      "order": 35,
+      "categoryId": "food",
+      "prompt": "这杯茶怎么样？(Zhè bēi chá zěnmeyàng?)",
+      "supportVi": "Cốc trà này thế nào？",
+      "options": [
+        "这杯茶是三个人。",
+        "这杯茶在星期一。",
+        "这杯茶很好喝。",
+        "这杯茶很学习。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“这杯茶很好喝。”。",
+      "explanationVi": "Đáp án đúng là “这杯茶很好喝。”."
+    },
+    {
+      "questionId": "zh-hsk1-q036",
+      "order": 36,
+      "categoryId": "food",
+      "prompt": "你要几个苹果？(Nǐ yào jǐ ge píngguǒ?)",
+      "supportVi": "Bạn muốn mấy quả táo？",
+      "options": [
+        "我要两位苹果。",
+        "我要两点苹果。",
+        "我要两本苹果。",
+        "我要两个苹果。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“我要两个苹果。”。",
+      "explanationVi": "Đáp án đúng là “我要两个苹果。”."
+    },
+    {
+      "questionId": "zh-hsk1-q037",
+      "order": 37,
+      "categoryId": "food",
+      "prompt": "午饭你在哪儿吃？(Wǔfàn nǐ zài nǎr chī?)",
+      "supportVi": "Bạn ăn trưa ở đâu？",
+      "options": [
+        "我在学校吃午饭。",
+        "我在书上吃午饭。",
+        "我在星期二吃午饭。",
+        "我在八岁吃午饭。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“我在学校吃午饭。”。",
+      "explanationVi": "Đáp án đúng là “我在学校吃午饭。”."
+    },
+    {
+      "questionId": "zh-hsk1-q038",
+      "order": 38,
+      "categoryId": "food",
+      "prompt": "你想买什么？(Nǐ xiǎng mǎi shénme?)",
+      "supportVi": "Bạn muốn mua gì？",
+      "options": [
+        "我想买三点钟。",
+        "我想买一些水果。",
+        "我想买一个星期。",
+        "我想买老师很高兴。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“我想买一些水果。”。",
+      "explanationVi": "Đáp án đúng là “我想买一些水果。”."
+    },
+    {
+      "questionId": "zh-hsk1-q039",
+      "order": 39,
+      "categoryId": "food",
+      "prompt": "牛奶是热的吗？(Niúnǎi shì rè de ma?)",
+      "supportVi": "Sữa nóng phải không？",
+      "options": [
+        "不是，这杯牛奶是老师。",
+        "是，这杯牛奶有五岁。",
+        "是，这杯牛奶很热。",
+        "是，这杯牛奶很星期。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“是，这杯牛奶很热。”。",
+      "explanationVi": "Đáp án đúng là “是，这杯牛奶很热。”."
+    },
+    {
+      "questionId": "zh-hsk1-q040",
+      "order": 40,
+      "categoryId": "food",
+      "prompt": "你们一起吃饭吗？(Nǐmen yìqǐ chīfàn ma?)",
+      "supportVi": "Các bạn ăn cùng nhau không？",
+      "options": [
+        "是，我们一起吃书。",
+        "不，我们一起星期三。",
+        "是，我们一起有八岁。",
+        "是，我们一起吃饭。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“是，我们一起吃饭。”。",
+      "explanationVi": "Đáp án đúng là “是，我们一起吃饭。”."
+    },
+    {
+      "questionId": "zh-hsk1-q041",
+      "order": 41,
+      "categoryId": "places",
+      "prompt": "你现在在哪儿？(Nǐ xiànzài zài nǎr?)",
+      "supportVi": "Bây giờ bạn ở đâu？",
+      "options": [
+        "我在家。",
+        "我在苹果。",
+        "我在星期一。",
+        "我在三岁。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“我在家。”。",
+      "explanationVi": "Đáp án đúng là “我在家。”."
+    },
+    {
+      "questionId": "zh-hsk1-q042",
+      "order": 42,
+      "categoryId": "places",
+      "prompt": "银行在哪儿？(Yínháng zài nǎr?)",
+      "supportVi": "Ngân hàng ở đâu？",
+      "options": [
+        "银行是很高兴。",
+        "银行在学校旁边。",
+        "银行在喝茶。",
+        "银行在八点钟。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“银行在学校旁边。”。",
+      "explanationVi": "Đáp án đúng là “银行在学校旁边。”."
+    },
+    {
+      "questionId": "zh-hsk1-q043",
+      "order": 43,
+      "categoryId": "places",
+      "prompt": "你怎么去学校？(Nǐ zěnme qù xuéxiào?)",
+      "supportVi": "Bạn đi đến trường bằng cách nào？",
+      "options": [
+        "我喝公共汽车去。",
+        "我写公共汽车去。",
+        "我坐公共汽车去。",
+        "我吃公共汽车去。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“我坐公共汽车去。”。",
+      "explanationVi": "Đáp án đúng là “我坐公共汽车去。”."
+    },
+    {
+      "questionId": "zh-hsk1-q044",
+      "order": 44,
+      "categoryId": "places",
+      "prompt": "医院离这儿远吗？(Yīyuàn lí zhèr yuǎn ma?)",
+      "supportVi": "Bệnh viện cách đây xa không？",
+      "options": [
+        "不远，吃十个老师。",
+        "不远，星期三很书。",
+        "不远，喝两本。",
+        "不远，走路十分钟。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“不远，走路十分钟。”。",
+      "explanationVi": "Đáp án đúng là “不远，走路十分钟。”."
+    },
+    {
+      "questionId": "zh-hsk1-q045",
+      "order": 45,
+      "categoryId": "places",
+      "prompt": "洗手间在哪儿？(Xǐshǒujiān zài nǎr?)",
+      "supportVi": "Nhà vệ sinh ở đâu？",
+      "options": [
+        "在前面，左边。",
+        "在昨天，三岁。",
+        "在喝水，老师。",
+        "在红色，米饭。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“在前面，左边。”。",
+      "explanationVi": "Đáp án đúng là “在前面，左边。”."
+    },
+    {
+      "questionId": "zh-hsk1-q046",
+      "order": 46,
+      "categoryId": "places",
+      "prompt": "你想去北京吗？(Nǐ xiǎng qù Běijīng ma?)",
+      "supportVi": "Bạn muốn đi Bắc Kinh không？",
+      "options": [
+        "想，北京很八点。",
+        "想，我明天去北京。",
+        "想，我明天吃北京。",
+        "不想，我北京一杯茶。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“想，我明天去北京。”。",
+      "explanationVi": "Đáp án đúng là “想，我明天去北京。”."
+    },
+    {
+      "questionId": "zh-hsk1-q047",
+      "order": 47,
+      "categoryId": "places",
+      "prompt": "学校离家近不近？(Xuéxiào lí jiā jìn bu jìn?)",
+      "supportVi": "Trường gần nhà không？",
+      "options": [
+        "很近，我是星期。",
+        "很近，我有两本。",
+        "很近，我走路去。",
+        "很近，我吃路去。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“很近，我走路去。”。",
+      "explanationVi": "Đáp án đúng là “很近，我走路去。”."
+    },
+    {
+      "questionId": "zh-hsk1-q048",
+      "order": 48,
+      "categoryId": "places",
+      "prompt": "你在哪儿买书？(Nǐ zài nǎr mǎi shū?)",
+      "supportVi": "Bạn mua sách ở đâu？",
+      "options": [
+        "我在医院喝书。",
+        "我在星期一买书。",
+        "我在三岁买书。",
+        "我在书店买书。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“我在书店买书。”。",
+      "explanationVi": "Đáp án đúng là “我在书店买书。”."
+    },
+    {
+      "questionId": "zh-hsk1-q049",
+      "order": 49,
+      "categoryId": "places",
+      "prompt": "火车站怎么走？(Huǒchēzhàn zěnme zǒu?)",
+      "supportVi": "Đi đến ga tàu thế nào？",
+      "options": [
+        "一直走，然后向右。",
+        "一直吃，然后喝水。",
+        "一直看，然后星期二。",
+        "一直写，然后三岁。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“一直走，然后向右。”。",
+      "explanationVi": "Đáp án đúng là “一直走，然后向右。”."
+    },
+    {
+      "questionId": "zh-hsk1-q050",
+      "order": 50,
+      "categoryId": "places",
+      "prompt": "你家在学校前面吗？(Nǐ jiā zài xuéxiào qiánmiàn ma?)",
+      "supportVi": "Nhà bạn ở phía trước trường phải không？",
+      "options": [
+        "不在十岁，在红色。",
+        "不在前面，在后面。",
+        "不在吃饭，在三点。",
+        "不是星期天，在水里。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“不在前面，在后面。”。",
+      "explanationVi": "Đáp án đúng là “不在前面，在后面。”."
+    },
+    {
+      "questionId": "zh-hsk1-q051",
+      "order": 51,
+      "categoryId": "health",
+      "prompt": "你今天身体怎么样？(Nǐ jīntiān shēntǐ zěnmeyàng?)",
+      "supportVi": "Hôm nay sức khỏe bạn thế nào？",
+      "options": [
+        "我很好，三本书。",
+        "我很好，星期五。",
+        "我很好，谢谢。",
+        "我很桌子。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“我很好，谢谢。”。",
+      "explanationVi": "Đáp án đúng là “我很好，谢谢。”."
+    },
+    {
+      "questionId": "zh-hsk1-q052",
+      "order": 52,
+      "categoryId": "health",
+      "prompt": "你累了吗？(Nǐ lèi le ma?)",
+      "supportVi": "Bạn mệt chưa？",
+      "options": [
+        "有一点儿，我想吃书。",
+        "没有，我是星期。",
+        "有一点儿，我在三岁。",
+        "有一点儿，我想休息。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“有一点儿，我想休息。”。",
+      "explanationVi": "Đáp án đúng là “有一点儿，我想休息。”."
+    },
+    {
+      "questionId": "zh-hsk1-q053",
+      "order": 53,
+      "categoryId": "health",
+      "prompt": "你每天喝多少水？(Nǐ měitiān hē duōshao shuǐ?)",
+      "supportVi": "Mỗi ngày bạn uống bao nhiêu nước？",
+      "options": [
+        "我每天喝很多水。",
+        "我每天喝很多书。",
+        "我每天喝很多老师。",
+        "我每天喝很多星期。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“我每天喝很多水。”。",
+      "explanationVi": "Đáp án đúng là “我每天喝很多水。”."
+    },
+    {
+      "questionId": "zh-hsk1-q054",
+      "order": 54,
+      "categoryId": "health",
+      "prompt": "你要去医院吗？(Nǐ yào qù yīyuàn ma?)",
+      "supportVi": "Bạn cần đi bệnh viện không？",
+      "options": [
+        "要，我今天三点书。",
+        "要，我今天不舒服。",
+        "要，我今天是红色。",
+        "不，我今天喝桌子。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“要，我今天不舒服。”。",
+      "explanationVi": "Đáp án đúng là “要，我今天不舒服。”."
+    },
+    {
+      "questionId": "zh-hsk1-q055",
+      "order": 55,
+      "categoryId": "health",
+      "prompt": "医生现在在吗？(Yīshēng xiànzài zài ma?)",
+      "supportVi": "Bác sĩ bây giờ có ở đây không？",
+      "options": [
+        "不在，他是星期二。",
+        "在，他喝一张书。",
+        "在，他在医院。",
+        "在，他在苹果。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“在，他在医院。”。",
+      "explanationVi": "Đáp án đúng là “在，他在医院。”."
+    },
+    {
+      "questionId": "zh-hsk1-q056",
+      "order": 56,
+      "categoryId": "health",
+      "prompt": "你晚上几点睡觉？(Nǐ wǎnshang jǐ diǎn shuìjiào?)",
+      "supportVi": "Buổi tối bạn ngủ lúc mấy giờ？",
+      "options": [
+        "我十点吃睡觉。",
+        "我在十个医生。",
+        "我睡觉一个星期。",
+        "我十点睡觉。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“我十点睡觉。”。",
+      "explanationVi": "Đáp án đúng là “我十点睡觉。”."
+    },
+    {
+      "questionId": "zh-hsk1-q057",
+      "order": 57,
+      "categoryId": "health",
+      "prompt": "你喜欢运动吗？(Nǐ xǐhuan yùndòng ma?)",
+      "supportVi": "Bạn thích vận động không？",
+      "options": [
+        "喜欢，我常常跑步。",
+        "喜欢，我常常跑书。",
+        "不，我跑星期一。",
+        "喜欢，我有八点。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“喜欢，我常常跑步。”。",
+      "explanationVi": "Đáp án đúng là “喜欢，我常常跑步。”."
+    },
+    {
+      "questionId": "zh-hsk1-q058",
+      "order": 58,
+      "categoryId": "health",
+      "prompt": "他为什么没来学校？(Tā wèishénme méi lái xuéxiào?)",
+      "supportVi": "Vì sao anh ấy không đến trường？",
+      "options": [
+        "他是三杯水。",
+        "他生病了。",
+        "他喝生病。",
+        "他在星期三。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“他生病了。”。",
+      "explanationVi": "Đáp án đúng là “他生病了。”."
+    },
+    {
+      "questionId": "zh-hsk1-q059",
+      "order": 59,
+      "categoryId": "health",
+      "prompt": "你冷吗？(Nǐ lěng ma?)",
+      "supportVi": "Bạn có lạnh không？",
+      "options": [
+        "不，我在六岁。",
+        "有一点儿，衣服喝水。",
+        "有一点儿，我想穿衣服。",
+        "有一点儿，我想吃衣服。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“有一点儿，我想穿衣服。”。",
+      "explanationVi": "Đáp án đúng là “有一点儿，我想穿衣服。”."
+    },
+    {
+      "questionId": "zh-hsk1-q060",
+      "order": 60,
+      "categoryId": "health",
+      "prompt": "什么时候要休息？(Shénme shíhou yào xiūxi?)",
+      "supportVi": "Khi nào cần nghỉ ngơi？",
+      "options": [
+        "累的时候可以吃桌子。",
+        "星期二的时候喝老师。",
+        "三点的时候看苹果。",
+        "累的时候可以休息。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“累的时候可以休息。”。",
+      "explanationVi": "Đáp án đúng là “累的时候可以休息。”."
+    },
+    {
+      "questionId": "zh-hsk1-q061",
+      "order": 61,
+      "categoryId": "nature",
+      "prompt": "今天天气怎么样？(Jīntiān tiānqì zěnmeyàng?)",
+      "supportVi": "Thời tiết hôm nay thế nào？",
+      "options": [
+        "今天很热。",
+        "今天很书。",
+        "今天是三个人。",
+        "今天喝牛奶。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“今天很热。”。",
+      "explanationVi": "Đáp án đúng là “今天很热。”."
+    },
+    {
+      "questionId": "zh-hsk1-q062",
+      "order": 62,
+      "categoryId": "nature",
+      "prompt": "外面下雨了吗？(Wàimiàn xiàyǔ le ma?)",
+      "supportVi": "Ngoài trời mưa chưa？",
+      "options": [
+        "下雨了，三点钟吧。",
+        "下雨了，带伞吧。",
+        "下雨了，吃笔吧。",
+        "没有，雨在书里。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“下雨了，带伞吧。”。",
+      "explanationVi": "Đáp án đúng là “下雨了，带伞吧。”."
+    },
+    {
+      "questionId": "zh-hsk1-q063",
+      "order": 63,
+      "categoryId": "nature",
+      "prompt": "你喜欢什么动物？(Nǐ xǐhuan shénme dòngwù?)",
+      "supportVi": "Bạn thích con vật nào？",
+      "options": [
+        "我喜欢两点钟。",
+        "我喜欢一杯茶。",
+        "我喜欢猫。",
+        "我喜欢星期三。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“我喜欢猫。”。",
+      "explanationVi": "Đáp án đúng là “我喜欢猫。”."
+    },
+    {
+      "questionId": "zh-hsk1-q064",
+      "order": 64,
+      "categoryId": "nature",
+      "prompt": "树上有什么？(Shù shàng yǒu shénme?)",
+      "supportVi": "Trên cây có gì？",
+      "options": [
+        "树上有很多老师。",
+        "树上有很多时间。",
+        "树上有很多米饭。",
+        "树上有很多叶子。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“树上有很多叶子。”。",
+      "explanationVi": "Đáp án đúng là “树上有很多叶子。”."
+    },
+    {
+      "questionId": "zh-hsk1-q065",
+      "order": 65,
+      "categoryId": "nature",
+      "prompt": "你看见那只狗了吗？(Nǐ kànjiàn nà zhī gǒu le ma?)",
+      "supportVi": "Bạn nhìn thấy con chó kia chưa？",
+      "options": [
+        "看见了，它在门口。",
+        "看见了，它在三点钟。",
+        "没有，它喝苹果。",
+        "看见了，它是星期一。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“看见了，它在门口。”。",
+      "explanationVi": "Đáp án đúng là “看见了，它在门口。”."
+    },
+    {
+      "questionId": "zh-hsk1-q066",
+      "order": 66,
+      "categoryId": "nature",
+      "prompt": "冬天冷不冷？(Dōngtiān lěng bu lěng?)",
+      "supportVi": "Mùa đông có lạnh không？",
+      "options": [
+        "很冷，喝两本书。",
+        "很冷，要穿衣服。",
+        "很冷，要吃星期。",
+        "不冷，衣服在三个人。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“很冷，要穿衣服。”。",
+      "explanationVi": "Đáp án đúng là “很冷，要穿衣服。”."
+    },
+    {
+      "questionId": "zh-hsk1-q067",
+      "order": 67,
+      "categoryId": "nature",
+      "prompt": "你喜欢花吗？(Nǐ xǐhuan huā ma?)",
+      "supportVi": "Bạn thích hoa không？",
+      "options": [
+        "不喜欢，花是三点。",
+        "喜欢，花在星期天。",
+        "喜欢，这些花很漂亮。",
+        "喜欢，这些花会说话。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“喜欢，这些花很漂亮。”。",
+      "explanationVi": "Đáp án đúng là “喜欢，这些花很漂亮。”."
+    },
+    {
+      "questionId": "zh-hsk1-q068",
+      "order": 68,
+      "categoryId": "nature",
+      "prompt": "公园里有多少棵树？(Gōngyuán lǐ yǒu duōshao kē shù?)",
+      "supportVi": "Trong công viên có bao nhiêu cây？",
+      "options": [
+        "公园里有十个水。",
+        "公园里有十点树。",
+        "公园里有十本树。",
+        "公园里有十棵树。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“公园里有十棵树。”。",
+      "explanationVi": "Đáp án đúng là “公园里有十棵树。”."
+    },
+    {
+      "questionId": "zh-hsk1-q069",
+      "order": 69,
+      "categoryId": "nature",
+      "prompt": "太阳出来了吗？(Tàiyáng chūlái le ma?)",
+      "supportVi": "Mặt trời lên chưa？",
+      "options": [
+        "出来了，外面很亮。",
+        "出来了，太阳喝茶。",
+        "没有，太阳在书里。",
+        "出来了，今天三岁。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“出来了，外面很亮。”。",
+      "explanationVi": "Đáp án đúng là “出来了，外面很亮。”."
+    },
+    {
+      "questionId": "zh-hsk1-q070",
+      "order": 70,
+      "categoryId": "nature",
+      "prompt": "小鸟在哪儿？(Xiǎoniǎo zài nǎr?)",
+      "supportVi": "Chim nhỏ ở đâu？",
+      "options": [
+        "小鸟是八点钟。",
+        "小鸟在树上。",
+        "小鸟在牛奶里。",
+        "小鸟在星期四。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“小鸟在树上。”。",
+      "explanationVi": "Đáp án đúng là “小鸟在树上。”."
+    },
+    {
+      "questionId": "zh-hsk1-q071",
+      "order": 71,
+      "categoryId": "work",
+      "prompt": "你爸爸在哪儿工作？(Nǐ bàba zài nǎr gōngzuò?)",
+      "supportVi": "Bố bạn làm việc ở đâu？",
+      "options": [
+        "他工作星期五。",
+        "他工作三岁。",
+        "他在医院工作。",
+        "他在苹果工作。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“他在医院工作。”。",
+      "explanationVi": "Đáp án đúng là “他在医院工作。”."
+    },
+    {
+      "questionId": "zh-hsk1-q072",
+      "order": 72,
+      "categoryId": "work",
+      "prompt": "谁教你汉语？(Shéi jiāo nǐ Hànyǔ?)",
+      "supportVi": "Ai dạy bạn tiếng Trung？",
+      "options": [
+        "王老师喝我汉语。",
+        "王老师在星期一。",
+        "王老师是十点钟。",
+        "王老师教我汉语。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“王老师教我汉语。”。",
+      "explanationVi": "Đáp án đúng là “王老师教我汉语。”."
+    },
+    {
+      "questionId": "zh-hsk1-q073",
+      "order": 73,
+      "categoryId": "work",
+      "prompt": "你妈妈是医生吗？(Nǐ māma shì yīshēng ma?)",
+      "supportVi": "Mẹ bạn là bác sĩ phải không？",
+      "options": [
+        "不是，她是老师。",
+        "不是，她是桌子。",
+        "是，她在星期三。",
+        "不是，她有三点。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“不是，她是老师。”。",
+      "explanationVi": "Đáp án đúng là “不是，她是老师。”."
+    },
+    {
+      "questionId": "zh-hsk1-q074",
+      "order": 74,
+      "categoryId": "work",
+      "prompt": "服务员，请给我一杯水。可以吗？(Fúwùyuán, qǐng gěi wǒ yì bēi shuǐ. Kěyǐ ma?)",
+      "supportVi": "Phục vụ, cho tôi một cốc nước nhé？",
+      "options": [
+        "给你，三岁。",
+        "可以，给你。",
+        "不可以，我是星期。",
+        "可以，吃一支笔。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“可以，给你。”。",
+      "explanationVi": "Đáp án đúng là “可以，给你。”."
+    },
+    {
+      "questionId": "zh-hsk1-q075",
+      "order": 75,
+      "categoryId": "work",
+      "prompt": "你认识那位老师吗？(Nǐ rènshi nà wèi lǎoshī ma?)",
+      "supportVi": "Bạn có quen thầy cô kia không？",
+      "options": [
+        "不认识，他在八点。",
+        "认识，他喝星期。",
+        "认识，他是我的老师。",
+        "认识，他是我的苹果。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“认识，他是我的老师。”。",
+      "explanationVi": "Đáp án đúng là “认识，他是我的老师。”."
+    },
+    {
+      "questionId": "zh-hsk1-q076",
+      "order": 76,
+      "categoryId": "work",
+      "prompt": "你想做什么工作？(Nǐ xiǎng zuò shénme gōngzuò?)",
+      "supportVi": "Bạn muốn làm nghề gì？",
+      "options": [
+        "我想做星期天。",
+        "我想做一杯水。",
+        "我想做八点钟。",
+        "我想做医生。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“我想做医生。”。",
+      "explanationVi": "Đáp án đúng là “我想做医生。”."
+    },
+    {
+      "questionId": "zh-hsk1-q077",
+      "order": 77,
+      "categoryId": "work",
+      "prompt": "谁在饭店工作？(Shéi zài fàndiàn gōngzuò?)",
+      "supportVi": "Ai làm việc ở nhà hàng？",
+      "options": [
+        "厨师在饭店工作。",
+        "学生在米饭工作。",
+        "医生在星期三工作。",
+        "老师在一杯水工作。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“厨师在饭店工作。”。",
+      "explanationVi": "Đáp án đúng là “厨师在饭店工作。”."
+    },
+    {
+      "questionId": "zh-hsk1-q078",
+      "order": 78,
+      "categoryId": "work",
+      "prompt": "你在公司上班吗？(Nǐ zài gōngsī shàngbān ma?)",
+      "supportVi": "Bạn đi làm ở công ty không？",
+      "options": [
+        "是，我上班三岁。",
+        "是，我在公司上班。",
+        "是，我在苹果上班。",
+        "不，我上班星期五。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“是，我在公司上班。”。",
+      "explanationVi": "Đáp án đúng là “是，我在公司上班。”."
+    },
+    {
+      "questionId": "zh-hsk1-q079",
+      "order": 79,
+      "categoryId": "work",
+      "prompt": "那个男人是谁？(Nàge nánrén shì shéi?)",
+      "supportVi": "Người đàn ông kia là ai？",
+      "options": [
+        "他是星期四。",
+        "他是一个水。",
+        "他是我的同事。",
+        "他是我的时间。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“他是我的同事。”。",
+      "explanationVi": "Đáp án đúng là “他是我的同事。”."
+    },
+    {
+      "questionId": "zh-hsk1-q080",
+      "order": 80,
+      "categoryId": "work",
+      "prompt": "你可以帮我吗？(Nǐ kěyǐ bāng wǒ ma?)",
+      "supportVi": "Bạn có thể giúp tôi không？",
+      "options": [
+        "可以，你几月？",
+        "不可以，我很星期。",
+        "可以，桌子很好。",
+        "可以，你怎么了？"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“可以，你怎么了？”。",
+      "explanationVi": "Đáp án đúng là “可以，你怎么了？”."
+    },
+    {
+      "questionId": "zh-hsk1-q081",
+      "order": 81,
+      "categoryId": "technology",
+      "prompt": "你用什么打电话？(Nǐ yòng shénme dǎ diànhuà?)",
+      "supportVi": "Bạn dùng gì để gọi điện？",
+      "options": [
+        "我用手机打电话。",
+        "我用米饭打电话。",
+        "我用星期一打电话。",
+        "我用一杯水打电话。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“我用手机打电话。”。",
+      "explanationVi": "Đáp án đúng là “我用手机打电话。”."
+    },
+    {
+      "questionId": "zh-hsk1-q082",
+      "order": 82,
+      "categoryId": "technology",
+      "prompt": "这是什么？(Zhè shì shénme?)",
+      "supportVi": "Đây là cái gì？",
+      "options": [
+        "这是我喝。",
+        "这是电脑。",
+        "这是星期三。",
+        "这是八点钟。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“这是电脑。”。",
+      "explanationVi": "Đáp án đúng là “这是电脑。”."
+    },
+    {
+      "questionId": "zh-hsk1-q083",
+      "order": 83,
+      "categoryId": "technology",
+      "prompt": "你会用电脑吗？(Nǐ huì yòng diànnǎo ma?)",
+      "supportVi": "Bạn biết dùng máy tính không？",
+      "options": [
+        "不会，我在星期四。",
+        "会，我是三点钟。",
+        "会，我会打字。",
+        "会，我会喝电脑。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“会，我会打字。”。",
+      "explanationVi": "Đáp án đúng là “会，我会打字。”."
+    },
+    {
+      "questionId": "zh-hsk1-q084",
+      "order": 84,
+      "categoryId": "technology",
+      "prompt": "你的手机在哪儿？(Nǐ de shǒujī zài nǎr?)",
+      "supportVi": "Điện thoại của bạn ở đâu？",
+      "options": [
+        "在星期二。",
+        "在一岁。",
+        "在喝牛奶。",
+        "在桌子上。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“在桌子上。”。",
+      "explanationVi": "Đáp án đúng là “在桌子上。”."
+    },
+    {
+      "questionId": "zh-hsk1-q085",
+      "order": 85,
+      "categoryId": "technology",
+      "prompt": "你在看什么？(Nǐ zài kàn shénme?)",
+      "supportVi": "Bạn đang xem gì？",
+      "options": [
+        "我在看电视。",
+        "我在看米饭。",
+        "我在看星期三。",
+        "我在看喝水。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“我在看电视。”。",
+      "explanationVi": "Đáp án đúng là “我在看电视。”."
+    },
+    {
+      "questionId": "zh-hsk1-q086",
+      "order": 86,
+      "categoryId": "technology",
+      "prompt": "这个字怎么写？(Zhège zì zěnme xiě?)",
+      "supportVi": "Chữ này viết thế nào？",
+      "options": [
+        "请用医生写。",
+        "请用笔写。",
+        "请用牛奶写。",
+        "请在星期一写。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“请用笔写。”。",
+      "explanationVi": "Đáp án đúng là “请用笔写。”."
+    },
+    {
+      "questionId": "zh-hsk1-q087",
+      "order": 87,
+      "categoryId": "technology",
+      "prompt": "你用电脑做什么？(Nǐ yòng diànnǎo zuò shénme?)",
+      "supportVi": "Bạn dùng máy tính làm gì？",
+      "options": [
+        "我用电脑喝茶。",
+        "我用电脑睡觉。",
+        "我用电脑看电影。",
+        "我用电脑吃苹果。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“我用电脑看电影。”。",
+      "explanationVi": "Đáp án đúng là “我用电脑看电影。”."
+    },
+    {
+      "questionId": "zh-hsk1-q088",
+      "order": 88,
+      "categoryId": "technology",
+      "prompt": "电视开着吗？(Diànshì kāi zhe ma?)",
+      "supportVi": "Tivi đang bật phải không？",
+      "options": [
+        "开着，我们在吃电视。",
+        "没有，电视是星期天。",
+        "开着，电视三岁。",
+        "开着，我们在看电视。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“开着，我们在看电视。”。",
+      "explanationVi": "Đáp án đúng là “开着，我们在看电视。”."
+    },
+    {
+      "questionId": "zh-hsk1-q089",
+      "order": 89,
+      "categoryId": "technology",
+      "prompt": "你怎么知道现在几点？(Nǐ zěnme zhīdào xiànzài jǐ diǎn?)",
+      "supportVi": "Bạn biết bây giờ mấy giờ bằng cách nào？",
+      "options": [
+        "我看手机上的时间。",
+        "我吃手机上的时间。",
+        "我看桌子上的星期。",
+        "我喝时间。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“我看手机上的时间。”。",
+      "explanationVi": "Đáp án đúng là “我看手机上的时间。”."
+    },
+    {
+      "questionId": "zh-hsk1-q090",
+      "order": 90,
+      "categoryId": "technology",
+      "prompt": "电脑贵吗？(Diànnǎo guì ma?)",
+      "supportVi": "Máy tính có đắt không？",
+      "options": [
+        "有一点儿水。",
+        "有一点儿贵。",
+        "有一点儿星期。",
+        "不贵，电脑在三岁。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“有一点儿贵。”。",
+      "explanationVi": "Đáp án đúng là “有一点儿贵。”."
+    },
+    {
+      "questionId": "zh-hsk1-q091",
+      "order": 91,
+      "categoryId": "culture",
+      "prompt": "今天是几月几号？(Jīntiān shì jǐ yuè jǐ hào?)",
+      "supportVi": "Hôm nay là ngày mấy tháng mấy？",
+      "options": [
+        "今天是五点水。",
+        "今天是五本书。",
+        "今天是五月十号。",
+        "今天是五个人。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“今天是五月十号。”。",
+      "explanationVi": "Đáp án đúng là “今天是五月十号。”."
+    },
+    {
+      "questionId": "zh-hsk1-q092",
+      "order": 92,
+      "categoryId": "culture",
+      "prompt": "你生日是哪天？(Nǐ shēngrì shì nǎ tiān?)",
+      "supportVi": "Sinh nhật bạn ngày nào？",
+      "options": [
+        "我的生日是六杯水。",
+        "我的生日在书上。",
+        "我的生日是老师。",
+        "我的生日是六月三号。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“我的生日是六月三号。”。",
+      "explanationVi": "Đáp án đúng là “我的生日是六月三号。”."
+    },
+    {
+      "questionId": "zh-hsk1-q093",
+      "order": 93,
+      "categoryId": "culture",
+      "prompt": "你今年多大？(Nǐ jīnnián duō dà?)",
+      "supportVi": "Năm nay bạn bao nhiêu tuổi？",
+      "options": [
+        "我今年二十岁。",
+        "我今年二十杯茶。",
+        "我今年二十星期。",
+        "我今年二十本书。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“我今年二十岁。”。",
+      "explanationVi": "Đáp án đúng là “我今年二十岁。”."
+    },
+    {
+      "questionId": "zh-hsk1-q094",
+      "order": 94,
+      "categoryId": "culture",
+      "prompt": "春节你做什么？(Chūnjié nǐ zuò shénme?)",
+      "supportVi": "Tết bạn làm gì？",
+      "options": [
+        "我和家人一起喝书。",
+        "我和家人一起吃饭。",
+        "我和家人一起吃星期。",
+        "我和家人一起在三岁。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“我和家人一起吃饭。”。",
+      "explanationVi": "Đáp án đúng là “我和家人一起吃饭。”."
+    },
+    {
+      "questionId": "zh-hsk1-q095",
+      "order": 95,
+      "categoryId": "culture",
+      "prompt": "你周末常常做什么？(Nǐ zhōumò chángcháng zuò shénme?)",
+      "supportVi": "Cuối tuần bạn thường làm gì？",
+      "options": [
+        "我常常和朋友在星期。",
+        "我常常和朋友喝老师。",
+        "我常常和朋友看电影。",
+        "我常常和朋友吃桌子。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“我常常和朋友看电影。”。",
+      "explanationVi": "Đáp án đúng là “我常常和朋友看电影。”."
+    },
+    {
+      "questionId": "zh-hsk1-q096",
+      "order": 96,
+      "categoryId": "culture",
+      "prompt": "中国人过生日吃什么？(Zhōngguó rén guò shēngrì chī shénme?)",
+      "supportVi": "Người Trung Quốc ăn gì vào sinh nhật？",
+      "options": [
+        "他们常常吃一张书。",
+        "他们常常吃星期二。",
+        "他们常常吃一个老师。",
+        "他们常常吃生日蛋糕。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“他们常常吃生日蛋糕。”。",
+      "explanationVi": "Đáp án đúng là “他们常常吃生日蛋糕。”."
+    },
+    {
+      "questionId": "zh-hsk1-q097",
+      "order": 97,
+      "categoryId": "culture",
+      "prompt": "星期天你和谁去公园？(Xīngqītiān nǐ hé shéi qù gōngyuán?)",
+      "supportVi": "Chủ nhật bạn đi công viên với ai？",
+      "options": [
+        "我和妹妹去公园。",
+        "我和妹妹喝公园。",
+        "我和妹妹星期公园。",
+        "我和妹妹八点公园。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“我和妹妹去公园。”。",
+      "explanationVi": "Đáp án đúng là “我和妹妹去公园。”."
+    },
+    {
+      "questionId": "zh-hsk1-q098",
+      "order": 98,
+      "categoryId": "culture",
+      "prompt": "过年时你想说什么？(Guònián shí nǐ xiǎng shuō shénme?)",
+      "supportVi": "Dịp năm mới bạn muốn nói gì？",
+      "options": [
+        "我买了牛奶。",
+        "新年好！",
+        "我不认识书。",
+        "今天是三点。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“新年好！”。",
+      "explanationVi": "Đáp án đúng là “新年好！”."
+    },
+    {
+      "questionId": "zh-hsk1-q099",
+      "order": 99,
+      "categoryId": "culture",
+      "prompt": "你喜欢看中国电影吗？(Nǐ xǐhuan kàn Zhōngguó diànyǐng ma?)",
+      "supportVi": "Bạn thích xem phim Trung Quốc không？",
+      "options": [
+        "不，我在星期三。",
+        "喜欢，我有十岁。",
+        "喜欢，我常常看。",
+        "喜欢，我常常吃电影。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“喜欢，我常常看。”。",
+      "explanationVi": "Đáp án đúng là “喜欢，我常常看。”."
+    },
+    {
+      "questionId": "zh-hsk1-q100",
+      "order": 100,
+      "categoryId": "culture",
+      "prompt": "节日的时候大家一起做什么？(Jiérì de shíhou dàjiā yìqǐ zuò shénme?)",
+      "supportVi": "Ngày lễ mọi người cùng làm gì？",
+      "options": [
+        "大家一起吃星期。",
+        "大家一起在三点。",
+        "大家一起喝老师。",
+        "大家一起吃饭、聊天。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“大家一起吃饭、聊天。”。",
+      "explanationVi": "Đáp án đúng là “大家一起吃饭、聊天。”."
+    },
+    {
+      "questionId": "zh-hsk1-q101",
+      "order": 101,
+      "categoryId": "daily",
+      "prompt": "你几点起床？(Nǐ jǐ diǎn qǐchuáng?)",
+      "supportVi": "Bạn thức dậy lúc mấy giờ？",
+      "options": [
+        "我早上七点起床。",
+        "我早上七个水起床。",
+        "我在七岁起床。",
+        "我起床星期一。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“我早上七点起床。”。",
+      "explanationVi": "Đáp án đúng là “我早上七点起床。”."
+    },
+    {
+      "questionId": "zh-hsk1-q102",
+      "order": 102,
+      "categoryId": "daily",
+      "prompt": "你今天忙吗？(Nǐ jīntiān máng ma?)",
+      "supportVi": "Hôm nay bạn bận không？",
+      "options": [
+        "忙在星期天。",
+        "有一点儿忙。",
+        "有一点儿书。",
+        "我忙三个老师。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“有一点儿忙。”。",
+      "explanationVi": "Đáp án đúng là “有一点儿忙。”."
+    },
+    {
+      "questionId": "zh-hsk1-q103",
+      "order": 103,
+      "categoryId": "daily",
+      "prompt": "现在几点了？(Xiànzài jǐ diǎn le?)",
+      "supportVi": "Bây giờ mấy giờ rồi？",
+      "options": [
+        "现在星期九。",
+        "现在九本书。",
+        "现在九点半。",
+        "现在九个人半。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“现在九点半。”。",
+      "explanationVi": "Đáp án đúng là “现在九点半。”."
+    },
+    {
+      "questionId": "zh-hsk1-q104",
+      "order": 104,
+      "categoryId": "daily",
+      "prompt": "你每天几点回家？(Nǐ měitiān jǐ diǎn huí jiā?)",
+      "supportVi": "Mỗi ngày bạn về nhà lúc mấy giờ？",
+      "options": [
+        "我下午五杯水回家。",
+        "我回家星期五。",
+        "我下午五岁回家。",
+        "我下午五点回家。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“我下午五点回家。”。",
+      "explanationVi": "Đáp án đúng là “我下午五点回家。”."
+    },
+    {
+      "questionId": "zh-hsk1-q105",
+      "order": 105,
+      "categoryId": "daily",
+      "prompt": "今天是星期几？(Jīntiān shì xīngqī jǐ?)",
+      "supportVi": "Hôm nay là thứ mấy？",
+      "options": [
+        "今天是星期二。",
+        "今天是二个人。",
+        "今天是两点书。",
+        "今天是二月水。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“今天是星期二。”。",
+      "explanationVi": "Đáp án đúng là “今天是星期二。”."
+    },
+    {
+      "questionId": "zh-hsk1-q106",
+      "order": 106,
+      "categoryId": "daily",
+      "prompt": "你晚上做什么？(Nǐ wǎnshang zuò shénme?)",
+      "supportVi": "Buổi tối bạn làm gì？",
+      "options": [
+        "我在家喝老师。",
+        "我在家看书。",
+        "我在家吃书。",
+        "我在家星期三。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“我在家看书。”。",
+      "explanationVi": "Đáp án đúng là “我在家看书。”."
+    },
+    {
+      "questionId": "zh-hsk1-q107",
+      "order": 107,
+      "categoryId": "daily",
+      "prompt": "明天你有时间吗？(Míngtiān nǐ yǒu shíjiān ma?)",
+      "supportVi": "Ngày mai bạn có thời gian không？",
+      "options": [
+        "没有，下午我有星期。",
+        "有，下午我喝时间。",
+        "有，下午我有时间。",
+        "有，下午我有桌子。"
+      ],
+      "correctIndex": 2,
+      "explanation": "答案是“有，下午我有时间。”。",
+      "explanationVi": "Đáp án đúng là “有，下午我有时间。”."
+    },
+    {
+      "questionId": "zh-hsk1-q108",
+      "order": 108,
+      "categoryId": "daily",
+      "prompt": "你怎么去上班？(Nǐ zěnme qù shàngbān?)",
+      "supportVi": "Bạn đi làm bằng cách nào？",
+      "options": [
+        "我吃公共汽车去。",
+        "我喝公共汽车去。",
+        "我睡公共汽车去。",
+        "我坐公共汽车去。"
+      ],
+      "correctIndex": 3,
+      "explanation": "答案是“我坐公共汽车去。”。",
+      "explanationVi": "Đáp án đúng là “我坐公共汽车去。”."
+    },
+    {
+      "questionId": "zh-hsk1-q109",
+      "order": 109,
+      "categoryId": "daily",
+      "prompt": "你上午做什么？(Nǐ shàngwǔ zuò shénme?)",
+      "supportVi": "Buổi sáng bạn làm gì？",
+      "options": [
+        "我上午工作。",
+        "我上午吃星期。",
+        "我上午是三岁。",
+        "我上午喝老师。"
+      ],
+      "correctIndex": 0,
+      "explanation": "答案是“我上午工作。”。",
+      "explanationVi": "Đáp án đúng là “我上午工作。”."
+    },
+    {
+      "questionId": "zh-hsk1-q110",
+      "order": 110,
+      "categoryId": "daily",
+      "prompt": "你睡觉以前做什么？(Nǐ shuìjiào yǐqián zuò shénme?)",
+      "supportVi": "Trước khi ngủ bạn làm gì？",
+      "options": [
+        "我先工作老师，再睡觉。",
+        "我先洗脸，再睡觉。",
+        "我先吃脸，再睡觉。",
+        "我先喝书，再星期。"
+      ],
+      "correctIndex": 1,
+      "explanation": "答案是“我先洗脸，再睡觉。”。",
+      "explanationVi": "Đáp án đúng là “我先洗脸，再睡觉。”."
+    }
+  ]
+}
