@@ -79,7 +79,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “That’s a shame. I hope everything is all right.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “That’s a shame. I hope everything is all right.”."
+      "explanationVi": "Đáp án phù hợp nhất là “That’s a shame. I hope everything is all right.”.",
+      "optionIpa": [
+        "/ðæts ə ʃeɪm. aɪ hoʊp ˈɛvriˌθɪŋ ɪz ɔːl əˈraɪt/",
+        "/juː mʌst əˈtɛnd ɪt læst wiːk/",
+        "/ðə ˈmiːtɪŋ hæz bɪn tə ðə ˈsteɪʃən/",
+        "/haʊ mʌtʃ kæn juː əˈtɛnd/"
+      ],
+      "optionTranslationsVi": [
+        "Thật tiếc. Mong mọi chuyện vẫn ổn.",
+        "Bạn phải tham dự nó tuần trước. (câu sai)",
+        "Cuộc họp đã đến nhà ga. (câu sai)",
+        "Bạn có thể tham dự bao nhiêu? (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q002",
@@ -95,7 +107,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “It’s a pleasure to meet you.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “It’s a pleasure to meet you.”."
+      "explanationVi": "Đáp án phù hợp nhất là “It’s a pleasure to meet you.”.",
+      "optionIpa": [
+        "/aɪ wəz ˈplɛʒər tə ˈmiːtɪŋ juː/",
+        "/ɪts ə ˈplɛʒər tə miːt juː/",
+        "/juː ɑːr ˈmiːtɪŋ miː ˈjɛstərdeɪ/",
+        "/ˈplɛʒər ɪz mɔːr tɔːl ðæn miː/"
+      ],
+      "optionTranslationsVi": [
+        "Tôi đã là niềm vui khi gặp bạn. (câu sai)",
+        "Rất vui được gặp bạn.",
+        "Hôm qua bạn đang gặp tôi. (câu sai)",
+        "Niềm vui cao hơn tôi. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q003",
@@ -111,7 +135,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “What’s happened? Tell me about it.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “What’s happened? Tell me about it.”."
+      "explanationVi": "Đáp án phù hợp nhất là “What’s happened? Tell me about it.”.",
+      "optionIpa": [
+        "/haʊ ˈmɛni nuːz duː juː hæv/",
+        "/waɪ dɪd juː nuːz ˈjɛstərdeɪ/",
+        "/wʌts ˈhæpənd? tɛl miː əˈbaʊt ɪt/",
+        "/wɛr ɪz ðə nuːz ˈiːtɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Bạn có bao nhiêu tin tức? (câu sai)",
+        "Hôm qua tại sao bạn tin tức? (câu sai)",
+        "Có chuyện gì vậy? Kể tôi nghe đi.",
+        "Tin tức đang ăn ở đâu? (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q004",
@@ -127,7 +163,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “It was lovely talking to you. I should get going.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “It was lovely talking to you. I should get going.”."
+      "explanationVi": "Đáp án phù hợp nhất là “It was lovely talking to you. I should get going.”.",
+      "optionIpa": [
+        "/aɪ liːv juː sɪns ˈjɛstərdeɪ/",
+        "/juː tɔːk miː tə ɡoʊ naʊ/",
+        "/ɪt ɪz ˈlʌvli tə liːv ðə ˈsɛntəns/",
+        "/ɪt wəz ˈlʌvli ˈtɔːkɪŋ tə juː. aɪ ʃʊd ɡɛt ˈɡoʊɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Tôi rời bạn từ hôm qua. (câu sai)",
+        "Bạn nói tôi đi bây giờ. (câu sai)",
+        "Thật tuyệt khi rời khỏi câu. (câu sai)",
+        "Rất vui được trò chuyện với bạn. Tôi nên đi đây."
+      ]
     },
     {
       "questionId": "b1-q005",
@@ -143,7 +191,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Can I help you find the right office?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Can I help you find the right office?”."
+      "explanationVi": "Đáp án phù hợp nhất là “Can I help you find the right office?”.",
+      "optionIpa": [
+        "/kæn aɪ hɛlp juː faɪnd ðə raɪt ˈɔːfɪs/",
+        "/duː aɪ hɛlp juː faʊnd ði ˈɔːfɪs ˈjɛstərdeɪ/",
+        "/haʊ ˈmɛni ˈɔːfɪsɪz kæn juː hɛlp/",
+        "/juː mʌst biː ði ˈɔːfɪs/"
+      ],
+      "optionTranslationsVi": [
+        "Tôi có thể giúp bạn tìm đúng văn phòng không?",
+        "Hôm qua tôi có giúp bạn tìm thấy văn phòng không? (câu sai)",
+        "Bạn có thể giúp bao nhiêu văn phòng? (câu sai)",
+        "Bạn chắc hẳn là văn phòng. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q006",
@@ -159,7 +219,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “That’s all right. Thanks for letting me know.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “That’s all right. Thanks for letting me know.”."
+      "explanationVi": "Đáp án phù hợp nhất là “That’s all right. Thanks for letting me know.”.",
+      "optionIpa": [
+        "/juː ʃʊd lɛt ɪt læst jɪr/",
+        "/ðæts ɔːl raɪt. θæŋks fər ˈlɛtɪŋ miː noʊ/",
+        "/ðə rɪˈpɔːrt ɪz əˈkrɔːs frəm ði əˈpɑːlədʒi/",
+        "/haʊ ˈɔːfən ɪz jʊr ˈsɑːri/"
+      ],
+      "optionTranslationsVi": [
+        "Bạn nên để nó năm ngoái. (câu sai)",
+        "Không sao đâu. Cảm ơn đã cho tôi biết.",
+        "Bản báo cáo ở đối diện lời xin lỗi. (câu sai)",
+        "Lời xin lỗi của bạn thường xuyên thế nào? (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q007",
@@ -175,7 +247,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Could you explain what you mean by “more efficient”?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Could you explain what you mean by “more efficient”?”."
+      "explanationVi": "Đáp án phù hợp nhất là “Could you explain what you mean by “more efficient”?”.",
+      "optionIpa": [
+        "/kʊd juː miːn wʌt ɪˈfɪʃənsi dɪd/",
+        "/haʊ ˈmɛni əˈpɪnjənz ɑːr ɪkˈspleɪn/",
+        "/kʊd juː ɪkˈspleɪn wʌt juː miːn baɪ mɔːr ɪˈfɪʃənt/",
+        "/wɛr ɪz jʊr əˈpɪnjən ˈduːɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Bạn có thể nghĩa điều hiệu quả đã làm gì? (câu sai)",
+        "Có bao nhiêu ý kiến đang giải thích? (câu sai)",
+        "Bạn có thể giải thích ý “hiệu quả hơn” là gì không?",
+        "Ý kiến của bạn đang làm gì ở đâu? (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q008",
@@ -191,7 +275,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Would Thursday work for you instead?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Would Thursday work for you instead?”."
+      "explanationVi": "Đáp án phù hợp nhất là “Would Thursday work for you instead?”.",
+      "optionIpa": [
+        "/dɪd ˈθɜːrzdeɪ wɜːrkt ɪnˈstɛd ˈjɛstərdeɪ/",
+        "/ˈθɜːrzdeɪ ɪz wɜːrk juː ɪnˈstɛd/",
+        "/haʊ mʌtʃ ˈθɜːrzdeɪ duː wiː miːt/",
+        "/wʊd ˈθɜːrzdeɪ wɜːrk fər juː ɪnˈstɛd/"
+      ],
+      "optionTranslationsVi": [
+        "Thứ Năm đã làm việc thay thế hôm qua à? (câu sai)",
+        "Thứ Năm là công việc bạn thay vào đó. (câu sai)",
+        "Chúng ta gặp nhau bao nhiêu thứ Năm? (câu sai)",
+        "Thứ Năm có phù hợp với bạn hơn không?"
+      ]
     },
     {
       "questionId": "b1-q009",
@@ -207,7 +303,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “You seem a little worried. Would you like to talk?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “You seem a little worried. Would you like to talk?”."
+      "explanationVi": "Đáp án phù hợp nhất là “You seem a little worried. Would you like to talk?”.",
+      "optionIpa": [
+        "/juː siːm ə ˈlɪtəl ˈwɜːrid. wʊd juː laɪk tə tɔːk/",
+        "/juː ɑːr ˈwɜːri bɪˈkɔːz aɪ tɔːkt/",
+        "/haʊ ˈmɛni ʌpˈsɛt dɪd juː siːm/",
+        "/juː ʃʊd tɔːk ˈjɛstərdeɪ ɪnˈstɛd/"
+      ],
+      "optionTranslationsVi": [
+        "Trông bạn có vẻ hơi lo. Bạn có muốn trò chuyện không?",
+        "Bạn là lo lắng vì tôi đã nói. (câu sai)",
+        "Bạn có vẻ buồn bao nhiêu? (câu sai)",
+        "Thay vào đó, bạn nên nói chuyện hôm qua. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q010",
@@ -223,7 +331,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “She said she would call me after work.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “She said she would call me after work.”."
+      "explanationVi": "Đáp án phù hợp nhất là “She said she would call me after work.”.",
+      "optionIpa": [
+        "/ʃiː sɛz ʃiː kɔːld miː təˈmɑːroʊ/",
+        "/ʃiː sɛd ʃiː wʊd kɔːl miː ˈæftər wɜːrk/",
+        "/ʃiː wəz seɪ ðæt ʃiː kɔːlz ˈjɛstərdeɪ/",
+        "/ʃiː hæz seɪ ʃiː wɪl kɔːld/"
+      ],
+      "optionTranslationsVi": [
+        "Cô ấy nói cô ấy đã gọi tôi vào ngày mai. (câu sai)",
+        "Cô ấy nói sẽ gọi cho tôi sau giờ làm.",
+        "Cô ấy đã nói rằng cô ấy gọi hôm qua. (câu sai)",
+        "Cô ấy đã nói cô ấy sẽ đã gọi. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q011",
@@ -239,7 +359,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “That’s a big opportunity. Have you decided what you want to do?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “That’s a big opportunity. Have you decided what you want to do?”."
+      "explanationVi": "Đáp án phù hợp nhất là “That’s a big opportunity. Have you decided what you want to do?”.",
+      "optionIpa": [
+        "/juː mʌst dɪˈsaɪd wʌt aɪ dɪd/",
+        "/jʊr dʒɑːb ɪz mɔːr fɑːr ðæn maɪn/",
+        "/ðæts ə bɪɡ ˌɑːpərˈtuːnəti. hæv juː dɪˈsaɪdɪd wʌt juː wɑːnt tə duː/",
+        "/haʊ ˈmɛni ˈsɪtiz hæv juː ˈɔːfərd/"
+      ],
+      "optionTranslationsVi": [
+        "Bạn phải quyết định tôi đã làm gì. (câu sai)",
+        "Công việc của bạn xa hơn công việc của tôi. (câu sai)",
+        "Đó là một cơ hội lớn. Bạn đã quyết định muốn làm gì chưa?",
+        "Bạn đã đề nghị bao nhiêu thành phố? (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q012",
@@ -255,7 +387,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “My grandparents have lived here for thirty years.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “My grandparents have lived here for thirty years.”."
+      "explanationVi": "Đáp án phù hợp nhất là “My grandparents have lived here for thirty years.”.",
+      "optionIpa": [
+        "/maɪ ˈɡrænˌpɛrənts lɪv hɪr læst jɪr/",
+        "/maɪ ˈɡrænˌpɛrənts ɑːr lɪv sɪns ˈθɜːrti jɪrz/",
+        "/maɪ ˈɡrænˌpɛrənts wɪl lɪvd hɪr bɪˈfɔːr/",
+        "/maɪ ˈɡrænˌpɛrənts hæv lɪvd hɪr fər ˈθɜːrti jɪrz/"
+      ],
+      "optionTranslationsVi": [
+        "Ông bà tôi sống ở đây năm ngoái. (câu sai)",
+        "Ông bà tôi đang sống từ ba mươi năm. (câu sai)",
+        "Ông bà tôi sẽ đã sống ở đây trước đây. (câu sai)",
+        "Ông bà tôi đã sống ở đây được ba mươi năm."
+      ]
     },
     {
       "questionId": "b1-q013",
@@ -271,7 +415,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Congratulations! I’m really happy for you both.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Congratulations! I’m really happy for you both.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Congratulations! I’m really happy for you both.”.",
+      "optionIpa": [
+        "/kənˌɡrætʃəˈleɪʃənz. aɪm ˈrɪəli ˈhæpi fər juː boʊθ/",
+        "/aɪm ˈsɑːri juː ɑːr ˈmæriɪŋ ˈjɛstərdeɪ/",
+        "/haʊ mʌtʃ ˈwɛdɪŋ ɑːr juː/",
+        "/jʊr ˈmærɪdʒ ʃʊd biː ə bʌs/"
+      ],
+      "optionTranslationsVi": [
+        "Chúc mừng! Tôi thật sự vui cho hai bạn.",
+        "Tôi tiếc vì hôm qua bạn đang kết hôn. (câu sai)",
+        "Bạn là bao nhiêu đám cưới? (câu sai)",
+        "Cuộc hôn nhân của bạn nên là một chiếc xe buýt. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q014",
@@ -287,7 +443,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Listen to each other’s concerns and discuss the options.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Listen to each other’s concerns and discuss the options.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Listen to each other’s concerns and discuss the options.”.",
+      "optionIpa": [
+        "/dɪˈsaɪd wɪˈðaʊt ˈtɛlɪŋ ˈɛniˌwʌn/",
+        "/ˈlɪsən tə iːtʃ ˈʌðərz kənˈsɜːrnz ænd dɪˈskʌs ði ˈɑːpʃənz/",
+        "/stɑːp ˈspiːkɪŋ tə ðə hoʊl ˈfæməli/",
+        "/əˈsuːm ði ˈʌðər ˈpɜːrsən hæz noʊ ˈriːzən/"
+      ],
+      "optionTranslationsVi": [
+        "Tự quyết định mà không nói với ai.",
+        "Lắng nghe mối quan tâm của nhau và thảo luận các lựa chọn.",
+        "Ngừng nói chuyện với cả gia đình.",
+        "Cho rằng người kia không có lý do gì."
+      ]
     },
     {
       "questionId": "b1-q015",
@@ -303,7 +471,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Nora is more patient than her younger brother.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Nora is more patient than her younger brother.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Nora is more patient than her younger brother.”.",
+      "optionIpa": [
+        "/ˈnɔːrə ɪz ˈtɔːlər ðæn hər ˈjʌŋɡər ˈbrʌðər/",
+        "/hər ˈbrʌðər hæz ə bluː ˈdʒækɪt/",
+        "/ˈnɔːrə ɪz mɔːr ˈpeɪʃənt ðæn hər ˈjʌŋɡər ˈbrʌðər/",
+        "/ˈnɔːrə lɪvz ˈkloʊsər tə ðə ˈsteɪʃən/"
+      ],
+      "optionTranslationsVi": [
+        "Nora cao hơn em trai.",
+        "Em trai cô ấy có áo khoác màu xanh.",
+        "Nora kiên nhẫn hơn em trai.",
+        "Nora sống gần nhà ga hơn."
+      ]
     },
     {
       "questionId": "b1-q016",
@@ -319,7 +499,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Have you settled in yet?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Have you settled in yet?”."
+      "explanationVi": "Đáp án phù hợp nhất là “Have you settled in yet?”.",
+      "optionIpa": [
+        "/dɪd juː ˈsɛtəlɪŋ ɔːlˈrɛdi/",
+        "/ɑːr juː ˈsɛtəl læst wiːk/",
+        "/haʊ ˈmɛni ˈsɛtəld ɑːr juː/",
+        "/hæv juː ˈsɛtəld ɪn jɛt/"
+      ],
+      "optionTranslationsVi": [
+        "Bạn đã đang ổn định rồi à? (câu sai)",
+        "Tuần trước bạn là ổn định à? (câu sai)",
+        "Bạn đã ổn định bao nhiêu? (câu sai)",
+        "Bạn đã ổn định chỗ ở chưa?"
+      ]
     },
     {
       "questionId": "b1-q017",
@@ -335,7 +527,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “look after”.",
-      "explanationVi": "Đáp án phù hợp nhất là “look after”."
+      "explanationVi": "Đáp án phù hợp nhất là “look after”.",
+      "optionIpa": [
+        "/lʊk ˈæftər/",
+        "/lʊk ʌp tə ðə ˈsiːlɪŋ/",
+        "/lʊk ˈfɔːrwərd ðə striːt/",
+        "/lʊk ˈɪntuː ə ˈsændwɪtʃ/"
+      ],
+      "optionTranslationsVi": [
+        "chăm sóc",
+        "nhìn lên trần nhà",
+        "nhìn về phía trước con đường. (câu sai)",
+        "nhìn vào bên trong một chiếc bánh mì kẹp"
+      ]
     },
     {
       "questionId": "b1-q018",
@@ -351,7 +555,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Finish the urgent work early and plan time with them.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Finish the urgent work early and plan time with them.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Finish the urgent work early and plan time with them.”.",
+      "optionIpa": [
+        "/ɪɡˈnɔːr ðɛm ənˈtɪl ðə ˈwiːkɛnd ɪz ˈoʊvər/",
+        "/ˈfɪnɪʃ ði ˈɜːrdʒənt wɜːrk ˈɜːrli ænd plæn taɪm wɪð ðɛm/",
+        "/ˈprɑːmɪs tə duː ˈɛvriˌθɪŋ æt ðə seɪm taɪm/",
+        "/ˈkænsəl ɔːl plænz wɪˈðaʊt ɪkˈspleɪnɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Phớt lờ họ cho đến khi cuối tuần kết thúc.",
+        "Hoàn thành công việc gấp sớm và sắp xếp thời gian với họ.",
+        "Hứa làm mọi thứ cùng một lúc.",
+        "Hủy mọi kế hoạch mà không giải thích."
+      ]
     },
     {
       "questionId": "b1-q019",
@@ -367,7 +583,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “My aunt has travelled to several countries.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “My aunt has travelled to several countries.”."
+      "explanationVi": "Đáp án phù hợp nhất là “My aunt has travelled to several countries.”.",
+      "optionIpa": [
+        "/maɪ ænt ˈtrævəlz tə wʌn ˈkʌntri ˈjɛstərdeɪ/",
+        "/maɪ ænt ɪz ˈtrævəl iːtʃ jɪr əˈɡoʊ/",
+        "/maɪ ænt hæz ˈtrævəld tə ˈsɛvərəl ˈkʌntriz/",
+        "/maɪ ænt hæd ˈtrævəl təˈmɑːroʊ/"
+      ],
+      "optionTranslationsVi": [
+        "Dì/cô tôi đi đến một nước hôm qua. (câu sai)",
+        "Dì/cô tôi đang đi du lịch mỗi năm trước. (câu sai)",
+        "Dì/cô tôi đã đi du lịch đến một số quốc gia.",
+        "Dì/cô tôi đã đi du lịch ngày mai. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q020",
@@ -383,7 +611,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Can I bring dinner over and give you a hand?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Can I bring dinner over and give you a hand?”."
+      "explanationVi": "Đáp án phù hợp nhất là “Can I bring dinner over and give you a hand?”.",
+      "optionIpa": [
+        "/juː ʃʊd sliːp æt maɪ ˈɔːfɪs fərˈɛvər/",
+        "/haʊ ˈmɛni ˈbeɪbi kæn juː hɛlp/",
+        "/aɪ brɔːt ˈdɪnər nɛkst wiːk ˈjɛstərdeɪ/",
+        "/kæn aɪ brɪŋ ˈdɪnər ˈoʊvər ænd ɡɪv juː ə hænd/"
+      ],
+      "optionTranslationsVi": [
+        "Bạn nên ngủ ở văn phòng tôi mãi mãi.",
+        "Bạn có thể giúp bao nhiêu em bé? (câu sai)",
+        "Hôm qua tôi đã mang bữa tối tuần tới. (câu sai)",
+        "Tôi mang bữa tối qua và giúp bạn một tay nhé?"
+      ]
     },
     {
       "questionId": "b1-q021",
@@ -399,7 +639,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Tell the group early and agree on a realistic plan.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Tell the group early and agree on a realistic plan.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Tell the group early and agree on a realistic plan.”.",
+      "optionIpa": [
+        "/tɛl ðə ɡruːp ˈɜːrli ænd əˈɡriː ɑːn ə ˌriːəˈlɪstɪk plæn/",
+        "/weɪt ənˈtɪl ˈfraɪdeɪ ænd seɪ ˈnʌθɪŋ/",
+        "/səbˈmɪt ˈsʌmˌwʌn ˈɛlsɪz wɜːrk æz jʊr oʊn/",
+        "/tʃeɪndʒ ðə ˈdɛdˌlaɪn wɪˈðaʊt ˈæskɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Báo sớm cho nhóm và thống nhất một kế hoạch thực tế.",
+        "Chờ đến thứ Sáu và không nói gì.",
+        "Nộp bài của người khác như thể là bài của mình.",
+        "Thay đổi hạn chót mà không hỏi."
+      ]
     },
     {
       "questionId": "b1-q022",
@@ -415,7 +667,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Because she reviewed her notes, she felt more prepared.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Because she reviewed her notes, she felt more prepared.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Because she reviewed her notes, she felt more prepared.”.",
+      "optionIpa": [
+        "/ɔːlˈðoʊ ʃiː rɪˈvjuːd hər noʊts ʃiː prɪˈpɛrd bɪˈkɔːz/",
+        "/bɪˈkɔːz ʃiː rɪˈvjuːd hər noʊts ʃiː fɛlt mɔːr prɪˈpɛrd/",
+        "/ʃiː rɪˈvjuːd hər noʊts ənˈlɛs ʃiː fɛlt prɪˈpɛrd/",
+        "/ʃiː prɪˈpɛrd soʊ ðæt ʃiː rɪˈvjuːd læst wiːk/"
+      ],
+      "optionTranslationsVi": [
+        "Mặc dù cô ấy xem lại ghi chú, cô ấy đã chuẩn bị bởi vì. (câu sai)",
+        "Vì đã xem lại ghi chú, cô ấy cảm thấy chuẩn bị tốt hơn.",
+        "Cô ấy xem lại ghi chú trừ khi cô ấy cảm thấy đã chuẩn bị. (câu sai)",
+        "Cô ấy chuẩn bị để cô ấy xem lại tuần trước. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q023",
@@ -431,7 +695,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Which part would you like me to explain again?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Which part would you like me to explain again?”."
+      "explanationVi": "Đáp án phù hợp nhất là “Which part would you like me to explain again?”.",
+      "optionIpa": [
+        "/juː ʃʊd ˌʌndərˈstænd ɪt ˈjɛstərdeɪ/",
+        "/haʊ ˈmɛni ɪnˈstrʌkʃənz ɑːr juː ʌnˈklɪr/",
+        "/wɪtʃ pɑːrt wʊd juː laɪk miː tə ɪkˈspleɪn əˈɡɛn/",
+        "/ði ˈænsər ɪz mɔːr ʌnˈklɪr ðæn juː/"
+      ],
+      "optionTranslationsVi": [
+        "Hôm qua bạn nên hiểu điều đó. (câu sai)",
+        "Bạn không rõ bao nhiêu hướng dẫn? (câu sai)",
+        "Bạn muốn tôi giải thích lại phần nào?",
+        "Câu trả lời không rõ hơn bạn. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q024",
@@ -447,7 +723,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “hand it in on time”.",
-      "explanationVi": "Đáp án phù hợp nhất là “hand it in on time”."
+      "explanationVi": "Đáp án phù hợp nhất là “hand it in on time”.",
+      "optionIpa": [
+        "/hænd ɪt aʊt ðə ˈhoʊmˌwɜːrk/",
+        "/hænd ɪt ˈoʊvər ə ˈdɛdˌlaɪn/",
+        "/hænd ɪt ʌp ðə ˈlɛsən/",
+        "/hænd ɪt ɪn ɑːn taɪm/"
+      ],
+      "optionTranslationsVi": [
+        "phát nó ra bài tập. (câu sai)",
+        "giao nó qua một hạn chót. (câu sai)",
+        "đưa nó lên bài học. (câu sai)",
+        "nộp đúng hạn"
+      ]
     },
     {
       "questionId": "b1-q025",
@@ -463,7 +751,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Revise the conclusion so it supports the main idea.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Revise the conclusion so it supports the main idea.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Revise the conclusion so it supports the main idea.”.",
+      "optionIpa": [
+        "/rɪˈvaɪz ðə kənˈkluːʒən soʊ ɪt səˈpɔːrts ðə meɪn aɪˈdiːə/",
+        "/dɪˈliːt ði ˌɪntrəˈdʌkʃən bɪˈkɔːz ɪt ɪz fɜːrst/",
+        "/ˈkɑːpi ðə kənˈkluːʒən frəm əˈnʌðər ˈstuːdənt/",
+        "/æd ˌʌnrɪˈleɪtɪd ˈdiːteɪlz tə ˈɛvri ˈpærəˌɡræf/"
+      ],
+      "optionTranslationsVi": [
+        "Chỉnh sửa phần kết luận để nó hỗ trợ ý chính.",
+        "Xóa phần mở đầu vì nó đứng đầu. (câu sai về lập luận)",
+        "Sao chép kết luận của một học sinh khác.",
+        "Thêm chi tiết không liên quan vào mọi đoạn văn."
+      ]
     },
     {
       "questionId": "b1-q026",
@@ -479,7 +779,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “If we leave now, we’ll arrive before the lecture starts.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “If we leave now, we’ll arrive before the lecture starts.”."
+      "explanationVi": "Đáp án phù hợp nhất là “If we leave now, we’ll arrive before the lecture starts.”.",
+      "optionIpa": [
+        "/ɪf wiː lɛft ˈjɛstərdeɪ wiː əˈraɪv təˈmɑːroʊ/",
+        "/ɪf wiː liːv naʊ wiːl əˈraɪv bɪˈfɔːr ðə ˈlɛktʃər stɑːrts/",
+        "/ɪf wiː wɪl liːv naʊ wiː əˈraɪvd bɪˈfɔːr/",
+        "/ɪf wiː liːv wiː wʊd əˈraɪvd ˈjɛstərdeɪ/"
+      ],
+      "optionTranslationsVi": [
+        "Nếu hôm qua chúng tôi rời đi, ngày mai chúng tôi đến. (câu sai)",
+        "Nếu rời đi bây giờ, chúng tôi sẽ đến trước khi buổi giảng bắt đầu.",
+        "Nếu chúng tôi sẽ rời đi bây giờ, chúng tôi đã đến trước. (câu sai)",
+        "Nếu chúng tôi rời đi, hôm qua chúng tôi sẽ đã đến. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q027",
@@ -495,7 +807,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “I can share my notes so you can catch up.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “I can share my notes so you can catch up.”."
+      "explanationVi": "Đáp án phù hợp nhất là “I can share my notes so you can catch up.”.",
+      "optionIpa": [
+        "/juː mʌst mɪs ðə nɛkst ˈlɛsən tuː/",
+        "/aɪ ʃɛrd maɪ noʊts təˈmɑːroʊ/",
+        "/aɪ kæn ʃɛr maɪ noʊts soʊ juː kæn kætʃ ʌp/",
+        "/haʊ ˈmɛni ˈlɛsənz ɑːr juː ˈmɪsɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Bạn cũng phải bỏ lỡ buổi học tiếp theo.",
+        "Ngày mai tôi đã chia sẻ ghi chú. (câu sai)",
+        "Tôi có thể chia sẻ ghi chú để bạn theo kịp.",
+        "Bạn đang bỏ lỡ bao nhiêu buổi học?"
+      ]
     },
     {
       "questionId": "b1-q028",
@@ -511,7 +835,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “They are convenient, although it can be harder to stay focused.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “They are convenient, although it can be harder to stay focused.”."
+      "explanationVi": "Đáp án phù hợp nhất là “They are convenient, although it can be harder to stay focused.”.",
+      "optionIpa": [
+        "/ðeɪ ɑːr kənˈviːniənt bɪˈkɔːz ˈhɑːrdər ˈfoʊkəs/",
+        "/ðeɪ ɪz kənˈviːniənt bʌt ˈfoʊkəs ɑːr/",
+        "/ðeɪ wɜːr kənˈviːniənt ənˈlɛs ˈɛvriˌwʌn wɪl lɜːrn/",
+        "/ðeɪ ɑːr kənˈviːniənt ɔːlˈðoʊ ɪt kæn biː ˈhɑːrdər tə steɪ ˈfoʊkəst/"
+      ],
+      "optionTranslationsVi": [
+        "Chúng tiện lợi vì tập trung khó hơn. (câu sai)",
+        "Chúng là tiện lợi, nhưng sự tập trung là. (câu sai)",
+        "Chúng tiện lợi trừ khi mọi người sẽ học. (câu sai)",
+        "Chúng tiện lợi, mặc dù có thể khó tập trung hơn."
+      ]
     },
     {
       "questionId": "b1-q029",
@@ -527,7 +863,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “I see it differently because the final scene suggests another reason.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “I see it differently because the final scene suggests another reason.”."
+      "explanationVi": "Đáp án phù hợp nhất là “I see it differently because the final scene suggests another reason.”.",
+      "optionIpa": [
+        "/aɪ siː ɪt ˈdɪfərəntli bɪˈkɔːz ðə ˈfaɪnəl siːn səˈdʒɛsts əˈnʌðər ˈriːzən/",
+        "/jʊr ɪnˌtɜːrprɪˈteɪʃən ɪz ˈstuːpɪd ænd rɔːŋ/",
+        "/juː mʌst əˈɡriː wɪð maɪ ˈstɔːri/",
+        "/aɪ hæv ˌdɪsəˈɡriːd juː sɪns təˈmɑːroʊ/"
+      ],
+      "optionTranslationsVi": [
+        "Tôi hiểu khác vì cảnh cuối gợi ý một lý do khác.",
+        "Cách diễn giải của bạn ngu ngốc và sai.",
+        "Bạn phải đồng ý với câu chuyện của tôi.",
+        "Tôi đã bất đồng với bạn từ ngày mai. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q030",
@@ -543,7 +891,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Are we expected to read the article before class?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Are we expected to read the article before class?”."
+      "explanationVi": "Đáp án phù hợp nhất là “Are we expected to read the article before class?”.",
+      "optionIpa": [
+        "/dɪd wiː ɪkˈspɛkt ði ˈɑːrtɪkəl nɛkst mʌnθ/",
+        "/ɑːr wiː ɪkˈspɛktɪd tə riːd ði ˈɑːrtɪkəl bɪˈfɔːr klæs/",
+        "/haʊ ˈmɛni ɪkˈspɛkt ɪz ə klæs/",
+        "/wɛr wəz ðə rɪˈkwaɪərmənt ˈiːtɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Tháng tới chúng ta đã mong đợi bài viết à? (câu sai)",
+        "Chúng ta có được yêu cầu đọc bài viết trước giờ học không?",
+        "Một lớp học mong đợi bao nhiêu? (câu sai)",
+        "Yêu cầu đang ăn ở đâu? (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q031",
@@ -559,7 +919,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Ask the staff to confirm the ingredients and choose a safe dish.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Ask the staff to confirm the ingredients and choose a safe dish.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Ask the staff to confirm the ingredients and choose a safe dish.”.",
+      "optionIpa": [
+        "/rɪˈmuːv ðə nʌts ænd əˈsuːm ðə fuːd ɪz seɪf/",
+        "/tɛl ðə ɡɛst ði ˈælədʒi ɪz nɑːt ˈsɪriəs/",
+        "/æsk ðə stæf tə kənˈfɜːrm ði ɪnˈɡriːdiənts ænd tʃuːz ə seɪf dɪʃ/",
+        "/ˈɔːrdər ðə dɪʃ wɪˈðaʊt ˈmɛnʃənɪŋ ði ˈælədʒi/"
+      ],
+      "optionTranslationsVi": [
+        "Bỏ hạt ra và cho rằng món ăn an toàn. (câu sai)",
+        "Nói với khách rằng dị ứng không nghiêm trọng.",
+        "Nhờ nhân viên xác nhận thành phần và chọn món an toàn.",
+        "Gọi món mà không nhắc đến dị ứng."
+      ]
     },
     {
       "questionId": "b1-q032",
@@ -575,7 +947,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “I had prepared the sauce before the guests arrived.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “I had prepared the sauce before the guests arrived.”."
+      "explanationVi": "Đáp án phù hợp nhất là “I had prepared the sauce before the guests arrived.”.",
+      "optionIpa": [
+        "/aɪ prɪˈpɛr ðə sɔːs ˈæftər ðə ɡɛsts wɪl əˈraɪv/",
+        "/aɪ wəz prɪˈpɛrd ðə sɔːs ˈjɛstərdeɪ bɪˈfɔːr/",
+        "/aɪ hæv prɪˈpɛr ɪt wɛn ðeɪ əˈraɪvd/",
+        "/aɪ hæd prɪˈpɛrd ðə sɔːs bɪˈfɔːr ðə ɡɛsts əˈraɪvd/"
+      ],
+      "optionTranslationsVi": [
+        "Tôi chuẩn bị nước sốt sau khi khách sẽ đến. (câu sai)",
+        "Hôm qua tôi đã được chuẩn bị nước sốt trước. (câu sai)",
+        "Tôi đã chuẩn bị nó khi họ đến. (câu sai)",
+        "Tôi đã chuẩn bị nước sốt trước khi khách đến."
+      ]
     },
     {
       "questionId": "b1-q033",
@@ -591,7 +975,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “I’m afraid we’ve run out of oat milk. Would soy milk be all right?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “I’m afraid we’ve run out of oat milk. Would soy milk be all right?”."
+      "explanationVi": "Đáp án phù hợp nhất là “I’m afraid we’ve run out of oat milk. Would soy milk be all right?”.",
+      "optionIpa": [
+        "/aɪm əˈfreɪd wiːv rʌn aʊt əv oʊt mɪlk. wʊd sɔɪ mɪlk biː ɔːl raɪt/",
+        "/wiː ræn aʊt təˈmɑːroʊ soʊ tʃuːz ˈjɛstərdeɪ/",
+        "/haʊ ˈmɛni mɪlk ɑːr juː ˈniːdɪŋ/",
+        "/juː ʃʊd drɪŋk ðə ˈmɛnjuː ɪnˈstɛd/"
+      ],
+      "optionTranslationsVi": [
+        "E là chúng tôi hết sữa yến mạch rồi. Sữa đậu nành có được không?",
+        "Ngày mai chúng tôi hết hàng, vậy hãy chọn hôm qua. (câu sai)",
+        "Bạn cần bao nhiêu sữa? (câu sai)",
+        "Thay vào đó bạn nên uống thực đơn. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q034",
@@ -607,7 +1003,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “a vegetarian option”.",
-      "explanationVi": "Đáp án phù hợp nhất là “a vegetarian option”."
+      "explanationVi": "Đáp án phù hợp nhất là “a vegetarian option”.",
+      "optionIpa": [
+        "/ə ˌwɛlˈdʌn rɪˈsiːt/",
+        "/ə ˌvɛdʒəˈtɛriən ˈɑːpʃən/",
+        "/ə ˈteɪkəˌweɪ ˈteɪbəl/",
+        "/ə ˈdɛri ʃɛf/"
+      ],
+      "optionTranslationsVi": [
+        "một hóa đơn chín kỹ (câu sai)",
+        "một lựa chọn món chay",
+        "một cái bàn mang đi (câu sai)",
+        "một đầu bếp sữa. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q035",
@@ -623,7 +1031,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “This recipe is twice as quick to prepare.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “This recipe is twice as quick to prepare.”."
+      "explanationVi": "Đáp án phù hợp nhất là “This recipe is twice as quick to prepare.”.",
+      "optionIpa": [
+        "/ðɪs ˈrɛsəpi ɪz twaɪs kwɪk ðæn ɪt/",
+        "/ðɪs ˈrɛsəpi prɪˈpɛrz mɔːr ˈkwɪkli twaɪs taɪm/",
+        "/ðɪs ˈrɛsəpi ɪz twaɪs æz kwɪk tə prɪˈpɛr/",
+        "/ðɪs ˈrɛsəpi ɪz ðə ˈkwɪkər frəm boʊθ/"
+      ],
+      "optionTranslationsVi": [
+        "Công thức này nhanh gấp đôi hơn nó. (câu sai)",
+        "Công thức này chuẩn bị nhanh hơn hai lần thời gian. (câu sai)",
+        "Công thức này chuẩn bị nhanh gấp đôi.",
+        "Công thức này nhanh hơn trong hai cái. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q036",
@@ -639,7 +1059,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “It looks delicious, but I’m full. Thank you.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “It looks delicious, but I’m full. Thank you.”."
+      "explanationVi": "Đáp án phù hợp nhất là “It looks delicious, but I’m full. Thank you.”.",
+      "optionIpa": [
+        "/aɪ eɪt ɪˈnʌf bʌt juː mʌst ɡɪv ɪt/",
+        "/noʊ dɪˈzɜːrt ɪz dɪˈlɪʃəs ˈjɛstərdeɪ/",
+        "/haʊ mʌtʃ fʊl duː juː hæv/",
+        "/ɪt lʊks dɪˈlɪʃəs bʌt aɪm fʊl. θæŋk juː/"
+      ],
+      "optionTranslationsVi": [
+        "Tôi đã ăn đủ, nhưng bạn phải đưa nó. (câu sai)",
+        "Hôm qua không món tráng miệng nào ngon. (câu sai)",
+        "Bạn có bao nhiêu no? (câu sai)",
+        "Món này trông ngon, nhưng tôi no rồi. Cảm ơn."
+      ]
     },
     {
       "questionId": "b1-q037",
@@ -655,7 +1087,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Preheat the oven to the required temperature.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Preheat the oven to the required temperature.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Preheat the oven to the required temperature.”.",
+      "optionIpa": [
+        "/priːˈhiːt ði ˈʌvən tə ðə rɪˈkwaɪərd ˈtɛmprətʃər/",
+        "/sɜːrv ðə keɪk tə ðə ɡɛsts/",
+        "/tɜːrn ɔːf ði ˈʌvən ˈæftər ˈbeɪkɪŋ/",
+        "/stɔːr ðə keɪk ɪn ðə frɪdʒ ˌoʊvərˈnaɪt/"
+      ],
+      "optionTranslationsVi": [
+        "Làm nóng lò trước đến nhiệt độ yêu cầu.",
+        "Dọn bánh cho khách.",
+        "Tắt lò sau khi nướng.",
+        "Bảo quản bánh trong tủ lạnh qua đêm."
+      ]
     },
     {
       "questionId": "b1-q038",
@@ -671,7 +1115,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “We should use them today before they go bad.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “We should use them today before they go bad.”."
+      "explanationVi": "Đáp án phù hợp nhất là “We should use them today before they go bad.”.",
+      "optionIpa": [
+        "/wiː ʃʊd juːz ɪt ˈjɛstərdeɪ bɪˈfɔːr ðeɪ ɡoʊz/",
+        "/wiː ʃʊd juːz ðɛm təˈdeɪ bɪˈfɔːr ðeɪ ɡoʊ bæd/",
+        "/ðɛr ɪz ə ˈlɪtəl ˈvɛdʒtəbəlz lɛft/",
+        "/wiː hæv mʌtʃ ˈkærəts ænd noʊ/"
+      ],
+      "optionTranslationsVi": [
+        "Hôm qua chúng ta nên dùng nó trước khi chúng đi. (câu sai)",
+        "Chúng ta nên dùng chúng hôm nay trước khi chúng hỏng.",
+        "Còn lại một ít rau. (câu sai)",
+        "Chúng ta có nhiều cà rốt và không có. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q039",
@@ -687,7 +1143,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Add a little seasoning and taste it again.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Add a little seasoning and taste it again.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Add a little seasoning and taste it again.”.",
+      "optionIpa": [
+        "/æd ə fjuː sɔːlt ənˈtɪl ɪt ɪz fʊl/",
+        "/friːz ɪt bɪˈfɔːr ˈædɪŋ ˈɛni ˈfleɪvər/",
+        "/æd ə ˈlɪtəl ˈsiːzənɪŋ ænd teɪst ɪt əˈɡɛn/",
+        "/sɜːrv ɪt bɪˈfɔːr ˈtʃɛkɪŋ ðə teɪst/"
+      ],
+      "optionTranslationsVi": [
+        "Thêm một vài muối cho đến khi đầy. (câu sai)",
+        "Đông lạnh nó trước khi thêm hương vị nào.",
+        "Thêm một ít gia vị rồi nếm lại.",
+        "Dọn món trước khi kiểm tra hương vị."
+      ]
     },
     {
       "questionId": "b1-q040",
@@ -703,7 +1171,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Does this dish contain much chilli?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Does this dish contain much chilli?”."
+      "explanationVi": "Đáp án phù hợp nhất là “Does this dish contain much chilli?”.",
+      "optionIpa": [
+        "/haʊ ˈmɛni ˈspaɪsi ɪz ðɪs dɪʃ/",
+        "/ɪz ðɪs dɪʃ kənˈteɪn ə ˈtʃɪli/",
+        "/haʊ ˈɔːfən dʌz ðə dɪʃ ˈspaɪsi/",
+        "/dʌz ðɪs dɪʃ kənˈteɪn mʌtʃ ˈtʃɪli/"
+      ],
+      "optionTranslationsVi": [
+        "Món này cay bao nhiêu? (câu sai)",
+        "Món này có chứa một quả ớt không? (câu sai)",
+        "Món ăn cay thường xuyên thế nào? (câu sai)",
+        "Món này có chứa nhiều ớt không?"
+      ]
     },
     {
       "questionId": "b1-q041",
@@ -719,7 +1199,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Show your confirmation email and ask them to check again.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Show your confirmation email and ask them to check again.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Show your confirmation email and ask them to check again.”.",
+      "optionIpa": [
+        "/ʃoʊ jʊr ˌkɑːnfərˈmeɪʃən ˈiːmeɪl ænd æsk ðɛm tə tʃɛk əˈɡɛn/",
+        "/liːv jʊr ˈlʌɡɪdʒ ɪn ðə striːt/",
+        "/dɪˈmænd ə ruːm wɪˈðaʊt ˈɡɪvɪŋ ˈdiːteɪlz/",
+        "/əˈsuːm juː bʊkt ə ˈdɪfərənt hoʊˈtɛl/"
+      ],
+      "optionTranslationsVi": [
+        "Cho họ xem email xác nhận và nhờ họ kiểm tra lại.",
+        "Để hành lý của bạn ngoài đường.",
+        "Đòi một phòng mà không cung cấp thông tin.",
+        "Cho rằng bạn đã đặt một khách sạn khác."
+      ]
     },
     {
       "questionId": "b1-q042",
@@ -735,7 +1227,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Continue past the library for one block.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Continue past the library for one block.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Continue past the library for one block.”.",
+      "optionIpa": [
+        "/stɑːp bɪˈfɔːr ˈriːtʃɪŋ ðə ˈlaɪˌbrɛri/",
+        "/kənˈtɪnjuː pæst ðə ˈlaɪˌbrɛri fər wʌn blɑːk/",
+        "/ɡoʊ ˌɪnˈsaɪd ðə ˈlaɪˌbrɛri ˈbeɪsmənt/",
+        "/rɪˈtɜːrn tə ðə ˈsteɪʃən juː lɛft/"
+      ],
+      "optionTranslationsVi": [
+        "Dừng lại trước khi đến thư viện.",
+        "Đi tiếp qua thư viện thêm một dãy phố.",
+        "Đi vào bên trong tầng hầm thư viện.",
+        "Quay lại nhà ga mà bạn đã rời đi."
+      ]
     },
     {
       "questionId": "b1-q043",
@@ -751,7 +1255,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Follow the signed detour.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Follow the signed detour.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Follow the signed detour.”.",
+      "optionIpa": [
+        "/krɔːs ðə brɪdʒ ɑːn fʊt ˈɛniˌweɪ/",
+        "/muːv ðə ˈbæriər jʊrˈsɛlf/",
+        "/ˈfɑːloʊ ðə saɪnd ˈdiːˌtʊr/",
+        "/draɪv təˈwɔːrd ðə kloʊzd leɪn/"
+      ],
+      "optionTranslationsVi": [
+        "Dù sao cũng đi bộ qua cầu.",
+        "Tự di chuyển rào chắn.",
+        "Đi theo tuyến đường vòng có biển chỉ dẫn.",
+        "Lái xe về phía làn đường đã đóng."
+      ]
     },
     {
       "questionId": "b1-q044",
@@ -767,7 +1283,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “The station announcements and updated departure board.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “The station announcements and updated departure board.”."
+      "explanationVi": "Đáp án phù hợp nhất là “The station announcements and updated departure board.”.",
+      "optionIpa": [
+        "/ðə mjuˈziːəm ˈoʊpənɪŋ aʊərz ˈoʊnli/",
+        "/ðə ˈwɛðər frəm læst mʌnθ/",
+        "/ə mæp əv əˈnʌðər ˈkʌntri/",
+        "/ðə ˈsteɪʃən əˈnaʊnsmənts ænd ʌpˈdeɪtɪd dɪˈpɑːrtʃər bɔːrd/"
+      ],
+      "optionTranslationsVi": [
+        "Chỉ giờ mở cửa bảo tàng.",
+        "Thời tiết của tháng trước.",
+        "Bản đồ của một quốc gia khác.",
+        "Thông báo tại nhà ga và bảng giờ khởi hành đã cập nhật."
+      ]
     },
     {
       "questionId": "b1-q045",
@@ -783,7 +1311,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “You can reach the beach on foot quite quickly.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “You can reach the beach on foot quite quickly.”."
+      "explanationVi": "Đáp án phù hợp nhất là “You can reach the beach on foot quite quickly.”.",
+      "optionIpa": [
+        "/juː kæn riːtʃ ðə biːtʃ ɑːn fʊt kwaɪt ˈkwɪkli/",
+        "/ðə biːtʃ ɪz ˌɪnˈsaɪd ðə ɡɛst haʊs/",
+        "/juː niːd tə teɪk ə lɔːŋ flaɪt/",
+        "/ðə biːtʃ ɪz kloʊzd fər ˈwɔːkɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Bạn có thể đi bộ đến bãi biển khá nhanh.",
+        "Bãi biển nằm bên trong nhà nghỉ. (câu sai)",
+        "Bạn cần đi một chuyến bay dài.",
+        "Bãi biển đóng cửa đi bộ. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q046",
@@ -799,7 +1339,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Take the lift to the fourth floor.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Take the lift to the fourth floor.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Take the lift to the fourth floor.”.",
+      "optionIpa": [
+        "/teɪk ðə stɛrz daʊn tə ðə ˈbeɪsmənt/",
+        "/teɪk ðə lɪft tə ðə fɔːrθ flɔːr/",
+        "/wɔːk əˈkrɔːs ðə roʊd tə ðə ˈsteɪʃən/",
+        "/tɜːrn əˈraʊnd ænd liːv ðə ˈbɪldɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Đi cầu thang xuống tầng hầm.",
+        "Đi thang máy lên tầng bốn.",
+        "Đi bộ băng qua đường đến nhà ga.",
+        "Quay lại và rời khỏi tòa nhà."
+      ]
     },
     {
       "questionId": "b1-q047",
@@ -815,7 +1367,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Go past the post office, then turn left at the lights.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Go past the post office, then turn left at the lights.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Go past the post office, then turn left at the lights.”.",
+      "optionIpa": [
+        "/ðə poʊst ˈɔːfɪs ɪz ˈduːɪŋ ðə lɛft/",
+        "/juː ɑːr nɪr ðə laɪts ˈjɛstərdeɪ/",
+        "/ɡoʊ pæst ðə poʊst ˈɔːfɪs ðɛn tɜːrn lɛft æt ðə laɪts/",
+        "/haʊ ˈmɛni tɜːrnz kæn juː ɡoʊ/"
+      ],
+      "optionTranslationsVi": [
+        "Bưu điện đang làm bên trái. (câu sai)",
+        "Hôm qua bạn ở gần đèn giao thông. (câu sai)",
+        "Đi qua bưu điện, sau đó rẽ trái ở đèn giao thông.",
+        "Bạn có thể đi bao nhiêu lượt rẽ? (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q048",
@@ -831,7 +1395,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “At the post office or a parcel service counter.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “At the post office or a parcel service counter.”."
+      "explanationVi": "Đáp án phù hợp nhất là “At the post office or a parcel service counter.”.",
+      "optionIpa": [
+        "/æt ə ˈpleɪˌɡraʊnd ˈtɪkɪt ɡeɪt/",
+        "/æt ðə ˈlaɪˌbrɛri ˈriːdɪŋ dɛsk/",
+        "/æt ə ˈrɛstərɑːnt ˈkɪtʃən/",
+        "/æt ðə poʊst ˈɔːfɪs ɔːr ə ˈpɑːrsəl ˈsɜːrvɪs ˈkaʊntər/"
+      ],
+      "optionTranslationsVi": [
+        "Tại cổng soát vé sân chơi.",
+        "Tại bàn đọc trong thư viện.",
+        "Tại nhà bếp nhà hàng.",
+        "Tại bưu điện hoặc quầy dịch vụ bưu kiện."
+      ]
     },
     {
       "questionId": "b1-q049",
@@ -847,7 +1423,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “The community centre.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “The community centre.”."
+      "explanationVi": "Đáp án phù hợp nhất là “The community centre.”.",
+      "optionIpa": [
+        "/ðə kəˈmjuːnəti ˈsɛntər/",
+        "/ðə bʌs ˈdraɪvərz hoʊm/",
+        "/ðə nɛkst taʊn/",
+        "/ði ˈʌndərˌɡraʊnd ˈsteɪʃən/"
+      ],
+      "optionTranslationsVi": [
+        "Trung tâm cộng đồng.",
+        "Nhà của tài xế xe buýt.",
+        "Thị trấn kế tiếp.",
+        "Ga tàu điện ngầm."
+      ]
     },
     {
       "questionId": "b1-q050",
@@ -863,7 +1451,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Ask staff at a nearby public place for directions.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Ask staff at a nearby public place for directions.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Ask staff at a nearby public place for directions.”.",
+      "optionIpa": [
+        "/kiːp ˈjuːzɪŋ ðə mæp ənˈtɪl ðə foʊn ˈswɪtʃɪz ɔːf/",
+        "/æsk stæf æt ə ˈnɪrˌbaɪ ˈpʌblɪk pleɪs fər dəˈrɛkʃənz/",
+        "/wɔːk ˈɪntuː ən ˌʌnfəˈmɪliər ˈpraɪvət ˈbɪldɪŋ/",
+        "/ɪɡˈnɔːr striːt neɪmz ænd kənˈtɪnjuː ˈrændəmli/"
+      ],
+      "optionTranslationsVi": [
+        "Tiếp tục dùng bản đồ cho đến khi điện thoại tắt.",
+        "Hỏi nhân viên ở một địa điểm công cộng gần đó để được chỉ đường.",
+        "Đi vào một tòa nhà riêng tư xa lạ.",
+        "Bỏ qua tên đường và đi tiếp ngẫu nhiên."
+      ]
     },
     {
       "questionId": "b1-q051",
@@ -879,7 +1479,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Tell a trusted adult and seek medical advice.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Tell a trusted adult and seek medical advice.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Tell a trusted adult and seek medical advice.”.",
+      "optionIpa": [
+        "/teɪk ə frɛndz ˈmɛdəsən wɪˈðaʊt ˈæskɪŋ/",
+        "/ˈɛksərˌsaɪz ˌaʊtˈsaɪd ənˈtɪl juː fiːl ˈbɛtər/",
+        "/tɛl ə ˈtrʌstɪd əˈdʌlt ænd siːk ˈmɛdɪkəl ədˈvaɪs/",
+        "/ɪɡˈnɔːr ɪt bɪˈkɔːz ɔːl ˈfiːvərz ɑːr ˈhɑːrmləs/"
+      ],
+      "optionTranslationsVi": [
+        "Uống thuốc của bạn mà không hỏi.",
+        "Tập thể dục ngoài trời cho đến khi bạn thấy khỏe hơn.",
+        "Báo cho một người lớn đáng tin cậy và xin tư vấn y tế.",
+        "Bỏ qua vì mọi cơn sốt đều vô hại."
+      ]
     },
     {
       "questionId": "b1-q052",
@@ -895,7 +1507,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Wash your hands regularly, especially before eating.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Wash your hands regularly, especially before eating.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Wash your hands regularly, especially before eating.”.",
+      "optionIpa": [
+        "/ʃɛr ə juːzd ˈtɪʃuː wɪð ˈkoʊˌwɜːrkərz/",
+        "/kɔːf ˈɪntuː jʊr hændz ænd tʌtʃ ʃɛrd tuːlz/",
+        "/əˈvɔɪd ˈkliːnɪŋ ˈfriːkwəntli juːzd ˈsɜːrfəsɪz/",
+        "/wɑːʃ jʊr hændz ˈrɛɡjələrli ɪˈspɛʃəli bɪˈfɔːr ˈiːtɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Dùng chung khăn giấy đã qua sử dụng với đồng nghiệp.",
+        "Ho vào tay rồi chạm vào dụng cụ dùng chung.",
+        "Tránh lau chùi các bề mặt thường xuyên sử dụng.",
+        "Rửa tay thường xuyên, đặc biệt là trước khi ăn."
+      ]
     },
     {
       "questionId": "b1-q053",
@@ -911,7 +1535,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Keep a regular bedtime and reduce screen use before sleep.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Keep a regular bedtime and reduce screen use before sleep.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Keep a regular bedtime and reduce screen use before sleep.”.",
+      "optionIpa": [
+        "/kiːp ə ˈrɛɡjələr ˈbɛdˌtaɪm ænd rɪˈduːs skriːn juːs bɪˈfɔːr sliːp/",
+        "/ˈstʌdi ɔːl naɪt ˈɛvri naɪt/",
+        "/drɪŋk ˈɛnərdʒi drɪŋks dʒʌst bɪˈfɔːr bɛd/",
+        "/skɪp rɛst ənˈtɪl ði ɪɡˈzæmz ɑːr ˈoʊvər/"
+      ],
+      "optionTranslationsVi": [
+        "Duy trì giờ đi ngủ đều đặn và giảm thời gian nhìn màn hình trước khi ngủ.",
+        "Học suốt đêm mỗi tối.",
+        "Uống nước tăng lực ngay trước khi ngủ.",
+        "Bỏ qua việc nghỉ ngơi cho đến khi thi xong."
+      ]
     },
     {
       "questionId": "b1-q054",
@@ -927,7 +1563,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Wear suitable sunglasses and a helmet.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Wear suitable sunglasses and a helmet.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Wear suitable sunglasses and a helmet.”.",
+      "optionIpa": [
+        "/wɛr ə skɑːrf ˈoʊvər jʊr aɪz/",
+        "/wɛr ˈsuːtəbəl ˈsʌnˌɡlæsɪz ænd ə ˈhɛlmɪt/",
+        "/lʊk dəˈrɛktli æt ðə sʌn/",
+        "/ˈsaɪkəl wɪˈðaʊt ˈɛni prəˈtɛktɪv ɡɪr/"
+      ],
+      "optionTranslationsVi": [
+        "Quấn khăn che mắt.",
+        "Đeo kính râm phù hợp và đội mũ bảo hiểm.",
+        "Nhìn trực tiếp vào mặt trời.",
+        "Đạp xe mà không có đồ bảo hộ nào."
+      ]
     },
     {
       "questionId": "b1-q055",
@@ -943,7 +1591,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “The visits started in the past and continue regularly.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “The visits started in the past and continue regularly.”."
+      "explanationVi": "Đáp án phù hợp nhất là “The visits started in the past and continue regularly.”.",
+      "optionIpa": [
+        "/ðə ˈvɪzɪts wɪl bɪˈɡɪn nɛkst jɪr/",
+        "/ðə ˈvɪzɪts ˈhæpənd wʌns ˈjɛstərdeɪ/",
+        "/ðə ˈvɪzɪts ˈstɑːrtɪd ɪn ðə pæst ænd kənˈtɪnjuː ˈrɛɡjələrli/",
+        "/ðə ˈspiːkər hæz ˈnɛvər ˈvɪzɪtɪd ə ˈdɛntɪst/"
+      ],
+      "optionTranslationsVi": [
+        "Các lần thăm khám sẽ bắt đầu vào năm tới.",
+        "Các lần thăm khám đã xảy ra một lần hôm qua. (câu sai)",
+        "Các lần thăm khám bắt đầu trong quá khứ và vẫn diễn ra đều đặn.",
+        "Người nói chưa từng đến nha sĩ."
+      ]
     },
     {
       "questionId": "b1-q056",
@@ -959,7 +1619,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Grilled fish, brown rice, and vegetables.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Grilled fish, brown rice, and vegetables.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Grilled fish, brown rice, and vegetables.”.",
+      "optionIpa": [
+        "/ə lɑːrdʒ bæɡ əv swiːts ænd ˈsoʊdə/",
+        "/ˈoʊnli fraɪd tʃɪps ænd noʊ drɪŋk/",
+        "/ə keɪk wɪð ˈɛkstrə ˈʃʊɡər/",
+        "/ɡrɪld fɪʃ braʊn raɪs ænd ˈvɛdʒtəbəlz/"
+      ],
+      "optionTranslationsVi": [
+        "Một túi lớn kẹo và nước ngọt.",
+        "Chỉ khoai tây chiên và không có đồ uống.",
+        "Một chiếc bánh có thêm đường.",
+        "Cá nướng, gạo lứt và rau."
+      ]
     },
     {
       "questionId": "b1-q057",
@@ -975,7 +1647,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Stop exercising, sit somewhere safe, and tell someone.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Stop exercising, sit somewhere safe, and tell someone.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Stop exercising, sit somewhere safe, and tell someone.”.",
+      "optionIpa": [
+        "/stɑːp ˈɛksərˌsaɪzɪŋ sɪt ˈsʌmˌwɛr seɪf ænd tɛl ˈsʌmˌwʌn/",
+        "/rʌn ˈfæstər tə ˈfɪnɪʃ ˈkwɪkli/",
+        "/teɪk ˈmɛdəsən juː faʊnd ɑːn ðə ɡraʊnd/",
+        "/haɪd ðə ˈsɪmptəm ænd kiːp ˈrʌnɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Dừng tập, ngồi ở nơi an toàn và báo cho ai đó.",
+        "Chạy nhanh hơn để hoàn thành mau.",
+        "Uống thuốc bạn tìm thấy dưới đất.",
+        "Giấu triệu chứng và tiếp tục chạy."
+      ]
     },
     {
       "questionId": "b1-q058",
@@ -991,7 +1675,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Take it once you have finished eating.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Take it once you have finished eating.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Take it once you have finished eating.”.",
+      "optionIpa": [
+        "/teɪk ˈsɛvərəl ˈtæbləts bɪˈfɔːr ˈbrɛkfəst/",
+        "/teɪk ɪt wʌns juː hæv ˈfɪnɪʃt ˈiːtɪŋ/",
+        "/teɪk ɪt ˈoʊnli wɛn ə frɛnd teɪks ðɛrz/",
+        "/teɪk ɪt æt ˈɛni taɪm ɪn ˈɛni əˈmaʊnt/"
+      ],
+      "optionTranslationsVi": [
+        "Uống vài viên thuốc trước bữa sáng.",
+        "Uống nó sau khi bạn ăn xong.",
+        "Chỉ uống khi bạn của bạn uống thuốc của họ.",
+        "Uống bất cứ lúc nào, với bất kỳ liều lượng nào."
+      ]
     },
     {
       "questionId": "b1-q059",
@@ -1007,7 +1703,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “When did the pain first start?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “When did the pain first start?”."
+      "explanationVi": "Đáp án phù hợp nhất là “When did the pain first start?”.",
+      "optionIpa": [
+        "/haʊ ˈmɛni peɪn duː juː hæv/",
+        "/haʊ ˈɔːfən ɪz ðə peɪn bɪˈɡɪnɪŋ ˈjɛstərdeɪ/",
+        "/wɛn dɪd ðə peɪn fɜːrst stɑːrt/",
+        "/wɛr mʌtʃ dʌz ɪt stɑːrt/"
+      ],
+      "optionTranslationsVi": [
+        "Bạn có bao nhiêu cơn đau? (câu sai)",
+        "Cơn đau bắt đầu hôm qua thường xuyên thế nào? (câu sai)",
+        "Cơn đau bắt đầu lần đầu khi nào?",
+        "Nó bắt đầu ở đâu nhiều? (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q060",
@@ -1023,7 +1731,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Start with short walks three times a week and increase gradually.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Start with short walks three times a week and increase gradually.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Start with short walks three times a week and increase gradually.”.",
+      "optionIpa": [
+        "/ˈɛksərˌsaɪz fər ˈsɛvərəl aʊərz ˈɛvri deɪ ɪˈmiːdiətli/",
+        "/stɑːp ˈsliːpɪŋ tə meɪk taɪm fər ˈwɜːrkaʊts/",
+        "/treɪn hɑːrd ˈoʊnli wʌns ænd ˈnɛvər əˈɡɛn/",
+        "/stɑːrt wɪð ʃɔːrt wɔːks θriː taɪmz ə wiːk ænd ɪnˈkriːs ˈɡrædʒuəli/"
+      ],
+      "optionTranslationsVi": [
+        "Tập thể dục vài giờ mỗi ngày ngay lập tức.",
+        "Ngừng ngủ để dành thời gian tập luyện.",
+        "Chỉ tập nặng một lần rồi không bao giờ tập nữa.",
+        "Bắt đầu bằng những buổi đi bộ ngắn ba lần mỗi tuần và tăng dần."
+      ]
     },
     {
       "questionId": "b1-q061",
@@ -1039,7 +1759,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “The forecast suggested unsafe or uncomfortable outdoor weather.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “The forecast suggested unsafe or uncomfortable outdoor weather.”."
+      "explanationVi": "Đáp án phù hợp nhất là “The forecast suggested unsafe or uncomfortable outdoor weather.”.",
+      "optionIpa": [
+        "/ðə ˈfɔːrˌkæst səˈdʒɛstɪd ʌnˈseɪf ɔːr ʌnˈkʌmftəbəl ˈaʊtˌdɔːr ˈwɛðər/",
+        "/ðə ˈpɪkˌnɪk hæd ɔːlˈrɛdi ˈɛndɪd nɛkst wiːk/",
+        "/ði ˈɪnˌdɔːr ruːm wəz ə kaɪnd əv reɪn/",
+        "/ðə ɡruːp ˈwɑːntɪd tə swɪm ɪn ðə ˈfɔːrˌkæst/"
+      ],
+      "optionTranslationsVi": [
+        "Dự báo cho thấy thời tiết ngoài trời không an toàn hoặc không thoải mái.",
+        "Buổi dã ngoại đã kết thúc vào tuần tới. (câu sai)",
+        "Căn phòng trong nhà là một kiểu mưa. (câu sai)",
+        "Nhóm muốn bơi trong bản dự báo. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q062",
@@ -1055,7 +1787,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Carry a reusable bottle and shopping bag.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Carry a reusable bottle and shopping bag.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Carry a reusable bottle and shopping bag.”.",
+      "optionIpa": [
+        "/juːz ə nuː ˈplæstɪk bæɡ fər ˈɛvri ˈaɪtəm/",
+        "/ˈkæri ə riːˈjuːzəbəl ˈbɑːtəl ænd ˈʃɑːpɪŋ bæɡ/",
+        "/θroʊ ˈbɑːtəlz ˈɪntuː ə striːm/",
+        "/baɪ dɪˈspoʊzəbəl kʌps fər ˈdeɪli juːs/"
+      ],
+      "optionTranslationsVi": [
+        "Dùng túi nhựa mới cho mỗi món đồ.",
+        "Mang theo chai có thể tái sử dụng và túi mua sắm.",
+        "Ném chai lọ xuống suối.",
+        "Mua cốc dùng một lần để dùng hằng ngày."
+      ]
     },
     {
       "questionId": "b1-q063",
@@ -1071,7 +1815,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Last year.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Last year.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Last year.”.",
+      "optionIpa": [
+        "/ðɪs jɪr/",
+        "/boʊθ jɪrz hæd aɪˈdɛntɪkəl ˈtɛmprətʃərz/",
+        "/læst jɪr/",
+        "/nɛkst jɪr əˈkɔːrdɪŋ tə ðə kəmˈpærəsən/"
+      ],
+      "optionTranslationsVi": [
+        "Năm nay.",
+        "Cả hai năm có nhiệt độ giống hệt nhau.",
+        "Năm ngoái.",
+        "Năm tới, theo như phép so sánh."
+      ]
     },
     {
       "questionId": "b1-q064",
@@ -1087,7 +1843,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Warn others and tell park staff rather than touching it.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Warn others and tell park staff rather than touching it.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Warn others and tell park staff rather than touching it.”.",
+      "optionIpa": [
+        "/pɪk ʌp ðə ʃɑːrp ˈpiːsɪz wɪð bɛr hændz/",
+        "/kɪk ðə ɡlæs ˈɪntuː ðə ɡræs/",
+        "/liːv ə tʃaɪld tə kliːn ɪt ʌp/",
+        "/wɔːrn ˈʌðərz ænd tɛl pɑːrk stæf ˈræðər ðæn ˈtʌtʃɪŋ ɪt/"
+      ],
+      "optionTranslationsVi": [
+        "Dùng tay không nhặt những mảnh sắc.",
+        "Đá mảnh kính vào bãi cỏ.",
+        "Để một đứa trẻ dọn sạch nó.",
+        "Cảnh báo người khác và báo nhân viên công viên thay vì chạm vào nó."
+      ]
     },
     {
       "questionId": "b1-q065",
@@ -1103,7 +1871,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “To improve the area and help protect the riverbank.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “To improve the area and help protect the riverbank.”."
+      "explanationVi": "Đáp án phù hợp nhất là “To improve the area and help protect the riverbank.”.",
+      "optionIpa": [
+        "/tə ɪmˈpruːv ði ˈɛriə ænd hɛlp prəˈtɛkt ðə ˈrɪvərˌbæŋk/",
+        "/tə meɪk ðə ˈrɪvər ˌdɪsəˈpɪr/",
+        "/tə stɑːp ɔːl ˈpiːpəl frəm ˈvɪzɪtɪŋ taʊn/",
+        "/tə ɪnˈkriːs ˈplæstɪk weɪst/"
+      ],
+      "optionTranslationsVi": [
+        "Để cải thiện khu vực và giúp bảo vệ bờ sông.",
+        "Để làm con sông biến mất.",
+        "Để ngăn mọi người đến thăm thị trấn.",
+        "Để làm tăng rác thải nhựa."
+      ]
     },
     {
       "questionId": "b1-q066",
@@ -1119,7 +1899,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Follow official safety guidance and stay in a safe place.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Follow official safety guidance and stay in a safe place.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Follow official safety guidance and stay in a safe place.”.",
+      "optionIpa": [
+        "/stænd ˌaʊtˈsaɪd tə wɑːtʃ ðə stɔːrm ˈkloʊsli/",
+        "/ˈfɑːloʊ əˈfɪʃəl ˈseɪfti ˈɡaɪdəns ænd steɪ ɪn ə seɪf pleɪs/",
+        "/draɪv θruː ˈflʌdɪd roʊdz/",
+        "/ɪɡˈnɔːr ˈɛvri ˈloʊkəl əˈnaʊnsmənt/"
+      ],
+      "optionTranslationsVi": [
+        "Đứng ngoài trời để quan sát cơn bão thật gần.",
+        "Làm theo hướng dẫn an toàn chính thức và ở nơi an toàn.",
+        "Lái xe qua đường bị ngập.",
+        "Phớt lờ mọi thông báo địa phương."
+      ]
     },
     {
       "questionId": "b1-q067",
@@ -1135,7 +1927,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “A polar bear.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “A polar bear.”."
+      "explanationVi": "Đáp án phù hợp nhất là “A polar bear.”.",
+      "optionIpa": [
+        "/ə ˈtrɑːpɪkəl riːf fɪʃ/",
+        "/ə ˈdɛzərt ˈlɪzərd/",
+        "/ə ˈpoʊlər bɛr/",
+        "/ə ˈreɪnˌfɔːrɪst frɑːɡ/"
+      ],
+      "optionTranslationsVi": [
+        "Một loài cá rạn san hô nhiệt đới.",
+        "Một con thằn lằn sa mạc.",
+        "Một con gấu Bắc Cực.",
+        "Một con ếch rừng mưa nhiệt đới."
+      ]
     },
     {
       "questionId": "b1-q068",
@@ -1151,7 +1955,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “The ice may melt further.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “The ice may melt further.”."
+      "explanationVi": "Đáp án phù hợp nhất là “The ice may melt further.”.",
+      "optionIpa": [
+        "/ði aɪs wɪl tɜːrn ˈɪntuː draɪ sænd/",
+        "/ðə pɑːnd wɪl bɪˈkʌm ə ˈmaʊntən/",
+        "/ði aɪs wɪl ɡroʊ ˈθɪkər bɪˈkɔːz ɪt ɪz ˈwɔːrmər/",
+        "/ði aɪs meɪ mɛlt ˈfɜːrðər/"
+      ],
+      "optionTranslationsVi": [
+        "Băng sẽ biến thành cát khô.",
+        "Cái ao sẽ trở thành một ngọn núi.",
+        "Băng sẽ dày hơn vì trời ấm hơn. (câu sai)",
+        "Băng có thể tan thêm."
+      ]
     },
     {
       "questionId": "b1-q069",
@@ -1167,7 +1983,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “They provide habitats for wildlife and help manage water.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “They provide habitats for wildlife and help manage water.”."
+      "explanationVi": "Đáp án phù hợp nhất là “They provide habitats for wildlife and help manage water.”.",
+      "optionIpa": [
+        "/ðeɪ prəˈvaɪd ˈhæbɪˌtæts fər ˈwaɪldˌlaɪf ænd hɛlp ˈmænɪdʒ ˈwɔːtər/",
+        "/ðeɪ ɑːr ˈjuːsfəl bɪˈkɔːz noʊ ˈænɪməlz lɪv ðɛr/",
+        "/ðeɪ ʃʊd biː prəˈtɛktɪd ɔːlˈðoʊ ðeɪ hæv noʊ ˈvæljuː/",
+        "/ðeɪ prəˈtɛkt ði ɪnˈvaɪrənmənt soʊ ɪt ɪz ʌnˈnɛsəˌsɛri/"
+      ],
+      "optionTranslationsVi": [
+        "Chúng cung cấp môi trường sống cho động vật hoang dã và giúp điều tiết nước.",
+        "Chúng hữu ích vì không có động vật nào sống ở đó. (câu sai)",
+        "Chúng nên được bảo vệ mặc dù chúng không có giá trị.",
+        "Chúng bảo vệ môi trường nên việc đó là không cần thiết. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q070",
@@ -1183,7 +2011,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Fix dripping taps and turn off water while brushing.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Fix dripping taps and turn off water while brushing.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Fix dripping taps and turn off water while brushing.”.",
+      "optionIpa": [
+        "/liːv ðə ˈʃaʊər ˈrʌnɪŋ waɪl ˈɡɛtɪŋ drɛst/",
+        "/fɪks ˈdrɪpɪŋ tæps ænd tɜːrn ɔːf ˈwɔːtər waɪl ˈbrʌʃɪŋ/",
+        "/wɑːʃ wʌn kʌp ˈʌndər ə ˈrʌnɪŋ tæp fər tɛn ˈmɪnɪts/",
+        "/ˈwɔːtər ðə ˈpeɪvmənt ˈɛvri ˌæftərˈnuːn/"
+      ],
+      "optionTranslationsVi": [
+        "Để vòi sen chảy trong khi mặc quần áo.",
+        "Sửa vòi nước bị rò và tắt nước khi đánh răng.",
+        "Rửa một chiếc cốc dưới vòi nước chảy trong mười phút.",
+        "Tưới nước lên vỉa hè mỗi buổi chiều."
+      ]
     },
     {
       "questionId": "b1-q071",
@@ -1199,7 +2039,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Apologize, check the booking, and issue a working key.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Apologize, check the booking, and issue a working key.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Apologize, check the booking, and issue a working key.”.",
+      "optionIpa": [
+        "/æsk ðə ɡɛst tə sliːp ɪn ðə ˈlɑːbi/",
+        "/bleɪm ðə ɡɛst bɪˈfɔːr ˈtʃɛkɪŋ ˈɛniˌθɪŋ/",
+        "/əˈpɑːləˌdʒaɪz tʃɛk ðə ˈbʊkɪŋ ænd ˈɪʃuː ə ˈwɜːrkɪŋ kiː/",
+        "/tɛl ðɛm tə rɪˈpɛr ðə lɑːk ðəmˈsɛlvz/"
+      ],
+      "optionTranslationsVi": [
+        "Bảo khách ngủ ở sảnh.",
+        "Đổ lỗi cho khách trước khi kiểm tra.",
+        "Xin lỗi, kiểm tra đặt phòng và cấp chìa khóa hoạt động được.",
+        "Bảo họ tự sửa ổ khóa."
+      ]
     },
     {
       "questionId": "b1-q072",
@@ -1215,7 +2067,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “She coordinates the weekly team schedule.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “She coordinates the weekly team schedule.”."
+      "explanationVi": "Đáp án phù hợp nhất là “She coordinates the weekly team schedule.”.",
+      "optionIpa": [
+        "/ʃiː koʊˈɔːrdəˌneɪtɪd ˈjɛstərdeɪz ˈmiːtɪŋ/",
+        "/ʃiː ɪz koʊˈɔːrdəˌneɪtɪŋ ðɪs wiːks ɪˈvɛnt naʊ/",
+        "/ʃiː wɪl koʊˈɔːrdəˌneɪt ðə lɔːntʃ nɛkst mʌnθ/",
+        "/ʃiː koʊˈɔːrdəˌneɪts ðə ˈwiːkli tiːm ˈskɛdʒuːl/"
+      ],
+      "optionTranslationsVi": [
+        "Cô ấy đã điều phối cuộc họp hôm qua.",
+        "Bây giờ cô ấy đang điều phối sự kiện tuần này.",
+        "Cô ấy sẽ điều phối buổi ra mắt vào tháng tới.",
+        "Cô ấy sắp xếp lịch làm việc hằng tuần của nhóm."
+      ]
     },
     {
       "questionId": "b1-q073",
@@ -1231,7 +2095,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “I’m sorry about that. Let me arrange a replacement.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “I’m sorry about that. Let me arrange a replacement.”."
+      "explanationVi": "Đáp án phù hợp nhất là “I’m sorry about that. Let me arrange a replacement.”.",
+      "optionIpa": [
+        "/aɪm ˈsɑːri əˈbaʊt ðæt. lɛt miː əˈreɪndʒ ə rɪˈpleɪsmənt/",
+        "/juː ˈprɑːbəbli ˈɔːrdərd ɪt rɔːŋ/",
+        "/kiːp ɪt ænd duː nɑːt ˈkɑːntækt ʌs/",
+        "/ðə kəˈrɛkt ˈaɪtəm wəz sɛnt nɛkst jɪr/"
+      ],
+      "optionTranslationsVi": [
+        "Tôi rất tiếc về việc đó. Để tôi sắp xếp món thay thế.",
+        "Có lẽ bạn đã gọi sai món.",
+        "Cứ giữ nó và đừng liên hệ với chúng tôi.",
+        "Món hàng đúng đã được gửi vào năm tới. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q074",
@@ -1247,7 +2123,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “An architect.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “An architect.”."
+      "explanationVi": "Đáp án phù hợp nhất là “An architect.”.",
+      "optionIpa": [
+        "/ə rɪˈsɛpʃənɪst/",
+        "/ən ˈɑːrkɪˌtɛkt/",
+        "/ə ʃɛf/",
+        "/ə dɪˈlɪvəri ˈdraɪvər/"
+      ],
+      "optionTranslationsVi": [
+        "Một nhân viên lễ tân.",
+        "Một kiến trúc sư.",
+        "Một đầu bếp.",
+        "Một tài xế giao hàng."
+      ]
     },
     {
       "questionId": "b1-q075",
@@ -1263,7 +2151,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “The shop has already closed for the day.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “The shop has already closed for the day.”."
+      "explanationVi": "Đáp án phù hợp nhất là “The shop has already closed for the day.”.",
+      "optionIpa": [
+        "/ðə ʃɑːp wɪl ˈoʊpən ˈjɛstərdeɪ/",
+        "/ðə stæf ɑːr ˈweɪtɪŋ ˌɪnˈsaɪd ðə bʌs/",
+        "/ðə ʃɑːp hæz ɔːlˈrɛdi kloʊzd fər ðə deɪ/",
+        "/ðə ˈkloʊzɪŋ taɪm miːnz ɪt ˈoʊpənz leɪt/"
+      ],
+      "optionTranslationsVi": [
+        "Cửa hàng sẽ mở cửa hôm qua. (câu sai)",
+        "Nhân viên đang đợi bên trong xe buýt.",
+        "Cửa hàng đã đóng cửa trong ngày.",
+        "Giờ đóng cửa có nghĩa là cửa hàng mở muộn. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q076",
@@ -1279,7 +2179,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Could you review this report by noon if you have time?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Could you review this report by noon if you have time?”."
+      "explanationVi": "Đáp án phù hợp nhất là “Could you review this report by noon if you have time?”.",
+      "optionIpa": [
+        "/juː rɪˈvjuː ðɪs rɪˈpɔːrt ˈjɛstərdeɪ baɪ nuːn/",
+        "/haʊ ˈmɛni rɪˈvjuː kæn juː duː/",
+        "/aɪ niːd juː tə rɪˈpɔːrt ðə nuːn/",
+        "/kʊd juː rɪˈvjuː ðɪs rɪˈpɔːrt baɪ nuːn ɪf juː hæv taɪm/"
+      ],
+      "optionTranslationsVi": [
+        "Hôm qua bạn xem báo cáo này trước buổi trưa. (câu sai)",
+        "Bạn có thể làm bao nhiêu lần xem xét? (câu sai)",
+        "Tôi cần bạn báo cáo buổi trưa. (câu sai)",
+        "Nếu có thời gian, bạn có thể xem xét báo cáo này trước buổi trưa không?"
+      ]
     },
     {
       "questionId": "b1-q077",
@@ -1295,7 +2207,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Roadworks slowed the journey.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Roadworks slowed the journey.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Roadworks slowed the journey.”.",
+      "optionIpa": [
+        "/ˈroʊdˌwɜːrks sloʊd ðə ˈdʒɜːrni/",
+        "/ðə ˈpɑːrsəl wəz ə roʊd/",
+        "/ðə ˈkʊriər wɜːrks æt ə ˈbeɪkəri/",
+        "/ðə dɪˈlɪvəri wəz ˈɜːrli bɪˈkɔːz əv ˈtræfɪk/"
+      ],
+      "optionTranslationsVi": [
+        "Công trình đường bộ làm chuyến đi chậm lại.",
+        "Bưu kiện là con đường. (câu sai)",
+        "Nhân viên chuyển phát làm việc tại tiệm bánh.",
+        "Đơn hàng được giao sớm vì tình hình giao thông."
+      ]
     },
     {
       "questionId": "b1-q078",
@@ -1311,7 +2235,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “She has finished work for the shift.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “She has finished work for the shift.”."
+      "explanationVi": "Đáp án phù hợp nhất là “She has finished work for the shift.”.",
+      "optionIpa": [
+        "/ʃiː ɪz ˈstɑːrtɪŋ ðə seɪm ʃɪft təˈmɑːroʊ ˈjɛstərdeɪ/",
+        "/ʃiː hæz ˈfɪnɪʃt wɜːrk fər ðə ʃɪft/",
+        "/ʃiː hæz nɑːt kəmˈpliːtɪd ˈɛni tæsk/",
+        "/ʃiː wɪl hænd ˈoʊvər bɪˈfɔːr ʃiː əˈraɪvd/"
+      ],
+      "optionTranslationsVi": [
+        "Cô ấy đang bắt đầu cùng ca làm vào ngày mai hôm qua. (câu sai)",
+        "Cô ấy đã làm xong ca.",
+        "Cô ấy chưa hoàn thành nhiệm vụ nào.",
+        "Cô ấy sẽ bàn giao trước khi cô ấy đã đến. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q079",
@@ -1327,7 +2263,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “A bookseller or librarian.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “A bookseller or librarian.”."
+      "explanationVi": "Đáp án phù hợp nhất là “A bookseller or librarian.”.",
+      "optionIpa": [
+        "/ə məˈkænɪk/",
+        "/ə ˈfaɪərˌfaɪtər/",
+        "/ə ˈbʊkˌsɛlər ɔːr laɪˈbrɛriən/",
+        "/ə ˈtæksi ˈpæsəndʒər/"
+      ],
+      "optionTranslationsVi": [
+        "Một thợ máy.",
+        "Một lính cứu hỏa.",
+        "Một người bán sách hoặc thủ thư.",
+        "Một hành khách taxi."
+      ]
     },
     {
       "questionId": "b1-q080",
@@ -1343,7 +2291,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “To reduce risks linked to particular tasks.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “To reduce risks linked to particular tasks.”."
+      "explanationVi": "Đáp án phù hợp nhất là “To reduce risks linked to particular tasks.”.",
+      "optionIpa": [
+        "/tə meɪk ˈɛvri tæsk mɔːr ˈdeɪndʒərəs/",
+        "/tə rɪˈpleɪs ɔːl ˈseɪfti ˈtreɪnɪŋ/",
+        "/tə aɪˈdɛntɪˌfaɪ ˈkʌstəmərz baɪ ðɛr ˈhɑːbiz/",
+        "/tə rɪˈduːs rɪsks lɪŋkt tə pərˈtɪkjələr tæasks/"
+      ],
+      "optionTranslationsVi": [
+        "Để làm mọi nhiệm vụ nguy hiểm hơn.",
+        "Để thay thế toàn bộ chương trình đào tạo an toàn.",
+        "Để nhận diện khách hàng qua sở thích của họ.",
+        "Để giảm rủi ro liên quan đến các nhiệm vụ cụ thể."
+      ]
     },
     {
       "questionId": "b1-q081",
@@ -1359,7 +2319,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Check battery settings and close apps using a lot of power.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Check battery settings and close apps using a lot of power.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Check battery settings and close apps using a lot of power.”.",
+      "optionIpa": [
+        "/tʃɛk ˈbætəri ˈsɛtɪŋz ænd kloʊz æps ˈjuːzɪŋ ə lɑːt əv ˈpaʊər/",
+        "/pʊt ðə ˈlæpˌtɑːp ɪn ə ˈfriːzər/",
+        "/rɪˈmuːv ðə skriːn waɪl ɪt ɪz ˈrʌnɪŋ/",
+        "/ɪnˈstɔːl ˈɛvri ʌnˈnoʊn ˈbætəri tuːl/"
+      ],
+      "optionTranslationsVi": [
+        "Kiểm tra cài đặt pin và đóng các ứng dụng tiêu thụ nhiều điện.",
+        "Cho máy tính xách tay vào tủ đông.",
+        "Tháo màn hình khi máy đang chạy.",
+        "Cài mọi công cụ pin không rõ nguồn gốc."
+      ]
     },
     {
       "questionId": "b1-q082",
@@ -1375,7 +2347,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Use a unique password and enable two-step verification.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Use a unique password and enable two-step verification.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Use a unique password and enable two-step verification.”.",
+      "optionIpa": [
+        "/ʃɛr ðə ˈpæsˌwɜːrd wɪð ə ˈpʌblɪk ˈfɔːrəm/",
+        "/juːz ə juːˈniːk ˈpæsˌwɜːrd ænd ɪˈneɪbəl tuː stɛp ˌvɛrəfəˈkeɪʃən/",
+        "/juːz ðə seɪm ʃɔːrt ˈpæsˌwɜːrd ˈɛvriˌwɛr/",
+        "/seɪv ðə ˈpæsˌwɜːrd ɪn ən ˈoʊpən ˈmɛsɪdʒ/"
+      ],
+      "optionTranslationsVi": [
+        "Chia sẻ mật khẩu lên diễn đàn công khai.",
+        "Dùng mật khẩu riêng biệt và bật xác minh hai bước.",
+        "Dùng cùng một mật khẩu ngắn ở mọi nơi.",
+        "Lưu mật khẩu trong một tin nhắn công khai."
+      ]
     },
     {
       "questionId": "b1-q083",
@@ -1391,7 +2375,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “The upload started earlier and is still in progress.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “The upload started earlier and is still in progress.”."
+      "explanationVi": "Đáp án phù hợp nhất là “The upload started earlier and is still in progress.”.",
+      "optionIpa": [
+        "/ði ˈʌpˌloʊd wɪl bɪˈɡɪn nɛkst mʌnθ/",
+        "/ði ˈʌpˌloʊd ˈfɪnɪʃt bɪˈfɔːr ɪt ˈstɑːrtɪd/",
+        "/ði ˈʌpˌloʊd ˈstɑːrtɪd ˈɜːrliər ænd ɪz stɪl ɪn ˈprɑːɡrɛs/",
+        "/ðə ˈvɪdioʊ ɪz ˈbiːɪŋ ˈprɪntɪd ɑːn ˈpeɪpər/"
+      ],
+      "optionTranslationsVi": [
+        "Quá trình tải lên sẽ bắt đầu vào tháng tới.",
+        "Việc tải lên kết thúc trước khi bắt đầu. (câu sai)",
+        "Quá trình tải lên đã bắt đầu trước đó và vẫn đang diễn ra.",
+        "Video đang được in ra giấy. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q084",
@@ -1407,7 +2403,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “A stable connection, a working camera, and a microphone.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “A stable connection, a working camera, and a microphone.”."
+      "explanationVi": "Đáp án phù hợp nhất là “A stable connection, a working camera, and a microphone.”.",
+      "optionIpa": [
+        "/ə ˈprɪntər ə ˈkɛtəl ænd ə ˈpeɪpər mæp/",
+        "/ə ˈkiːˌbɔːrd wɪˈðaʊt ə skriːn/",
+        "/ə foʊn wɪð ɪts ˈbætəri rɪˈmuːvd/",
+        "/ə ˈsteɪbəl kəˈnɛkʃən ə ˈwɜːrkɪŋ ˈkæmərə ænd ə ˈmaɪkrəˌfoʊn/"
+      ],
+      "optionTranslationsVi": [
+        "Một máy in, một ấm đun nước và một bản đồ giấy.",
+        "Một bàn phím không có màn hình.",
+        "Một chiếc điện thoại đã tháo pin.",
+        "Kết nối ổn định, camera hoạt động và micro."
+      ]
     },
     {
       "questionId": "b1-q085",
@@ -1423,7 +2431,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Check the address and use the site's official support guidance.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Check the address and use the site's official support guidance.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Check the address and use the site's official support guidance.”.",
+      "optionIpa": [
+        "/tʃɛk ði əˈdrɛs ænd juːz ðə saɪts əˈfɪʃəl səˈpɔːrt ˈɡaɪdəns/",
+        "/ˈɛntər jʊr ˈpæsˌwɜːrd ˈɪntuː ə ˈpɑːpˌʌp frəm ən ʌnˈnoʊn sɔːrs/",
+        "/sɛnd jʊr ˈlɔːɡˌɪn koʊd tə ə ˈstreɪndʒər/",
+        "/dɪsˈeɪbəl ˈɛvri sɪˈkjʊrəti ˈwɔːrnɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Kiểm tra địa chỉ và dùng hướng dẫn hỗ trợ chính thức của trang web.",
+        "Nhập mật khẩu vào cửa sổ bật lên từ nguồn không rõ.",
+        "Gửi mã đăng nhập cho người lạ.",
+        "Tắt mọi cảnh báo bảo mật."
+      ]
     },
     {
       "questionId": "b1-q086",
@@ -1439,7 +2459,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Save another copy so it can be recovered if needed.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Save another copy so it can be recovered if needed.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Save another copy so it can be recovered if needed.”.",
+      "optionIpa": [
+        "/dɪˈliːt ði əˈrɪdʒənəl ænd ˈɛmpti ðə træʃ/",
+        "/seɪv əˈnʌðər ˈkɑːpi soʊ ɪt kæn biː rɪˈkʌvərd ɪf ˈniːdɪd/",
+        "/prɪnt ðə faɪl wɪˈðaʊt ˈseɪvɪŋ ɪt/",
+        "/riːˈneɪm ðə kəmˈpjuːtər ænd rɪˈmuːv ðə faɪl/"
+      ],
+      "optionTranslationsVi": [
+        "Xóa bản gốc và dọn sạch thùng rác.",
+        "Lưu một bản sao khác để có thể khôi phục nếu cần.",
+        "In tệp mà không lưu.",
+        "Đổi tên máy tính và xóa tệp."
+      ]
     },
     {
       "questionId": "b1-q087",
@@ -1455,7 +2487,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “The new phone has better battery life in this comparison.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “The new phone has better battery life in this comparison.”."
+      "explanationVi": "Đáp án phù hợp nhất là “The new phone has better battery life in this comparison.”.",
+      "optionIpa": [
+        "/ði oʊld foʊn ɪz ˈnuːər/",
+        "/boʊθ foʊnz hæv noʊ ˈbætəriz/",
+        "/ðə nuː foʊn hæz ˈbɛtər ˈbætəri laɪf ɪn ðɪs kəmˈpærəsən/",
+        "/ðə nuː foʊn læsts lɛs taɪm/"
+      ],
+      "optionTranslationsVi": [
+        "Điện thoại cũ mới hơn. (câu sai)",
+        "Cả hai điện thoại đều không có pin.",
+        "Trong phép so sánh này, điện thoại mới có thời lượng pin tốt hơn.",
+        "Điện thoại mới dùng được ít thời gian hơn."
+      ]
     },
     {
       "questionId": "b1-q088",
@@ -1471,7 +2515,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Do not reply; contact the bank through its official channel.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Do not reply; contact the bank through its official channel.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Do not reply; contact the bank through its official channel.”.",
+      "optionIpa": [
+        "/sɛnd ðə ˈpæsˌwɜːrd tə kənˈfɜːrm jʊr aɪˈdɛntəti/",
+        "/ˈfɔːrwərd ði ˈiːmeɪl tə ˈɛvriˌwʌn ɪn jʊr ˈkɑːntækts/",
+        "/klɪk ˈɛvri lɪŋk bɪˈfɔːr ˈtʃɛkɪŋ ðə ˈsɛndər/",
+        "/duː nɑːt rɪˈplaɪ. ˈkɑːntækt ðə bæŋk θruː ɪts əˈfɪʃəl ˈtʃænəl/"
+      ],
+      "optionTranslationsVi": [
+        "Gửi mật khẩu để xác nhận danh tính.",
+        "Chuyển tiếp email cho tất cả mọi người trong danh bạ.",
+        "Nhấp mọi liên kết trước khi kiểm tra người gửi.",
+        "Đừng trả lời; hãy liên hệ ngân hàng qua kênh chính thức."
+      ]
     },
     {
       "questionId": "b1-q089",
@@ -1487,7 +2543,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Whether the access is needed for the app's purpose.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Whether the access is needed for the app's purpose.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Whether the access is needed for the app's purpose.”.",
+      "optionIpa": [
+        "/ˈwɛðər ði ˈæksɛs ɪz ˈniːdɪd fər ði æps ˈpɜːrpəs/",
+        "/ˈwɛðər ði æp hæz ə ˈkʌlərfəl ˈaɪˌkɑːn/",
+        "/ˈwɛðər ˈstreɪndʒərz ˌrɛkəˈmɛnd ˈʃɛrɪŋ ɔːl ˈdeɪtə/",
+        "/haʊ ˈmɛni frɛndz hæv ðə seɪm foʊn/"
+      ],
+      "optionTranslationsVi": [
+        "Liệu quyền truy cập có cần thiết cho mục đích của ứng dụng hay không.",
+        "Liệu ứng dụng có biểu tượng nhiều màu sắc hay không.",
+        "Liệu người lạ có khuyên chia sẻ mọi dữ liệu hay không.",
+        "Có bao nhiêu người bạn dùng cùng loại điện thoại?"
+      ]
     },
     {
       "questionId": "b1-q090",
@@ -1503,7 +2571,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Check the printer status and restart the print job.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Check the printer status and restart the print job.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Check the printer status and restart the print job.”.",
+      "optionIpa": [
+        "/pɔːr ˈwɔːtər ˈɪntuː ðə ˈpeɪpər treɪ/",
+        "/tʃɛk ðə ˈprɪntər ˈsteɪtəs ænd riːˈstɑːrt ðə prɪnt dʒɑːb/",
+        "/dɪˈliːt ðə kəmˈpjuːtərz dɪˈspleɪ/",
+        "/tɜːrn ɔːf ðə ˈbɪldɪŋz laɪts/"
+      ],
+      "optionTranslationsVi": [
+        "Đổ nước vào khay giấy.",
+        "Kiểm tra trạng thái máy in và khởi động lại lệnh in.",
+        "Xóa màn hình máy tính. (câu sai)",
+        "Tắt đèn của tòa nhà."
+      ]
     },
     {
       "questionId": "b1-q091",
@@ -1519,7 +2599,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Thank you for inviting me. I'm sorry I can't make it, and I wish you both well.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Thank you for inviting me. I'm sorry I can't make it, and I wish you both well.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Thank you for inviting me. I'm sorry I can't make it, and I wish you both well.”.",
+      "optionIpa": [
+        "/aɪ wɪl əˈtɛnd ˈjɛstərdeɪ ˈæftər ðə ˈwɛdɪŋ/",
+        "/jʊr ˈwɛdɪŋ ɪz lɛs ɪmˈpɔːrtənt ðæn maɪn/",
+        "/θæŋk juː fər ɪnˈvaɪtɪŋ miː. aɪm ˈsɑːri aɪ kænt meɪk ɪt ænd aɪ wɪʃ juː boʊθ wɛl/",
+        "/haʊ ˈmɛni ɪnˈvaɪt ɑːr juː/"
+      ],
+      "optionTranslationsVi": [
+        "Tôi sẽ tham dự hôm qua sau đám cưới. (câu sai)",
+        "Đám cưới của bạn kém quan trọng hơn đám cưới của tôi.",
+        "Cảm ơn vì đã mời tôi. Tiếc là tôi không thể đến, chúc hai bạn mọi điều tốt đẹp.",
+        "Bạn là bao nhiêu lời mời? (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q092",
@@ -1535,7 +2627,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Wait for the host or follow the other guests.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Wait for the host or follow the other guests.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Wait for the host or follow the other guests.”.",
+      "optionIpa": [
+        "/stɑːrt bɪˈfɔːr ˈɛniˌwʌn ɪz ˈsiːtɪd/",
+        "/muːv ˈɛvriˌwʌn ˈɛlsɪz pleɪt/",
+        "/æsk ðə hoʊst tə iːt ˈfæstər/",
+        "/weɪt fər ðə hoʊst ɔːr ˈfɑːloʊ ði ˈʌðər ɡɛsts/"
+      ],
+      "optionTranslationsVi": [
+        "Bắt đầu trước khi mọi người ngồi vào chỗ.",
+        "Di chuyển đĩa của tất cả người khác.",
+        "Bảo chủ nhà ăn nhanh hơn.",
+        "Chờ chủ nhà hoặc làm theo những vị khách khác."
+      ]
     },
     {
       "questionId": "b1-q093",
@@ -1551,7 +2655,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “We watched a traditional dance performance last spring.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “We watched a traditional dance performance last spring.”."
+      "explanationVi": "Đáp án phù hợp nhất là “We watched a traditional dance performance last spring.”.",
+      "optionIpa": [
+        "/wiː wɑːtʃt ə trəˈdɪʃənəl dæns pərˈfɔːrməns læst sprɪŋ/",
+        "/wiː ɑːr ˈwɑːtʃɪŋ ɪt nɛkst jɪr ˈjɛstərdeɪ/",
+        "/wiː wɑːtʃ ɪt wɛn wiː wɜːr ˈtʃɪldrən təˈmɑːroʊ/",
+        "/wiː hæv wɑːtʃt ɪt bɪˈfɔːr ði ɪˈvɛnt bɪˈɡæn/"
+      ],
+      "optionTranslationsVi": [
+        "Mùa xuân năm ngoái chúng tôi đã xem một tiết mục múa truyền thống.",
+        "Hôm qua năm sau chúng tôi đang xem nó. (câu sai)",
+        "Ngày mai chúng tôi xem nó khi chúng tôi còn nhỏ. (câu sai)",
+        "Chúng tôi đã xem nó trước khi sự kiện bắt đầu. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q094",
@@ -1567,7 +2683,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Follow the custom and remove your shoes at the entrance.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Follow the custom and remove your shoes at the entrance.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Follow the custom and remove your shoes at the entrance.”.",
+      "optionIpa": [
+        "/kiːp jʊr ʃuːz ɑːn ænd ɪɡˈnɔːr ðə saɪn/",
+        "/ˈfɑːloʊ ðə ˈkʌstəm ænd rɪˈmuːv jʊr ʃuːz æt ði ˈɛntrəns/",
+        "/æsk əˈnʌðər ˈvɪzɪtər tə haɪd jʊr ʃuːz/",
+        "/wɔːk ˈɪntuː ðə rɪˈstrɪktɪd ˈɛriə/"
+      ],
+      "optionTranslationsVi": [
+        "Cứ mang giày và phớt lờ biển báo.",
+        "Làm theo phong tục và cởi giày ở lối vào.",
+        "Nhờ một khách tham quan khác giấu giày của bạn.",
+        "Đi vào khu vực hạn chế."
+      ]
     },
     {
       "questionId": "b1-q095",
@@ -1583,7 +2711,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Something thoughtful, such as flowers or a box of sweets.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Something thoughtful, such as flowers or a box of sweets.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Something thoughtful, such as flowers or a box of sweets.”.",
+      "optionIpa": [
+        "/ə juːzd ˈaɪtəm juː faʊnd ˌaʊtˈsaɪd/",
+        "/ə laʊd dɪˈvaɪs ðæt ˌɪntəˈrʌpts ˈdɪnər/",
+        "/ˈsʌmθɪŋ ˈθɔːtfəl sʌtʃ æz ˈflaʊərz ɔːr ə bɑːks əv swiːts/",
+        "/ən ˈaɪtəm ðə hoʊst hæz æskt juː nɑːt tə brɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Một món đồ đã qua sử dụng mà bạn tìm thấy bên ngoài.",
+        "Một thiết bị ồn ào làm gián đoạn bữa tối.",
+        "Một món quà tinh tế, chẳng hạn như hoa hoặc hộp kẹo.",
+        "Một món đồ mà chủ nhà đã dặn bạn đừng mang đến."
+      ]
     },
     {
       "questionId": "b1-q096",
@@ -1599,7 +2739,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Would you mind telling me what this custom means?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Would you mind telling me what this custom means?”."
+      "explanationVi": "Đáp án phù hợp nhất là “Would you mind telling me what this custom means?”.",
+      "optionIpa": [
+        "/waɪ ɪz jʊr ˈkʌstəm streɪndʒ/",
+        "/haʊ ˈmɛni trəˈdɪʃən ɑːr juː ˈduːɪŋ/",
+        "/juː mʌst ɪkˈspleɪn ˈɛvri ˈkʌstəm naʊ/",
+        "/wʊd juː maɪnd ˈtɛlɪŋ miː wʌt ðɪs ˈkʌstəm miːnz/"
+      ],
+      "optionTranslationsVi": [
+        "Tại sao phong tục của bạn kỳ lạ?",
+        "Bạn đang thực hiện bao nhiêu truyền thống? (câu sai)",
+        "Bây giờ bạn phải giải thích mọi phong tục.",
+        "Bạn có phiền cho tôi biết phong tục này có ý nghĩa gì không?"
+      ]
     },
     {
       "questionId": "b1-q097",
@@ -1615,7 +2767,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “A little before 10:00.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “A little before 10:00.”."
+      "explanationVi": "Đáp án phù hợp nhất là “A little before 10:00.”.",
+      "optionIpa": [
+        "/ə ˈlɪtəl bɪˈfɔːr tɛn/",
+        "/ˈæftər ðə ˈsɛrəˌmoʊni hæz ˈfɪnɪʃt/",
+        "/æt ˈmɪdˌnaɪt ðə ˈfɑːloʊɪŋ deɪ/",
+        "/ˈoʊnli wɛn ðə ˈvɛnjuː ˈkloʊzɪz/"
+      ],
+      "optionTranslationsVi": [
+        "Trước 10 giờ một chút.",
+        "Sau khi buổi lễ kết thúc.",
+        "Vào nửa đêm ngày hôm sau.",
+        "Chỉ khi địa điểm tổ chức đóng cửa."
+      ]
     },
     {
       "questionId": "b1-q098",
@@ -1631,7 +2795,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Take photos with classmates and family.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Take photos with classmates and family.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Take photos with classmates and family.”.",
+      "optionIpa": [
+        "/θroʊ əˈweɪ ˈɛvri sərˈtɪfɪkət/",
+        "/teɪk ˈfoʊtoʊz wɪð ˈklæsˌmeɪts ænd ˈfæməli/",
+        "/ˈkænsəl ðə ˈsɛrəˌmoʊni ˈæftər ɪt ɛndz/",
+        "/haɪd ðə ˌɡrædʒuˈeɪʃən kloʊðz frəm ˈɛvriˌwʌn/"
+      ],
+      "optionTranslationsVi": [
+        "Vứt bỏ mọi chứng chỉ.",
+        "Chụp ảnh cùng bạn học và gia đình.",
+        "Hủy buổi lễ sau khi nó kết thúc.",
+        "Giấu quần áo tốt nghiệp khỏi mọi người."
+      ]
     },
     {
       "questionId": "b1-q099",
@@ -1647,7 +2823,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “Everything was delicious, but I couldn't eat another bite. Thank you.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Everything was delicious, but I couldn't eat another bite. Thank you.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Everything was delicious, but I couldn't eat another bite. Thank you.”.",
+      "optionIpa": [
+        "/ɡɪv miː mɔːr bɪˈkɔːz aɪ æm fʊl ˈjɛstərdeɪ/",
+        "/ðə fuːd wəz ə ˈtaɪmˌteɪbəl/",
+        "/ˈɛvriˌθɪŋ wəz dɪˈlɪʃəs bʌt aɪ ˈkʊdənt iːt əˈnʌðər baɪt. θæŋk juː/",
+        "/haʊ mʌtʃ fʊl ɪz ðə pleɪt/"
+      ],
+      "optionTranslationsVi": [
+        "Cho tôi thêm vì hôm qua tôi no. (câu sai)",
+        "Đồ ăn là một thời khóa biểu. (câu sai)",
+        "Món nào cũng ngon, nhưng tôi không ăn thêm miếng nào được nữa. Cảm ơn.",
+        "Cái đĩa no đến mức nào? (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q100",
@@ -1663,7 +2851,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Our community has held this spring festival for generations.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Our community has held this spring festival for generations.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Our community has held this spring festival for generations.”.",
+      "optionIpa": [
+        "/aʊər kəˈmjuːnəti hoʊldz ɪt læst jɪr təˈmɑːroʊ/",
+        "/aʊər kəˈmjuːnəti ɪz hoʊld ɪt sɪns ˈmɛni jɪrz/",
+        "/aʊər kəˈmjuːnəti wɪl hɛld ɪt bɪˈfɔːr/",
+        "/aʊər kəˈmjuːnəti hæz hɛld ðɪs sprɪŋ ˈfɛstəvəl fər ˌdʒɛnəˈreɪʃənz/"
+      ],
+      "optionTranslationsVi": [
+        "Cộng đồng chúng tôi tổ chức nó năm ngoái ngày mai. (câu sai)",
+        "Cộng đồng chúng tôi đang tổ chức nó từ nhiều năm. (câu sai)",
+        "Cộng đồng chúng tôi sẽ đã tổ chức nó trước đây. (câu sai)",
+        "Cộng đồng chúng tôi đã tổ chức lễ hội mùa xuân này qua nhiều thế hệ."
+      ]
     },
     {
       "questionId": "b1-q101",
@@ -1679,7 +2879,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “You started cooking before the bell rang.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “You started cooking before the bell rang.”."
+      "explanationVi": "Đáp án phù hợp nhất là “You started cooking before the bell rang.”.",
+      "optionIpa": [
+        "/juː ˈstɑːrtɪd ˈkʊkɪŋ bɪˈfɔːr ðə bɛl ræŋ/",
+        "/ðə bɛl ræŋ ˈæftər juː hæd lɛft taʊn/",
+        "/juː kʊkt ˈæftər ðə ˈdɔːrbɛl təˈmɑːroʊ/",
+        "/ðə ˈdɔːrbɛl kʊkt bɪˈfɔːr juː/"
+      ],
+      "optionTranslationsVi": [
+        "Bạn bắt đầu nấu ăn trước khi chuông reo.",
+        "Chuông reo sau khi bạn đã rời thị trấn.",
+        "Ngày mai bạn đã nấu ăn sau tiếng chuông cửa. (câu sai)",
+        "Chuông cửa đã nấu ăn trước bạn. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q102",
@@ -1695,7 +2907,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Leave early enough to allow for traffic.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Leave early enough to allow for traffic.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Leave early enough to allow for traffic.”.",
+      "optionIpa": [
+        "/liːv æt tuː ˈtwɛntiˈnaɪn ænd hoʊp fər noʊ ˈtræfɪk/",
+        "/liːv ˈɜːrli ɪˈnʌf tə əˈlaʊ fər ˈtræfɪk/",
+        "/weɪt ənˈtɪl ði əˈpɔɪntmənt hæz ˈɛndɪd/",
+        "/ɡoʊ tə ðə rɔːŋ ˈɔːfɪs fɜːrst/"
+      ],
+      "optionTranslationsVi": [
+        "Rời đi lúc 2 giờ 29 và mong không kẹt xe.",
+        "Rời đi đủ sớm để dự phòng tình trạng giao thông.",
+        "Chờ cho đến khi cuộc hẹn kết thúc.",
+        "Đầu tiên hãy đến nhầm văn phòng."
+      ]
     },
     {
       "questionId": "b1-q103",
@@ -1711,7 +2935,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “I've just finished doing the laundry.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “I've just finished doing the laundry.”."
+      "explanationVi": "Đáp án phù hợp nhất là “I've just finished doing the laundry.”.",
+      "optionIpa": [
+        "/aɪ æm ˈfɪnɪʃ ðə ˈlɔːndri təˈmɑːroʊ/",
+        "/aɪ ˈfɪnɪʃ ɪt bɪˈfɔːr aɪ wɪl stɑːrt ˈjɛstərdeɪ/",
+        "/aɪv dʒʌst ˈfɪnɪʃt ˈduːɪŋ ðə ˈlɔːndri/",
+        "/aɪ hæd dʒʌst ˈfɪnɪʃɪŋ ɪt naʊ/"
+      ],
+      "optionTranslationsVi": [
+        "Ngày mai tôi là hoàn thành việc giặt giũ. (câu sai)",
+        "Tôi hoàn thành nó trước khi tôi sẽ bắt đầu hôm qua. (câu sai)",
+        "Tôi vừa giặt đồ xong.",
+        "Bây giờ tôi vừa đang hoàn thành nó. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q104",
@@ -1727,7 +2963,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Check the next connection and inform anyone waiting for you.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Check the next connection and inform anyone waiting for you.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Check the next connection and inform anyone waiting for you.”.",
+      "optionIpa": [
+        "/əˈsuːm ðə kəˈnɛkʃən wɪl weɪt ɔːl deɪ/",
+        "/wɔːk əˈlɔːŋ ðə bʌs leɪn/",
+        "/dɪˈliːt jʊr ˈtrævəl ˈdiːteɪlz/",
+        "/tʃɛk ðə nɛkst kəˈnɛkʃən ænd ɪnˈfɔːrm ˈɛniˌwʌn ˈweɪtɪŋ fər juː/"
+      ],
+      "optionTranslationsVi": [
+        "Cho rằng chuyến nối sẽ chờ cả ngày. (câu sai)",
+        "Đi bộ dọc theo làn xe buýt.",
+        "Xóa thông tin chuyến đi của bạn.",
+        "Kiểm tra chuyến nối tiếp theo và báo cho những ai đang chờ bạn."
+      ]
     },
     {
       "questionId": "b1-q105",
@@ -1743,7 +2991,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “I'm meeting Jo at the library at seven.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “I'm meeting Jo at the library at seven.”."
+      "explanationVi": "Đáp án phù hợp nhất là “I'm meeting Jo at the library at seven.”.",
+      "optionIpa": [
+        "/aɪm ˈmiːtɪŋ dʒoʊ æt ðə ˈlaɪˌbrɛri æt ˈsɛvən/",
+        "/aɪ mɛt dʒoʊ ˈɛvri ˈiːvnɪŋ təˈmɑːroʊ/",
+        "/aɪ wəz miːt dʒoʊ ˈæftər læst wiːk/",
+        "/aɪ hæv miːt dʒoʊ ˈjɛstərdeɪ/"
+      ],
+      "optionTranslationsVi": [
+        "Tôi sẽ gặp Jo ở thư viện lúc bảy giờ.",
+        "Ngày mai tôi đã gặp Jo mỗi tối. (câu sai)",
+        "Tôi đã gặp Jo sau tuần trước. (câu sai)",
+        "Hôm qua tôi đã gặp Jo. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q106",
@@ -1759,7 +3019,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “Take a break and get some rest tonight.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Take a break and get some rest tonight.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Take a break and get some rest tonight.”.",
+      "optionIpa": [
+        "/æd mɔːr tæsks ænd skɪp ˈdɪnər/",
+        "/teɪk ə breɪk ænd ɡɛt sʌm rɛst təˈnaɪt/",
+        "/steɪ əˈweɪk ənˈtɪl juː fiːl wɜːrs/",
+        "/ɪɡˈnɔːr ˈɛvri saɪn əv ˈtaɪərdnəs/"
+      ],
+      "optionTranslationsVi": [
+        "Thêm việc và bỏ bữa tối.",
+        "Nghỉ giải lao và nghỉ ngơi tối nay.",
+        "Thức cho đến khi bạn cảm thấy tệ hơn.",
+        "Phớt lờ mọi dấu hiệu mệt mỏi."
+      ]
     },
     {
       "questionId": "b1-q107",
@@ -1775,7 +3047,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The best answer is “How often do you travel for work?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “How often do you travel for work?”."
+      "explanationVi": "Đáp án phù hợp nhất là “How often do you travel for work?”.",
+      "optionIpa": [
+        "/haʊ lɔːŋ dɪd juː ˈtrævəl ˈjɛstərdeɪ/",
+        "/haʊ ˈmɛni ˈtrævəl ɑːr juː/",
+        "/haʊ ˈɔːfən duː juː ˈtrævəl fər wɜːrk/",
+        "/wɛn ˈɔːfən ɪz ði ˈɔːfɪs/"
+      ],
+      "optionTranslationsVi": [
+        "Hôm qua bạn đã đi bao lâu?",
+        "Bạn là bao nhiêu chuyến đi? (câu sai)",
+        "Bạn đi công tác bao lâu một lần?",
+        "Văn phòng là khi nào thường xuyên? (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q108",
@@ -1791,7 +3075,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The best answer is “Finish getting ready and leave on time.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Finish getting ready and leave on time.”."
+      "explanationVi": "Đáp án phù hợp nhất là “Finish getting ready and leave on time.”.",
+      "optionIpa": [
+        "/stɑːrt ə lɔːŋ ˌkɑːnvərˈseɪʃən/",
+        "/bɪˈɡɪn ˈkliːnɪŋ ˈɛvri ruːm/",
+        "/ɡoʊ bæk tə sliːp fər ən aʊər/",
+        "/ˈfɪnɪʃ ˈɡɛtɪŋ ˈrɛdi ænd liːv ɑːn taɪm/"
+      ],
+      "optionTranslationsVi": [
+        "Bắt đầu một cuộc trò chuyện dài.",
+        "Bắt đầu dọn dẹp mọi căn phòng.",
+        "Ngủ tiếp một tiếng.",
+        "Chuẩn bị xong và rời đi đúng giờ."
+      ]
     },
     {
       "questionId": "b1-q109",
@@ -1807,7 +3103,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The best answer is “Would you mind washing the dishes tonight?”.",
-      "explanationVi": "Đáp án phù hợp nhất là “Would you mind washing the dishes tonight?”."
+      "explanationVi": "Đáp án phù hợp nhất là “Would you mind washing the dishes tonight?”.",
+      "optionIpa": [
+        "/wʊd juː maɪnd ˈwɑːʃɪŋ ðə ˈdɪʃɪz təˈnaɪt/",
+        "/juː wʊd maɪnd tə wɑːʃt ɪt ˈjɛstərdeɪ/",
+        "/haʊ ˈmɛni ˈdɪʃɪz duː juː maɪnd/",
+        "/aɪ wɑːʃt juː ðə ˈdɪʃɪz təˈmɑːroʊ/"
+      ],
+      "optionTranslationsVi": [
+        "Tối nay bạn có phiền rửa bát không?",
+        "Hôm qua bạn sẽ phiền rửa nó. (câu sai)",
+        "Bạn phiền bao nhiêu cái bát? (câu sai)",
+        "Ngày mai tôi đã rửa bạn những cái bát. (câu sai)"
+      ]
     },
     {
       "questionId": "b1-q110",
@@ -1823,7 +3131,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The best answer is “caught the next available one.”.",
-      "explanationVi": "Đáp án phù hợp nhất là “caught the next available one.”."
+      "explanationVi": "Đáp án phù hợp nhất là “caught the next available one.”.",
+      "optionIpa": [
+        "/kætʃ ðə ˈpriːviəs wʌn təˈmɑːroʊ/",
+        "/kɔːt ðə nɛkst əˈveɪləbəl wʌn/",
+        "/ɑːr kɔːt ɪt ˈɛvri ˈjɛstərdeɪ/",
+        "/wɪl kɔːt ɪt ən aʊər əˈɡoʊ/"
+      ],
+      "optionTranslationsVi": [
+        "bắt chuyến trước đó vào ngày mai. (câu sai)",
+        "đã bắt chuyến khả dụng tiếp theo.",
+        "đang bắt nó mỗi hôm qua. (câu sai)",
+        "sẽ bắt nó một giờ trước. (câu sai)"
+      ]
     }
   ]
 }
