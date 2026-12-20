@@ -1,0 +1,1829 @@
+{
+  "quizSchemaVersion": "1.0.0",
+  "pack": {
+    "packId": "en-cefr-c2-quiz-core",
+    "packVersion": "1.0.0",
+    "title": "English CEFR C2 · Core Quiz",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languageId": "en",
+  "supportLanguageId": "vi",
+  "framework": {
+    "frameworkId": "CEFR",
+    "levelId": "C2",
+    "label": "CEFR · C2"
+  },
+  "categories": [
+    {
+      "id": "greetings",
+      "name": "Greetings & introductions"
+    },
+    {
+      "id": "family",
+      "name": "Family & friends"
+    },
+    {
+      "id": "school",
+      "name": "School & learning"
+    },
+    {
+      "id": "food",
+      "name": "Food & cooking"
+    },
+    {
+      "id": "places",
+      "name": "Places & directions"
+    },
+    {
+      "id": "health",
+      "name": "Health & wellbeing"
+    },
+    {
+      "id": "nature",
+      "name": "Nature & environment"
+    },
+    {
+      "id": "work",
+      "name": "Work & community"
+    },
+    {
+      "id": "technology",
+      "name": "Technology"
+    },
+    {
+      "id": "culture",
+      "name": "Culture & traditions"
+    },
+    {
+      "id": "daily",
+      "name": "Daily life"
+    }
+  ],
+  "quizzes": [
+    {
+      "questionId": "c2-q001",
+      "order": 1,
+      "categoryId": "greetings",
+      "prompt": "A negotiator calls your offer “a promising basis for discussion.” What is warranted?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Respond as though the disagreement were personal rather than substantive.",
+        "They are open to negotiation but have not accepted the terms.",
+        "Treat the remark as a binding commitment despite its explicit qualification.",
+        "Assume the speaker’s intention is obvious and ask for no clarification."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “They are open to negotiation but have not accepted the terms.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “They are open to negotiation but have not accepted the terms.”."
+    },
+    {
+      "questionId": "c2-q002",
+      "order": 2,
+      "categoryId": "greetings",
+      "prompt": "How can you correct a misleading statistic without derailing a formal presentation?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Respond as though the disagreement were personal rather than substantive.",
+        "Treat the remark as a binding commitment despite its explicit qualification.",
+        "Identify the qualification briefly and explain why it changes the interpretation.",
+        "Assume the speaker’s intention is obvious and ask for no clarification."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Identify the qualification briefly and explain why it changes the interpretation.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Identify the qualification briefly and explain why it changes the interpretation.”."
+    },
+    {
+      "questionId": "c2-q003",
+      "order": 3,
+      "categoryId": "greetings",
+      "prompt": "A committee chair interprets silence as agreement. What should you do?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Respond as though the disagreement were personal rather than substantive.",
+        "Treat the remark as a binding commitment despite its explicit qualification.",
+        "Assume the speaker’s intention is obvious and ask for no clarification.",
+        "Check for explicit agreement and invite dissent before recording a decision."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Check for explicit agreement and invite dissent before recording a decision.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Check for explicit agreement and invite dissent before recording a decision.”."
+    },
+    {
+      "questionId": "c2-q004",
+      "order": 4,
+      "categoryId": "greetings",
+      "prompt": "Which wording challenges a premise while preserving professional rapport?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Could we examine whether that premise holds across the cases we are considering?",
+        "Treat the remark as a binding commitment despite its explicit qualification.",
+        "Assume the speaker’s intention is obvious and ask for no clarification.",
+        "Respond as though the disagreement were personal rather than substantive."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Could we examine whether that premise holds across the cases we are considering?”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Could we examine whether that premise holds across the cases we are considering?”."
+    },
+    {
+      "questionId": "c2-q005",
+      "order": 5,
+      "categoryId": "greetings",
+      "prompt": "A speaker says a finding is “suggestive rather than conclusive.” What does that signal?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat the remark as a binding commitment despite its explicit qualification.",
+        "The evidence points in a direction but does not settle the claim.",
+        "Assume the speaker’s intention is obvious and ask for no clarification.",
+        "Respond as though the disagreement were personal rather than substantive."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “The evidence points in a direction but does not settle the claim.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “The evidence points in a direction but does not settle the claim.”."
+    },
+    {
+      "questionId": "c2-q006",
+      "order": 6,
+      "categoryId": "greetings",
+      "prompt": "How should you respond when a colleague’s criticism is valid but publicly awkward?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat the remark as a binding commitment despite its explicit qualification.",
+        "Assume the speaker’s intention is obvious and ask for no clarification.",
+        "Acknowledge the substance, clarify the issue, and discuss detailed revisions afterward.",
+        "Respond as though the disagreement were personal rather than substantive."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Acknowledge the substance, clarify the issue, and discuss detailed revisions afterward.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Acknowledge the substance, clarify the issue, and discuss detailed revisions afterward.”."
+    },
+    {
+      "questionId": "c2-q007",
+      "order": 7,
+      "categoryId": "greetings",
+      "prompt": "Which question best tests an undefined term in a complex argument?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat the remark as a binding commitment despite its explicit qualification.",
+        "Assume the speaker’s intention is obvious and ask for no clarification.",
+        "Respond as though the disagreement were personal rather than substantive.",
+        "What criteria distinguish this concept from the neighbouring terms used here?"
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “What criteria distinguish this concept from the neighbouring terms used here?”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “What criteria distinguish this concept from the neighbouring terms used here?”."
+    },
+    {
+      "questionId": "c2-q008",
+      "order": 8,
+      "categoryId": "greetings",
+      "prompt": "A host’s compliment is ambiguous. How can you avoid overreading it?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Thank them politely without treating the remark as a commitment.",
+        "Assume the speaker’s intention is obvious and ask for no clarification.",
+        "Respond as though the disagreement were personal rather than substantive.",
+        "Treat the remark as a binding commitment despite its explicit qualification."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Thank them politely without treating the remark as a commitment.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Thank them politely without treating the remark as a commitment.”."
+    },
+    {
+      "questionId": "c2-q009",
+      "order": 9,
+      "categoryId": "greetings",
+      "prompt": "Which summary most faithfully represents a debate with partial agreement?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume the speaker’s intention is obvious and ask for no clarification.",
+        "State the common ground, the unresolved premise, and the decision still pending.",
+        "Respond as though the disagreement were personal rather than substantive.",
+        "Treat the remark as a binding commitment despite its explicit qualification."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “State the common ground, the unresolved premise, and the decision still pending.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “State the common ground, the unresolved premise, and the decision still pending.”."
+    },
+    {
+      "questionId": "c2-q010",
+      "order": 10,
+      "categoryId": "greetings",
+      "prompt": "How should you decline an invitation from an important contact when unavailable?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume the speaker’s intention is obvious and ask for no clarification.",
+        "Respond as though the disagreement were personal rather than substantive.",
+        "Express appreciation, state the conflict clearly, and suggest a realistic alternative.",
+        "Treat the remark as a binding commitment despite its explicit qualification."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Express appreciation, state the conflict clearly, and suggest a realistic alternative.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Express appreciation, state the conflict clearly, and suggest a realistic alternative.”."
+    },
+    {
+      "questionId": "c2-q011",
+      "order": 11,
+      "categoryId": "family",
+      "prompt": "A friend asks you to keep a confidence, then describes an immediate safety risk. What is proportionate?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Make support conditional on agreeing with your interpretation.",
+        "Treat unequal circumstances as evidence of unequal affection.",
+        "Confuse reassurance with a guarantee that no difficulty remains.",
+        "Seek suitable help while limiting disclosure to what is necessary."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Seek suitable help while limiting disclosure to what is necessary.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Seek suitable help while limiting disclosure to what is necessary.”."
+    },
+    {
+      "questionId": "c2-q012",
+      "order": 12,
+      "categoryId": "family",
+      "prompt": "Two siblings’ unequal care contributions reflect different capacities. What is a fair basis for discussion?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Compare time, resources, constraints, and the care recipient’s preferences.",
+        "Treat unequal circumstances as evidence of unequal affection.",
+        "Confuse reassurance with a guarantee that no difficulty remains.",
+        "Make support conditional on agreeing with your interpretation."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Compare time, resources, constraints, and the care recipient’s preferences.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Compare time, resources, constraints, and the care recipient’s preferences.”."
+    },
+    {
+      "questionId": "c2-q013",
+      "order": 13,
+      "categoryId": "family",
+      "prompt": "A relative asks for advice but appears to want emotional support. What is the best first move?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat unequal circumstances as evidence of unequal affection.",
+        "Ask whether they want suggestions, practical help, or simply someone to listen.",
+        "Confuse reassurance with a guarantee that no difficulty remains.",
+        "Make support conditional on agreeing with your interpretation."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “Ask whether they want suggestions, practical help, or simply someone to listen.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Ask whether they want suggestions, practical help, or simply someone to listen.”."
+    },
+    {
+      "questionId": "c2-q014",
+      "order": 14,
+      "categoryId": "family",
+      "prompt": "A friend’s confident recollection conflicts with yours. What is epistemically careful?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat unequal circumstances as evidence of unequal affection.",
+        "Confuse reassurance with a guarantee that no difficulty remains.",
+        "Treat both memories as partial and compare details without equating confidence with accuracy.",
+        "Make support conditional on agreeing with your interpretation."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Treat both memories as partial and compare details without equating confidence with accuracy.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Treat both memories as partial and compare details without equating confidence with accuracy.”."
+    },
+    {
+      "questionId": "c2-q015",
+      "order": 15,
+      "categoryId": "family",
+      "prompt": "A family tradition is important to one partner and uncomfortable to another. What helps?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat unequal circumstances as evidence of unequal affection.",
+        "Confuse reassurance with a guarantee that no difficulty remains.",
+        "Make support conditional on agreeing with your interpretation.",
+        "Explore the meanings involved and negotiate a form both can accept."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Explore the meanings involved and negotiate a form both can accept.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Explore the meanings involved and negotiate a form both can accept.”."
+    },
+    {
+      "questionId": "c2-q016",
+      "order": 16,
+      "categoryId": "family",
+      "prompt": "You have repeatedly offered unsolicited advice to an adult child. What should change?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Ask permission before advising and respect their choice if they decline.",
+        "Confuse reassurance with a guarantee that no difficulty remains.",
+        "Make support conditional on agreeing with your interpretation.",
+        "Treat unequal circumstances as evidence of unequal affection."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Ask permission before advising and respect their choice if they decline.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Ask permission before advising and respect their choice if they decline.”."
+    },
+    {
+      "questionId": "c2-q017",
+      "order": 17,
+      "categoryId": "family",
+      "prompt": "A friend’s success triggers envy alongside genuine affection. What is mature?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Confuse reassurance with a guarantee that no difficulty remains.",
+        "Congratulate them sincerely and reflect privately on your own unmet goals.",
+        "Make support conditional on agreeing with your interpretation.",
+        "Treat unequal circumstances as evidence of unequal affection."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “Congratulate them sincerely and reflect privately on your own unmet goals.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Congratulate them sincerely and reflect privately on your own unmet goals.”."
+    },
+    {
+      "questionId": "c2-q018",
+      "order": 18,
+      "categoryId": "family",
+      "prompt": "One relative dominates a family decision because they hold more information. What improves fairness?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Confuse reassurance with a guarantee that no difficulty remains.",
+        "Make support conditional on agreeing with your interpretation.",
+        "Share relevant information and clarify who has authority over each part of the decision.",
+        "Treat unequal circumstances as evidence of unequal affection."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Share relevant information and clarify who has authority over each part of the decision.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Share relevant information and clarify who has authority over each part of the decision.”."
+    },
+    {
+      "questionId": "c2-q019",
+      "order": 19,
+      "categoryId": "family",
+      "prompt": "A friend cancels repeatedly due to burnout. How do you express care and your own limits?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Confuse reassurance with a guarantee that no difficulty remains.",
+        "Make support conditional on agreeing with your interpretation.",
+        "Treat unequal circumstances as evidence of unequal affection.",
+        "Acknowledge their situation and agree on plans that are realistic for both of you."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Acknowledge their situation and agree on plans that are realistic for both of you.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Acknowledge their situation and agree on plans that are realistic for both of you.”."
+    },
+    {
+      "questionId": "c2-q020",
+      "order": 20,
+      "categoryId": "family",
+      "prompt": "You are asked to mediate a conflict where one side refuses to be heard. What should you do?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Explain that mediation requires both accounts and set that condition before proceeding.",
+        "Make support conditional on agreeing with your interpretation.",
+        "Treat unequal circumstances as evidence of unequal affection.",
+        "Confuse reassurance with a guarantee that no difficulty remains."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Explain that mediation requires both accounts and set that condition before proceeding.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Explain that mediation requires both accounts and set that condition before proceeding.”."
+    },
+    {
+      "questionId": "c2-q021",
+      "order": 21,
+      "categoryId": "school",
+      "prompt": "A meta-analysis finds an average benefit but marked variation between settings. What follows?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Dismiss a counterexample solely because it is inconvenient.",
+        "An overall effect may exist, but applicability and size depend on context.",
+        "Treat a methodological check as proof that the conclusion is correct.",
+        "Make the strongest possible claim even when the evidence is qualified."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “An overall effect may exist, but applicability and size depend on context.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “An overall effect may exist, but applicability and size depend on context.”."
+    },
+    {
+      "questionId": "c2-q022",
+      "order": 22,
+      "categoryId": "school",
+      "prompt": "A peer-reviewed paper makes a sweeping causal claim from observational data. What is the key issue?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Dismiss a counterexample solely because it is inconvenient.",
+        "Treat a methodological check as proof that the conclusion is correct.",
+        "Peer review does not remove the need to assess whether the design supports causation.",
+        "Make the strongest possible claim even when the evidence is qualified."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Peer review does not remove the need to assess whether the design supports causation.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Peer review does not remove the need to assess whether the design supports causation.”."
+    },
+    {
+      "questionId": "c2-q023",
+      "order": 23,
+      "categoryId": "school",
+      "prompt": "Your evidence supports a narrower thesis than the one you proposed. What should you revise?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Dismiss a counterexample solely because it is inconvenient.",
+        "Treat a methodological check as proof that the conclusion is correct.",
+        "Make the strongest possible claim even when the evidence is qualified.",
+        "Narrow the thesis so the conclusion matches the evidence presented."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Narrow the thesis so the conclusion matches the evidence presented.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Narrow the thesis so the conclusion matches the evidence presented.”."
+    },
+    {
+      "questionId": "c2-q024",
+      "order": 24,
+      "categoryId": "school",
+      "prompt": "A statistically significant result has a negligible practical effect. What should a reader consider?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Whether the magnitude matters for the decision or population in question.",
+        "Treat a methodological check as proof that the conclusion is correct.",
+        "Make the strongest possible claim even when the evidence is qualified.",
+        "Dismiss a counterexample solely because it is inconvenient."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Whether the magnitude matters for the decision or population in question.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Whether the magnitude matters for the decision or population in question.”."
+    },
+    {
+      "questionId": "c2-q025",
+      "order": 25,
+      "categoryId": "school",
+      "prompt": "A source contradicts your hypothesis but uses a stronger method than your preferred source. What is scholarly?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat a methodological check as proof that the conclusion is correct.",
+        "Examine the methods consistently and revise your claim if the evidence warrants it.",
+        "Make the strongest possible claim even when the evidence is qualified.",
+        "Dismiss a counterexample solely because it is inconvenient."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “Examine the methods consistently and revise your claim if the evidence warrants it.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Examine the methods consistently and revise your claim if the evidence warrants it.”."
+    },
+    {
+      "questionId": "c2-q026",
+      "order": 26,
+      "categoryId": "school",
+      "prompt": "A literature review lists studies without relating them. What is missing?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat a methodological check as proof that the conclusion is correct.",
+        "Make the strongest possible claim even when the evidence is qualified.",
+        "Synthesis that compares methods, findings, tensions, and implications.",
+        "Dismiss a counterexample solely because it is inconvenient."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Synthesis that compares methods, findings, tensions, and implications.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Synthesis that compares methods, findings, tensions, and implications.”."
+    },
+    {
+      "questionId": "c2-q027",
+      "order": 27,
+      "categoryId": "school",
+      "prompt": "An argument presents only two explanations for a complex outcome. What should you test?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat a methodological check as proof that the conclusion is correct.",
+        "Make the strongest possible claim even when the evidence is qualified.",
+        "Dismiss a counterexample solely because it is inconvenient.",
+        "Whether the framing excludes credible alternatives and creates a false dilemma."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Whether the framing excludes credible alternatives and creates a false dilemma.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Whether the framing excludes credible alternatives and creates a false dilemma.”."
+    },
+    {
+      "questionId": "c2-q028",
+      "order": 28,
+      "categoryId": "school",
+      "prompt": "A theory fits most cases but fails in one consequential subgroup. What is the best next step?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Investigate boundary conditions and determine whether the theory needs revision.",
+        "Make the strongest possible claim even when the evidence is qualified.",
+        "Dismiss a counterexample solely because it is inconvenient.",
+        "Treat a methodological check as proof that the conclusion is correct."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Investigate boundary conditions and determine whether the theory needs revision.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Investigate boundary conditions and determine whether the theory needs revision.”."
+    },
+    {
+      "questionId": "c2-q029",
+      "order": 29,
+      "categoryId": "school",
+      "prompt": "Students interpret an exam question differently because of ambiguous wording. What is fair?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Make the strongest possible claim even when the evidence is qualified.",
+        "Review whether multiple readings are defensible and apply consistent grading.",
+        "Dismiss a counterexample solely because it is inconvenient.",
+        "Treat a methodological check as proof that the conclusion is correct."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “Review whether multiple readings are defensible and apply consistent grading.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Review whether multiple readings are defensible and apply consistent grading.”."
+    },
+    {
+      "questionId": "c2-q030",
+      "order": 30,
+      "categoryId": "school",
+      "prompt": "How should you prepare for an exam testing transfer rather than recall?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Make the strongest possible claim even when the evidence is qualified.",
+        "Dismiss a counterexample solely because it is inconvenient.",
+        "Practise unfamiliar problems and justify how principles apply to each case.",
+        "Treat a methodological check as proof that the conclusion is correct."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Practise unfamiliar problems and justify how principles apply to each case.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Practise unfamiliar problems and justify how principles apply to each case.”."
+    },
+    {
+      "questionId": "c2-q031",
+      "order": 31,
+      "categoryId": "food",
+      "prompt": "A nutrition headline attributes a whole-diet outcome to one isolated ingredient. What is the flaw?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat a narrow test as a universal estimate of preference.",
+        "Assume a label settles a question that needs verification.",
+        "Infer causation from an association alone.",
+        "The claim extends beyond the intervention actually tested."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “The claim extends beyond the intervention actually tested.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “The claim extends beyond the intervention actually tested.”."
+    },
+    {
+      "questionId": "c2-q032",
+      "order": 32,
+      "categoryId": "food",
+      "prompt": "A tasting panel is small and culturally homogeneous. How should its preference be used?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat it as preliminary feedback and test with a broader group.",
+        "Assume a label settles a question that needs verification.",
+        "Infer causation from an association alone.",
+        "Treat a narrow test as a universal estimate of preference."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Treat it as preliminary feedback and test with a broader group.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Treat it as preliminary feedback and test with a broader group.”."
+    },
+    {
+      "questionId": "c2-q033",
+      "order": 33,
+      "categoryId": "food",
+      "prompt": "A substitute ingredient differs in moisture and acidity. What must be reconsidered?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume a label settles a question that needs verification.",
+        "The recipe’s balance, texture, and cooking behaviour as well as flavour.",
+        "Infer causation from an association alone.",
+        "Treat a narrow test as a universal estimate of preference."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “The recipe’s balance, texture, and cooking behaviour as well as flavour.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “The recipe’s balance, texture, and cooking behaviour as well as flavour.”."
+    },
+    {
+      "questionId": "c2-q034",
+      "order": 34,
+      "categoryId": "food",
+      "prompt": "A supplier calls produce ethical but offers no traceability. What should you request?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume a label settles a question that needs verification.",
+        "Infer causation from an association alone.",
+        "Defined standards, supply-chain evidence, and independent verification.",
+        "Treat a narrow test as a universal estimate of preference."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Defined standards, supply-chain evidence, and independent verification.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Defined standards, supply-chain evidence, and independent verification.”."
+    },
+    {
+      "questionId": "c2-q035",
+      "order": 35,
+      "categoryId": "food",
+      "prompt": "A dish is nutritionally balanced but unfamiliar to the community it serves. What is constructive?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume a label settles a question that needs verification.",
+        "Infer causation from an association alone.",
+        "Treat a narrow test as a universal estimate of preference.",
+        "Co-design acceptable options while retaining the nutritional objectives."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Co-design acceptable options while retaining the nutritional objectives.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Co-design acceptable options while retaining the nutritional objectives.”."
+    },
+    {
+      "questionId": "c2-q036",
+      "order": 36,
+      "categoryId": "food",
+      "prompt": "A food audit finds safe practice but inconsistent records. What risk remains?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "The business may be unable to demonstrate control or detect recurring deviations.",
+        "Infer causation from an association alone.",
+        "Treat a narrow test as a universal estimate of preference.",
+        "Assume a label settles a question that needs verification."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “The business may be unable to demonstrate control or detect recurring deviations.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “The business may be unable to demonstrate control or detect recurring deviations.”."
+    },
+    {
+      "questionId": "c2-q037",
+      "order": 37,
+      "categoryId": "food",
+      "prompt": "A restaurant calls a dish gluten-free despite shared equipment. What must be established?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Infer causation from an association alone.",
+        "Whether cross-contact is controlled and the claim meets the relevant requirements.",
+        "Treat a narrow test as a universal estimate of preference.",
+        "Assume a label settles a question that needs verification."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “Whether cross-contact is controlled and the claim meets the relevant requirements.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Whether cross-contact is controlled and the claim meets the relevant requirements.”."
+    },
+    {
+      "questionId": "c2-q038",
+      "order": 38,
+      "categoryId": "food",
+      "prompt": "A signature dish succeeds in one branch and fails in another. What should be investigated?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Infer causation from an association alone.",
+        "Treat a narrow test as a universal estimate of preference.",
+        "Differences in ingredients, equipment, staff technique, and customer expectations.",
+        "Assume a label settles a question that needs verification."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Differences in ingredients, equipment, staff technique, and customer expectations.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Differences in ingredients, equipment, staff technique, and customer expectations.”."
+    },
+    {
+      "questionId": "c2-q039",
+      "order": 39,
+      "categoryId": "food",
+      "prompt": "A critic calls one version of a regional dish authentic. What qualification is needed?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Infer causation from an association alone.",
+        "Treat a narrow test as a universal estimate of preference.",
+        "Assume a label settles a question that needs verification.",
+        "Authenticity may vary within a tradition and should be attributed to a perspective."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Authenticity may vary within a tradition and should be attributed to a perspective.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Authenticity may vary within a tradition and should be attributed to a perspective.”."
+    },
+    {
+      "questionId": "c2-q040",
+      "order": 40,
+      "categoryId": "food",
+      "prompt": "A guest calls a dish “interesting” but leaves most of it. What is safe to infer?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "The comment is ambiguous; ask gently rather than treating it as definite praise or criticism.",
+        "Treat a narrow test as a universal estimate of preference.",
+        "Assume a label settles a question that needs verification.",
+        "Infer causation from an association alone."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “The comment is ambiguous; ask gently rather than treating it as definite praise or criticism.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “The comment is ambiguous; ask gently rather than treating it as definite praise or criticism.”."
+    },
+    {
+      "questionId": "c2-q041",
+      "order": 41,
+      "categoryId": "places",
+      "prompt": "A transit plan improves average travel time but reduces access in one district. What is the policy concern?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Count benefits while leaving displaced costs unmeasured.",
+        "Aggregate efficiency may conceal unequal distribution of benefits and burdens.",
+        "Treat a citywide average as sufficient evidence about every district.",
+        "Assume a label remains accurate as conditions change."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “Aggregate efficiency may conceal unequal distribution of benefits and burdens.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Aggregate efficiency may conceal unequal distribution of benefits and burdens.”."
+    },
+    {
+      "questionId": "c2-q042",
+      "order": 42,
+      "categoryId": "places",
+      "prompt": "A route is labelled accessible, but one lift’s status is unknown. What should a traveller do?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Count benefits while leaving displaced costs unmeasured.",
+        "Treat a citywide average as sufficient evidence about every district.",
+        "Verify the full route and identify a step-free alternative before travelling.",
+        "Assume a label remains accurate as conditions change."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Verify the full route and identify a step-free alternative before travelling.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Verify the full route and identify a step-free alternative before travelling.”."
+    },
+    {
+      "questionId": "c2-q043",
+      "order": 43,
+      "categoryId": "places",
+      "prompt": "A historic site gains visitors while conservation and residents face pressure. What should be assessed?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Count benefits while leaving displaced costs unmeasured.",
+        "Treat a citywide average as sufficient evidence about every district.",
+        "Assume a label remains accurate as conditions change.",
+        "Visitor capacity, conservation needs, local livelihoods, and community authority."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Visitor capacity, conservation needs, local livelihoods, and community authority.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Visitor capacity, conservation needs, local livelihoods, and community authority.”."
+    },
+    {
+      "questionId": "c2-q044",
+      "order": 44,
+      "categoryId": "places",
+      "prompt": "A precise arrival time is shown during rapidly changing traffic. How should it be read?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "As an estimate conditional on current assumptions, not a guarantee.",
+        "Treat a citywide average as sufficient evidence about every district.",
+        "Assume a label remains accurate as conditions change.",
+        "Count benefits while leaving displaced costs unmeasured."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “As an estimate conditional on current assumptions, not a guarantee.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “As an estimate conditional on current assumptions, not a guarantee.”."
+    },
+    {
+      "questionId": "c2-q045",
+      "order": 45,
+      "categoryId": "places",
+      "prompt": "Tourism revenue increases while residents report declining quality of life. What analysis is needed?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat a citywide average as sufficient evidence about every district.",
+        "Who receives the revenue, who bears the costs, and how effects change over time.",
+        "Assume a label remains accurate as conditions change.",
+        "Count benefits while leaving displaced costs unmeasured."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “Who receives the revenue, who bears the costs, and how effects change over time.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Who receives the revenue, who bears the costs, and how effects change over time.”."
+    },
+    {
+      "questionId": "c2-q046",
+      "order": 46,
+      "categoryId": "places",
+      "prompt": "A station is physically accessible but has poor audio and visual announcements. What is missing?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat a citywide average as sufficient evidence about every district.",
+        "Assume a label remains accurate as conditions change.",
+        "Accessibility includes reliable information access as well as physical entry.",
+        "Count benefits while leaving displaced costs unmeasured."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Accessibility includes reliable information access as well as physical entry.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Accessibility includes reliable information access as well as physical entry.”."
+    },
+    {
+      "questionId": "c2-q047",
+      "order": 47,
+      "categoryId": "places",
+      "prompt": "A new pedestrian zone moves traffic into adjacent streets. What should evaluation include?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat a citywide average as sufficient evidence about every district.",
+        "Assume a label remains accurate as conditions change.",
+        "Count benefits while leaving displaced costs unmeasured.",
+        "Network-wide effects on safety, access, emissions, and distribution."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Network-wide effects on safety, access, emissions, and distribution.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Network-wide effects on safety, access, emissions, and distribution.”."
+    },
+    {
+      "questionId": "c2-q048",
+      "order": 48,
+      "categoryId": "places",
+      "prompt": "A map is accurate in normal conditions but omits flood closures. What is essential?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Timely updates and verified alternatives for changing conditions.",
+        "Assume a label remains accurate as conditions change.",
+        "Count benefits while leaving displaced costs unmeasured.",
+        "Treat a citywide average as sufficient evidence about every district."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Timely updates and verified alternatives for changing conditions.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Timely updates and verified alternatives for changing conditions.”."
+    },
+    {
+      "questionId": "c2-q049",
+      "order": 49,
+      "categoryId": "places",
+      "prompt": "A neighbourhood consultation had low opposition but was difficult to attend. What can be concluded?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume a label remains accurate as conditions change.",
+        "Low opposition may reflect access barriers rather than broad consent.",
+        "Count benefits while leaving displaced costs unmeasured.",
+        "Treat a citywide average as sufficient evidence about every district."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “Low opposition may reflect access barriers rather than broad consent.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Low opposition may reflect access barriers rather than broad consent.”."
+    },
+    {
+      "questionId": "c2-q050",
+      "order": 50,
+      "categoryId": "places",
+      "prompt": "Two planning options shift risk between communities. What comparison is defensible?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume a label remains accurate as conditions change.",
+        "Count benefits while leaving displaced costs unmeasured.",
+        "Compare who benefits, who bears residual risk, and whether harm is reduced or displaced.",
+        "Treat a citywide average as sufficient evidence about every district."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Compare who benefits, who bears residual risk, and whether harm is reduced or displaced.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Compare who benefits, who bears residual risk, and whether harm is reduced or displaced.”."
+    },
+    {
+      "questionId": "c2-q051",
+      "order": 51,
+      "categoryId": "health",
+      "prompt": "A screening programme finds more cases but has not demonstrated better outcomes. What distinction matters?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat an intermediate measure as proof of the final outcome.",
+        "Confuse association with a demonstrated causal effect.",
+        "Assume a result generalizes beyond the population studied.",
+        "Detection rates are not evidence by themselves of reduced illness or mortality."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Detection rates are not evidence by themselves of reduced illness or mortality.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Detection rates are not evidence by themselves of reduced illness or mortality.”."
+    },
+    {
+      "questionId": "c2-q052",
+      "order": 52,
+      "categoryId": "health",
+      "prompt": "A study reports relative risk reduction without baseline risk. What is needed?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Absolute risks and the time frame to understand the practical size of the change.",
+        "Confuse association with a demonstrated causal effect.",
+        "Assume a result generalizes beyond the population studied.",
+        "Treat an intermediate measure as proof of the final outcome."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Absolute risks and the time frame to understand the practical size of the change.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Absolute risks and the time frame to understand the practical size of the change.”."
+    },
+    {
+      "questionId": "c2-q053",
+      "order": 53,
+      "categoryId": "health",
+      "prompt": "A patient declines an intervention after understanding the risks. What principle is central?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Confuse association with a demonstrated causal effect.",
+        "Respect informed autonomy while ensuring questions and safety needs are addressed.",
+        "Assume a result generalizes beyond the population studied.",
+        "Treat an intermediate measure as proof of the final outcome."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “Respect informed autonomy while ensuring questions and safety needs are addressed.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Respect informed autonomy while ensuring questions and safety needs are addressed.”."
+    },
+    {
+      "questionId": "c2-q054",
+      "order": 54,
+      "categoryId": "health",
+      "prompt": "A wellbeing programme improves among volunteers only. What limitation matters?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Confuse association with a demonstrated causal effect.",
+        "Assume a result generalizes beyond the population studied.",
+        "Selection effects may mean the result does not generalize to all staff.",
+        "Treat an intermediate measure as proof of the final outcome."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Selection effects may mean the result does not generalize to all staff.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Selection effects may mean the result does not generalize to all staff.”."
+    },
+    {
+      "questionId": "c2-q055",
+      "order": 55,
+      "categoryId": "health",
+      "prompt": "A friend asks you to diagnose persistent symptoms. What is responsible?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Confuse association with a demonstrated causal effect.",
+        "Assume a result generalizes beyond the population studied.",
+        "Treat an intermediate measure as proof of the final outcome.",
+        "Listen supportively and encourage assessment by a qualified clinician."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Listen supportively and encourage assessment by a qualified clinician.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Listen supportively and encourage assessment by a qualified clinician.”."
+    },
+    {
+      "questionId": "c2-q056",
+      "order": 56,
+      "categoryId": "health",
+      "prompt": "A public campaign improves compliance but stigmatizes a group. How should it be judged?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assess effectiveness alongside harms, trust, equity, and unintended consequences.",
+        "Assume a result generalizes beyond the population studied.",
+        "Treat an intermediate measure as proof of the final outcome.",
+        "Confuse association with a demonstrated causal effect."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Assess effectiveness alongside harms, trust, equity, and unintended consequences.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Assess effectiveness alongside harms, trust, equity, and unintended consequences.”."
+    },
+    {
+      "questionId": "c2-q057",
+      "order": 57,
+      "categoryId": "health",
+      "prompt": "A guideline was developed from a population unlike the patient. What should be considered?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume a result generalizes beyond the population studied.",
+        "Applicability, contextual differences, and the need for individualized clinical judgment.",
+        "Treat an intermediate measure as proof of the final outcome.",
+        "Confuse association with a demonstrated causal effect."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “Applicability, contextual differences, and the need for individualized clinical judgment.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Applicability, contextual differences, and the need for individualized clinical judgment.”."
+    },
+    {
+      "questionId": "c2-q058",
+      "order": 58,
+      "categoryId": "health",
+      "prompt": "A workplace measures stress only through productivity. What is missing?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume a result generalizes beyond the population studied.",
+        "Treat an intermediate measure as proof of the final outcome.",
+        "Confidential feedback and indicators of health, workload, and recovery.",
+        "Confuse association with a demonstrated causal effect."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Confidential feedback and indicators of health, workload, and recovery.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Confidential feedback and indicators of health, workload, and recovery.”."
+    },
+    {
+      "questionId": "c2-q059",
+      "order": 59,
+      "categoryId": "health",
+      "prompt": "A claim has a plausible biological mechanism but little human evidence. How should it be described?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume a result generalizes beyond the population studied.",
+        "Treat an intermediate measure as proof of the final outcome.",
+        "Confuse association with a demonstrated causal effect.",
+        "As plausible but not established as an effective health outcome."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “As plausible but not established as an effective health outcome.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “As plausible but not established as an effective health outcome.”."
+    },
+    {
+      "questionId": "c2-q060",
+      "order": 60,
+      "categoryId": "health",
+      "prompt": "A health intervention has benefits and burdens distributed unevenly. What is a careful evaluation?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Examine outcomes and risks across affected groups, not only the overall average.",
+        "Treat an intermediate measure as proof of the final outcome.",
+        "Confuse association with a demonstrated causal effect.",
+        "Assume a result generalizes beyond the population studied."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Examine outcomes and risks across affected groups, not only the overall average.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Examine outcomes and risks across affected groups, not only the overall average.”."
+    },
+    {
+      "questionId": "c2-q061",
+      "order": 61,
+      "categoryId": "nature",
+      "prompt": "A carbon offset reports funded projects but not additionality. What is uncertain?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume one exceptional example establishes typical performance.",
+        "Whether the claimed reductions would have occurred without the funding.",
+        "Optimize a visible metric while leaving the real objective undefined.",
+        "Treat participation as consent without checking access."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “Whether the claimed reductions would have occurred without the funding.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Whether the claimed reductions would have occurred without the funding.”."
+    },
+    {
+      "questionId": "c2-q062",
+      "order": 62,
+      "categoryId": "nature",
+      "prompt": "A biodiversity index rises while a locally rare species declines. What can be inferred?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume one exceptional example establishes typical performance.",
+        "Optimize a visible metric while leaving the real objective undefined.",
+        "A composite index can mask important species-specific losses.",
+        "Treat participation as consent without checking access."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “A composite index can mask important species-specific losses.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “A composite index can mask important species-specific losses.”."
+    },
+    {
+      "questionId": "c2-q063",
+      "order": 63,
+      "categoryId": "nature",
+      "prompt": "Emissions per product fall while total production doubles. What should be reported?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume one exceptional example establishes typical performance.",
+        "Optimize a visible metric while leaving the real objective undefined.",
+        "Treat participation as consent without checking access.",
+        "Both intensity and absolute emissions, with clear system boundaries."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Both intensity and absolute emissions, with clear system boundaries.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Both intensity and absolute emissions, with clear system boundaries.”."
+    },
+    {
+      "questionId": "c2-q064",
+      "order": 64,
+      "categoryId": "nature",
+      "prompt": "Two adaptation plans protect different groups but transfer risk downstream. What is central?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Who benefits, who bears residual risk, and whether harm has merely shifted.",
+        "Optimize a visible metric while leaving the real objective undefined.",
+        "Treat participation as consent without checking access.",
+        "Assume one exceptional example establishes typical performance."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Who benefits, who bears residual risk, and whether harm has merely shifted.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Who benefits, who bears residual risk, and whether harm has merely shifted.”."
+    },
+    {
+      "questionId": "c2-q065",
+      "order": 65,
+      "categoryId": "nature",
+      "prompt": "A restoration project succeeds in one habitat but fails in another. What lesson is warranted?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Optimize a visible metric while leaving the real objective undefined.",
+        "Local ecological context matters; mechanisms and limits should be assessed before replication.",
+        "Treat participation as consent without checking access.",
+        "Assume one exceptional example establishes typical performance."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “Local ecological context matters; mechanisms and limits should be assessed before replication.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Local ecological context matters; mechanisms and limits should be assessed before replication.”."
+    },
+    {
+      "questionId": "c2-q066",
+      "order": 66,
+      "categoryId": "nature",
+      "prompt": "A recycling programme collects material but recovers little into new products. What distinction matters?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Optimize a visible metric while leaving the real objective undefined.",
+        "Treat participation as consent without checking access.",
+        "Collection is not equivalent to successful processing and recovery.",
+        "Assume one exceptional example establishes typical performance."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Collection is not equivalent to successful processing and recovery.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Collection is not equivalent to successful processing and recovery.”."
+    },
+    {
+      "questionId": "c2-q067",
+      "order": 67,
+      "categoryId": "nature",
+      "prompt": "A renewable project has broad climate benefits and significant local impacts. How should it be reviewed?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Optimize a visible metric while leaving the real objective undefined.",
+        "Treat participation as consent without checking access.",
+        "Assume one exceptional example establishes typical performance.",
+        "Compare siting alternatives, cumulative effects, and mitigation with affected communities."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Compare siting alternatives, cumulative effects, and mitigation with affected communities.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Compare siting alternatives, cumulative effects, and mitigation with affected communities.”."
+    },
+    {
+      "questionId": "c2-q068",
+      "order": 68,
+      "categoryId": "nature",
+      "prompt": "A drought model gives one scenario as the expected future. What should planners request?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Plausible ranges and decisions that remain robust across scenarios.",
+        "Treat participation as consent without checking access.",
+        "Assume one exceptional example establishes typical performance.",
+        "Optimize a visible metric while leaving the real objective undefined."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Plausible ranges and decisions that remain robust across scenarios.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Plausible ranges and decisions that remain robust across scenarios.”."
+    },
+    {
+      "questionId": "c2-q069",
+      "order": 69,
+      "categoryId": "nature",
+      "prompt": "A product is called plastic-free while plastic is used in distribution. What is the issue?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat participation as consent without checking access.",
+        "The claim’s boundary is narrow and should be stated explicitly.",
+        "Assume one exceptional example establishes typical performance.",
+        "Optimize a visible metric while leaving the real objective undefined."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “The claim’s boundary is narrow and should be stated explicitly.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “The claim’s boundary is narrow and should be stated explicitly.”."
+    },
+    {
+      "questionId": "c2-q070",
+      "order": 70,
+      "categoryId": "nature",
+      "prompt": "A planting project meets targets but seedling survival is low after two years. What should be measured?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat participation as consent without checking access.",
+        "Assume one exceptional example establishes typical performance.",
+        "Long-term survival and ecological function rather than initial activity alone.",
+        "Optimize a visible metric while leaving the real objective undefined."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Long-term survival and ecological function rather than initial activity alone.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Long-term survival and ecological function rather than initial activity alone.”."
+    },
+    {
+      "questionId": "c2-q071",
+      "order": 71,
+      "categoryId": "work",
+      "prompt": "A pilot meets its chosen targets, but users report hidden burdens. What should the review do?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat a single aggregate measure as a complete account of differential risk.",
+        "Assume a generated explanation is faithful without testing it.",
+        "Confuse data volume with representative coverage.",
+        "Revisit the metrics and include user experience before recommending scale-up."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Revisit the metrics and include user experience before recommending scale-up.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Revisit the metrics and include user experience before recommending scale-up.”."
+    },
+    {
+      "questionId": "c2-q072",
+      "order": 72,
+      "categoryId": "work",
+      "prompt": "A board requests a one-line recommendation amid uncertainty. What is most useful?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Recommend a course, name the pivotal uncertainty, and specify a review trigger.",
+        "Assume a generated explanation is faithful without testing it.",
+        "Confuse data volume with representative coverage.",
+        "Treat a single aggregate measure as a complete account of differential risk."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Recommend a course, name the pivotal uncertainty, and specify a review trigger.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Recommend a course, name the pivotal uncertainty, and specify a review trigger.”."
+    },
+    {
+      "questionId": "c2-q073",
+      "order": 73,
+      "categoryId": "work",
+      "prompt": "A bonus scheme rewards volume while quality declines. What is the likely system issue?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume a generated explanation is faithful without testing it.",
+        "The incentive may optimize a proxy at the expense of the actual objective.",
+        "Confuse data volume with representative coverage.",
+        "Treat a single aggregate measure as a complete account of differential risk."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “The incentive may optimize a proxy at the expense of the actual objective.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “The incentive may optimize a proxy at the expense of the actual objective.”."
+    },
+    {
+      "questionId": "c2-q074",
+      "order": 74,
+      "categoryId": "work",
+      "prompt": "A project analysis is commissioned by its main advocate. How should a board proceed?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume a generated explanation is faithful without testing it.",
+        "Confuse data volume with representative coverage.",
+        "Review assumptions, disclose interests, and seek independent scrutiny where warranted.",
+        "Treat a single aggregate measure as a complete account of differential risk."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Review assumptions, disclose interests, and seek independent scrutiny where warranted.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Review assumptions, disclose interests, and seek independent scrutiny where warranted.”."
+    },
+    {
+      "questionId": "c2-q075",
+      "order": 75,
+      "categoryId": "work",
+      "prompt": "A consultation excludes residents who cannot attend daytime meetings. What does low opposition mean?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume a generated explanation is faithful without testing it.",
+        "Confuse data volume with representative coverage.",
+        "Treat a single aggregate measure as a complete account of differential risk.",
+        "It cannot be treated as consent without considering access barriers."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “It cannot be treated as consent without considering access barriers.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “It cannot be treated as consent without considering access barriers.”."
+    },
+    {
+      "questionId": "c2-q076",
+      "order": 76,
+      "categoryId": "work",
+      "prompt": "A team misses deadlines despite accurate estimates. What should be examined?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Handoffs, approvals, capacity constraints, and external dependencies.",
+        "Confuse data volume with representative coverage.",
+        "Treat a single aggregate measure as a complete account of differential risk.",
+        "Assume a generated explanation is faithful without testing it."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Handoffs, approvals, capacity constraints, and external dependencies.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Handoffs, approvals, capacity constraints, and external dependencies.”."
+    },
+    {
+      "questionId": "c2-q077",
+      "order": 77,
+      "categoryId": "work",
+      "prompt": "A vendor is inexpensive but offers weak remedies for failure. What should procurement assess?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Confuse data volume with representative coverage.",
+        "Risk-adjusted total cost, service obligations, remedies, and exit options.",
+        "Treat a single aggregate measure as a complete account of differential risk.",
+        "Assume a generated explanation is faithful without testing it."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “Risk-adjusted total cost, service obligations, remedies, and exit options.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Risk-adjusted total cost, service obligations, remedies, and exit options.”."
+    },
+    {
+      "questionId": "c2-q078",
+      "order": 78,
+      "categoryId": "work",
+      "prompt": "A success story is based on one exceptional case. How should it be presented?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Confuse data volume with representative coverage.",
+        "Treat a single aggregate measure as a complete account of differential risk.",
+        "As illustrative, separate from evidence about typical outcomes.",
+        "Assume a generated explanation is faithful without testing it."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “As illustrative, separate from evidence about typical outcomes.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “As illustrative, separate from evidence about typical outcomes.”."
+    },
+    {
+      "questionId": "c2-q079",
+      "order": 79,
+      "categoryId": "work",
+      "prompt": "A project’s costs are immediate and benefits delayed. What should the business case show?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Confuse data volume with representative coverage.",
+        "Treat a single aggregate measure as a complete account of differential risk.",
+        "Assume a generated explanation is faithful without testing it.",
+        "Timing, uncertainty, discounting assumptions, and interim risks transparently."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Timing, uncertainty, discounting assumptions, and interim risks transparently.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Timing, uncertainty, discounting assumptions, and interim risks transparently.”."
+    },
+    {
+      "questionId": "c2-q080",
+      "order": 80,
+      "categoryId": "work",
+      "prompt": "Two departments dispute responsibility for a recurring failure. What is a useful intervention?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Map the process end to end and assign ownership at each handoff.",
+        "Treat a single aggregate measure as a complete account of differential risk.",
+        "Assume a generated explanation is faithful without testing it.",
+        "Confuse data volume with representative coverage."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Map the process end to end and assign ownership at each handoff.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Map the process end to end and assign ownership at each handoff.”."
+    },
+    {
+      "questionId": "c2-q081",
+      "order": 81,
+      "categoryId": "technology",
+      "prompt": "An algorithm has high average accuracy but error costs differ across groups. What should be reported?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Erase disagreement to create a falsely unified account.",
+        "Group-specific error rates and consequences, not only the aggregate score.",
+        "Assume a single authority can define a varied practice for everyone.",
+        "Treat translation as word substitution without pragmatic meaning."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “Group-specific error rates and consequences, not only the aggregate score.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Group-specific error rates and consequences, not only the aggregate score.”."
+    },
+    {
+      "questionId": "c2-q082",
+      "order": 82,
+      "categoryId": "technology",
+      "prompt": "A proxy correlates with a sensitive attribute although that attribute is omitted. What remains possible?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Erase disagreement to create a falsely unified account.",
+        "Assume a single authority can define a varied practice for everyone.",
+        "The proxy may reproduce disparate effects despite the omission.",
+        "Treat translation as word substitution without pragmatic meaning."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “The proxy may reproduce disparate effects despite the omission.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “The proxy may reproduce disparate effects despite the omission.”."
+    },
+    {
+      "questionId": "c2-q083",
+      "order": 83,
+      "categoryId": "technology",
+      "prompt": "A vendor calls generated rationales explainable. What should an auditor test?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Erase disagreement to create a falsely unified account.",
+        "Assume a single authority can define a varied practice for everyone.",
+        "Treat translation as word substitution without pragmatic meaning.",
+        "Whether explanations are faithful to the decision process and useful to affected users."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Whether explanations are faithful to the decision process and useful to affected users.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Whether explanations are faithful to the decision process and useful to affected users.”."
+    },
+    {
+      "questionId": "c2-q084",
+      "order": 84,
+      "categoryId": "technology",
+      "prompt": "A security flaw must be disclosed before all customers can patch. What trade-off matters?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Warning and remediation support versus enabling exploitation prematurely.",
+        "Assume a single authority can define a varied practice for everyone.",
+        "Treat translation as word substitution without pragmatic meaning.",
+        "Erase disagreement to create a falsely unified account."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Warning and remediation support versus enabling exploitation prematurely.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Warning and remediation support versus enabling exploitation prematurely.”."
+    },
+    {
+      "questionId": "c2-q085",
+      "order": 85,
+      "categoryId": "technology",
+      "prompt": "A model was validated on clean data but receives noisy changing inputs. What is needed?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume a single authority can define a varied practice for everyone.",
+        "Monitor distribution shift and deployment performance with fallback procedures.",
+        "Treat translation as word substitution without pragmatic meaning.",
+        "Erase disagreement to create a falsely unified account."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “Monitor distribution shift and deployment performance with fallback procedures.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Monitor distribution shift and deployment performance with fallback procedures.”."
+    },
+    {
+      "questionId": "c2-q086",
+      "order": 86,
+      "categoryId": "technology",
+      "prompt": "An app requests broad permissions for features not yet built. What principle applies?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume a single authority can define a varied practice for everyone.",
+        "Treat translation as word substitution without pragmatic meaning.",
+        "Least privilege and purpose limitation: request access when the feature needs it.",
+        "Erase disagreement to create a falsely unified account."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Least privilege and purpose limitation: request access when the feature needs it.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Least privilege and purpose limitation: request access when the feature needs it.”."
+    },
+    {
+      "questionId": "c2-q087",
+      "order": 87,
+      "categoryId": "technology",
+      "prompt": "Automation affects access to an essential service. What safeguards are important?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume a single authority can define a varied practice for everyone.",
+        "Treat translation as word substitution without pragmatic meaning.",
+        "Erase disagreement to create a falsely unified account.",
+        "Meaningful review, clear reasons, correction paths, and accountable oversight."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Meaningful review, clear reasons, correction paths, and accountable oversight.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Meaningful review, clear reasons, correction paths, and accountable oversight.”."
+    },
+    {
+      "questionId": "c2-q088",
+      "order": 88,
+      "categoryId": "technology",
+      "prompt": "A patch adds a dependency with unknown maintenance. What should deployment include?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Dependency review, testing, monitoring, and a rollback plan.",
+        "Treat translation as word substitution without pragmatic meaning.",
+        "Erase disagreement to create a falsely unified account.",
+        "Assume a single authority can define a varied practice for everyone."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Dependency review, testing, monitoring, and a rollback plan.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Dependency review, testing, monitoring, and a rollback plan.”."
+    },
+    {
+      "questionId": "c2-q089",
+      "order": 89,
+      "categoryId": "technology",
+      "prompt": "A dataset is large but excludes a small affected group. What is the problem?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat translation as word substitution without pragmatic meaning.",
+        "Volume does not compensate for missing representation relevant to impact.",
+        "Erase disagreement to create a falsely unified account.",
+        "Assume a single authority can define a varied practice for everyone."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “Volume does not compensate for missing representation relevant to impact.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Volume does not compensate for missing representation relevant to impact.”."
+    },
+    {
+      "questionId": "c2-q090",
+      "order": 90,
+      "categoryId": "technology",
+      "prompt": "A benchmark rewards speed while answer quality declines. What should the team change?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat translation as word substitution without pragmatic meaning.",
+        "Erase disagreement to create a falsely unified account.",
+        "Balance evaluation across accuracy, harms, and the task’s intended outcomes.",
+        "Assume a single authority can define a varied practice for everyone."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Balance evaluation across accuracy, harms, and the task’s intended outcomes.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Balance evaluation across accuracy, harms, and the task’s intended outcomes.”."
+    },
+    {
+      "questionId": "c2-q091",
+      "order": 91,
+      "categoryId": "culture",
+      "prompt": "A museum calls one version of a ritual authentic. What should a curator ask?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Treat immediate salience as a reliable measure of priority.",
+        "Assume a balanced total shows how burdens are distributed.",
+        "Design for an ideal week while ignoring repeated disruptions.",
+        "Who defines authenticity and how participants describe variation and authority."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Who defines authenticity and how participants describe variation and authority.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Who defines authenticity and how participants describe variation and authority.”."
+    },
+    {
+      "questionId": "c2-q092",
+      "order": 92,
+      "categoryId": "culture",
+      "prompt": "A translation preserves a proverb’s words but reverses its pragmatic force. What should an editor prioritize?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "The intended effect, explaining the image when no direct equivalent works.",
+        "Assume a balanced total shows how burdens are distributed.",
+        "Design for an ideal week while ignoring repeated disruptions.",
+        "Treat immediate salience as a reliable measure of priority."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “The intended effect, explaining the image when no direct equivalent works.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “The intended effect, explaining the image when no direct equivalent works.”."
+    },
+    {
+      "questionId": "c2-q093",
+      "order": 93,
+      "categoryId": "culture",
+      "prompt": "A festival is marketed as timeless although its current form emerged recently. What is at stake?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume a balanced total shows how burdens are distributed.",
+        "The marketing may erase change and present a developing tradition as fixed history.",
+        "Design for an ideal week while ignoring repeated disruptions.",
+        "Treat immediate salience as a reliable measure of priority."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “The marketing may erase change and present a developing tradition as fixed history.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “The marketing may erase change and present a developing tradition as fixed history.”."
+    },
+    {
+      "questionId": "c2-q094",
+      "order": 94,
+      "categoryId": "culture",
+      "prompt": "A community representative disputes an institution’s interpretation. What should it do?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume a balanced total shows how burdens are distributed.",
+        "Design for an ideal week while ignoring repeated disruptions.",
+        "Make the disagreement visible and revisit who has interpretive authority.",
+        "Treat immediate salience as a reliable measure of priority."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Make the disagreement visible and revisit who has interpretive authority.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Make the disagreement visible and revisit who has interpretive authority.”."
+    },
+    {
+      "questionId": "c2-q095",
+      "order": 95,
+      "categoryId": "culture",
+      "prompt": "Insiders and outsiders criticize the same practice for different reasons. What is careful analysis?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume a balanced total shows how burdens are distributed.",
+        "Design for an ideal week while ignoring repeated disruptions.",
+        "Treat immediate salience as a reliable measure of priority.",
+        "Distinguish the arguments, relationships, and stakes rather than merging them."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Distinguish the arguments, relationships, and stakes rather than merging them.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Distinguish the arguments, relationships, and stakes rather than merging them.”."
+    },
+    {
+      "questionId": "c2-q096",
+      "order": 96,
+      "categoryId": "culture",
+      "prompt": "A company uses a ceremonial design without consulting its source community. What is central?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Whether use is authorized, contextualized, and fairly recognized or shared.",
+        "Design for an ideal week while ignoring repeated disruptions.",
+        "Treat immediate salience as a reliable measure of priority.",
+        "Assume a balanced total shows how burdens are distributed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Whether use is authorized, contextualized, and fairly recognized or shared.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Whether use is authorized, contextualized, and fairly recognized or shared.”."
+    },
+    {
+      "questionId": "c2-q097",
+      "order": 97,
+      "categoryId": "culture",
+      "prompt": "An oral history collection has contradictory memories. How should it be presented?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Design for an ideal week while ignoring repeated disruptions.",
+        "Preserve attribution and context without forcing a false consensus.",
+        "Treat immediate salience as a reliable measure of priority.",
+        "Assume a balanced total shows how burdens are distributed."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “Preserve attribution and context without forcing a false consensus.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Preserve attribution and context without forcing a false consensus.”."
+    },
+    {
+      "questionId": "c2-q098",
+      "order": 98,
+      "categoryId": "culture",
+      "prompt": "A diverse city wants one heritage narrative. What is a robust alternative?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Design for an ideal week while ignoring repeated disruptions.",
+        "Treat immediate salience as a reliable measure of priority.",
+        "Present layered accounts and identify sources, exclusions, and contested interpretations.",
+        "Assume a balanced total shows how burdens are distributed."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Present layered accounts and identify sources, exclusions, and contested interpretations.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Present layered accounts and identify sources, exclusions, and contested interpretations.”."
+    },
+    {
+      "questionId": "c2-q099",
+      "order": 99,
+      "categoryId": "culture",
+      "prompt": "A visitor asks whether a custom is strange. What reply informs without shaming?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Design for an ideal week while ignoring repeated disruptions.",
+        "Treat immediate salience as a reliable measure of priority.",
+        "Assume a balanced total shows how burdens are distributed.",
+        "It may be unfamiliar; explain what it means to participants and invite questions."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “It may be unfamiliar; explain what it means to participants and invite questions.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “It may be unfamiliar; explain what it means to participants and invite questions.”."
+    },
+    {
+      "questionId": "c2-q100",
+      "order": 100,
+      "categoryId": "culture",
+      "prompt": "Young members reinterpret a tradition. How should continuity be described?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Trace what is retained, adapted, and disputed across generations.",
+        "Treat immediate salience as a reliable measure of priority.",
+        "Assume a balanced total shows how burdens are distributed.",
+        "Design for an ideal week while ignoring repeated disruptions."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Trace what is retained, adapted, and disputed across generations.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Trace what is retained, adapted, and disputed across generations.”."
+    },
+    {
+      "questionId": "c2-q101",
+      "order": 101,
+      "categoryId": "daily",
+      "prompt": "A household decision has shared financial consequences but unequal knowledge. What process is fairest?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Resolve uncertainty by assigning blame before checking context.",
+        "Share relevant information, make assumptions explicit, and clarify decision rights.",
+        "Confuse an intention with evidence that the outcome was achieved.",
+        "Assume a familiar process is fair because it is convenient."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “Share relevant information, make assumptions explicit, and clarify decision rights.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Share relevant information, make assumptions explicit, and clarify decision rights.”."
+    },
+    {
+      "questionId": "c2-q102",
+      "order": 102,
+      "categoryId": "daily",
+      "prompt": "A low monthly subscription price obscures a costly annual renewal. What comparison is meaningful?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Resolve uncertainty by assigning blame before checking context.",
+        "Confuse an intention with evidence that the outcome was achieved.",
+        "Total cost across the commitment, including renewal and cancellation terms.",
+        "Assume a familiar process is fair because it is convenient."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Total cost across the commitment, including renewal and cancellation terms.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Total cost across the commitment, including renewal and cancellation terms.”."
+    },
+    {
+      "questionId": "c2-q103",
+      "order": 103,
+      "categoryId": "daily",
+      "prompt": "Several obligations are called urgent by different people. How should you prioritize?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Resolve uncertainty by assigning blame before checking context.",
+        "Confuse an intention with evidence that the outcome was achieved.",
+        "Assume a familiar process is fair because it is convenient.",
+        "Clarify consequences, deadlines, dependencies, and what can be renegotiated."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Clarify consequences, deadlines, dependencies, and what can be renegotiated.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Clarify consequences, deadlines, dependencies, and what can be renegotiated.”."
+    },
+    {
+      "questionId": "c2-q104",
+      "order": 104,
+      "categoryId": "daily",
+      "prompt": "A budget balances but has no reserve for irregular costs. What is the flaw?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "It is arithmetically balanced but not resilient to foreseeable variation.",
+        "Confuse an intention with evidence that the outcome was achieved.",
+        "Assume a familiar process is fair because it is convenient.",
+        "Resolve uncertainty by assigning blame before checking context."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “It is arithmetically balanced but not resilient to foreseeable variation.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “It is arithmetically balanced but not resilient to foreseeable variation.”."
+    },
+    {
+      "questionId": "c2-q105",
+      "order": 105,
+      "categoryId": "daily",
+      "prompt": "A neighbour’s behaviour is disruptive, but the rule is unclear. What is prudent?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Confuse an intention with evidence that the outcome was achieved.",
+        "Check the applicable rule, document the pattern, and raise it calmly with examples.",
+        "Assume a familiar process is fair because it is convenient.",
+        "Resolve uncertainty by assigning blame before checking context."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “Check the applicable rule, document the pattern, and raise it calmly with examples.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Check the applicable rule, document the pattern, and raise it calmly with examples.”."
+    },
+    {
+      "questionId": "c2-q106",
+      "order": 106,
+      "categoryId": "daily",
+      "prompt": "A household routine repeatedly burdens one person. What should change?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Confuse an intention with evidence that the outcome was achieved.",
+        "Assume a familiar process is fair because it is convenient.",
+        "Review the distribution of effort and redesign it with that person’s input.",
+        "Resolve uncertainty by assigning blame before checking context."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Review the distribution of effort and redesign it with that person’s input.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Review the distribution of effort and redesign it with that person’s input.”."
+    },
+    {
+      "questionId": "c2-q107",
+      "order": 107,
+      "categoryId": "daily",
+      "prompt": "A major purchase is driven by a short-lived trend. What is a sound test?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Confuse an intention with evidence that the outcome was achieved.",
+        "Assume a familiar process is fair because it is convenient.",
+        "Resolve uncertainty by assigning blame before checking context.",
+        "Compare long-term need, total cost, alternatives, and reconsider after a pause."
+      ],
+      "correctIndex": 3,
+      "explanation": "The most defensible answer is “Compare long-term need, total cost, alternatives, and reconsider after a pause.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Compare long-term need, total cost, alternatives, and reconsider after a pause.”."
+    },
+    {
+      "questionId": "c2-q108",
+      "order": 108,
+      "categoryId": "daily",
+      "prompt": "A weekly plan fails when care responsibilities change. What is a resilient design?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Build slack, define minimum priorities, and identify backup support in advance.",
+        "Assume a familiar process is fair because it is convenient.",
+        "Resolve uncertainty by assigning blame before checking context.",
+        "Confuse an intention with evidence that the outcome was achieved."
+      ],
+      "correctIndex": 0,
+      "explanation": "The most defensible answer is “Build slack, define minimum priorities, and identify backup support in advance.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Build slack, define minimum priorities, and identify backup support in advance.”."
+    },
+    {
+      "questionId": "c2-q109",
+      "order": 109,
+      "categoryId": "daily",
+      "prompt": "A shared item is damaged and responsibility is unknown. What is constructive?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume a familiar process is fair because it is convenient.",
+        "Focus on repair, prevention, and clear future expectations before assigning blame.",
+        "Resolve uncertainty by assigning blame before checking context.",
+        "Confuse an intention with evidence that the outcome was achieved."
+      ],
+      "correctIndex": 1,
+      "explanation": "The most defensible answer is “Focus on repair, prevention, and clear future expectations before assigning blame.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Focus on repair, prevention, and clear future expectations before assigning blame.”."
+    },
+    {
+      "questionId": "c2-q110",
+      "order": 110,
+      "categoryId": "daily",
+      "prompt": "An important personal goal is repeatedly postponed by visible urgent tasks. What could help?",
+      "supportVi": "Chọn phương án có cơ sở nhất, có xét đến bối cảnh và giới hạn của thông tin.",
+      "options": [
+        "Assume a familiar process is fair because it is convenient.",
+        "Resolve uncertainty by assigning blame before checking context.",
+        "Schedule a modest recurring commitment and review what it displaces.",
+        "Confuse an intention with evidence that the outcome was achieved."
+      ],
+      "correctIndex": 2,
+      "explanation": "The most defensible answer is “Schedule a modest recurring commitment and review what it displaces.”.",
+      "explanationVi": "Đáp án có cơ sở nhất là “Schedule a modest recurring commitment and review what it displaces.”."
+    }
+  ]
+}
