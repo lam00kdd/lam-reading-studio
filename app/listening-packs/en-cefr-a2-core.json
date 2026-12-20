@@ -1,0 +1,421 @@
+{
+  "listeningSchemaVersion": "1.0.0",
+  "pack": {
+    "packId": "en-cefr-a2-listening-core",
+    "packVersion": "1.0.0",
+    "title": "English CEFR A2 · Core Listening",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languageId": "en",
+  "translationLanguageId": "vi",
+  "framework": {
+    "frameworkId": "CEFR",
+    "levelId": "A2",
+    "label": "CEFR · A2"
+  },
+  "categories": [
+    {
+      "id": "greetings",
+      "name": "Greetings & introductions"
+    },
+    {
+      "id": "daily-life",
+      "name": "Daily life"
+    },
+    {
+      "id": "food-shopping",
+      "name": "Food & shopping"
+    },
+    {
+      "id": "places-travel",
+      "name": "Places & transport"
+    },
+    {
+      "id": "plans-weather",
+      "name": "Plans & weather"
+    },
+    {
+      "id": "family-friends",
+      "name": "Family & friends"
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "change-of-plans",
+      "order": 1,
+      "categoryId": "plans-weather",
+      "title": "A Change of Plans",
+      "description": "Two friends move their meeting because of work.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Maya: Are we still meeting at the café at six? Leo: I’m sorry, my shift ends later than I expected. Could we meet at seven instead? Maya: That works. I’ll finish my class at six thirty and walk over. Leo: Great. I’ll text you when I leave work.",
+      "translationVi": "Maya và Leo đổi giờ hẹn vì ca làm của Leo kết thúc muộn.",
+      "question": "What time will they meet?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "At six"
+        },
+        {
+          "choiceId": "c2",
+          "text": "At seven"
+        },
+        {
+          "choiceId": "c3",
+          "text": "At eight"
+        }
+      ],
+      "answerId": "c2",
+      "explanationVi": "Leo đề nghị gặp lúc bảy giờ và Maya đồng ý.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "reading-club-visit",
+      "order": 2,
+      "categoryId": "greetings",
+      "title": "A Helpful Introduction",
+      "description": "A visitor asks about joining a reading club.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Visitor: Hello, I’m new to the neighborhood. Is this the evening reading club? Host: Yes, it is. We meet every Wednesday in this room. Visitor: Do I need to bring a book? Host: You can bring one, but we also have books here. Visitor: That’s helpful. May I join tonight? Host: Of course. Please write your name on this list.",
+      "translationVi": "Một vị khách mới hỏi cách tham gia câu lạc bộ đọc sách buổi tối.",
+      "question": "When does the club meet?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "Every Wednesday"
+        },
+        {
+          "choiceId": "c2",
+          "text": "Every Friday"
+        },
+        {
+          "choiceId": "c3",
+          "text": "Every Sunday"
+        }
+      ],
+      "answerId": "c1",
+      "explanationVi": "Người chủ câu lạc bộ nói họ gặp nhau vào mỗi thứ Tư.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "water-bill-problem",
+      "order": 3,
+      "categoryId": "daily-life",
+      "title": "The Water Bill",
+      "description": "A tenant reports a leak and asks what to do.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Tenant: I received a water bill that is much higher than usual. Manager: Have you noticed a leak in the apartment? Tenant: There is a small drip under the kitchen sink. Manager: Please turn off the tap below the sink and send me a photo. I’ll ask a plumber to visit tomorrow morning. Tenant: I’ll do that now.",
+      "translationVi": "Người thuê nhà báo hóa đơn nước tăng cao và có vòi rò rỉ.",
+      "question": "What will the manager do?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "Send a new bill"
+        },
+        {
+          "choiceId": "c2",
+          "text": "Ask a plumber to visit"
+        },
+        {
+          "choiceId": "c3",
+          "text": "Move the tenant"
+        }
+      ],
+      "answerId": "c2",
+      "explanationVi": "Người quản lý nói sẽ nhờ thợ sửa ống nước đến vào sáng hôm sau.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "weekend-chores",
+      "order": 4,
+      "categoryId": "daily-life",
+      "title": "Planning the Weekend Chores",
+      "description": "Two roommates plan chores and shopping.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Ava: We need to clean the kitchen and do the laundry this weekend. Sam: I can do the laundry on Saturday morning. Could you clean the kitchen? Ava: Sure. I also need to buy groceries. Sam: Let’s go after lunch, then. We can make a list tonight so we don’t forget anything.",
+      "translationVi": "Ava và Sam phân chia việc nhà và dự định đi mua thực phẩm.",
+      "question": "When will they shop?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "Before breakfast"
+        },
+        {
+          "choiceId": "c2",
+          "text": "After lunch"
+        },
+        {
+          "choiceId": "c3",
+          "text": "On Sunday evening"
+        }
+      ],
+      "answerId": "c2",
+      "explanationVi": "Sam đề nghị đi mua sắm sau bữa trưa.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "jacket-receipt",
+      "order": 5,
+      "categoryId": "food-shopping",
+      "title": "Choosing a Jacket",
+      "description": "A customer checks the size and return policy.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Customer: This jacket looks warm, but the sleeves are a little long. Clerk: We have a smaller size in the back. Would you like to try it on? Customer: Yes, please. Clerk: It fits better. Keep the receipt in case you need to exchange it. Customer: Thanks. I’ll take this one.",
+      "translationVi": "Khách thử áo khoác và nghe hướng dẫn giữ hóa đơn.",
+      "question": "Why should the customer keep the receipt?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "To exchange the jacket later"
+        },
+        {
+          "choiceId": "c2",
+          "text": "To get a free meal"
+        },
+        {
+          "choiceId": "c3",
+          "text": "To find the store address"
+        }
+      ],
+      "answerId": "c1",
+      "explanationVi": "Nhân viên dặn giữ hóa đơn phòng khi khách cần đổi áo.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "soup-recipe",
+      "order": 6,
+      "categoryId": "food-shopping",
+      "title": "A Recipe for Soup",
+      "description": "A cook explains how long to simmer a soup.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Nora: The vegetables are in the pot. What should I do next? Ben: Add the stock and bring it to a boil. Nora: Then do I turn the heat down? Ben: Yes, let it simmer for about twenty minutes. Add the beans near the end so they stay firm. Nora: I’ll set a timer.",
+      "translationVi": "Ben hướng dẫn Nora nấu súp và cho biết thời gian ninh.",
+      "question": "How long should the soup simmer?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "About ten minutes"
+        },
+        {
+          "choiceId": "c2",
+          "text": "About twenty minutes"
+        },
+        {
+          "choiceId": "c3",
+          "text": "About one hour"
+        }
+      ],
+      "answerId": "c2",
+      "explanationVi": "Ben nói súp nên được ninh khoảng hai mươi phút.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "missed-connection",
+      "order": 7,
+      "categoryId": "places-travel",
+      "title": "A Missed Connection",
+      "description": "A traveler asks about the next train after a delay.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Traveler: I missed the 6:40 train because the bus was late. Is there another train to Brookfield? Clerk: Yes. The next one leaves at 7:15 from platform three. Traveler: Does it stop at Central Station? Clerk: It does, but Brookfield is the last stop. Traveler: Thank you. I’ll go to platform three now.",
+      "translationVi": "Một hành khách lỡ chuyến tàu và hỏi chuyến tiếp theo.",
+      "question": "When does the next train leave?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "At 6:40"
+        },
+        {
+          "choiceId": "c2",
+          "text": "At 7:00"
+        },
+        {
+          "choiceId": "c3",
+          "text": "At 7:15"
+        }
+      ],
+      "answerId": "c3",
+      "explanationVi": "Nhân viên cho biết chuyến kế tiếp rời ga lúc 7:15.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "hotel-breakfast",
+      "order": 8,
+      "categoryId": "places-travel",
+      "title": "Checking into a Hotel",
+      "description": "A guest asks about breakfast and the room key.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Guest: I have a reservation under Kim. Receptionist: Welcome, Ms. Kim. Your room is on the fourth floor. Breakfast is served from seven to ten in the dining room on the first floor. Guest: Is Wi-Fi included? Receptionist: Yes. The password is on your key card. Guest: Thank you. I’ll check the details.",
+      "translationVi": "Khách nhận phòng và hỏi giờ ăn sáng cùng Wi-Fi.",
+      "question": "Where is the dining room?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "On the first floor"
+        },
+        {
+          "choiceId": "c2",
+          "text": "On the fourth floor"
+        },
+        {
+          "choiceId": "c3",
+          "text": "Next to the hotel entrance"
+        }
+      ],
+      "answerId": "c1",
+      "explanationVi": "Lễ tân nói phòng ăn nằm ở tầng một.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "picnic-backup",
+      "order": 9,
+      "categoryId": "plans-weather",
+      "title": "A Picnic with a Backup Plan",
+      "description": "Friends plan a picnic and check the weather.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Ella: The forecast says it may rain on Sunday. Should we cancel the picnic? Mark: Let’s wait until tomorrow. The weather app will update in the morning. Ella: If it rains, we can meet at my apartment and play board games. Mark: Good idea. I’ll bring the sandwiches either way. Ella: I’ll message everyone after I check the forecast.",
+      "translationVi": "Ella và Mark chuẩn bị phương án dự phòng cho buổi dã ngoại.",
+      "question": "When will Ella message everyone?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "After checking tomorrow’s forecast"
+        },
+        {
+          "choiceId": "c2",
+          "text": "Before going to bed tonight"
+        },
+        {
+          "choiceId": "c3",
+          "text": "After the picnic"
+        }
+      ],
+      "answerId": "c1",
+      "explanationVi": "Ella nói sẽ nhắn mọi người sau khi kiểm tra dự báo thời tiết.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "delayed-delivery",
+      "order": 10,
+      "categoryId": "daily-life",
+      "title": "A Delayed Delivery",
+      "description": "A customer calls about a package that has not arrived.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Customer: My package was supposed to arrive yesterday, but it hasn’t come. Agent: I’m sorry about that. The tracking page shows a delay at the local center. Customer: When should I expect it? Agent: It is scheduled for Thursday morning. I can send you a text when the driver is nearby. Customer: Please do. Thank you.",
+      "translationVi": "Khách gọi hỏi về kiện hàng giao trễ.",
+      "question": "When is the package scheduled to arrive?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "Wednesday afternoon"
+        },
+        {
+          "choiceId": "c2",
+          "text": "Thursday morning"
+        },
+        {
+          "choiceId": "c3",
+          "text": "Friday evening"
+        }
+      ],
+      "answerId": "c2",
+      "explanationVi": "Nhân viên cho biết kiện hàng dự kiến đến vào sáng thứ Năm.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "new-neighbour",
+      "order": 11,
+      "categoryId": "family-friends",
+      "title": "Helping a New Neighbour",
+      "description": "A neighbor offers help to someone who just moved in.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Rita: Hi, I’m Rita from next door. I saw your boxes in the hall. New neighbor: Nice to meet you. I’m Daniel, and I’m still unpacking. Rita: If you need anything, let me know. I have a kettle you can borrow until yours arrives. Daniel: That would be great. I’ll return it this evening. Rita: No hurry. Welcome to the building.",
+      "translationVi": "Rita chào hàng xóm mới và cho mượn ấm đun nước.",
+      "question": "What does Rita offer to lend?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "A kettle"
+        },
+        {
+          "choiceId": "c2",
+          "text": "A table"
+        },
+        {
+          "choiceId": "c3",
+          "text": "A suitcase"
+        }
+      ],
+      "answerId": "c1",
+      "explanationVi": "Rita đề nghị cho Daniel mượn một chiếc ấm đun nước.",
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "lessonId": "family-birthday",
+      "order": 12,
+      "categoryId": "family-friends",
+      "title": "A Family Birthday",
+      "description": "Two siblings plan a birthday surprise for their mother.",
+      "audio": {
+        "mode": "local-speech-synthesis",
+        "lang": "en-US"
+      },
+      "transcript": "Noah: Mum’s birthday is on Sunday. Have you bought her a gift? Lily: I found a photo frame she would like. Could you pick it up after work? Noah: Sure. We should also bake a cake. Lily: I can make it on Saturday, and you can decorate it with fruit. Noah: Perfect. Let’s keep it a surprise.",
+      "translationVi": "Noah và Lily lên kế hoạch chuẩn bị sinh nhật bất ngờ cho mẹ.",
+      "question": "When will Lily bake the cake?",
+      "choices": [
+        {
+          "choiceId": "c1",
+          "text": "On Friday"
+        },
+        {
+          "choiceId": "c2",
+          "text": "On Saturday"
+        },
+        {
+          "choiceId": "c3",
+          "text": "On Sunday evening"
+        }
+      ],
+      "answerId": "c2",
+      "explanationVi": "Lily nói sẽ làm bánh vào thứ Bảy.",
+      "reviewStatus": "unreviewed"
+    }
+  ]
+}
