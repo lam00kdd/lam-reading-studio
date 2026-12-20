@@ -148,7 +148,7 @@
     {
       "questionId": "a1-q06",
       "order": 6,
-      "categoryId": "directions",
+      "categoryId": "places",
       "prompt": "If the park is next to the school, where is it?",
       "supportVi": "Nếu công viên ở cạnh trường, nó ở đâu?",
       "options": [
