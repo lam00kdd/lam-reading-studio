@@ -1,0 +1,950 @@
+{
+  "grammarSchemaVersion": "1.0.0",
+  "pack": {
+    "packId": "en-cefr-a2-grammar-core",
+    "packVersion": "1.0.0",
+    "title": "English CEFR A2 · Core Grammar",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "reviewStatus": "unreviewed"
+  },
+  "languageId": "en",
+  "framework": {
+    "frameworkId": "CEFR",
+    "frameworkVersion": "2001",
+    "levelId": "A2",
+    "label": "CEFR · A2"
+  },
+  "categories": [
+    {
+      "id": "past-events",
+      "name": "Sự việc trong quá khứ"
+    },
+    {
+      "id": "present-perfect",
+      "name": "Trải nghiệm và kết quả"
+    },
+    {
+      "id": "comparison",
+      "name": "So sánh"
+    },
+    {
+      "id": "future-plans",
+      "name": "Kế hoạch và dự đoán"
+    },
+    {
+      "id": "modals",
+      "name": "Động từ khuyết thiếu"
+    },
+    {
+      "id": "verb-patterns",
+      "name": "Mẫu động từ"
+    },
+    {
+      "id": "quantifiers-adverbs",
+      "name": "Lượng từ và trạng từ"
+    },
+    {
+      "id": "relative-clauses",
+      "name": "Mệnh đề quan hệ"
+    },
+    {
+      "id": "conditionals",
+      "name": "Câu điều kiện"
+    }
+  ],
+  "items": [
+    {
+      "itemId": "en-a2-grammar-01",
+      "order": 1,
+      "categoryId": "past-events",
+      "title": "Quá khứ đơn với động từ có quy tắc",
+      "pattern": "Subject + verb-ed",
+      "function": "Dùng quá khứ đơn để nói việc đã kết thúc trong quá khứ; động từ có quy tắc thường thêm -ed.",
+      "explanation": "Dùng quá khứ đơn để nói việc đã kết thúc trong quá khứ; động từ có quy tắc thường thêm -ed.",
+      "examples": [
+        {
+          "text": "They visited the museum last Saturday.",
+          "translation": "Họ đã thăm bảo tàng vào thứ Bảy tuần trước."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Động từ tận cùng bằng -e chỉ thêm -d; một số phụ âm cuối được gấp đôi trước -ed."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Điền động từ: We ___ (watch) a film yesterday.",
+        "answer": "watched",
+        "explanation": "Động từ tận cùng bằng -e chỉ thêm -d; một số phụ âm cuối được gấp đôi trước -ed."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-02",
+      "order": 2,
+      "categoryId": "past-events",
+      "title": "Quá khứ đơn với động từ bất quy tắc",
+      "pattern": "Subject + past form",
+      "function": "Động từ bất quy tắc có dạng quá khứ riêng và cần được ghi nhớ.",
+      "explanation": "Động từ bất quy tắc có dạng quá khứ riêng và cần được ghi nhớ.",
+      "examples": [
+        {
+          "text": "I bought a new notebook.",
+          "translation": "Tôi đã mua một quyển sổ mới."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Không thêm -ed vào động từ bất quy tắc như buy → bought."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Chọn dạng đúng: She (take / took) the bus yesterday.",
+        "answer": "took",
+        "explanation": "Không thêm -ed vào động từ bất quy tắc như buy → bought."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-03",
+      "order": 3,
+      "categoryId": "past-events",
+      "title": "Phủ định ở quá khứ đơn",
+      "pattern": "Subject + did not + base verb",
+      "function": "Dùng did not hoặc didn't cùng động từ nguyên mẫu để phủ định hành động đã qua.",
+      "explanation": "Dùng did not hoặc didn't cùng động từ nguyên mẫu để phủ định hành động đã qua.",
+      "examples": [
+        {
+          "text": "He didn't call me last night.",
+          "translation": "Tối qua anh ấy đã không gọi cho tôi."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Sau didn't, dùng động từ nguyên mẫu: didn't go, không dùng didn't went."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Sửa câu: They didn't visited us.",
+        "answer": "They didn't visit us.",
+        "explanation": "Sau didn't, dùng động từ nguyên mẫu: didn't go, không dùng didn't went."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-04",
+      "order": 4,
+      "categoryId": "past-events",
+      "title": "Câu hỏi quá khứ với did",
+      "pattern": "Did + subject + base verb?",
+      "function": "Đặt did trước chủ ngữ; động từ chính trở về nguyên mẫu.",
+      "explanation": "Đặt did trước chủ ngữ; động từ chính trở về nguyên mẫu.",
+      "examples": [
+        {
+          "text": "Did you enjoy the concert?",
+          "translation": "Bạn có thích buổi hòa nhạc không?"
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Không dùng dạng quá khứ sau did: Did you see, không phải Did you saw."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hoàn thành: ___ Maya finish the project?",
+        "answer": "Did",
+        "explanation": "Không dùng dạng quá khứ sau did: Did you see, không phải Did you saw."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-05",
+      "order": 5,
+      "categoryId": "past-events",
+      "title": "Was và were trong quá khứ",
+      "pattern": "Subject + was/were + complement",
+      "function": "Was/were là dạng quá khứ của be; chọn theo chủ ngữ.",
+      "explanation": "Was/were là dạng quá khứ của be; chọn theo chủ ngữ.",
+      "examples": [
+        {
+          "text": "The streets were quiet in the morning.",
+          "translation": "Buổi sáng các con phố yên tĩnh."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Dùng was với I/he/she/it và were với you/we/they."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Điền: I ___ at home yesterday.",
+        "answer": "was",
+        "explanation": "Dùng was với I/he/she/it và were với you/we/they."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-06",
+      "order": 6,
+      "categoryId": "past-events",
+      "title": "Câu hỏi với was và were",
+      "pattern": "Was/Were + subject + complement?",
+      "function": "Đưa was hoặc were lên trước chủ ngữ để hỏi về trạng thái hoặc địa điểm quá khứ.",
+      "explanation": "Đưa was hoặc were lên trước chủ ngữ để hỏi về trạng thái hoặc địa điểm quá khứ.",
+      "examples": [
+        {
+          "text": "Were they ready for the trip?",
+          "translation": "Họ đã sẵn sàng cho chuyến đi chưa?"
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Không thêm did vào câu hỏi dùng be: Was she tired?"
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hoàn thành: ___ the shop open yesterday?",
+        "answer": "Was",
+        "explanation": "Không thêm did vào câu hỏi dùng be: Was she tired?"
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-07",
+      "order": 7,
+      "categoryId": "past-events",
+      "title": "Quá khứ tiếp diễn",
+      "pattern": "Subject + was/were + verb-ing",
+      "function": "Dùng quá khứ tiếp diễn cho hành động đang diễn ra tại một thời điểm trong quá khứ.",
+      "explanation": "Dùng quá khứ tiếp diễn cho hành động đang diễn ra tại một thời điểm trong quá khứ.",
+      "examples": [
+        {
+          "text": "At nine, I was studying for the test.",
+          "translation": "Lúc chín giờ, tôi đang học cho bài kiểm tra."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Đừng bỏ was/were trước động từ -ing."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Điền: They ___ (cook) at six o'clock.",
+        "answer": "were cooking",
+        "explanation": "Đừng bỏ was/were trước động từ -ing."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-08",
+      "order": 8,
+      "categoryId": "past-events",
+      "title": "Quá khứ tiếp diễn và quá khứ đơn",
+      "pattern": "Past continuous + when + past simple",
+      "function": "Dùng quá khứ tiếp diễn cho bối cảnh đang diễn ra và quá khứ đơn cho sự việc xen vào.",
+      "explanation": "Dùng quá khứ tiếp diễn cho bối cảnh đang diễn ra và quá khứ đơn cho sự việc xen vào.",
+      "examples": [
+        {
+          "text": "We were walking home when it began to rain.",
+          "translation": "Chúng tôi đang đi bộ về nhà thì trời bắt đầu mưa."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Sự việc xen vào thường dùng quá khứ đơn; không dùng hai thì tiếp diễn máy móc."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hoàn thành: I ___ (read) when the phone rang.",
+        "answer": "was reading",
+        "explanation": "Sự việc xen vào thường dùng quá khứ đơn; không dùng hai thì tiếp diễn máy móc."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-09",
+      "order": 9,
+      "categoryId": "present-perfect",
+      "title": "Hiện tại hoàn thành với ever và never",
+      "pattern": "have/has + ever/never + past participle",
+      "function": "Dùng ever/never để hỏi hoặc nói về trải nghiệm tính đến hiện tại, không nêu thời điểm cụ thể.",
+      "explanation": "Dùng ever/never để hỏi hoặc nói về trải nghiệm tính đến hiện tại, không nêu thời điểm cụ thể.",
+      "examples": [
+        {
+          "text": "Have you ever tried skiing?",
+          "translation": "Bạn đã từng thử trượt tuyết chưa?"
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Không dùng ever/never với một thời điểm quá khứ đã kết thúc như last year."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hoàn thành: She has ___ eaten sushi.",
+        "answer": "never",
+        "explanation": "Không dùng ever/never với một thời điểm quá khứ đã kết thúc như last year."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-10",
+      "order": 10,
+      "categoryId": "present-perfect",
+      "title": "Just, already và yet",
+      "pattern": "have/has + just/already/yet + past participle",
+      "function": "Just nói việc vừa xảy ra; already nói việc đã xảy ra; yet thường dùng trong câu hỏi và phủ định.",
+      "explanation": "Just nói việc vừa xảy ra; already nói việc đã xảy ra; yet thường dùng trong câu hỏi và phủ định.",
+      "examples": [
+        {
+          "text": "The train has just arrived.",
+          "translation": "Tàu vừa mới đến."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Yet thường đứng cuối câu; already thường đứng trước phân từ quá khứ."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Điền: Have they finished ___?",
+        "answer": "yet",
+        "explanation": "Yet thường đứng cuối câu; already thường đứng trước phân từ quá khứ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-11",
+      "order": 11,
+      "categoryId": "present-perfect",
+      "title": "Hiện tại hoàn thành với since và for",
+      "pattern": "have/has + past participle + since/for",
+      "function": "Dùng since với mốc bắt đầu và for với khoảng thời gian kéo dài đến hiện tại.",
+      "explanation": "Dùng since với mốc bắt đầu và for với khoảng thời gian kéo dài đến hiện tại.",
+      "examples": [
+        {
+          "text": "We have lived here for three years.",
+          "translation": "Chúng tôi đã sống ở đây được ba năm."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Dùng since 2022 nhưng for two years."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Chọn từ: He has worked here (since / for) May.",
+        "answer": "since",
+        "explanation": "Dùng since 2022 nhưng for two years."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-12",
+      "order": 12,
+      "categoryId": "present-perfect",
+      "title": "Phân biệt hiện tại hoàn thành và quá khứ đơn",
+      "pattern": "Present perfect: no finished time; past simple: finished time",
+      "function": "Hiện tại hoàn thành nhấn vào trải nghiệm hoặc kết quả hiện tại; quá khứ đơn gắn với thời điểm quá khứ đã kết thúc.",
+      "explanation": "Hiện tại hoàn thành nhấn vào trải nghiệm hoặc kết quả hiện tại; quá khứ đơn gắn với thời điểm quá khứ đã kết thúc.",
+      "examples": [
+        {
+          "text": "I have lost my keys, so I can't open the door.",
+          "translation": "Tôi làm mất chìa khóa nên không mở cửa được."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Không dùng hiện tại hoàn thành với yesterday, last week hoặc ago."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Chọn câu đúng với yesterday: (A) I have seen her yesterday. (B) I saw her yesterday.",
+        "answer": "I saw her yesterday.",
+        "explanation": "Không dùng hiện tại hoàn thành với yesterday, last week hoặc ago."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-13",
+      "order": 13,
+      "categoryId": "comparison",
+      "title": "So sánh hơn với tính từ ngắn",
+      "pattern": "adjective-er + than",
+      "function": "Dùng dạng -er với nhiều tính từ ngắn để so sánh hai người hoặc vật.",
+      "explanation": "Dùng dạng -er với nhiều tính từ ngắn để so sánh hai người hoặc vật.",
+      "examples": [
+        {
+          "text": "This path is narrower than the main road.",
+          "translation": "Con đường này hẹp hơn đường chính."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Tính từ tận cùng bằng -y thường đổi y thành i: easy → easier."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Điền: This bag is ___ (light) than mine.",
+        "answer": "lighter",
+        "explanation": "Tính từ tận cùng bằng -y thường đổi y thành i: easy → easier."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-14",
+      "order": 14,
+      "categoryId": "comparison",
+      "title": "So sánh hơn với tính từ dài",
+      "pattern": "more + adjective + than",
+      "function": "Đặt more trước nhiều tính từ dài khi so sánh.",
+      "explanation": "Đặt more trước nhiều tính từ dài khi so sánh.",
+      "examples": [
+        {
+          "text": "The second explanation is more useful than the first.",
+          "translation": "Lời giải thích thứ hai hữu ích hơn lời đầu tiên."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Không dùng đồng thời more và đuôi -er."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Sửa câu: This route is more safer.",
+        "answer": "This route is safer.",
+        "explanation": "Không dùng đồng thời more và đuôi -er."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-15",
+      "order": 15,
+      "categoryId": "comparison",
+      "title": "So sánh nhất",
+      "pattern": "the + adjective-est / the most + adjective",
+      "function": "Dùng so sánh nhất khi một người hoặc vật có mức độ cao nhất trong một nhóm.",
+      "explanation": "Dùng so sánh nhất khi một người hoặc vật có mức độ cao nhất trong một nhóm.",
+      "examples": [
+        {
+          "text": "It was the most memorable day of the trip.",
+          "translation": "Đó là ngày đáng nhớ nhất trong chuyến đi."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Tính từ ngắn thường dùng -est; tính từ dài thường dùng the most."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Chọn dạng: This is the ___ (good) solution.",
+        "answer": "best",
+        "explanation": "Tính từ ngắn thường dùng -est; tính từ dài thường dùng the most."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-16",
+      "order": 16,
+      "categoryId": "comparison",
+      "title": "So sánh bằng as...as",
+      "pattern": "as + adjective + as",
+      "function": "Dùng as...as để nói hai đối tượng có mức độ tương đương.",
+      "explanation": "Dùng as...as để nói hai đối tượng có mức độ tương đương.",
+      "examples": [
+        {
+          "text": "The blue room is as bright as the white one.",
+          "translation": "Căn phòng màu xanh sáng bằng căn phòng màu trắng."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Trong phủ định, dùng not as...as để nói kém hơn."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hoàn thành: My bike is not as ___ as yours. (fast)",
+        "answer": "fast",
+        "explanation": "Trong phủ định, dùng not as...as để nói kém hơn."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-17",
+      "order": 17,
+      "categoryId": "future-plans",
+      "title": "Dự định với be going to",
+      "pattern": "Subject + be going to + base verb",
+      "function": "Dùng be going to cho dự định đã có hoặc dự đoán có dấu hiệu hiện tại.",
+      "explanation": "Dùng be going to cho dự định đã có hoặc dự đoán có dấu hiệu hiện tại.",
+      "examples": [
+        {
+          "text": "We are going to visit our aunt this weekend.",
+          "translation": "Cuối tuần này chúng tôi định thăm cô."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Chia be theo chủ ngữ và giữ động từ sau going to ở nguyên mẫu."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Điền: Leo ___ going to apply for the course.",
+        "answer": "is",
+        "explanation": "Chia be theo chủ ngữ và giữ động từ sau going to ở nguyên mẫu."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-18",
+      "order": 18,
+      "categoryId": "future-plans",
+      "title": "Will cho quyết định tức thời và lời hứa",
+      "pattern": "will + base verb",
+      "function": "Dùng will cho quyết định đưa ra ngay lúc nói, lời hứa hoặc đề nghị giúp đỡ.",
+      "explanation": "Dùng will cho quyết định đưa ra ngay lúc nói, lời hứa hoặc đề nghị giúp đỡ.",
+      "examples": [
+        {
+          "text": "I'll carry that box for you.",
+          "translation": "Để tôi xách chiếc hộp đó giúp bạn."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Sau will dùng động từ nguyên mẫu, không thêm to hoặc -s."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hoàn thành: I ___ call you when I arrive.",
+        "answer": "will",
+        "explanation": "Sau will dùng động từ nguyên mẫu, không thêm to hoặc -s."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-19",
+      "order": 19,
+      "categoryId": "future-plans",
+      "title": "Dự đoán với will và be going to",
+      "pattern": "will / be going to + base verb",
+      "function": "Will thường diễn đạt dự đoán hoặc ý kiến; be going to thường dùng khi có dấu hiệu rõ hoặc dự định.",
+      "explanation": "Will thường diễn đạt dự đoán hoặc ý kiến; be going to thường dùng khi có dấu hiệu rõ hoặc dự định.",
+      "examples": [
+        {
+          "text": "I think prices will rise next year.",
+          "translation": "Tôi nghĩ giá cả sẽ tăng vào năm tới."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Ngữ cảnh quyết định cách dùng; đừng xem hai dạng luôn thay thế được cho nhau."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Chọn dạng phù hợp: Look at those clouds! It ___ rain.",
+        "answer": "is going to",
+        "explanation": "Ngữ cảnh quyết định cách dùng; đừng xem hai dạng luôn thay thế được cho nhau."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-20",
+      "order": 20,
+      "categoryId": "future-plans",
+      "title": "Hiện tại tiếp diễn cho kế hoạch đã sắp xếp",
+      "pattern": "Subject + am/is/are + verb-ing + future time",
+      "function": "Dùng hiện tại tiếp diễn cho lịch hẹn hoặc kế hoạch tương lai đã được sắp xếp.",
+      "explanation": "Dùng hiện tại tiếp diễn cho lịch hẹn hoặc kế hoạch tương lai đã được sắp xếp.",
+      "examples": [
+        {
+          "text": "I'm meeting the dentist at ten tomorrow.",
+          "translation": "Ngày mai lúc mười giờ tôi có hẹn với nha sĩ."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Cần có ngữ cảnh tương lai hoặc thời gian tương lai để tránh nhầm với việc đang diễn ra."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hoàn thành: We ___ (have) dinner with Sam tonight.",
+        "answer": "are having",
+        "explanation": "Cần có ngữ cảnh tương lai hoặc thời gian tương lai để tránh nhầm với việc đang diễn ra."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-21",
+      "order": 21,
+      "categoryId": "modals",
+      "title": "Could để yêu cầu lịch sự",
+      "pattern": "Could + subject + base verb?",
+      "function": "Could làm lời yêu cầu lịch sự hơn can trong nhiều tình huống.",
+      "explanation": "Could làm lời yêu cầu lịch sự hơn can trong nhiều tình huống.",
+      "examples": [
+        {
+          "text": "Could you send me the address, please?",
+          "translation": "Bạn có thể gửi cho tôi địa chỉ được không?"
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Sau could dùng động từ nguyên mẫu và không thêm do trong câu hỏi."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Viết lời yêu cầu lịch sự: Open the window.",
+        "answer": "Could you open the window, please?",
+        "explanation": "Sau could dùng động từ nguyên mẫu và không thêm do trong câu hỏi."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-22",
+      "order": 22,
+      "categoryId": "modals",
+      "title": "Should và shouldn't để đưa lời khuyên",
+      "pattern": "should/shouldn't + base verb",
+      "function": "Dùng should hoặc shouldn't để đưa lời khuyên, không phải mệnh lệnh bắt buộc.",
+      "explanation": "Dùng should hoặc shouldn't để đưa lời khuyên, không phải mệnh lệnh bắt buộc.",
+      "examples": [
+        {
+          "text": "You should back up your files regularly.",
+          "translation": "Bạn nên sao lưu tệp thường xuyên."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Sau should dùng động từ nguyên mẫu không to."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hoàn thành lời khuyên: You ___ drink more water.",
+        "answer": "should",
+        "explanation": "Sau should dùng động từ nguyên mẫu không to."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-23",
+      "order": 23,
+      "categoryId": "modals",
+      "title": "Have to và don't have to",
+      "pattern": "have to = obligation; don't have to = no obligation",
+      "function": "Have to diễn tả việc cần làm; don't have to nói việc không bắt buộc.",
+      "explanation": "Have to diễn tả việc cần làm; don't have to nói việc không bắt buộc.",
+      "examples": [
+        {
+          "text": "We have to wear safety glasses in the lab.",
+          "translation": "Chúng tôi phải đeo kính bảo hộ trong phòng thí nghiệm."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Don't have to không có nghĩa là bị cấm; nghĩa là không cần thiết."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Chọn nghĩa đúng: You don't have to come early.",
+        "answer": "Bạn không cần đến sớm.",
+        "explanation": "Don't have to không có nghĩa là bị cấm; nghĩa là không cần thiết."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-24",
+      "order": 24,
+      "categoryId": "modals",
+      "title": "Mustn't và don't have to",
+      "pattern": "mustn't = prohibition; don't have to = no obligation",
+      "function": "Mustn't diễn tả điều bị cấm; don't have to diễn tả điều không bắt buộc.",
+      "explanation": "Mustn't diễn tả điều bị cấm; don't have to diễn tả điều không bắt buộc.",
+      "examples": [
+        {
+          "text": "You mustn't use your phone during the exam.",
+          "translation": "Bạn không được dùng điện thoại trong giờ thi."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Phân biệt cấm đoán với không cần thiết để tránh đổi nghĩa câu."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hoàn thành biển cấm: Visitors ___ touch the paintings.",
+        "answer": "mustn't",
+        "explanation": "Phân biệt cấm đoán với không cần thiết để tránh đổi nghĩa câu."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-25",
+      "order": 25,
+      "categoryId": "modals",
+      "title": "May và might cho khả năng",
+      "pattern": "may/might + base verb",
+      "function": "May và might có thể diễn tả một khả năng chưa chắc chắn.",
+      "explanation": "May và might có thể diễn tả một khả năng chưa chắc chắn.",
+      "examples": [
+        {
+          "text": "The delivery might arrive after six.",
+          "translation": "Đơn hàng có thể đến sau sáu giờ."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Sau may/might dùng động từ nguyên mẫu; không thêm to."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hoàn thành: We ___ need an umbrella later.",
+        "answer": "might",
+        "explanation": "Sau may/might dùng động từ nguyên mẫu; không thêm to."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-26",
+      "order": 26,
+      "categoryId": "verb-patterns",
+      "title": "Động từ chỉ mục đích với to",
+      "pattern": "to + base verb",
+      "function": "Dùng to + động từ nguyên mẫu để nêu mục đích của hành động.",
+      "explanation": "Dùng to + động từ nguyên mẫu để nêu mục đích của hành động.",
+      "examples": [
+        {
+          "text": "She went to the shop to buy batteries.",
+          "translation": "Cô ấy đến cửa hàng để mua pin."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Ở đây to chỉ mục đích, không phải giới từ đi với danh từ."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hoàn thành: He called me ___ ask a question.",
+        "answer": "to",
+        "explanation": "Ở đây to chỉ mục đích, không phải giới từ đi với danh từ."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-27",
+      "order": 27,
+      "categoryId": "verb-patterns",
+      "title": "Động từ theo sau bởi V-ing",
+      "pattern": "enjoy/finish/avoid + verb-ing",
+      "function": "Một số động từ thường theo sau bởi danh động từ dạng -ing.",
+      "explanation": "Một số động từ thường theo sau bởi danh động từ dạng -ing.",
+      "examples": [
+        {
+          "text": "They enjoy hiking in the hills.",
+          "translation": "Họ thích đi bộ đường dài trên đồi."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Sau enjoy dùng V-ing, không dùng to + verb trong cấu trúc cơ bản này."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Điền: I finished ___ (write) the report.",
+        "answer": "writing",
+        "explanation": "Sau enjoy dùng V-ing, không dùng to + verb trong cấu trúc cơ bản này."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-28",
+      "order": 28,
+      "categoryId": "verb-patterns",
+      "title": "Too và enough",
+      "pattern": "too + adjective; adjective + enough + to-infinitive",
+      "function": "Too nói mức độ quá mức; enough nói đủ mức cần thiết.",
+      "explanation": "Too nói mức độ quá mức; enough nói đủ mức cần thiết.",
+      "examples": [
+        {
+          "text": "The shelf is too high for the child to reach.",
+          "translation": "Kệ quá cao để đứa trẻ với tới."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Enough đứng sau tính từ nhưng trước danh từ: old enough; enough time."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hoàn thành: The room is warm ___ to sleep in.",
+        "answer": "enough",
+        "explanation": "Enough đứng sau tính từ nhưng trước danh từ: old enough; enough time."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-29",
+      "order": 29,
+      "categoryId": "quantifiers-adverbs",
+      "title": "Much, many và a lot of",
+      "pattern": "many + countable plural; much + uncountable",
+      "function": "Many đi với danh từ đếm được số nhiều; much với danh từ không đếm được; a lot of dùng được trong nhiều câu khẳng định.",
+      "explanation": "Many đi với danh từ đếm được số nhiều; much với danh từ không đếm được; a lot of dùng được trong nhiều câu khẳng định.",
+      "examples": [
+        {
+          "text": "There aren't many seats, but there is a lot of space.",
+          "translation": "Không có nhiều chỗ ngồi, nhưng có nhiều không gian."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Không dùng many với danh từ không đếm được như information."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Chọn từ: How ___ information do we need?",
+        "answer": "much",
+        "explanation": "Không dùng many với danh từ không đếm được như information."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-30",
+      "order": 30,
+      "categoryId": "quantifiers-adverbs",
+      "title": "Some, any và no",
+      "pattern": "some + affirmative; any + questions/negatives; no + noun",
+      "function": "Some thường dùng trong câu khẳng định; any thường dùng trong câu hỏi và phủ định; no đứng trước danh từ.",
+      "explanation": "Some thường dùng trong câu khẳng định; any thường dùng trong câu hỏi và phủ định; no đứng trước danh từ.",
+      "examples": [
+        {
+          "text": "Would you like some tea?",
+          "translation": "Bạn có muốn dùng chút trà không?"
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Some cũng thường dùng trong lời mời hoặc đề nghị."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hoàn thành lời mời: Would you like ___ biscuits?",
+        "answer": "some",
+        "explanation": "Some cũng thường dùng trong lời mời hoặc đề nghị."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-31",
+      "order": 31,
+      "categoryId": "quantifiers-adverbs",
+      "title": "Trạng từ tần suất trong câu",
+      "pattern": "subject + adverb + main verb; be + adverb",
+      "function": "Trạng từ tần suất thường đứng trước động từ thường nhưng sau động từ be.",
+      "explanation": "Trạng từ tần suất thường đứng trước động từ thường nhưng sau động từ be.",
+      "examples": [
+        {
+          "text": "My brother often takes the train to work.",
+          "translation": "Anh trai tôi thường đi làm bằng tàu."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Không đặt trạng từ tần suất sai vị trí: She is usually tired."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Đặt often đúng vị trí: They / often / eat here.",
+        "answer": "They often eat here.",
+        "explanation": "Không đặt trạng từ tần suất sai vị trí: She is usually tired."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-32",
+      "order": 32,
+      "categoryId": "relative-clauses",
+      "title": "Mệnh đề quan hệ who, which và that",
+      "pattern": "person + who/that; thing + which/that",
+      "function": "Mệnh đề quan hệ bổ sung thông tin nhận diện người hoặc vật.",
+      "explanation": "Mệnh đề quan hệ bổ sung thông tin nhận diện người hoặc vật.",
+      "examples": [
+        {
+          "text": "The neighbour who helped us is a nurse.",
+          "translation": "Người hàng xóm đã giúp chúng tôi là y tá."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Dùng who cho người; which cho vật; that có thể dùng cho cả hai trong mệnh đề xác định."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Chọn từ: The book ___ I borrowed is due today.",
+        "answer": "that",
+        "explanation": "Dùng who cho người; which cho vật; that có thể dùng cho cả hai trong mệnh đề xác định."
+      },
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "itemId": "en-a2-grammar-33",
+      "order": 33,
+      "categoryId": "conditionals",
+      "title": "Câu điều kiện loại một",
+      "pattern": "If + present simple, will + base verb",
+      "function": "Dùng câu điều kiện loại một cho tình huống tương lai có khả năng xảy ra.",
+      "explanation": "Dùng câu điều kiện loại một cho tình huống tương lai có khả năng xảy ra.",
+      "examples": [
+        {
+          "text": "If the weather improves, we'll eat outside.",
+          "translation": "Nếu thời tiết tốt lên, chúng tôi sẽ ăn ngoài trời."
+        }
+      ],
+      "commonErrors": [
+        {
+          "description": "Trong mệnh đề if, thường dùng hiện tại đơn thay vì will."
+        }
+      ],
+      "practice": {
+        "type": "choose-or-complete",
+        "prompt": "Hoàn thành: If you hurry, you ___ catch the bus.",
+        "answer": "will",
+        "explanation": "Trong mệnh đề if, thường dùng hiện tại đơn thay vì will."
+      },
+      "reviewStatus": "unreviewed"
+    }
+  ]
+}
