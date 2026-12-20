@@ -79,7 +79,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “That sounds fun. What time?”.",
-      "explanationVi": "Đáp án đúng là “That sounds fun. What time?”."
+      "explanationVi": "Đáp án đúng là “That sounds fun. What time?”.",
+      "optionIpa": [
+        "/ðæt saʊndz fʌn. wʌt taɪm/",
+        "/aɪ wɛnt ðɛr nɛkst mʌnθ/",
+        "/haʊ ˈmɛni fʌn ɪz ɪt/",
+        "/ɪt ɪz bɪˈhaɪnd ðə bæŋk/"
+      ],
+      "optionTranslationsVi": [
+        "Nghe vui đấy. Mấy giờ?",
+        "Tôi đã đi đến đó vào tháng tới.",
+        "Nó vui được bao nhiêu? (câu sai)",
+        "Nó ở phía sau ngân hàng."
+      ]
     },
     {
       "questionId": "a2-q002",
@@ -95,7 +107,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “I'm sorry I'm late.”.",
-      "explanationVi": "Đáp án đúng là “I'm sorry I'm late.”."
+      "explanationVi": "Đáp án đúng là “I'm sorry I'm late.”.",
+      "optionIpa": [
+        "/aɪ æm leɪt təˈmɑːroʊ/",
+        "/aɪm ˈsɑːri aɪm leɪt/",
+        "/ðə klæs ɪz mɔːr leɪt/",
+        "/aɪ leɪt bɪˈkɔːz ˈjɛstərdeɪ/"
+      ],
+      "optionTranslationsVi": [
+        "Ngày mai tôi bị trễ.",
+        "Xin lỗi, tôi đến muộn.",
+        "Lớp học muộn hơn. (câu sai)",
+        "Tôi muộn bởi vì hôm qua. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q003",
@@ -111,7 +135,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “What do you do?”.",
-      "explanationVi": "Đáp án đúng là “What do you do?”."
+      "explanationVi": "Đáp án đúng là “What do you do?”.",
+      "optionIpa": [
+        "/wɛr duː juː duː/",
+        "/haʊ ˈmɛni duː juː wɜːrk/",
+        "/wʌt duː juː duː/",
+        "/wʌt ɑːr jʊr dʒɑːb duː/"
+      ],
+      "optionTranslationsVi": [
+        "Bạn làm ở đâu?",
+        "Bạn làm bao nhiêu? (câu sai)",
+        "Bạn làm nghề gì?",
+        "Công việc của bạn làm gì? (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q004",
@@ -127,7 +163,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Yes, please. That would be lovely.”.",
-      "explanationVi": "Đáp án đúng là “Yes, please. That would be lovely.”."
+      "explanationVi": "Đáp án đúng là “Yes, please. That would be lovely.”.",
+      "optionIpa": [
+        "/noʊ aɪ dræŋk ɪt təˈmɑːroʊ/",
+        "/aɪ æm tiː ˈvɛri mʌtʃ/",
+        "/kʊd juː tiː ˈjɛstərdeɪ/",
+        "/jɛs pliːz. ðæt wʊd biː ˈlʌvli/"
+      ],
+      "optionTranslationsVi": [
+        "Không, ngày mai tôi đã uống nó. (câu sai)",
+        "Tôi là trà rất nhiều. (câu sai)",
+        "Hôm qua bạn có thể trà không? (câu sai)",
+        "Vâng, làm ơn. Như vậy thì thật tuyệt."
+      ]
     },
     {
       "questionId": "a2-q005",
@@ -143,7 +191,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Could you speak more slowly, please?”.",
-      "explanationVi": "Đáp án đúng là “Could you speak more slowly, please?”."
+      "explanationVi": "Đáp án đúng là “Could you speak more slowly, please?”.",
+      "optionIpa": [
+        "/kʊd juː spiːk mɔːr ˈsloʊli pliːz/",
+        "/juː spoʊk sloʊ ˈjɛstərdeɪ/",
+        "/haʊ ˈmɛni ˈsloʊli ɑːr juː/",
+        "/aɪ kæn spiːk juː ˈjɛstərdeɪ/"
+      ],
+      "optionTranslationsVi": [
+        "Bạn có thể nói chậm hơn được không?",
+        "Hôm qua bạn nói chậm. (câu sai)",
+        "Bạn chậm bao nhiêu? (câu sai)",
+        "Hôm qua tôi có thể nói bạn. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q006",
@@ -159,7 +219,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Thanks, you too!”.",
-      "explanationVi": "Đáp án đúng là “Thanks, you too!”."
+      "explanationVi": "Đáp án đúng là “Thanks, you too!”.",
+      "optionIpa": [
+        "/aɪ hæd ə ˈwiːkɛnd nɛkst wiːk/",
+        "/θæŋks juː tuː/",
+        "/ɪt ɪz tuː ˈwiːkɛndz/",
+        "/wɛr ɪz jʊr naɪs/"
+      ],
+      "optionTranslationsVi": [
+        "Tôi đã có một cuối tuần vào tuần tới. (câu sai)",
+        "Cảm ơn, bạn cũng vậy nhé!",
+        "Đó là hai cuối tuần. (câu sai)",
+        "Sự tử tế của bạn ở đâu? (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q007",
@@ -175,7 +247,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “I'm waiting for my friend.”.",
-      "explanationVi": "Đáp án đúng là “I'm waiting for my friend.”."
+      "explanationVi": "Đáp án đúng là “I'm waiting for my friend.”.",
+      "optionIpa": [
+        "/aɪ ˈweɪtɪd ˈɛvri deɪ naʊ/",
+        "/aɪ wɪl ˈweɪtɪŋ ˈjɛstərdeɪ/",
+        "/aɪm ˈweɪtɪŋ fər maɪ frɛnd/",
+        "/aɪ weɪt læst naɪt/"
+      ],
+      "optionTranslationsVi": [
+        "Bây giờ tôi đã chờ mỗi ngày. (câu sai)",
+        "Hôm qua tôi sẽ đang chờ. (câu sai)",
+        "Tôi đang chờ bạn mình.",
+        "Tôi chờ tối qua. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q008",
@@ -191,7 +275,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Would you like to have coffee with us?”.",
-      "explanationVi": "Đáp án đúng là “Would you like to have coffee with us?”."
+      "explanationVi": "Đáp án đúng là “Would you like to have coffee with us?”.",
+      "optionIpa": [
+        "/juː hæv ˈkɔːfi wɪð ʌs ˈjɛstərdeɪ/",
+        "/haʊ mʌtʃ ˈkɔːfi ɑːr juː/",
+        "/aɪ ɪnˈvaɪtɪd juː təˈmɑːroʊ əˈɡoʊ/",
+        "/wʊd juː laɪk tə hæv ˈkɔːfi wɪð ʌs/"
+      ],
+      "optionTranslationsVi": [
+        "Hôm qua bạn uống cà phê với chúng tôi. (câu sai)",
+        "Bạn là bao nhiêu cà phê? (câu sai)",
+        "Tôi đã mời bạn ngày mai trước đây. (câu sai)",
+        "Bạn có muốn uống cà phê cùng chúng tôi không?"
+      ]
     },
     {
       "questionId": "a2-q009",
@@ -207,7 +303,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Could you repeat the address, please?”.",
-      "explanationVi": "Đáp án đúng là “Could you repeat the address, please?”."
+      "explanationVi": "Đáp án đúng là “Could you repeat the address, please?”.",
+      "optionIpa": [
+        "/kʊd juː rɪˈpiːt ði əˈdrɛs pliːz/",
+        "/dɪd juː əˈdrɛs təˈmɑːroʊ/",
+        "/haʊ ˈmɛni əˈdrɛs ɪz ɪt/",
+        "/aɪ rɪˈpiːt ɪt læst wiːk/"
+      ],
+      "optionTranslationsVi": [
+        "Bạn vui lòng nhắc lại địa chỉ được không?",
+        "Ngày mai bạn đã giải quyết chưa? (câu sai)",
+        "Đó là bao nhiêu địa chỉ? (câu sai)",
+        "Tuần trước tôi lặp lại việc đó. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q010",
@@ -223,7 +331,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “I see your point, but I think differently.”.",
-      "explanationVi": "Đáp án đúng là “I see your point, but I think differently.”."
+      "explanationVi": "Đáp án đúng là “I see your point, but I think differently.”.",
+      "optionIpa": [
+        "/juː ɑːr rɔːŋ ˈjɛstərdeɪ/",
+        "/aɪ siː jʊr pɔɪnt bʌt aɪ θɪŋk ˈdɪfərəntli/",
+        "/aɪ doʊnt ˈlɪsən jʊr pɔɪnt/",
+        "/juː mʌst θɪŋk maɪ weɪ/"
+      ],
+      "optionTranslationsVi": [
+        "Hôm qua bạn sai. (câu sai)",
+        "Tôi hiểu ý bạn, nhưng tôi nghĩ khác.",
+        "Tôi không nghe ý của bạn. (câu sai)",
+        "Bạn phải nghĩ theo cách của tôi."
+      ]
     },
     {
       "questionId": "a2-q011",
@@ -239,7 +359,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “cousin”.",
-      "explanationVi": "Đáp án đúng là “cousin”."
+      "explanationVi": "Đáp án đúng là “cousin”.",
+      "optionIpa": [
+        "/ˈnɛfjuː/",
+        "/ˈɡrændsʌn/",
+        "/ˈkʌzən/",
+        "/ˈstɛpˌfɑːðər/"
+      ],
+      "optionTranslationsVi": [
+        "cháu trai (con của anh chị em)",
+        "cháu trai",
+        "anh/chị/em họ",
+        "cha dượng"
+      ]
     },
     {
       "questionId": "a2-q012",
@@ -255,7 +387,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “You are older.”.",
-      "explanationVi": "Đáp án đúng là “You are older.”."
+      "explanationVi": "Đáp án đúng là “You are older.”.",
+      "optionIpa": [
+        "/jʊr ˈsɪstər ɪz ˈoʊldər/",
+        "/juː ɑːr ðə seɪm eɪdʒ/",
+        "/jʊr ˈpɛrənts ɑːr ˈjʌŋɡər/",
+        "/juː ɑːr ˈoʊldər/"
+      ],
+      "optionTranslationsVi": [
+        "Chị/em gái của bạn lớn tuổi hơn.",
+        "Bạn bằng tuổi.",
+        "Cha mẹ bạn trẻ hơn.",
+        "Bạn lớn tuổi hơn."
+      ]
     },
     {
       "questionId": "a2-q013",
@@ -271,7 +415,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “We often have lunch with Grandma on Sundays.”.",
-      "explanationVi": "Đáp án đúng là “We often have lunch with Grandma on Sundays.”."
+      "explanationVi": "Đáp án đúng là “We often have lunch with Grandma on Sundays.”.",
+      "optionIpa": [
+        "/wiː ˈɔːfən hæv lʌntʃ wɪð ˈɡrænmɑː ɑːn ˈsʌndeɪz/",
+        "/wiː hæd lʌntʃ ðɛr ˈjɛstərdeɪ/",
+        "/wiː ɑːr ˈiːtɪŋ ðɛr naʊ/",
+        "/wiː wɪl iːt ðɛr nɛkst wiːk/"
+      ],
+      "optionTranslationsVi": [
+        "Chúng tôi thường ăn trưa với bà vào Chủ nhật.",
+        "Hôm qua chúng tôi đã ăn trưa ở đó.",
+        "Bây giờ chúng tôi đang ăn ở đó.",
+        "Tuần tới chúng tôi sẽ ăn ở đó."
+      ]
     },
     {
       "questionId": "a2-q014",
@@ -287,7 +443,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Congratulations! I hope you have a lovely day.”.",
-      "explanationVi": "Đáp án đúng là “Congratulations! I hope you have a lovely day.”."
+      "explanationVi": "Đáp án đúng là “Congratulations! I hope you have a lovely day.”.",
+      "optionIpa": [
+        "/aɪ hoʊp jʊr bʌs ɪz leɪt/",
+        "/kənˌɡrætʃəˈleɪʃənz aɪ hoʊp juː hæv ə ˈlʌvli deɪ/",
+        "/juː ʃʊd kloʊz ðə ˈwɪndoʊ/",
+        "/haʊ ˈmɛni ˌænəˈvɜːrsəri ɑːr juː/"
+      ],
+      "optionTranslationsVi": [
+        "Tôi hy vọng xe buýt của bạn đến muộn.",
+        "Chúc mừng! Chúc bạn có một ngày thật vui.",
+        "Bạn nên đóng cửa sổ.",
+        "Bạn là bao nhiêu ngày kỷ niệm? (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q015",
@@ -303,7 +471,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “My aunt is staying with us this week.”.",
-      "explanationVi": "Đáp án đúng là “My aunt is staying with us this week.”."
+      "explanationVi": "Đáp án đúng là “My aunt is staying with us this week.”.",
+      "optionIpa": [
+        "/maɪ ænt steɪd læst ˈsʌmər/",
+        "/maɪ ænt steɪz ˈɛvri jɪr/",
+        "/maɪ ænt ɪz ˈsteɪɪŋ wɪð ʌs ðɪs wiːk/",
+        "/maɪ ænt wɪl steɪ nɛkst mʌnθ/"
+      ],
+      "optionTranslationsVi": [
+        "Dì/cô tôi đã ở lại vào mùa hè năm ngoái.",
+        "Dì/cô tôi ở lại mỗi năm.",
+        "Dì/cô tôi đang ở với chúng tôi tuần này.",
+        "Dì/cô tôi sẽ ở lại vào tháng tới."
+      ]
     },
     {
       "questionId": "a2-q016",
@@ -319,7 +499,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Listen to each other and talk calmly.”.",
-      "explanationVi": "Đáp án đúng là “Listen to each other and talk calmly.”."
+      "explanationVi": "Đáp án đúng là “Listen to each other and talk calmly.”.",
+      "optionIpa": [
+        "/ʃaʊt ənˈtɪl wʌn ˈpɜːrsən liːvz/",
+        "/haɪd ɔːl ðə ˈfæməli ˈfoʊtoʊz/",
+        "/ˈnɛvər spiːk tə ˈɛniˌwʌn əˈɡɛn/",
+        "/ˈlɪsən tə iːtʃ ˈʌðər ænd tɔːk ˈkɑːmli/"
+      ],
+      "optionTranslationsVi": [
+        "La hét cho đến khi một người rời đi.",
+        "Giấu hết ảnh gia đình.",
+        "Đừng bao giờ nói chuyện với bất kỳ ai nữa.",
+        "Lắng nghe nhau và bình tĩnh trò chuyện."
+      ]
     },
     {
       "questionId": "a2-q017",
@@ -335,7 +527,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “niece”.",
-      "explanationVi": "Đáp án đúng là “niece”."
+      "explanationVi": "Đáp án đúng là “niece”.",
+      "optionIpa": [
+        "/niːs/",
+        "/ænt/",
+        "/ˈɡrændˌmʌðər/",
+        "/ˈstɛpˌmʌðər/"
+      ],
+      "optionTranslationsVi": [
+        "cháu gái (con của anh chị em)",
+        "dì/cô/thím/mợ",
+        "bà",
+        "mẹ kế"
+      ]
     },
     {
       "questionId": "a2-q018",
@@ -351,7 +555,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Have your grandparents moved to a new home?”.",
-      "explanationVi": "Đáp án đúng là “Have your grandparents moved to a new home?”."
+      "explanationVi": "Đáp án đúng là “Have your grandparents moved to a new home?”.",
+      "optionIpa": [
+        "/dɪd jʊr ˈɡrændˌpɛrənts muːv nɛkst jɪr/",
+        "/hæv jʊr ˈɡrændˌpɛrənts muːvd tə ə nuː hoʊm/",
+        "/ɑːr jʊr ˈɡrændˌpɛrənts muːv ˈjɛstərdeɪ/",
+        "/haʊ mʌtʃ hoʊm hæv ðeɪ/"
+      ],
+      "optionTranslationsVi": [
+        "Năm tới ông bà của bạn đã chuyển nhà à? (câu sai)",
+        "Ông bà bạn đã chuyển đến nhà mới chưa?",
+        "Ông bà bạn đang chuyển hôm qua à? (câu sai)",
+        "Họ có bao nhiêu nhà? (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q019",
@@ -367,7 +583,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “the same age”.",
-      "explanationVi": "Đáp án đúng là “the same age”."
+      "explanationVi": "Đáp án đúng là “the same age”.",
+      "optionIpa": [
+        "/ˈoʊldər ðæn iːtʃ ˈʌðər/",
+        "/ˈjʌŋɡər ðæn iːtʃ ˈʌðər/",
+        "/ðə seɪm eɪdʒ/",
+        "/ðə ˈtɔːləst læst jɪr/"
+      ],
+      "optionTranslationsVi": [
+        "lớn tuổi hơn nhau",
+        "trẻ hơn nhau",
+        "cùng độ tuổi",
+        "người cao nhất năm ngoái"
+      ]
     },
     {
       "questionId": "a2-q020",
@@ -383,7 +611,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “You have studied hard. I'm sure you can do it.”.",
-      "explanationVi": "Đáp án đúng là “You have studied hard. I'm sure you can do it.”."
+      "explanationVi": "Đáp án đúng là “You have studied hard. I'm sure you can do it.”.",
+      "optionIpa": [
+        "/juː ʃʊd stɑːp ˈtraɪɪŋ fərˈɛvər/",
+        "/ði ɪɡˈzæm ɪz ˈʌndər ðə ˈsoʊfə/",
+        "/aɪ fərˈɡɑːt jʊr ˈfæməli ˈjɛstərdeɪ/",
+        "/juː hæv ˈstʌdid hɑːrd aɪm ʃʊr juː kæn duː ɪt/"
+      ],
+      "optionTranslationsVi": [
+        "Bạn nên ngừng cố gắng mãi mãi.",
+        "Bài kiểm tra ở dưới ghế sofa.",
+        "Hôm qua tôi đã quên gia đình bạn.",
+        "Bạn đã học chăm chỉ. Tôi tin bạn làm được."
+      ]
     },
     {
       "questionId": "a2-q021",
@@ -399,7 +639,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Could I hand it in tomorrow, please?”.",
-      "explanationVi": "Đáp án đúng là “Could I hand it in tomorrow, please?”."
+      "explanationVi": "Đáp án đúng là “Could I hand it in tomorrow, please?”.",
+      "optionIpa": [
+        "/kʊd aɪ hænd ɪt ɪn təˈmɑːroʊ pliːz/",
+        "/aɪ ˈhændɪd ɪt ɪn nɛkst wiːk/",
+        "/haʊ ˈmɛni taɪm ɪz ˈprɑːdʒɛkt/",
+        "/aɪ æm ˈfɪnɪʃ ɪt ˈjɛstərdeɪ/"
+      ],
+      "optionTranslationsVi": [
+        "Ngày mai em nộp bài được không ạ?",
+        "Tuần tới tôi đã nộp nó. (câu sai)",
+        "Dự án là bao nhiêu thời gian? (câu sai)",
+        "Hôm qua tôi đang hoàn thành nó. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q022",
@@ -415,7 +667,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “should return the books before then.”.",
-      "explanationVi": "Đáp án đúng là “should return the books before then.”."
+      "explanationVi": "Đáp án đúng là “should return the books before then.”.",
+      "optionIpa": [
+        "/rɪˈtɜːrnd bʊks nɛkst mʌnθ/",
+        "/ʃʊd rɪˈtɜːrn ðə bʊks bɪˈfɔːr ðɛn/",
+        "/ɑːr rɪˈtɜːrn ˈjɛstərdeɪ/",
+        "/mʌst tə ˈlaɪˌbrɛri kloʊzɪz/"
+      ],
+      "optionTranslationsVi": [
+        "đã trả sách vào tháng tới. (câu sai)",
+        "nên trả sách trước lúc đó.",
+        "đang trả hôm qua. (câu sai)",
+        "phải đến thư viện đóng cửa. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q023",
@@ -431,7 +695,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “I answered all the questions.”.",
-      "explanationVi": "Đáp án đúng là “I answered all the questions.”."
+      "explanationVi": "Đáp án đúng là “I answered all the questions.”.",
+      "optionIpa": [
+        "/aɪ æm ˈænsərɪŋ ðɛm naʊ/",
+        "/aɪ ˈænsər ðɛm ˈɛvri wiːk/",
+        "/aɪ ˈænsərd ɔːl ðə ˈkwɛstʃənz/",
+        "/aɪ wɪl ˈænsərd təˈmɑːroʊ/"
+      ],
+      "optionTranslationsVi": [
+        "Bây giờ tôi đang trả lời chúng.",
+        "Tôi trả lời chúng mỗi tuần.",
+        "Tôi đã trả lời tất cả câu hỏi.",
+        "Ngày mai tôi sẽ đã trả lời. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q024",
@@ -447,7 +723,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Math is harder.”.",
-      "explanationVi": "Đáp án đúng là “Math is harder.”."
+      "explanationVi": "Đáp án đúng là “Math is harder.”.",
+      "optionIpa": [
+        "/ˈɪŋɡlɪʃ ɪz ˈhɑːrdər/",
+        "/boʊθ ɑːr ði ˈiːziəst/",
+        "/ˈniːðər ˈsʌbdʒɪkt ɪz ˈdɪfɪkəlt ˈjɛstərdeɪ/",
+        "/mæθ ɪz ˈhɑːrdər/"
+      ],
+      "optionTranslationsVi": [
+        "Tiếng Anh khó hơn.",
+        "Cả hai đều là dễ nhất.",
+        "Hôm qua không môn nào khó. (câu sai)",
+        "Toán khó hơn."
+      ]
     },
     {
       "questionId": "a2-q025",
@@ -463,7 +751,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Could I look at your notes after class?”.",
-      "explanationVi": "Đáp án đúng là “Could I look at your notes after class?”."
+      "explanationVi": "Đáp án đúng là “Could I look at your notes after class?”.",
+      "optionIpa": [
+        "/kʊd aɪ lʊk æt jʊr noʊts ˈæftər klæs/",
+        "/aɪ lʊkt ðɛm nɛkst ˈfraɪdeɪ/",
+        "/haʊ mʌtʃ noʊts ɑːr juː/",
+        "/juː mʌst maɪ ˈnoʊtˌbʊk/"
+      ],
+      "optionTranslationsVi": [
+        "Sau giờ học em xem ghi chú của bạn được không?",
+        "Thứ Sáu tới tôi đã xem chúng. (câu sai)",
+        "Bạn là bao nhiêu ghi chú? (câu sai)",
+        "Bạn phải quyển vở của tôi. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q026",
@@ -479,7 +779,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “She's getting better at writing.”.",
-      "explanationVi": "Đáp án đúng là “She's getting better at writing.”."
+      "explanationVi": "Đáp án đúng là “She's getting better at writing.”.",
+      "optionIpa": [
+        "/ʃiː ɡɛts ˈbɛtər ˈjɛstərdeɪ/",
+        "/ʃiːz ˈɡɛtɪŋ ˈbɛtər æt ˈraɪtɪŋ/",
+        "/ʃiː ɪz ðə bɛst ˈjɛstərdeɪ ˈoʊnli/",
+        "/ʃiː ˈbɛtər ˈraɪtɪŋ læst wiːk/"
+      ],
+      "optionTranslationsVi": [
+        "Hôm qua cô ấy trở nên tốt hơn. (câu sai)",
+        "Cô ấy đang viết tiến bộ hơn.",
+        "Hôm qua cô ấy chỉ là giỏi nhất. (câu sai)",
+        "Tuần trước cô ấy viết tốt hơn. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q027",
@@ -495,7 +807,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “Monday”.",
-      "explanationVi": "Đáp án đúng là “Monday”."
+      "explanationVi": "Đáp án đúng là “Monday”.",
+      "optionIpa": [
+        "/ðə ˈpriːviəs ˈfraɪdeɪ ˈoʊnli/",
+        "/ˈtuːzdeɪ ˈæftər ðə ˈdɛdˌlaɪn/",
+        "/ˈmʌndeɪ/",
+        "/nɛkst mʌnθ/"
+      ],
+      "optionTranslationsVi": [
+        "chỉ vào thứ Sáu trước đó",
+        "Thứ Ba sau hạn chót",
+        "Thứ Hai",
+        "Tháng tới"
+      ]
     },
     {
       "questionId": "a2-q028",
@@ -511,7 +835,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “You should take short breaks while studying.”.",
-      "explanationVi": "Đáp án đúng là “You should take short breaks while studying.”."
+      "explanationVi": "Đáp án đúng là “You should take short breaks while studying.”.",
+      "optionIpa": [
+        "/juː ʃʊd tə sliːp ɪn klæs/",
+        "/juː ˈmʌsənt rɪˈvjuː ˈɛniˌθɪŋ/",
+        "/juː ˈstʌdid breɪks təˈmɑːroʊ/",
+        "/juː ʃʊd teɪk ʃɔːrt breɪks waɪl ˈstʌdiɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Bạn nên ngủ trong lớp. (câu sai)",
+        "Bạn không được ôn tập gì cả.",
+        "Ngày mai bạn đã học giờ nghỉ. (câu sai)",
+        "Bạn nên nghỉ giải lao ngắn khi học."
+      ]
     },
     {
       "questionId": "a2-q029",
@@ -527,7 +863,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “The projector doesn't seem to be working.”.",
-      "explanationVi": "Đáp án đúng là “The projector doesn't seem to be working.”."
+      "explanationVi": "Đáp án đúng là “The projector doesn't seem to be working.”.",
+      "optionIpa": [
+        "/ðə prəˈdʒɛktər ˈdʌzənt siːm tə biː ˈwɜːrkɪŋ/",
+        "/ðə prəˈdʒɛktər wɜːrkt nɛkst wiːk/",
+        "/ðɛr ɑːr prəˈdʒɛktər ˈjɛstərdeɪ/",
+        "/haʊ ˈmɛni ɪz ðə prəˈdʒɛktər/"
+      ],
+      "optionTranslationsVi": [
+        "Máy chiếu có vẻ không hoạt động.",
+        "Máy chiếu đã hoạt động vào tuần tới. (câu sai)",
+        "Có máy chiếu hôm qua. (câu sai)",
+        "Máy chiếu là bao nhiêu? (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q030",
@@ -543,7 +891,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “What are you working on?”.",
-      "explanationVi": "Đáp án đúng là “What are you working on?”."
+      "explanationVi": "Đáp án đúng là “What are you working on?”.",
+      "optionIpa": [
+        "/wʌt dɪd juː wɜːrk ɑːn təˈmɑːroʊ/",
+        "/wʌt ɑːr juː ˈwɜːrkɪŋ ɑːn/",
+        "/haʊ ˈmɛni ɑːr juː ˈwɜːrkɪŋ/",
+        "/wɛr duː juː wɜːrkt/"
+      ],
+      "optionTranslationsVi": [
+        "Ngày mai bạn đã làm việc gì? (câu sai)",
+        "Bạn đang làm việc gì?",
+        "Bạn đang làm bao nhiêu? (câu sai)",
+        "Bạn đã làm ở đâu? (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q031",
@@ -559,7 +919,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “We need to buy some more eggs.”.",
-      "explanationVi": "Đáp án đúng là “We need to buy some more eggs.”."
+      "explanationVi": "Đáp án đúng là “We need to buy some more eggs.”.",
+      "optionIpa": [
+        "/wiː niːd mʌtʃ mɔːr ɛɡ/",
+        "/ðɛr ɪz ə fjuː ɛɡz/",
+        "/wiː niːd tə baɪ sʌm mɔːr ɛɡz/",
+        "/wiː niːd ˈɛni ɛɡ ˈjɛstərdeɪ/"
+      ],
+      "optionTranslationsVi": [
+        "Chúng ta cần nhiều trứng hơn nữa. (câu sai)",
+        "Có một vài quả trứng. (câu sai)",
+        "Chúng ta cần mua thêm trứng.",
+        "Hôm qua chúng ta cần bất kỳ quả trứng nào. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q032",
@@ -575,7 +947,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Could I have the vegetable soup, please?”.",
-      "explanationVi": "Đáp án đúng là “Could I have the vegetable soup, please?”."
+      "explanationVi": "Đáp án đúng là “Could I have the vegetable soup, please?”.",
+      "optionIpa": [
+        "/aɪ hæv suːp ˈjɛstərdeɪ təˈmɑːroʊ/",
+        "/haʊ ˈmɛni suːp kɔːsts/",
+        "/juː mʌst brɪŋ suːp tə miː/",
+        "/kʊd aɪ hæv ðə ˈvɛdʒtəbəl suːp pliːz/"
+      ],
+      "optionTranslationsVi": [
+        "Tôi có súp hôm qua ngày mai. (câu sai)",
+        "Có bao nhiêu súp giá? (câu sai)",
+        "Bạn phải mang súp cho tôi.",
+        "Cho tôi món súp rau củ được không?"
+      ]
     },
     {
       "questionId": "a2-q033",
@@ -591,7 +975,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “I made pasta for my family.”.",
-      "explanationVi": "Đáp án đúng là “I made pasta for my family.”."
+      "explanationVi": "Đáp án đúng là “I made pasta for my family.”.",
+      "optionIpa": [
+        "/aɪ meɪd ˈpɑːstə fər maɪ ˈfæməli/",
+        "/aɪ meɪk ˈpɑːstə raɪt naʊ/",
+        "/aɪ æm ˈmeɪkɪŋ ɪt nɛkst mʌnθ/",
+        "/aɪ wɪl meɪd ɪt ˈjɛstərdeɪ/"
+      ],
+      "optionTranslationsVi": [
+        "Tôi đã làm mì pasta cho gia đình.",
+        "Ngay bây giờ tôi làm mì pasta. (câu sai)",
+        "Tháng tới tôi đang làm món đó. (câu sai)",
+        "Hôm qua tôi sẽ đã làm nó. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q034",
@@ -607,7 +1003,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “This meal.”.",
-      "explanationVi": "Đáp án đúng là “This meal.”."
+      "explanationVi": "Đáp án đúng là “This meal.”.",
+      "optionIpa": [
+        "/ðə fraɪd miːl/",
+        "/ðɪs miːl/",
+        "/boʊθ ɑːr lɛs ˈhɛlθi/",
+        "/ˈniːðər miːl wəz fuːd/"
+      ],
+      "optionTranslationsVi": [
+        "Bữa ăn chiên.",
+        "Bữa ăn này.",
+        "Cả hai đều ít lành mạnh hơn.",
+        "Không bữa nào là thức ăn. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q035",
@@ -623,7 +1031,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “About two cups.”.",
-      "explanationVi": "Đáp án đúng là “About two cups.”."
+      "explanationVi": "Đáp án đúng là “About two cups.”.",
+      "optionIpa": [
+        "/tuː raɪs/",
+        "/ˈmɛni raɪs/",
+        "/əˈbaʊt tuː kʌps/",
+        "/ə fjuː ˈraɪsɪz/"
+      ],
+      "optionTranslationsVi": [
+        "Hai cơm. (câu sai)",
+        "Nhiều cơm. (câu sai)",
+        "Khoảng hai cốc.",
+        "Một vài loại cơm. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q036",
@@ -639,7 +1059,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “No, thanks. I've had enough.”.",
-      "explanationVi": "Đáp án đúng là “No, thanks. I've had enough.”."
+      "explanationVi": "Đáp án đúng là “No, thanks. I've had enough.”.",
+      "optionIpa": [
+        "/jɛs aɪ æm ɪˈnʌf ˈjɛstərdeɪ/",
+        "/ðə keɪk hæz ˈmɛni/",
+        "/aɪ doʊnt niːd ə piːs əv ˈteɪbəl/",
+        "/noʊ θæŋks aɪv hæd ɪˈnʌf/"
+      ],
+      "optionTranslationsVi": [
+        "Vâng, hôm qua tôi là đủ. (câu sai)",
+        "Cái bánh có nhiều. (câu sai)",
+        "Tôi không cần một miếng bàn. (câu sai)",
+        "Không, cảm ơn. Tôi ăn đủ rồi."
+      ]
     },
     {
       "questionId": "a2-q037",
@@ -655,7 +1087,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Wash and cut them.”.",
-      "explanationVi": "Đáp án đúng là “Wash and cut them.”."
+      "explanationVi": "Đáp án đúng là “Wash and cut them.”.",
+      "optionIpa": [
+        "/wɑːʃ ænd kʌt ðɛm/",
+        "/sɜːrv ðɛm ˈæftər ˈdɪnər/",
+        "/pʊt ðɛm əˈweɪ ˈæftər ˈiːtɪŋ/",
+        "/tɜːrn ɔːf ðə laɪts nɛkst wiːk/"
+      ],
+      "optionTranslationsVi": [
+        "Rửa và cắt chúng.",
+        "Dọn chúng sau bữa tối.",
+        "Cất chúng đi sau khi ăn.",
+        "Tuần tới hãy tắt đèn. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q038",
@@ -671,7 +1115,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “We can make sandwiches, but we need cheese.”.",
-      "explanationVi": "Đáp án đúng là “We can make sandwiches, but we need cheese.”."
+      "explanationVi": "Đáp án đúng là “We can make sandwiches, but we need cheese.”.",
+      "optionIpa": [
+        "/wiː hæv ˈɛni brɛd ænd ˈmɛni tʃiːz/",
+        "/wiː kæn meɪk ˈsændwɪtʃɪz bʌt wiː niːd tʃiːz/",
+        "/wiː hæv mʌtʃ brɛdz/",
+        "/wiː doʊnt hæv sʌm brɛd/"
+      ],
+      "optionTranslationsVi": [
+        "Chúng ta có bánh mì nào và nhiều pho mát. (câu sai)",
+        "Chúng ta có thể làm bánh mì kẹp, nhưng cần pho mát.",
+        "Chúng ta có nhiều bánh mì. (câu sai)",
+        "Chúng ta không có một ít bánh mì. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q039",
@@ -687,7 +1143,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “Wait a few minutes for it to cool.”.",
-      "explanationVi": "Đáp án đúng là “Wait a few minutes for it to cool.”."
+      "explanationVi": "Đáp án đúng là “Wait a few minutes for it to cool.”.",
+      "optionIpa": [
+        "/drɪŋk ɪt ˈkwɪkli raɪt naʊ/",
+        "/æd mɔːr ˈbɔɪlɪŋ ˈwɔːtər/",
+        "/weɪt ə fjuː ˈmɪnɪts fər ɪt tə kuːl/",
+        "/pʊt ðə kʌp ɪn ði ˈʌvən/"
+      ],
+      "optionTranslationsVi": [
+        "Uống nó thật nhanh ngay bây giờ.",
+        "Thêm nước sôi.",
+        "Chờ vài phút cho nó nguội.",
+        "Đặt cái cốc vào lò nướng."
+      ]
     },
     {
       "questionId": "a2-q040",
@@ -703,7 +1171,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “How much are the two coffees?”.",
-      "explanationVi": "Đáp án đúng là “How much are the two coffees?”."
+      "explanationVi": "Đáp án đúng là “How much are the two coffees?”.",
+      "optionIpa": [
+        "/haʊ ˈmɛni ˈmʌni ɑːr ðeɪ/",
+        "/haʊ lɔːŋ duː ðeɪ kɔːst/",
+        "/haʊ ˈɔːfən ɪz ðə praɪs/",
+        "/haʊ mʌtʃ ɑːr ðə tuː ˈkɔːfiz/"
+      ],
+      "optionTranslationsVi": [
+        "Họ là bao nhiêu tiền? (câu sai)",
+        "Chúng có giá bao lâu? (câu sai)",
+        "Giá là thường xuyên thế nào? (câu sai)",
+        "Hai ly cà phê giá bao nhiêu?"
+      ]
     },
     {
       "questionId": "a2-q041",
@@ -719,7 +1199,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Directions to the post office.”.",
-      "explanationVi": "Đáp án đúng là “Directions to the post office.”."
+      "explanationVi": "Đáp án đúng là “Directions to the post office.”.",
+      "optionIpa": [
+        "/dəˈrɛkʃənz tə ðə poʊst ˈɔːfɪs/",
+        "/ðə poʊst ˈɔːfɪsɪz ˈoʊpənɪŋ sɔːŋ/",
+        "/ə dʒɑːb æt ðə poʊst ˈɔːfɪs/",
+        "/ðə praɪs əv ə ˈlɛtər/"
+      ],
+      "optionTranslationsVi": [
+        "Đường đến bưu điện.",
+        "Bài hát khai trương của bưu điện.",
+        "Một công việc ở bưu điện.",
+        "Giá của một lá thư."
+      ]
     },
     {
       "questionId": "a2-q042",
@@ -735,7 +1227,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Beside the bank.”.",
-      "explanationVi": "Đáp án đúng là “Beside the bank.”."
+      "explanationVi": "Đáp án đúng là “Beside the bank.”.",
+      "optionIpa": [
+        "/ɪnˈsaɪd ðə ˈlaɪˌbrɛri/",
+        "/bɪˈsaɪd ðə bæŋk/",
+        "/bɪˈhaɪnd ðə ˈsteɪʃən/",
+        "/ˈʌndər ðə bæŋk/"
+      ],
+      "optionTranslationsVi": [
+        "Bên trong thư viện.",
+        "Bên cạnh ngân hàng.",
+        "Phía sau nhà ga.",
+        "Dưới ngân hàng."
+      ]
     },
     {
       "questionId": "a2-q043",
@@ -751,7 +1255,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “Walk on the path, not on the grass.”.",
-      "explanationVi": "Đáp án đúng là “Walk on the path, not on the grass.”."
+      "explanationVi": "Đáp án đúng là “Walk on the path, not on the grass.”.",
+      "optionIpa": [
+        "/sɪt ɪn ðə ˈmɪdəl əv ðə ɡræs/",
+        "/pɪk ɔːl ðə ˈflaʊərz/",
+        "/wɔːk ɑːn ðə pæθ nɑːt ɑːn ðə ɡræs/",
+        "/pɑːrk jʊr kɑːr ɑːn ðə lɔːn/"
+      ],
+      "optionTranslationsVi": [
+        "Ngồi giữa bãi cỏ.",
+        "Hái hết hoa.",
+        "Đi trên lối đi, đừng đi trên cỏ.",
+        "Đỗ xe trên bãi cỏ."
+      ]
     },
     {
       "questionId": "a2-q044",
@@ -767,7 +1283,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Ask about another train or a refund.”.",
-      "explanationVi": "Đáp án đúng là “Ask about another train or a refund.”."
+      "explanationVi": "Đáp án đúng là “Ask about another train or a refund.”.",
+      "optionIpa": [
+        "/ɡɛt ɑːn ðə ˈkænsəld treɪn/",
+        "/draɪv ðə ˈsteɪʃən hoʊm/",
+        "/weɪt ɑːn ðə ˈreɪlweɪ træk/",
+        "/æsk əˈbaʊt əˈnʌðər treɪn ɔːr ə ˈriːfʌnd/"
+      ],
+      "optionTranslationsVi": [
+        "Lên chuyến tàu đã bị hủy.",
+        "Lái nhà ga về nhà. (câu sai)",
+        "Đứng chờ trên đường ray.",
+        "Hỏi về chuyến tàu khác hoặc khoản hoàn tiền."
+      ]
     },
     {
       "questionId": "a2-q045",
@@ -783,7 +1311,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Across from the museum.”.",
-      "explanationVi": "Đáp án đúng là “Across from the museum.”."
+      "explanationVi": "Đáp án đúng là “Across from the museum.”.",
+      "optionIpa": [
+        "/əˈkrɔːs frəm ðə mjuˈziːəm/",
+        "/ɪnˈsaɪd ðə mjuˈziːəm/",
+        "/bɪˈhaɪnd ðə ˈtɪkɪt dɛsk/",
+        "/bɪˈtwiːn tuː treɪn siːts/"
+      ],
+      "optionTranslationsVi": [
+        "Đối diện bảo tàng.",
+        "Bên trong bảo tàng.",
+        "Phía sau quầy vé.",
+        "Giữa hai ghế tàu."
+      ]
     },
     {
       "questionId": "a2-q046",
@@ -799,7 +1339,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Take the lift to the third floor.”.",
-      "explanationVi": "Đáp án đúng là “Take the lift to the third floor.”."
+      "explanationVi": "Đáp án đúng là “Take the lift to the third floor.”.",
+      "optionIpa": [
+        "/teɪk ðə lɪft tə ðə ˈbeɪsmənt/",
+        "/teɪk ðə lɪft tə ðə θɜːrd flɔːr/",
+        "/tɜːrn lɛft æt ðə bʌs stɑːp/",
+        "/krɔːs ðə ˈrɪvər baɪ kɑːr/"
+      ],
+      "optionTranslationsVi": [
+        "Đi thang máy xuống tầng hầm.",
+        "Đi thang máy lên tầng ba.",
+        "Rẽ trái ở trạm xe buýt.",
+        "Lái xe băng qua sông."
+      ]
     },
     {
       "questionId": "a2-q047",
@@ -815,7 +1367,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “Walk past the bank and turn left.”.",
-      "explanationVi": "Đáp án đúng là “Walk past the bank and turn left.”."
+      "explanationVi": "Đáp án đúng là “Walk past the bank and turn left.”.",
+      "optionIpa": [
+        "/wɔːk ˈʌndər ðə bæŋk ˈjɛstərdeɪ/",
+        "/ðə bæŋk wɔːks pæst juː/",
+        "/wɔːk pæst ðə bæŋk ænd tɜːrn lɛft/",
+        "/tɜːrn ðə bæŋk ˈɪntuː ə striːt/"
+      ],
+      "optionTranslationsVi": [
+        "Hôm qua đi bộ dưới ngân hàng. (câu sai)",
+        "Ngân hàng đi ngang qua bạn. (câu sai)",
+        "Đi bộ qua ngân hàng rồi rẽ trái.",
+        "Biến ngân hàng thành một con đường. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q048",
@@ -831,7 +1395,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “The post office.”.",
-      "explanationVi": "Đáp án đúng là “The post office.”."
+      "explanationVi": "Đáp án đúng là “The post office.”.",
+      "optionIpa": [
+        "/ðə ˈswɪmɪŋ puːl/",
+        "/ðə ˈθiːətər steɪdʒ/",
+        "/ðə skuːl ˈpleɪˌɡraʊnd/",
+        "/ðə poʊst ˈɔːfɪs/"
+      ],
+      "optionTranslationsVi": [
+        "Hồ bơi.",
+        "Sân khấu nhà hát.",
+        "Sân chơi trường học.",
+        "Bưu điện."
+      ]
     },
     {
       "questionId": "a2-q049",
@@ -847,7 +1423,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “The bakery and the pharmacy.”.",
-      "explanationVi": "Đáp án đúng là “The bakery and the pharmacy.”."
+      "explanationVi": "Đáp án đúng là “The bakery and the pharmacy.”.",
+      "optionIpa": [
+        "/ðə ˈbeɪkəri ænd ðə ˈfɑːrməsi/",
+        "/ði ˈɛrˌpɔːrt ænd ðə biːtʃ/",
+        "/ðə ˈlaɪˌbrɛri ænd ðə ˈsɪnəmə/",
+        "/ðə ˈhɑːspɪtəl ænd ðə mjuˈziːəm/"
+      ],
+      "optionTranslationsVi": [
+        "Tiệm bánh và hiệu thuốc.",
+        "Sân bay và bãi biển.",
+        "Thư viện và rạp chiếu phim.",
+        "Bệnh viện và bảo tàng."
+      ]
     },
     {
       "questionId": "a2-q050",
@@ -863,7 +1451,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Ask a local person or check a map.”.",
-      "explanationVi": "Đáp án đúng là “Ask a local person or check a map.”."
+      "explanationVi": "Đáp án đúng là “Ask a local person or check a map.”.",
+      "optionIpa": [
+        "/wɔːk ˈɪntuː ə kloʊzd ˈbɪldɪŋ/",
+        "/æsk ə ˈloʊkəl ˈpɜːrsən ɔːr tʃɛk ə mæp/",
+        "/ˈfɑːloʊ ə ˈstreɪndʒər wɪˈðaʊt ˈæskɪŋ/",
+        "/ɪɡˈnɔːr striːt saɪnz/"
+      ],
+      "optionTranslationsVi": [
+        "Đi vào một tòa nhà đã đóng cửa.",
+        "Hỏi người địa phương hoặc xem bản đồ.",
+        "Đi theo người lạ mà không hỏi.",
+        "Phớt lờ biển báo đường phố."
+      ]
     },
     {
       "questionId": "a2-q051",
@@ -879,7 +1479,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “Rest and ask an adult for advice.”.",
-      "explanationVi": "Đáp án đúng là “Rest and ask an adult for advice.”."
+      "explanationVi": "Đáp án đúng là “Rest and ask an adult for advice.”.",
+      "optionIpa": [
+        "/ʃaʊt ˈlaʊdli fər ən ˈaʊər/",
+        "/teɪk ə ˈstreɪndʒərz ˈmɛdəsən/",
+        "/rɛst ænd æsk ən əˈdʌlt fər ədˈvaɪs/",
+        "/stɑːp ˈdrɪŋkɪŋ ˈwɔːtər/"
+      ],
+      "optionTranslationsVi": [
+        "La hét thật to trong một giờ.",
+        "Uống thuốc của người lạ.",
+        "Nghỉ ngơi và xin lời khuyên từ người lớn.",
+        "Ngừng uống nước."
+      ]
     },
     {
       "questionId": "a2-q052",
@@ -895,7 +1507,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Wash your hands with soap.”.",
-      "explanationVi": "Đáp án đúng là “Wash your hands with soap.”."
+      "explanationVi": "Đáp án đúng là “Wash your hands with soap.”.",
+      "optionIpa": [
+        "/tʌtʃ jʊr feɪs rɪˈpiːtɪdli/",
+        "/juːz ə ˈdɜːrti ˈtaʊəl/",
+        "/wɛr jʊr ˈaʊtˌdɔːr ʃuːz ɑːn ðə ˈkaʊntər/",
+        "/wɑːʃ jʊr hændz wɪð soʊp/"
+      ],
+      "optionTranslationsVi": [
+        "Liên tục chạm vào mặt.",
+        "Dùng khăn bẩn.",
+        "Mang giày đi ngoài lên quầy.",
+        "Rửa tay bằng xà phòng."
+      ]
     },
     {
       "questionId": "a2-q053",
@@ -911,7 +1535,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Go to bed earlier and keep a routine.”.",
-      "explanationVi": "Đáp án đúng là “Go to bed earlier and keep a routine.”."
+      "explanationVi": "Đáp án đúng là “Go to bed earlier and keep a routine.”.",
+      "optionIpa": [
+        "/ɡoʊ tə bɛd ˈɜːrliər ænd kiːp ə ruːˈtiːn/",
+        "/steɪ ʌp ˈiːvən ˈleɪtər/",
+        "/skɪp ˈbrɛkfəst ˈɛvri deɪ/",
+        "/drɪŋk ˈkɔːfi ɔːl naɪt/"
+      ],
+      "optionTranslationsVi": [
+        "Đi ngủ sớm hơn và duy trì nếp sinh hoạt.",
+        "Thức khuya hơn nữa.",
+        "Bỏ bữa sáng mỗi ngày.",
+        "Uống cà phê suốt đêm."
+      ]
     },
     {
       "questionId": "a2-q054",
@@ -927,7 +1563,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Sunglasses”.",
-      "explanationVi": "Đáp án đúng là “Sunglasses”."
+      "explanationVi": "Đáp án đúng là “Sunglasses”.",
+      "optionIpa": [
+        "/ə skɑːrf/",
+        "/ˈsʌnˌɡlæsɪz/",
+        "/ə ˈhɛlmɪt fər ˈswɪmɪŋ/",
+        "/ə pɛr əv ɡlʌvz/"
+      ],
+      "optionTranslationsVi": [
+        "Một chiếc khăn quàng cổ.",
+        "Kính râm.",
+        "Một chiếc mũ bảo hiểm để bơi.",
+        "Một đôi găng tay."
+      ]
     },
     {
       "questionId": "a2-q055",
@@ -943,7 +1591,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “Every six months.”.",
-      "explanationVi": "Đáp án đúng là “Every six months.”."
+      "explanationVi": "Đáp án đúng là “Every six months.”.",
+      "optionIpa": [
+        "/ˈɛvri tuː deɪz/",
+        "/wʌns iːtʃ ˈdɛkeɪd/",
+        "/ˈɛvri sɪks mʌnθs/",
+        "/ˈɛvri ˈmɔːrnɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Cứ hai ngày một lần.",
+        "Mỗi thập kỷ một lần.",
+        "Mỗi sáu tháng.",
+        "Mỗi sáng."
+      ]
     },
     {
       "questionId": "a2-q056",
@@ -959,7 +1619,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Fish, rice, and vegetables.”.",
-      "explanationVi": "Đáp án đúng là “Fish, rice, and vegetables.”."
+      "explanationVi": "Đáp án đúng là “Fish, rice, and vegetables.”.",
+      "optionIpa": [
+        "/ˈoʊnli swiːts ænd ˈsoʊdə/",
+        "/ˈoʊnli ə lɑːrdʒ keɪk/",
+        "/tʃɪps fər ˈɛvri miːl/",
+        "/fɪʃ raɪs ænd ˈvɛdʒtəbəlz/"
+      ],
+      "optionTranslationsVi": [
+        "Chỉ có đồ ngọt và nước ngọt.",
+        "Chỉ một chiếc bánh lớn.",
+        "Khoai tây chiên trong mọi bữa ăn.",
+        "Cá, cơm và rau."
+      ]
     },
     {
       "questionId": "a2-q057",
@@ -975,7 +1647,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Stop, sit somewhere cool, and tell someone.”.",
-      "explanationVi": "Đáp án đúng là “Stop, sit somewhere cool, and tell someone.”."
+      "explanationVi": "Đáp án đúng là “Stop, sit somewhere cool, and tell someone.”.",
+      "optionIpa": [
+        "/stɑːp sɪt ˈsʌmˌwɛr kuːl ænd tɛl ˈsʌmˌwʌn/",
+        "/kiːp ˈrʌnɪŋ ˈfæstər/",
+        "/teɪk ʌnˈnoʊn pɪlz/",
+        "/haɪd ɪt ænd klaɪm ə ˈlædər/"
+      ],
+      "optionTranslationsVi": [
+        "Dừng lại, ngồi ở chỗ mát và báo cho ai đó.",
+        "Tiếp tục chạy nhanh hơn.",
+        "Uống thuốc không rõ loại.",
+        "Giấu nó đi rồi trèo lên thang."
+      ]
     },
     {
       "questionId": "a2-q058",
@@ -991,7 +1675,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “After you have eaten.”.",
-      "explanationVi": "Đáp án đúng là “After you have eaten.”."
+      "explanationVi": "Đáp án đúng là “After you have eaten.”.",
+      "optionIpa": [
+        "/bɪˈfɔːr ˈɛvri miːl wɪˈðaʊt ˈtʃɛkɪŋ/",
+        "/ˈæftər juː hæv ˈiːtən/",
+        "/ˈoʊnli wɛn ə frɛnd æsks/",
+        "/æt ˈɛni taɪm ɪn ˈɛni əˈmaʊnt/"
+      ],
+      "optionTranslationsVi": [
+        "Trước mỗi bữa ăn mà không kiểm tra.",
+        "Sau khi bạn đã ăn.",
+        "Chỉ khi bạn bè hỏi.",
+        "Bất cứ lúc nào, với số lượng bất kỳ."
+      ]
     },
     {
       "questionId": "a2-q059",
@@ -1007,7 +1703,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “How long have you had the cough?”.",
-      "explanationVi": "Đáp án đúng là “How long have you had the cough?”."
+      "explanationVi": "Đáp án đúng là “How long have you had the cough?”.",
+      "optionIpa": [
+        "/haʊ ˈɔːfən kɔːf ɪz juː/",
+        "/haʊ ˈmɛni ɪl ɑːr juː/",
+        "/haʊ lɔːŋ hæv juː hæd ðə kɔːf/",
+        "/wʌt taɪm ɑːr juː sɪk/"
+      ],
+      "optionTranslationsVi": [
+        "Bạn ho thường xuyên thế nào? (câu sai)",
+        "Bạn ốm bao nhiêu? (câu sai)",
+        "Bạn bị ho bao lâu rồi?",
+        "Bạn bị ốm lúc mấy giờ? (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q060",
@@ -1023,7 +1731,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Take a 20-minute walk several times a week.”.",
-      "explanationVi": "Đáp án đúng là “Take a 20-minute walk several times a week.”."
+      "explanationVi": "Đáp án đúng là “Take a 20-minute walk several times a week.”.",
+      "optionIpa": [
+        "/rʌn ɔːl naɪt ˈɛvri deɪ/",
+        "/stɑːp ˈsliːpɪŋ tə ˈɛksərˌsaɪz/",
+        "/lɪft ˈhɛvi ˈɑːbdʒɛkts wɪˈðaʊt hɛlp/",
+        "/teɪk ə ˈtwɛnti ˈmɪnɪt wɔːk ˈsɛvərəl taɪmz ə wiːk/"
+      ],
+      "optionTranslationsVi": [
+        "Chạy suốt đêm mỗi ngày.",
+        "Ngừng ngủ để tập thể dục.",
+        "Nâng vật nặng mà không cần trợ giúp.",
+        "Đi bộ 20 phút vài lần mỗi tuần."
+      ]
     },
     {
       "questionId": "a2-q061",
@@ -1039,7 +1759,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Because it was raining.”.",
-      "explanationVi": "Đáp án đúng là “Because it was raining.”."
+      "explanationVi": "Đáp án đúng là “Because it was raining.”.",
+      "optionIpa": [
+        "/bɪˈkɔːz ɪt wəz ˈreɪnɪŋ/",
+        "/bɪˈkɔːz ðə sʌn wəz tuː braɪt/",
+        "/bɪˈkɔːz ðə ruːm wəz ˌaʊtˈsaɪd/",
+        "/bɪˈkɔːz ɪt wəz ə ˈhɑːləˌdeɪ nɛkst mʌnθ/"
+      ],
+      "optionTranslationsVi": [
+        "Vì trời đang mưa.",
+        "Vì mặt trời quá chói.",
+        "Vì căn phòng ở bên ngoài. (câu sai)",
+        "Vì tháng tới là ngày nghỉ. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q062",
@@ -1055,7 +1787,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Reuse a shopping bag.”.",
-      "explanationVi": "Đáp án đúng là “Reuse a shopping bag.”."
+      "explanationVi": "Đáp án đúng là “Reuse a shopping bag.”.",
+      "optionIpa": [
+        "/juːz ə nuː bæɡ fər ˈɛvri ˈaɪtəm/",
+        "/ˌriːˈjuːz ə ˈʃɑːpɪŋ bæɡ/",
+        "/θroʊ ˈbɑːtəlz ˈɪntuː ə ˈrɪvər/",
+        "/liːv ˈrʌbɪʃ ɪn ðə pɑːrk/"
+      ],
+      "optionTranslationsVi": [
+        "Dùng túi mới cho từng món đồ.",
+        "Tái sử dụng túi mua sắm.",
+        "Ném chai lọ xuống sông.",
+        "Để rác trong công viên."
+      ]
     },
     {
       "questionId": "a2-q063",
@@ -1071,7 +1815,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “Yesterday.”.",
-      "explanationVi": "Đáp án đúng là “Yesterday.”."
+      "explanationVi": "Đáp án đúng là “Yesterday.”.",
+      "optionIpa": [
+        "/təˈdeɪ/",
+        "/boʊθ ɑːr ˈiːkwəli wɔːrm/",
+        "/ˈjɛstərdeɪ/",
+        "/təˈmɑːroʊ wəz ˈjɛstərdeɪ/"
+      ],
+      "optionTranslationsVi": [
+        "Hôm nay.",
+        "Cả hai đều ấm như nhau.",
+        "Hôm qua.",
+        "Ngày mai là hôm qua. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q064",
@@ -1087,7 +1843,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Put it in a recycling bin.”.",
-      "explanationVi": "Đáp án đúng là “Put it in a recycling bin.”."
+      "explanationVi": "Đáp án đúng là “Put it in a recycling bin.”.",
+      "optionIpa": [
+        "/θroʊ ɪt ˈɪntuː ðə siː/",
+        "/haɪd ɪt ˈʌndər ðə sænd/",
+        "/breɪk ɪt ˈɪntuː smɔːl ˈpiːsɪz/",
+        "/pʊt ɪt ɪn ə riˈsaɪklɪŋ bɪn/"
+      ],
+      "optionTranslationsVi": [
+        "Ném nó xuống biển.",
+        "Giấu nó dưới cát.",
+        "Bẻ nó thành những mảnh nhỏ.",
+        "Bỏ nó vào thùng tái chế."
+      ]
     },
     {
       "questionId": "a2-q065",
@@ -1103,7 +1871,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Next week.”.",
-      "explanationVi": "Đáp án đúng là “Next week.”."
+      "explanationVi": "Đáp án đúng là “Next week.”.",
+      "optionIpa": [
+        "/nɛkst wiːk/",
+        "/læst wiːk/",
+        "/ˈɛvri ˈmɪnɪt təˈdeɪ/",
+        "/ˈjɛstərdeɪ ˈmɔːrnɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Tuần tới.",
+        "Tuần trước.",
+        "Mỗi phút trong ngày hôm nay.",
+        "Sáng hôm qua."
+      ]
     },
     {
       "questionId": "a2-q066",
@@ -1119,7 +1899,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Stay indoors and follow local warnings.”.",
-      "explanationVi": "Đáp án đúng là “Stay indoors and follow local warnings.”."
+      "explanationVi": "Đáp án đúng là “Stay indoors and follow local warnings.”.",
+      "optionIpa": [
+        "/ɡoʊ ˈswɪmɪŋ ɪn ðə siː/",
+        "/steɪ ˌɪnˈdɔːrz ænd ˈfɑːloʊ ˈloʊkəl ˈwɔːrnɪŋz/",
+        "/stænd bɪˈniːθ ə tɔːl triː/",
+        "/ɪɡˈnɔːr ɔːl ˈwɛðər ˌɪnfərˈmeɪʃən/"
+      ],
+      "optionTranslationsVi": [
+        "Đi bơi ở biển.",
+        "Ở trong nhà và làm theo cảnh báo địa phương.",
+        "Đứng dưới một cây cao.",
+        "Phớt lờ mọi thông tin thời tiết."
+      ]
     },
     {
       "questionId": "a2-q067",
@@ -1135,7 +1927,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “A monkey.”.",
-      "explanationVi": "Đáp án đúng là “A monkey.”."
+      "explanationVi": "Đáp án đúng là “A monkey.”.",
+      "optionIpa": [
+        "/ə ˈpoʊlər bɛr/",
+        "/ə ˈpɛŋɡwɪn ɪn ðə ˈdɛzərt/",
+        "/ə ˈmʌŋki/",
+        "/ə ˈkæməl ɪn ði ˈoʊʃən/"
+      ],
+      "optionTranslationsVi": [
+        "Một con gấu Bắc Cực.",
+        "Một con chim cánh cụt ở sa mạc.",
+        "Một con khỉ.",
+        "Một con lạc đà ở đại dương."
+      ]
     },
     {
       "questionId": "a2-q068",
@@ -1151,7 +1955,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “It changed into water.”.",
-      "explanationVi": "Đáp án đúng là “It changed into water.”."
+      "explanationVi": "Đáp án đúng là “It changed into water.”.",
+      "optionIpa": [
+        "/ɪt bɪˈkeɪm ə stoʊn/",
+        "/ɪt tɜːrnd ˈɪntuː ə triː/",
+        "/ɪt tʃeɪndʒd ˈɪntuː ə bɜːrd/",
+        "/ɪt tʃeɪndʒd ˈɪntuː ˈwɔːtər/"
+      ],
+      "optionTranslationsVi": [
+        "Nó biến thành đá.",
+        "Nó biến thành cây.",
+        "Nó biến thành chim.",
+        "Nó biến thành nước."
+      ]
     },
     {
       "questionId": "a2-q069",
@@ -1167,7 +1983,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “They recycle it because it saves resources.”.",
-      "explanationVi": "Đáp án đúng là “They recycle it because it saves resources.”."
+      "explanationVi": "Đáp án đúng là “They recycle it because it saves resources.”.",
+      "optionIpa": [
+        "/ðeɪ riˈsaɪkəl ɪt bɪˈkɔːz ɪt seɪvz ˈriːsɔːrsɪz/",
+        "/ðeɪ riˈsaɪkəl ɪt ɔːlˈðoʊ ɪt ɪz ə ˈsændwɪtʃ/",
+        "/ðeɪ riˈsaɪkəl ɪt soʊ ðeɪ ɑːr ə triː/",
+        "/ðeɪ riˈsaɪkəl ɪt bʌt ðə ˈpeɪpər ɪz ˈhʌŋɡri/"
+      ],
+      "optionTranslationsVi": [
+        "Họ tái chế nó vì việc đó tiết kiệm tài nguyên.",
+        "Họ tái chế nó mặc dù nó là một chiếc bánh mì kẹp.",
+        "Họ tái chế nó nên họ là một cái cây. (câu sai)",
+        "Họ tái chế nó nhưng tờ giấy đang đói. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q070",
@@ -1183,7 +2011,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Turn off the tap while brushing your teeth.”.",
-      "explanationVi": "Đáp án đúng là “Turn off the tap while brushing your teeth.”."
+      "explanationVi": "Đáp án đúng là “Turn off the tap while brushing your teeth.”.",
+      "optionIpa": [
+        "/liːv ðə tæp ˈrʌnɪŋ ɔːl deɪ/",
+        "/tɜːrn ɔːf ðə tæp waɪl ˈbrʌʃɪŋ jʊr tiːθ/",
+        "/wɑːʃ wʌn kʌp ˈʌndər ə ˈwɔːtərˌfɔːl/",
+        "/fɪl ðə ˈbæθˌtʌb fər ˈɛvri smɔːl tæsk/"
+      ],
+      "optionTranslationsVi": [
+        "Để vòi nước chảy cả ngày.",
+        "Tắt vòi nước trong khi đánh răng.",
+        "Rửa một chiếc cốc dưới thác nước.",
+        "Đổ đầy bồn tắm cho mỗi việc nhỏ."
+      ]
     },
     {
       "questionId": "a2-q071",
@@ -1199,7 +2039,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “Welcomes guests and gives them information.”.",
-      "explanationVi": "Đáp án đúng là “Welcomes guests and gives them information.”."
+      "explanationVi": "Đáp án đúng là “Welcomes guests and gives them information.”.",
+      "optionIpa": [
+        "/rɪˈpɛrz roʊdz ˌaʊtˈsaɪd ðə ˈsɪti/",
+        "/ɡroʊz ˈvɛdʒtəbəlz ɑːn ə fɑːrm/",
+        "/ˈwɛlkəmz ɡɛsts ænd ɡɪvz ðɛm ˌɪnfərˈmeɪʃən/",
+        "/ˈtiːtʃɪz ˈsaɪəns æt skuːl/"
+      ],
+      "optionTranslationsVi": [
+        "Sửa đường ở ngoài thành phố.",
+        "Trồng rau ở một trang trại.",
+        "Đón khách và cung cấp thông tin cho họ.",
+        "Dạy khoa học ở trường."
+      ]
     },
     {
       "questionId": "a2-q072",
@@ -1215,7 +2067,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “She works from Monday to Friday.”.",
-      "explanationVi": "Đáp án đúng là “She works from Monday to Friday.”."
+      "explanationVi": "Đáp án đúng là “She works from Monday to Friday.”.",
+      "optionIpa": [
+        "/ʃiː wɜːrkt leɪt læst naɪt/",
+        "/ʃiː ɪz ˈwɜːrkɪŋ æt ðə ˈmoʊmənt/",
+        "/ʃiː wɪl wɜːrk nɛkst ˈsʌmər/",
+        "/ʃiː wɜːrks frəm ˈmʌndeɪ tə ˈfraɪdeɪ/"
+      ],
+      "optionTranslationsVi": [
+        "Tối qua cô ấy làm việc muộn.",
+        "Hiện giờ cô ấy đang làm việc.",
+        "Cô ấy sẽ làm việc vào mùa hè tới.",
+        "Cô ấy làm việc từ thứ Hai đến thứ Sáu."
+      ]
     },
     {
       "questionId": "a2-q073",
@@ -1231,7 +2095,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “I'll show you where it is.”.",
-      "explanationVi": "Đáp án đúng là “I'll show you where it is.”."
+      "explanationVi": "Đáp án đúng là “I'll show you where it is.”.",
+      "optionIpa": [
+        "/aɪl ʃoʊ juː wɛr ɪt ɪz/",
+        "/juː ʃʊd liːv ðə ʃɑːp/",
+        "/aɪ hɪd ɪt ˈjɛstərdeɪ/",
+        "/haʊ mʌtʃ ɑːr juː/"
+      ],
+      "optionTranslationsVi": [
+        "Tôi sẽ chỉ bạn chỗ đó.",
+        "Bạn nên rời cửa hàng.",
+        "Hôm qua tôi đã giấu nó.",
+        "Bạn giá bao nhiêu? (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q074",
@@ -1247,7 +2123,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “An architect.”.",
-      "explanationVi": "Đáp án đúng là “An architect.”."
+      "explanationVi": "Đáp án đúng là “An architect.”.",
+      "optionIpa": [
+        "/ə ˈweɪtər/",
+        "/ən ˈɑːrkɪˌtɛkt/",
+        "/ə ˈɡɑːrdənər/",
+        "/ə ˈtæksi ˈpæsəndʒər/"
+      ],
+      "optionTranslationsVi": [
+        "Một người phục vụ.",
+        "Một kiến trúc sư.",
+        "Một người làm vườn.",
+        "Một hành khách taxi."
+      ]
     },
     {
       "questionId": "a2-q075",
@@ -1263,7 +2151,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “The shop is closed now.”.",
-      "explanationVi": "Đáp án đúng là “The shop is closed now.”."
+      "explanationVi": "Đáp án đúng là “The shop is closed now.”.",
+      "optionIpa": [
+        "/ðə ʃɑːp ˈoʊpənd təˈmɑːroʊ/",
+        "/ðə ʃɑːp ɪz ˈkloʊzɪŋ ˈjɛstərdeɪ/",
+        "/ðə ʃɑːp ɪz kloʊzd naʊ/",
+        "/ðə ʃɑːp ɪz ˌɪnˈsaɪd ðə bʌs/"
+      ],
+      "optionTranslationsVi": [
+        "Ngày mai cửa hàng đã mở cửa. (câu sai)",
+        "Hôm qua cửa hàng đang đóng cửa. (câu sai)",
+        "Cửa hàng hiện đang đóng cửa.",
+        "Cửa hàng ở bên trong xe buýt. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q076",
@@ -1279,7 +2179,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Could you help me carry this box, please?”.",
-      "explanationVi": "Đáp án đúng là “Could you help me carry this box, please?”."
+      "explanationVi": "Đáp án đúng là “Could you help me carry this box, please?”.",
+      "optionIpa": [
+        "/juː ˈkæri ɪt ˈjɛstərdeɪ fər miː/",
+        "/ˈkæri ɪt ɔːr aɪ æm ə bɑːks/",
+        "/haʊ ˈmɛni ˈkæri ʃʊd aɪ/",
+        "/kʊd juː hɛlp miː ˈkæri ðɪs bɑːks pliːz/"
+      ],
+      "optionTranslationsVi": [
+        "Hôm qua bạn mang nó cho tôi. (câu sai)",
+        "Mang nó đi nếu không tôi là cái hộp. (câu sai)",
+        "Tôi nên mang bao nhiêu? (câu sai)",
+        "Bạn có thể giúp tôi mang chiếc hộp này không?"
+      ]
     },
     {
       "questionId": "a2-q077",
@@ -1295,7 +2207,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “There is a lot of traffic.”.",
-      "explanationVi": "Đáp án đúng là “There is a lot of traffic.”."
+      "explanationVi": "Đáp án đúng là “There is a lot of traffic.”.",
+      "optionIpa": [
+        "/ðɛr ɪz ə lɑːt əv ˈtræfɪk/",
+        "/ðə ˈpɑːrsəl ɪz ə ˈtiːtʃər/",
+        "/ðə roʊd ɪz dɪˈlɪʃəs/",
+        "/ðə ˈkʌstəmər ɪz ə bʌs/"
+      ],
+      "optionTranslationsVi": [
+        "Có rất nhiều xe cộ.",
+        "Bưu kiện là giáo viên. (câu sai)",
+        "Con đường rất ngon. (câu sai)",
+        "Khách hàng là xe buýt. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q078",
@@ -1311,7 +2235,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “No, he finished his shift.”.",
-      "explanationVi": "Đáp án đúng là “No, he finished his shift.”."
+      "explanationVi": "Đáp án đúng là “No, he finished his shift.”.",
+      "optionIpa": [
+        "/jɛs hiː ɪz ˈfɪnɪʃ təˈmɑːroʊ/",
+        "/noʊ hiː ˈfɪnɪʃt hɪz ʃɪft/",
+        "/jɛs hiː stɑːrts ˈjɛstərdeɪ/",
+        "/noʊ hiː wɪl ˈwɜːrkɪŋ naʊ/"
+      ],
+      "optionTranslationsVi": [
+        "Vâng, ngày mai anh ấy là hoàn thành. (câu sai)",
+        "Không, anh ấy đã kết thúc ca làm.",
+        "Vâng, hôm qua anh ấy bắt đầu. (câu sai)",
+        "Không, bây giờ anh ấy sẽ đang làm việc. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q079",
@@ -1327,7 +2263,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “A bookseller.”.",
-      "explanationVi": "Đáp án đúng là “A bookseller.”."
+      "explanationVi": "Đáp án đúng là “A bookseller.”.",
+      "optionIpa": [
+        "/ə məˈkænɪk/",
+        "/ə ˈfaɪərˌfaɪtər/",
+        "/ə ˈbʊkˌsɛlər/",
+        "/ə ˈdɛntɪst/"
+      ],
+      "optionTranslationsVi": [
+        "Một thợ máy.",
+        "Một lính cứu hỏa.",
+        "Một người bán sách.",
+        "Một nha sĩ."
+      ]
     },
     {
       "questionId": "a2-q080",
@@ -1343,7 +2291,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “So customers can recognize their role.”.",
-      "explanationVi": "Đáp án đúng là “So customers can recognize their role.”."
+      "explanationVi": "Đáp án đúng là “So customers can recognize their role.”.",
+      "optionIpa": [
+        "/tə meɪk ði ˈɔːfɪs ˈlɑːrdʒər/",
+        "/bɪˈkɔːz ˈɛvri deɪ ɪz ə ˈhɑːləˌdeɪ/",
+        "/soʊ ðeɪ doʊnt niːd tə spiːk/",
+        "/soʊ ˈkʌstəmərz kæn ˈrɛkəɡˌnaɪz ðɛr roʊl/"
+      ],
+      "optionTranslationsVi": [
+        "Để làm văn phòng rộng hơn.",
+        "Vì ngày nào cũng là ngày nghỉ.",
+        "Để họ không cần nói chuyện.",
+        "Để khách hàng có thể nhận ra vai trò của họ."
+      ]
     },
     {
       "questionId": "a2-q081",
@@ -1359,7 +2319,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Connect it to its charger.”.",
-      "explanationVi": "Đáp án đúng là “Connect it to its charger.”."
+      "explanationVi": "Đáp án đúng là “Connect it to its charger.”.",
+      "optionIpa": [
+        "/kəˈnɛkt ɪt tə ɪts ˈtʃɑːrdʒər/",
+        "/pʊt ɪt ɪn ðə ˈwɑːʃɪŋ məˈʃiːn/",
+        "/liːv ɪt ɪn ðə reɪn/",
+        "/teɪk aʊt ðə ˈkiːˌbɔːrd/"
+      ],
+      "optionTranslationsVi": [
+        "Kết nối nó với bộ sạc.",
+        "Cho nó vào máy giặt.",
+        "Để nó ngoài mưa.",
+        "Tháo bàn phím ra."
+      ]
     },
     {
       "questionId": "a2-q082",
@@ -1375,7 +2347,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Don't share your password with other people.”.",
-      "explanationVi": "Đáp án đúng là “Don't share your password with other people.”."
+      "explanationVi": "Đáp án đúng là “Don't share your password with other people.”.",
+      "optionIpa": [
+        "/poʊst jʊr ˈpæsˌwɜːrd ɪn ə ˈpʌblɪk tʃæt/",
+        "/doʊnt ʃɛr jʊr ˈpæsˌwɜːrd wɪð ˈʌðər ˈpiːpəl/",
+        "/ˈoʊpən ˈɛvri ʌnˈnoʊn faɪl/",
+        "/sɛnd jʊr əˈdrɛs tə ˈɛvri ˈstreɪndʒər/"
+      ],
+      "optionTranslationsVi": [
+        "Đăng mật khẩu vào cuộc trò chuyện công khai.",
+        "Đừng chia sẻ mật khẩu với người khác.",
+        "Mở mọi tệp không rõ nguồn gốc.",
+        "Gửi địa chỉ của bạn cho mọi người lạ."
+      ]
     },
     {
       "questionId": "a2-q083",
@@ -1391,7 +2375,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “Ten minutes ago.”.",
-      "explanationVi": "Đáp án đúng là “Ten minutes ago.”."
+      "explanationVi": "Đáp án đúng là “Ten minutes ago.”.",
+      "optionIpa": [
+        "/təˈmɑːroʊ ˈmɔːrnɪŋ/",
+        "/ˈɛvri deɪ nɛkst jɪr/",
+        "/tɛn ˈmɪnɪts əˈɡoʊ/",
+        "/æt ðə ˈmoʊmənt/"
+      ],
+      "optionTranslationsVi": [
+        "Sáng mai.",
+        "Mỗi ngày trong năm tới.",
+        "Mười phút trước.",
+        "Ngay lúc này."
+      ]
     },
     {
       "questionId": "a2-q084",
@@ -1407,7 +2403,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “A device with a camera and internet.”.",
-      "explanationVi": "Đáp án đúng là “A device with a camera and internet.”."
+      "explanationVi": "Đáp án đúng là “A device with a camera and internet.”.",
+      "optionIpa": [
+        "/ə ˈtoʊstər ænd ə pleɪt/",
+        "/ə ˈpeɪpər mæp ˈoʊnli/",
+        "/ə pɛr əv ʃuːz/",
+        "/ə dɪˈvaɪs wɪð ə ˈkæmərə ænd ˈɪntərˌnɛt/"
+      ],
+      "optionTranslationsVi": [
+        "Một chiếc máy nướng bánh và một cái đĩa.",
+        "Chỉ một tấm bản đồ giấy.",
+        "Một đôi giày.",
+        "Một thiết bị có camera và Internet."
+      ]
     },
     {
       "questionId": "a2-q085",
@@ -1423,7 +2431,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Your internet connection.”.",
-      "explanationVi": "Đáp án đúng là “Your internet connection.”."
+      "explanationVi": "Đáp án đúng là “Your internet connection.”.",
+      "optionIpa": [
+        "/jʊr ˈɪntərˌnɛt kəˈnɛkʃən/",
+        "/ðə ˈkʌlər əv jʊr ʃuːz/",
+        "/ði əˈmaʊnt əv raɪs/",
+        "/ðə ruːm ˈtɛmprətʃər ˈoʊnli/"
+      ],
+      "optionTranslationsVi": [
+        "Kết nối Internet của bạn.",
+        "Màu giày của bạn.",
+        "Lượng gạo.",
+        "Chỉ nhiệt độ phòng."
+      ]
     },
     {
       "questionId": "a2-q086",
@@ -1439,7 +2459,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Send a file from your device to an online service.”.",
-      "explanationVi": "Đáp án đúng là “Send a file from your device to an online service.”."
+      "explanationVi": "Đáp án đúng là “Send a file from your device to an online service.”.",
+      "optionIpa": [
+        "/prɪnt ə faɪl ɑːn ˈpeɪpər/",
+        "/sɛnd ə faɪl frəm jʊr dɪˈvaɪs tə ən ˈɑːnˌlaɪn ˈsɜːrvɪs/",
+        "/dɪˈliːt ˈɛvri ˈkɑːpi əv ə faɪl/",
+        "/foʊld ə faɪl ˈɪntuː ə bɑːks/"
+      ],
+      "optionTranslationsVi": [
+        "In một tệp ra giấy.",
+        "Gửi một tệp từ thiết bị của bạn lên dịch vụ trực tuyến.",
+        "Xóa mọi bản sao của một tệp.",
+        "Gấp một tệp thành cái hộp."
+      ]
     },
     {
       "questionId": "a2-q087",
@@ -1455,7 +2487,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “My old phone.”.",
-      "explanationVi": "Đáp án đúng là “My old phone.”."
+      "explanationVi": "Đáp án đúng là “My old phone.”.",
+      "optionIpa": [
+        "/ðɪs foʊn/",
+        "/ðeɪ ɑːr boʊθ ˈweɪtləs/",
+        "/maɪ oʊld foʊn/",
+        "/ðə nuː foʊn ɪz ˈhɛviər/"
+      ],
+      "optionTranslationsVi": [
+        "Chiếc điện thoại này.",
+        "Cả hai đều không có trọng lượng.",
+        "Điện thoại cũ của tôi.",
+        "Điện thoại mới nặng hơn."
+      ]
     },
     {
       "questionId": "a2-q088",
@@ -1471,7 +2515,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Use the official password reset page.”.",
-      "explanationVi": "Đáp án đúng là “Use the official password reset page.”."
+      "explanationVi": "Đáp án đúng là “Use the official password reset page.”.",
+      "optionIpa": [
+        "/æsk ə ˈstreɪndʒər tə ɡɛs ɪt/",
+        "/poʊst əˈkaʊnt ˈdiːteɪlz ˈɑːnˌlaɪn/",
+        "/juːz ðə seɪm ˈsɪmpəl ˈpæsˌwɜːrd ˈɛvriˌwɛr/",
+        "/juːz ði əˈfɪʃəl ˈpæsˌwɜːrd ˈriːsɛt peɪdʒ/"
+      ],
+      "optionTranslationsVi": [
+        "Nhờ một người lạ đoán nó.",
+        "Đăng thông tin tài khoản lên mạng.",
+        "Dùng cùng một mật khẩu đơn giản ở mọi nơi.",
+        "Dùng trang đặt lại mật khẩu chính thức."
+      ]
     },
     {
       "questionId": "a2-q089",
@@ -1487,7 +2543,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “That it comes from a trusted source.”.",
-      "explanationVi": "Đáp án đúng là “That it comes from a trusted source.”."
+      "explanationVi": "Đáp án đúng là “That it comes from a trusted source.”.",
+      "optionIpa": [
+        "/ðæt ɪt kʌmz frəm ə ˈtrʌstɪd sɔːrs/",
+        "/ðæt ɪt æsks fər ˈɛvri pərˈmɪʃən/",
+        "/ðæt ə ˈpɑːpˌʌp ˈprɑːmɪsɪz ə praɪz/",
+        "/ðæt ɪt hæz noʊ neɪm/"
+      ],
+      "optionTranslationsVi": [
+        "Rằng nó đến từ một nguồn đáng tin cậy.",
+        "Rằng nó yêu cầu mọi quyền truy cập.",
+        "Rằng cửa sổ bật lên hứa tặng một giải thưởng.",
+        "Rằng nó không có tên."
+      ]
     },
     {
       "questionId": "a2-q090",
@@ -1503,7 +2571,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Add paper before printing again.”.",
-      "explanationVi": "Đáp án đúng là “Add paper before printing again.”."
+      "explanationVi": "Đáp án đúng là “Add paper before printing again.”.",
+      "optionIpa": [
+        "/pʊt ðə ˈprɪntər ɪn ˈwɔːtər/",
+        "/æd ˈpeɪpər bɪˈfɔːr ˈprɪntɪŋ əˈɡɛn/",
+        "/rɪˈmuːv ðə kəmˈpjuːtər skriːn/",
+        "/prɛs ˈɛvri ˈbʌtən ˈkwɪkli/"
+      ],
+      "optionTranslationsVi": [
+        "Đặt máy in vào nước.",
+        "Thêm giấy trước khi in lại.",
+        "Tháo màn hình máy tính.",
+        "Nhấn nhanh mọi nút."
+      ]
     },
     {
       "questionId": "a2-q091",
@@ -1519,7 +2599,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “Thank you for inviting me. I'd love to come.”.",
-      "explanationVi": "Đáp án đúng là “Thank you for inviting me. I'd love to come.”."
+      "explanationVi": "Đáp án đúng là “Thank you for inviting me. I'd love to come.”.",
+      "optionIpa": [
+        "/aɪ wəz ɪnˈvaɪtɪd nɛkst jɪr ˈjɛstərdeɪ/",
+        "/ðə ˈwɛdɪŋ kɔːsts tuː ˈmiːtərz/",
+        "/θæŋk juː fər ɪnˈvaɪtɪŋ miː aɪd lʌv tə kʌm/",
+        "/haʊ ˈmɛni ˌɪnvɪˈteɪʃən ɑːr juː/"
+      ],
+      "optionTranslationsVi": [
+        "Hôm qua tôi đã được mời vào năm tới. (câu sai)",
+        "Đám cưới có giá hai mét. (câu sai)",
+        "Cảm ơn vì đã mời tôi. Tôi rất muốn đến.",
+        "Bạn là bao nhiêu lời mời? (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q092",
@@ -1535,7 +2627,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Wait until everyone is ready.”.",
-      "explanationVi": "Đáp án đúng là “Wait until everyone is ready.”."
+      "explanationVi": "Đáp án đúng là “Wait until everyone is ready.”.",
+      "optionIpa": [
+        "/stɑːrt ˈiːtɪŋ bɪˈfɔːr ðə hoʊst əˈraɪvz/",
+        "/pʊt jʊr ʃuːz ɑːn ðə ˈteɪbəl/",
+        "/liːv wɪˈðaʊt ˈseɪɪŋ ˈɛniˌθɪŋ/",
+        "/weɪt ənˈtɪl ˈɛvriˌwʌn ɪz ˈrɛdi/"
+      ],
+      "optionTranslationsVi": [
+        "Bắt đầu ăn trước khi chủ nhà đến.",
+        "Đặt giày lên bàn.",
+        "Rời đi mà không nói gì.",
+        "Chờ cho đến khi mọi người sẵn sàng."
+      ]
     },
     {
       "questionId": "a2-q093",
@@ -1551,7 +2655,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “We watched the lantern parade last year.”.",
-      "explanationVi": "Đáp án đúng là “We watched the lantern parade last year.”."
+      "explanationVi": "Đáp án đúng là “We watched the lantern parade last year.”.",
+      "optionIpa": [
+        "/wiː wɑːtʃt ðə ˈlæntərn pəˈreɪd læst jɪr/",
+        "/wiː ɑːr ˈwɑːtʃɪŋ ɪt raɪt naʊ/",
+        "/wiː wɑːtʃ ɪt ˈɛvri ˈsʌmər/",
+        "/wiː wɪl wɑːtʃ ɪt nɛkst jɪr/"
+      ],
+      "optionTranslationsVi": [
+        "Năm ngoái chúng tôi đã xem lễ diễu hành đèn lồng.",
+        "Bây giờ chúng tôi đang xem nó.",
+        "Chúng tôi xem nó mỗi mùa hè.",
+        "Năm tới chúng tôi sẽ xem nó."
+      ]
     },
     {
       "questionId": "a2-q094",
@@ -1567,7 +2683,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Speak quietly and follow the local rules.”.",
-      "explanationVi": "Đáp án đúng là “Speak quietly and follow the local rules.”."
+      "explanationVi": "Đáp án đúng là “Speak quietly and follow the local rules.”.",
+      "optionIpa": [
+        "/pleɪ laʊd ˈmjuːzɪk/",
+        "/spiːk ˈkwaɪətli ænd ˈfɑːloʊ ðə ˈloʊkəl ruːlz/",
+        "/rʌn θruː ðə ruːm/",
+        "/tʌtʃ ˈɛvriˌθɪŋ wɪˈðaʊt ˈæskɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Mở nhạc lớn.",
+        "Nói nhỏ và tuân theo quy định địa phương.",
+        "Chạy xuyên qua căn phòng.",
+        "Chạm vào mọi thứ mà không xin phép."
+      ]
     },
     {
       "questionId": "a2-q095",
@@ -1583,7 +2711,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “A small gift for the host.”.",
-      "explanationVi": "Đáp án đúng là “A small gift for the host.”."
+      "explanationVi": "Đáp án đúng là “A small gift for the host.”.",
+      "optionIpa": [
+        "/ə laʊd əˈlɑːrm fər ðə ˈteɪbəl/",
+        "/ˈsʌmˌwʌn ˈɛlsɪz ʃuːz/",
+        "/ə smɔːl ɡɪft fər ðə hoʊst/",
+        "/ən ˈɛmpti pleɪt tə sɛl/"
+      ],
+      "optionTranslationsVi": [
+        "Một chiếc báo động lớn dành cho cái bàn.",
+        "Giày của người khác.",
+        "Một món quà nhỏ cho chủ nhà.",
+        "Một cái đĩa trống để bán."
+      ]
     },
     {
       "questionId": "a2-q096",
@@ -1599,7 +2739,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “What do people usually do here?”.",
-      "explanationVi": "Đáp án đúng là “What do people usually do here?”."
+      "explanationVi": "Đáp án đúng là “What do people usually do here?”.",
+      "optionIpa": [
+        "/wʌt dɪd ˈpiːpəl ˈjuːʒuəli hɪr/",
+        "/haʊ mʌtʃ ˈpiːpəl ɑːr ˈkʌstəm/",
+        "/wɛr dʌz ðə ˈkʌstəm iːt/",
+        "/wʌt duː ˈpiːpəl ˈjuːʒuəli duː hɪr/"
+      ],
+      "optionTranslationsVi": [
+        "Mọi người thường làm gì ở đây? (câu sai)",
+        "Có bao nhiêu người là phong tục? (câu sai)",
+        "Phong tục ăn ở đâu? (câu sai)",
+        "Mọi người thường làm gì ở đây?"
+      ]
     },
     {
       "questionId": "a2-q097",
@@ -1615,7 +2767,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Around noon or a little earlier.”.",
-      "explanationVi": "Đáp án đúng là “Around noon or a little earlier.”."
+      "explanationVi": "Đáp án đúng là “Around noon or a little earlier.”.",
+      "optionIpa": [
+        "/əˈraʊnd nuːn ɔːr ə ˈlɪtəl ˈɜːrliər/",
+        "/æt ˈmɪdˌnaɪt ðə nɛkst deɪ/",
+        "/ˈæftər ðə ˌsɛləˈbreɪʃən ɛndz/",
+        "/ə wiːk ˈleɪtər/"
+      ],
+      "optionTranslationsVi": [
+        "Khoảng buổi trưa hoặc sớm hơn một chút.",
+        "Vào nửa đêm ngày hôm sau.",
+        "Sau khi buổi lễ kết thúc.",
+        "Một tuần sau."
+      ]
     },
     {
       "questionId": "a2-q098",
@@ -1631,7 +2795,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Take photos together.”.",
-      "explanationVi": "Đáp án đúng là “Take photos together.”."
+      "explanationVi": "Đáp án đúng là “Take photos together.”.",
+      "optionIpa": [
+        "/teɪk ə ˈspɛlɪŋ tɛst/",
+        "/teɪk ˈfoʊtoʊz təˈɡɛðər/",
+        "/weɪt fər ə ˈdɛntɪst/",
+        "/kliːn ə bʌs ˈsteɪʃən/"
+      ],
+      "optionTranslationsVi": [
+        "Làm bài kiểm tra chính tả.",
+        "Chụp ảnh cùng nhau.",
+        "Chờ nha sĩ.",
+        "Dọn dẹp một bến xe buýt."
+      ]
     },
     {
       "questionId": "a2-q099",
@@ -1647,7 +2823,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “That was lovely, but I'm full, thank you.”.",
-      "explanationVi": "Đáp án đúng là “That was lovely, but I'm full, thank you.”."
+      "explanationVi": "Đáp án đúng là “That was lovely, but I'm full, thank you.”.",
+      "optionIpa": [
+        "/aɪm fʊl ˈjɛstərdeɪ bʌt ɡɪv miː mɔːr/",
+        "/haʊ ˈmɛni fʊl ɑːr juː/",
+        "/ðæt wəz ˈlʌvli bʌt aɪm fʊl θæŋk juː/",
+        "/ðə miːl ɪz ˈɑːpəzɪt ðə bæŋk/"
+      ],
+      "optionTranslationsVi": [
+        "Hôm qua tôi no nhưng hãy cho tôi thêm. (câu sai)",
+        "Bạn no bao nhiêu? (câu sai)",
+        "Món đó thật ngon, nhưng tôi no rồi, cảm ơn.",
+        "Bữa ăn ở đối diện ngân hàng. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q100",
@@ -1663,7 +2851,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Our family gets together every spring.”.",
-      "explanationVi": "Đáp án đúng là “Our family gets together every spring.”."
+      "explanationVi": "Đáp án đúng là “Our family gets together every spring.”.",
+      "optionIpa": [
+        "/aʊər ˈfæməli ɡɑːt təˈɡɛðər læst sprɪŋ/",
+        "/aʊər ˈfæməli ɪz ˈmiːtɪŋ raɪt naʊ/",
+        "/aʊər ˈfæməli wɪl miːt wʌns nɛkst jɪr/",
+        "/aʊər ˈfæməli ɡɛts təˈɡɛðər ˈɛvri sprɪŋ/"
+      ],
+      "optionTranslationsVi": [
+        "Gia đình chúng tôi đã sum họp vào mùa xuân năm ngoái.",
+        "Gia đình chúng tôi đang gặp nhau ngay bây giờ.",
+        "Gia đình chúng tôi sẽ gặp nhau một lần vào năm tới.",
+        "Gia đình chúng tôi sum họp mỗi mùa xuân."
+      ]
     },
     {
       "questionId": "a2-q101",
@@ -1679,7 +2879,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “I was doing my homework.”.",
-      "explanationVi": "Đáp án đúng là “I was doing my homework.”."
+      "explanationVi": "Đáp án đúng là “I was doing my homework.”.",
+      "optionIpa": [
+        "/aɪ wəz ˈduːɪŋ maɪ ˈhoʊmˌwɜːrk/",
+        "/aɪ duː ɪt təˈmɑːroʊ/",
+        "/aɪ wɪl ˈduːɪŋ ɪt ˈjɛstərdeɪ/",
+        "/aɪ æm duː ɪt ˈɛvri wiːk/"
+      ],
+      "optionTranslationsVi": [
+        "Tôi đang làm bài tập về nhà.",
+        "Ngày mai tôi làm việc đó.",
+        "Hôm qua tôi sẽ đang làm việc đó. (câu sai)",
+        "Tôi là làm việc đó mỗi tuần. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q102",
@@ -1695,7 +2907,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “A few minutes before three.”.",
-      "explanationVi": "Đáp án đúng là “A few minutes before three.”."
+      "explanationVi": "Đáp án đúng là “A few minutes before three.”.",
+      "optionIpa": [
+        "/æt fɔːr ˈθɜːrti ðə nɛkst deɪ/",
+        "/ə fjuː ˈmɪnɪts bɪˈfɔːr θriː/",
+        "/ˈæftər ði ˈɔːfɪs ˈkloʊzɪz/",
+        "/æt ˈmɪdˌnaɪt ˈjɛstərdeɪ/"
+      ],
+      "optionTranslationsVi": [
+        "Vào lúc bốn giờ rưỡi ngày hôm sau.",
+        "Vài phút trước ba giờ.",
+        "Sau khi văn phòng đóng cửa.",
+        "Vào nửa đêm hôm qua."
+      ]
     },
     {
       "questionId": "a2-q103",
@@ -1711,7 +2935,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “I do the laundry on Saturdays.”.",
-      "explanationVi": "Đáp án đúng là “I do the laundry on Saturdays.”."
+      "explanationVi": "Đáp án đúng là “I do the laundry on Saturdays.”.",
+      "optionIpa": [
+        "/aɪ dɪd ɪt læst ˈsætərdeɪ/",
+        "/aɪ æm ˈduːɪŋ ɪt naʊ/",
+        "/aɪ duː ðə ˈlɔːndri ɑːn ˈsætərdeɪz/",
+        "/aɪ wɪl duː ɪt nɛkst ˈsætərdeɪ/"
+      ],
+      "optionTranslationsVi": [
+        "Tôi đã làm việc đó vào thứ Bảy tuần trước.",
+        "Bây giờ tôi đang làm việc đó.",
+        "Tôi giặt đồ vào các ngày thứ Bảy.",
+        "Tôi sẽ làm việc đó vào thứ Bảy tới."
+      ]
     },
     {
       "questionId": "a2-q104",
@@ -1727,7 +2963,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Get on the bus now.”.",
-      "explanationVi": "Đáp án đúng là “Get on the bus now.”."
+      "explanationVi": "Đáp án đúng là “Get on the bus now.”.",
+      "optionIpa": [
+        "/weɪt fər ˈjɛstərdeɪz bʌs/",
+        "/ɡoʊ hoʊm ænd mɪs ɪt/",
+        "/baɪ ə ˈtɪkɪt nɛkst mʌnθ/",
+        "/ɡɛt ɑːn ðə bʌs naʊ/"
+      ],
+      "optionTranslationsVi": [
+        "Chờ xe buýt của ngày hôm qua.",
+        "Về nhà và lỡ chuyến đó.",
+        "Mua vé vào tháng tới.",
+        "Lên xe buýt ngay bây giờ."
+      ]
     },
     {
       "questionId": "a2-q105",
@@ -1743,7 +2991,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “I'm going to meet my friend tomorrow.”.",
-      "explanationVi": "Đáp án đúng là “I'm going to meet my friend tomorrow.”."
+      "explanationVi": "Đáp án đúng là “I'm going to meet my friend tomorrow.”.",
+      "optionIpa": [
+        "/aɪm ˈɡoʊɪŋ tə miːt maɪ frɛnd təˈmɑːroʊ/",
+        "/aɪ mɛt maɪ frɛnd ˈjɛstərdeɪ/",
+        "/aɪ miːt hər ˈɛvri ˈfraɪdeɪ/",
+        "/aɪ wəz ˈmiːtɪŋ hər læst wiːk/"
+      ],
+      "optionTranslationsVi": [
+        "Ngày mai tôi sẽ gặp bạn mình.",
+        "Hôm qua tôi đã gặp bạn mình.",
+        "Tôi gặp cô ấy mỗi thứ Sáu.",
+        "Tuần trước tôi đang gặp cô ấy."
+      ]
     },
     {
       "questionId": "a2-q106",
@@ -1759,7 +3019,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “Go to bed earlier tonight.”.",
-      "explanationVi": "Đáp án đúng là “Go to bed earlier tonight.”."
+      "explanationVi": "Đáp án đúng là “Go to bed earlier tonight.”.",
+      "optionIpa": [
+        "/steɪ əˈweɪk ˈiːvən ˈleɪtər/",
+        "/ɡoʊ tə bɛd ˈɜːrliər təˈnaɪt/",
+        "/drɪŋk ˈkɔːfi æt ˈmɪdˌnaɪt/",
+        "/skɪp sliːp fər tuː deɪz/"
+      ],
+      "optionTranslationsVi": [
+        "Thức khuya hơn nữa.",
+        "Tối nay đi ngủ sớm hơn.",
+        "Uống cà phê lúc nửa đêm.",
+        "Không ngủ trong hai ngày."
+      ]
     },
     {
       "questionId": "a2-q107",
@@ -1775,7 +3047,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The correct answer is “How often do you cook dinner?”.",
-      "explanationVi": "Đáp án đúng là “How often do you cook dinner?”."
+      "explanationVi": "Đáp án đúng là “How often do you cook dinner?”.",
+      "optionIpa": [
+        "/haʊ lɔːŋ dɪd juː kʊk ˈjɛstərdeɪ/",
+        "/haʊ ˈmɛni kʊk ðə ˈdɪnər/",
+        "/haʊ ˈɔːfən duː juː kʊk ˈdɪnər/",
+        "/wɛr ˈɔːfən ɪz ˈdɪnər/"
+      ],
+      "optionTranslationsVi": [
+        "Hôm qua bạn đã nấu trong bao lâu?",
+        "Có bao nhiêu người nấu bữa tối? (câu sai)",
+        "Bạn thường nấu bữa tối bao lâu một lần?",
+        "Bữa tối thường ở đâu? (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q108",
@@ -1791,7 +3075,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The correct answer is “Get ready quickly.”.",
-      "explanationVi": "Đáp án đúng là “Get ready quickly.”."
+      "explanationVi": "Đáp án đúng là “Get ready quickly.”.",
+      "optionIpa": [
+        "/wɑːtʃ ə lɔːŋ fɪlm/",
+        "/ɡoʊ bæk tə bɛd/",
+        "/stɑːrt ˈkʊkɪŋ ə bɪɡ ˈdɪnər/",
+        "/ɡɛt ˈrɛdi ˈkwɪkli/"
+      ],
+      "optionTranslationsVi": [
+        "Xem một bộ phim dài.",
+        "Quay lại giường ngủ.",
+        "Bắt đầu nấu một bữa tối lớn.",
+        "Chuẩn bị thật nhanh."
+      ]
     },
     {
       "questionId": "a2-q109",
@@ -1807,7 +3103,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The correct answer is “Could you help me set the table, please?”.",
-      "explanationVi": "Đáp án đúng là “Could you help me set the table, please?”."
+      "explanationVi": "Đáp án đúng là “Could you help me set the table, please?”.",
+      "optionIpa": [
+        "/kʊd juː hɛlp miː sɛt ðə ˈteɪbəl pliːz/",
+        "/juː sɛt ðə ˈteɪbəl læst wiːk naʊ/",
+        "/haʊ ˈmɛni ˈteɪbəl ʃʊd juː hɛlp/",
+        "/aɪ kʊd hɛlpt ðə ˈteɪbəl/"
+      ],
+      "optionTranslationsVi": [
+        "Bạn có thể giúp tôi bày bàn ăn được không?",
+        "Bây giờ tuần trước bạn đã dọn bàn. (câu sai)",
+        "Bạn nên giúp bao nhiêu cái bàn? (câu sai)",
+        "Tôi có thể đã giúp cái bàn. (câu sai)"
+      ]
     },
     {
       "questionId": "a2-q110",
@@ -1823,7 +3131,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The correct answer is “took the next one.”.",
-      "explanationVi": "Đáp án đúng là “took the next one.”."
+      "explanationVi": "Đáp án đúng là “took the next one.”.",
+      "optionIpa": [
+        "/teɪk ˈjɛstərdeɪ nɛkst wʌn/",
+        "/tʊk ðə nɛkst wʌn/",
+        "/ɑːr tʊk ðə nɛkst wʌn/",
+        "/wɪl tʊk ɪt læst wiːk/"
+      ],
+      "optionTranslationsVi": [
+        "lấy hôm qua cái tiếp theo. (câu sai)",
+        "đã lấy cái tiếp theo.",
+        "đang đã lấy cái tiếp theo. (câu sai)",
+        "sẽ đã lấy nó tuần trước. (câu sai)"
+      ]
     }
   ]
 }
