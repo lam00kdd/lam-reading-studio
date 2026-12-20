@@ -1,0 +1,253 @@
+{
+  "writingSchemaVersion": "1.0.0",
+  "pack": {
+    "packId": "en-cefr-a2-writing-core",
+    "packVersion": "1.0.0",
+    "title": "English CEFR A2 · Core Writing",
+    "provenance": {
+      "sourceType": "original"
+    },
+    "license": {
+      "licenseStatus": "needs-review"
+    }
+  },
+  "languageId": "en",
+  "supportLanguageId": "vi",
+  "framework": {
+    "frameworkId": "CEFR",
+    "levelId": "A2",
+    "label": "CEFR · A2"
+  },
+  "categories": [
+    {
+      "id": "personal",
+      "name": "Personal stories & reflection"
+    },
+    {
+      "id": "school",
+      "name": "School & learning"
+    },
+    {
+      "id": "food",
+      "name": "Food & shopping"
+    },
+    {
+      "id": "places",
+      "name": "Places & travel"
+    },
+    {
+      "id": "plans",
+      "name": "Plans & daily life"
+    },
+    {
+      "id": "community",
+      "name": "People & community"
+    },
+    {
+      "id": "health",
+      "name": "Health & wellbeing"
+    },
+    {
+      "id": "media",
+      "name": "Books, films & ideas"
+    },
+    {
+      "id": "opinions",
+      "name": "Opinions & short talks"
+    }
+  ],
+  "tasks": [
+    {
+      "taskId": "a-meaningful-weekend",
+      "order": 1,
+      "categoryId": "plans",
+      "title": "A Weekend That Mattered",
+      "prompt": "Write about a weekend that was important to you.",
+      "steps": "Set the scene, explain what happened, and end with why you remember it.",
+      "supportVi": "Viết về một cuối tuần đáng nhớ: mở đầu bối cảnh, kể sự việc và kết bằng lý do bạn nhớ.",
+      "modelAnswer": "Last weekend, I visited my grandfather in the countryside. We planned to repair his old birdhouse, but we first had to find the missing tools. After lunch, we worked together and painted it bright blue. He told me stories about making it with my father many years ago. I felt proud that we had repaired something important to our family. I will remember the day because we shared time and stories.",
+      "checklist": [
+        "I introduced the occasion.",
+        "I explained events in order.",
+        "I ended with a personal reflection."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "recommend-a-local-place",
+      "order": 2,
+      "categoryId": "places",
+      "title": "Recommend a Place in Your Town",
+      "prompt": "Write a message recommending a place to a visitor.",
+      "steps": "Name the place, give practical details, and explain what makes it worth visiting.",
+      "supportVi": "Giới thiệu một địa điểm trong thị trấn, nêu thông tin hữu ích và lý do nên đến.",
+      "modelAnswer": "If you have one free afternoon in Brookfield, I recommend the riverside market. It is near the old bridge and is easy to reach by bus. You can try fresh fruit, look at handmade gifts, and sit beside the water. The market is busiest around noon, so arrive earlier if you prefer a quieter visit. Bring cash because some small stalls do not accept cards. It is a friendly place to see how local people spend their weekend.",
+      "checklist": [
+        "I named and located the place.",
+        "I included useful visitor information.",
+        "I gave a clear reason for my recommendation."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "email-about-a-problem",
+      "order": 3,
+      "categoryId": "community",
+      "title": "A Polite Email About a Problem",
+      "prompt": "Write an email to a building manager about a noisy hallway.",
+      "steps": "Explain the problem, describe its effect, and make a polite request.",
+      "supportVi": "Viết email lịch sự về tiếng ồn ở hành lang, tác động và đề nghị cụ thể.",
+      "modelAnswer": "Dear Ms. Tran, I am writing because the hallway outside my apartment has been noisy late at night this week. People often talk there after eleven, and the sound makes it difficult for my children to sleep. Could you please remind residents to keep the hallway quiet at night? A short notice near the lift may also help. Thank you for looking into this matter. Kind regards, Minh.",
+      "checklist": [
+        "I described when and where the problem happens.",
+        "I explained its effect.",
+        "I made a polite and specific request."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "compare-two-study-options",
+      "order": 4,
+      "categoryId": "school",
+      "title": "Two Ways to Study",
+      "prompt": "Compare studying alone and studying with a partner.",
+      "steps": "Describe one benefit and one difficulty of each option, then state your choice.",
+      "supportVi": "So sánh học một mình và học cùng bạn, nêu ưu nhược điểm rồi kết luận.",
+      "modelAnswer": "Studying alone helps me choose my own pace and stay focused on difficult work. However, I cannot ask someone a quick question when I feel stuck. Studying with a partner gives me a chance to explain ideas and hear another point of view. It can also be harder to concentrate if we talk about other things. I prefer to study with a partner before a test and work alone when I need quiet. Both methods are useful for different tasks.",
+      "checklist": [
+        "I described both options fairly.",
+        "I included a benefit and a difficulty.",
+        "I stated and supported my preference."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "a-small-mistake-and-lesson",
+      "order": 5,
+      "categoryId": "personal",
+      "title": "A Mistake That Taught Me Something",
+      "prompt": "Write about a small mistake and what you learned.",
+      "steps": "Set the context, explain the mistake and result, and finish with a lesson.",
+      "supportVi": "Kể một sai lầm nhỏ, kết quả và bài học bạn rút ra.",
+      "modelAnswer": "Last month, I agreed to help at a school event but forgot to write the date in my calendar. I arrived a day late and felt embarrassed when I learned the event was already over. My friend had to manage the welcome table alone. I apologized and helped her prepare the materials for the next meeting. Since then, I have checked dates twice and set a reminder on my phone. The mistake taught me that a simple reminder can protect other people’s time too.",
+      "checklist": [
+        "I explained what I agreed to do.",
+        "I showed the result of the mistake.",
+        "I described a practical lesson."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "healthy-habit-plan",
+      "order": 6,
+      "categoryId": "health",
+      "title": "A Realistic Healthy Habit",
+      "prompt": "Write a short plan for building one healthy habit.",
+      "steps": "Explain why it matters, describe small steps, and say how you will track progress.",
+      "supportVi": "Lập kế hoạch xây dựng một thói quen lành mạnh với bước nhỏ và cách theo dõi.",
+      "modelAnswer": "I want to build the habit of walking after dinner because I spend most of my day sitting. I will begin with a fifteen-minute walk three evenings a week. I will put my shoes near the door so it is easier to remember. If it rains, I can walk inside the shopping center instead. I will mark each walk on a calendar every Sunday. After one month, I will review the calendar and decide whether I am ready to walk longer.",
+      "checklist": [
+        "I explained why the habit matters.",
+        "I chose steps that are practical.",
+        "I included a way to review progress."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "invite-and-organize",
+      "order": 7,
+      "categoryId": "friends",
+      "title": "Invite a Friend to an Event",
+      "prompt": "Write a message inviting a friend to a community event.",
+      "steps": "Give the event details, explain why your friend may enjoy it, and ask for a reply.",
+      "supportVi": "Mời bạn dự sự kiện, nêu thời gian địa điểm, lý do và xin phản hồi.",
+      "modelAnswer": "Hi Sara, the community center is holding a food fair this Saturday from ten in the morning until two. It is in the main hall beside the library, and the entrance is free. There will be music, cooking demonstrations, and food from several countries. I thought you might enjoy it because you like trying new dishes. Would you like to go together? Please let me know by Friday so I can plan our trip.",
+      "checklist": [
+        "I included the event time and place.",
+        "I gave a personal reason for the invitation.",
+        "I asked for a clear response."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "explain-a-process",
+      "order": 8,
+      "categoryId": "daily-life",
+      "title": "How to Prepare for a Busy Morning",
+      "prompt": "Explain a simple process that helps you get ready on time.",
+      "steps": "Put the steps in order and explain how the process prevents delays.",
+      "supportVi": "Giải thích các bước chuẩn bị cho buổi sáng bận rộn và cách tránh trễ.",
+      "modelAnswer": "To make a busy morning easier, I prepare a few things the night before. First, I check the weather and choose suitable clothes. Next, I pack my bag and put my keys beside it. I also prepare a simple breakfast, such as fruit and yogurt. In the morning, I get dressed before checking messages on my phone. These steps reduce small decisions and help me leave home on time.",
+      "checklist": [
+        "I put the steps in a sensible order.",
+        "I used time-order words.",
+        "I explained how the routine helps."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "a-community-improvement",
+      "order": 9,
+      "categoryId": "community",
+      "title": "One Improvement for Our Neighborhood",
+      "prompt": "Suggest one improvement for your neighborhood.",
+      "steps": "Describe a need, propose an action, and explain who would benefit.",
+      "supportVi": "Đề xuất một cải thiện cho khu phố, nêu nhu cầu, hành động và người hưởng lợi.",
+      "modelAnswer": "Our neighborhood needs a safer place for people to cross the road near the bus stop. Cars often turn quickly, and children walk there on their way to school. The local council could add a bright crossing and a warning sign. Residents could also report times when traffic is especially heavy. This change would help children, older people, and bus passengers. A safer crossing would make a small but useful difference every day.",
+      "checklist": [
+        "I identified a specific local need.",
+        "I proposed a practical action.",
+        "I explained who would benefit."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "a-review-with-reasons",
+      "order": 10,
+      "categoryId": "media",
+      "title": "Review a Book or Film",
+      "prompt": "Write a short review of a book or film you know.",
+      "steps": "Introduce it, describe one strong point and one limitation, and recommend it to a reader.",
+      "supportVi": "Viết bài nhận xét sách hoặc phim, có ưu điểm, hạn chế và lời khuyên.",
+      "modelAnswer": "I recently watched The Secret Garden, a film about a girl who discovers a hidden garden. The story is gentle, and the garden scenes are beautiful. I especially liked how the main character slowly became more confident. Some parts move slowly, so viewers who prefer action may lose interest. I would recommend the film to families who enjoy thoughtful stories about friendship and change. It is a good choice for a quiet evening.",
+      "checklist": [
+        "I introduced the work and its story.",
+        "I supported my opinion with details.",
+        "I made a clear recommendation."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "unexpected-delay-message",
+      "order": 11,
+      "categoryId": "travel",
+      "title": "A Message About a Travel Delay",
+      "prompt": "Write a message to someone waiting for you.",
+      "steps": "Explain the delay, give your new arrival time, and suggest what the other person should do.",
+      "supportVi": "Nhắn cho người đang chờ bạn: giải thích trễ, giờ đến mới và đề nghị phù hợp.",
+      "modelAnswer": "Hi Daniel, my train has stopped outside Easton because of a signal problem. The station staff say we may be delayed by about thirty minutes, so I now expect to arrive at 6:45. Please wait inside the station café, where it is warm and there are seats. I will message you again if the time changes. I am sorry for keeping you waiting, and I will come straight to the main entrance when I arrive.",
+      "checklist": [
+        "I explained the reason for the delay.",
+        "I gave an updated arrival time.",
+        "I suggested a useful place to wait."
+      ],
+      "reviewStatus": "unreviewed"
+    },
+    {
+      "taskId": "talk-show-opening",
+      "order": 12,
+      "categoryId": "opinions",
+      "title": "A Short Talk: Make Time for Reading",
+      "prompt": "Prepare a short talk with an opening, supporting points, and a memorable ending.",
+      "steps": "Use a clear opening hook, two reasons or examples, and a closing thought for listeners.",
+      "supportVi": "Soạn bài nói ngắn có mở đầu thu hút, hai luận điểm và câu kết đáng nhớ.",
+      "modelAnswer": "When did you last read something just because you were curious? Reading does not have to mean finishing a long book; it can begin with one page during a quiet break. A short daily reading habit helps us learn new words and understand experiences beyond our own. It can also give our minds a calm moment away from screens. This week, try reading for ten minutes before bed and notice how it feels. A small page today can open a bigger world tomorrow.",
+      "checklist": [
+        "I opened with a question to engage listeners.",
+        "I developed two clear benefits with examples.",
+        "I ended with a memorable call to action."
+      ],
+      "reviewStatus": "unreviewed"
+    }
+  ]
+}
