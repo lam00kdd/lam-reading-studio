@@ -2039,7 +2039,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “Test whether the results hold across representative conditions and identify limits.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Test whether the results hold across representative conditions and identify limits.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Test whether the results hold across representative conditions and identify limits.”.",
+      "optionIpa": [
+        "ɪɡˈnɔr ðə ˈpaɪlət bɪˈkɔz ɪt wəz nɑt ˈpɝfɪkt",
+        "tɛst ˈwɛðər ðə rɪˈzʌlts hoʊld əˈkrɔs ˌrɛprɪˈzɛntətɪv kənˈdɪʃənz ænd aɪˈdɛntəˌfaɪ ˈlɪməts",
+        "əˈsum skeɪl wɪl ˌɔtəˈmætɪkli ɪmˈpruv pərˈfɔrməns",
+        "ɪkˈspænd ɪˈmidiətli tə prɪˈzɝv ɪnˈθuziˌæzəm"
+      ],
+      "optionTranslationsVi": [
+        "Bỏ qua thí điểm vì nó chưa hoàn hảo.",
+        "Kiểm tra xem kết quả có đúng trong các điều kiện đại diện hay không và xác định giới hạn.",
+        "Cho rằng mở rộng quy mô tự động cải thiện hiệu suất.",
+        "Mở rộng ngay để giữ nhiệt huyết."
+      ]
     },
     {
       "questionId": "c1-q072",
@@ -2055,7 +2067,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Examine the methods and implications before deciding whether to revise the strategy.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Examine the methods and implications before deciding whether to revise the strategy.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Examine the methods and implications before deciding whether to revise the strategy.”.",
+      "optionIpa": [
+        "ɪɡˈzæmɪn ðə ˈmɛθədz ænd ˌɪmpləˈkeɪʃənz bɪˈfɔr dɪˈsaɪdɪŋ ˈwɛðər tə rɪˈvaɪz ðə ˈstrætədʒi",
+        "səˈprɛs ðə rɪˈpɔrt tə meɪnˈteɪn əˈlaɪnmənt",
+        "ˈkrɪtəˌsaɪz ði ˈɔθərz ˈmoʊtɪvz wɪˈðaʊt ɪˈvæljuˌeɪtɪŋ ði ˈɛvədəns",
+        "kip ðə ˈstrætədʒi ʌnˈtʃeɪndʒd bɪˈkɔz ɪt ɪz ɔlˈrɛdi ˈpʌblɪk"
+      ],
+      "optionTranslationsVi": [
+        "Xem xét phương pháp và hệ quả trước khi quyết định có cần điều chỉnh chiến lược không.",
+        "Bưng bít báo cáo để duy trì sự đồng thuận.",
+        "Chỉ trích động cơ của tác giả mà không đánh giá bằng chứng.",
+        "Giữ nguyên chiến lược vì nó đã được công khai."
+      ]
     },
     {
       "questionId": "c1-q073",
@@ -2071,7 +2095,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “The metric may be incentivizing speed at the expense of service quality.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “The metric may be incentivizing speed at the expense of service quality.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “The metric may be incentivizing speed at the expense of service quality.”.",
+      "optionIpa": [
+        "ðə ˈsɝvɪs hæz ɪmˈpruvd bɪˈkɔz wʌn ˈtɑrɡət wəz mɛt",
+        "kəmˈpleɪnts ɑr ɪˈrɛləvənt ɪf kɔlz ɑr ˈʃɔrtər",
+        "ˈkʌstəmərz ʃʊd əˈdæpt tə ðə nu ˈprɑsɛs",
+        "ðə ˈmɛtrɪk meɪ bi ɪnˈsɛntəˌvaɪzɪŋ spid æt ði ɪkˈspɛns əv ˈsɝvɪs ˈkwɑləti"
+      ],
+      "optionTranslationsVi": [
+        "Dịch vụ đã cải thiện vì đạt một chỉ tiêu.",
+        "Khiếu nại không quan trọng nếu cuộc gọi ngắn hơn.",
+        "Khách hàng nên thích nghi với quy trình mới.",
+        "Chỉ số có thể khuyến khích tốc độ bằng cách đánh đổi chất lượng dịch vụ."
+      ]
     },
     {
       "questionId": "c1-q074",
@@ -2087,7 +2123,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Support further review while making your endorsement conditional on validated assumptions.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Support further review while making your endorsement conditional on validated assumptions.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Support further review while making your endorsement conditional on validated assumptions.”.",
+      "optionIpa": [
+        "rɪˈdʒɛkt ɪt ˈpɝmənəntli wɪˈðaʊt ɪɡˈzæmɪnɪŋ ðə ˈfɪɡjɚz",
+        "prɪˈzɛnt əˈsʌmpʃənz æz kənˈfɝmd fæks",
+        "səˈpɔrt ˈfɝðər rɪˈvju ˈwaɪl ˈmeɪkɪŋ jʊr ɛnˈdɔrsmənt kənˈdɪʃənəl ɑn ˈvælɪˌdeɪtɪd əˈsʌmpʃənz",
+        "əˈpruv ɪt naʊ soʊ ðə tim əˈpɪrz dɪˈsɪsɪv"
+      ],
+      "optionTranslationsVi": [
+        "Bác bỏ vĩnh viễn mà không xem xét số liệu.",
+        "Trình bày giả định như sự thật đã được xác nhận.",
+        "Ủng hộ việc xem xét thêm, đồng thời chỉ tán thành có điều kiện dựa trên các giả định đã được xác thực.",
+        "Phê duyệt ngay để nhóm có vẻ quyết đoán."
+      ]
     },
     {
       "questionId": "c1-q075",
@@ -2103,7 +2151,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “Prioritize scope, time, and resources explicitly, documenting the trade-offs.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Prioritize scope, time, and resources explicitly, documenting the trade-offs.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Prioritize scope, time, and resources explicitly, documenting the trade-offs.”.",
+      "optionIpa": [
+        "dɪˈleɪ dɪˈskʌʃən ənˈtɪl ðə ˈdɛdˌlaɪn ɪz mɪst",
+        "praɪˈɔrəˌtaɪz skop taɪm ænd rɪˈsɔrsɪz ɪˈsplɪsətli ˈdɑkjəˌmɛntɪŋ ðə ˈtreɪdˌɔfs",
+        "ɪkˈspɛkt ðə tim tə əbˈzɔrb ði ˈɛkstrə wɝk ɪnˈdɛfənətli",
+        "rɪˈmuv ˈkwɑləti tʃɛks tə prɪˈzɝv ðə deɪt"
+      ],
+      "optionTranslationsVi": [
+        "Trì hoãn thảo luận cho đến khi lỡ hạn.",
+        "Nêu rõ thứ tự ưu tiên về phạm vi, thời gian và nguồn lực, đồng thời ghi lại những đánh đổi.",
+        "Kỳ vọng nhóm sẽ gánh thêm việc vô thời hạn.",
+        "Bỏ kiểm tra chất lượng để giữ đúng ngày."
+      ]
     },
     {
       "questionId": "c1-q076",
@@ -2119,7 +2179,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Protect anonymity, explain data handling, and act visibly on themes.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Protect anonymity, explain data handling, and act visibly on themes.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Protect anonymity, explain data handling, and act visibly on themes.”.",
+      "optionIpa": [
+        "prəˈtɛkt ˌænəˈnɪməti ɪkˈspleɪn ˈdeɪtə ˈhændlɪŋ ænd ækt ˈvɪzəbli ɑn θimz",
+        "ˈpʌblɪʃ ræw rɪˈspɑnsɪz tə pruːv trænsˈpɛrənsi",
+        "rɪˈkwaɪər neɪmz soʊ ˈlidərz kæn ˈfɑloʊ ʌp ˌɪndəˈvɪdʒuəli",
+        "ɪɡˈnɔr ðə rɪˈzʌlts ənˈtɪl pɑrˌtɪsəˈpeɪʃən ˈritʃɪz wʌn ˈhʌndrəd pərˈsɛnt"
+      ],
+      "optionTranslationsVi": [
+        "Bảo vệ tính ẩn danh, giải thích cách xử lý dữ liệu và thể hiện hành động dựa trên các chủ đề phản hồi.",
+        "Công bố câu trả lời thô để chứng minh minh bạch.",
+        "Bắt buộc ghi tên để lãnh đạo theo dõi từng người.",
+        "Bỏ qua kết quả cho đến khi tỷ lệ tham gia đạt 100%."
+      ]
     },
     {
       "questionId": "c1-q077",
@@ -2135,7 +2207,19 @@
       ],
       "correctIndex": 3,
       "explanation": "The most appropriate response is “Compare total cost and risk, including service performance and exit terms.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Compare total cost and risk, including service performance and exit terms.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Compare total cost and risk, including service performance and exit terms.”.",
+      "optionIpa": [
+        "tʃuz ðə ˈloʊəst ˈhɛdˌlaɪn praɪs ɪˈmidiətli",
+        "əˈsum ə ˈlɔŋɡər ˈkɑntrækt ˌɡærənˈtiz ˈbɛtər ˈkwɑləti",
+        "ɪɡˈnɔr ði ˈɔfər bɪˈkɔz nəˌɡoʊʃiˈeɪʃən ɪz ʌnˈnɛsəˌsɛri",
+        "kəmˈpɛr ˈtoʊtəl kɔst ænd rɪsk ɪnˈkludɪŋ ˈsɝvɪs pərˈfɔrməns ænd ɛɡzɪt tɝmz"
+      ],
+      "optionTranslationsVi": [
+        "Chọn ngay mức giá niêm yết thấp nhất.",
+        "Cho rằng hợp đồng dài hơn đảm bảo chất lượng tốt hơn.",
+        "Bỏ qua đề nghị vì không cần đàm phán.",
+        "So sánh tổng chi phí và rủi ro, gồm hiệu suất dịch vụ và điều khoản chấm dứt."
+      ]
     },
     {
       "questionId": "c1-q078",
@@ -2151,7 +2235,19 @@
       ],
       "correctIndex": 2,
       "explanation": "The most appropriate response is “Clarify expectations and explore capacity, dependencies, and support privately.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Clarify expectations and explore capacity, dependencies, and support privately.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Clarify expectations and explore capacity, dependencies, and support privately.”.",
+      "optionIpa": [
+        "ˌriəˈsaɪn ɔl ðɛr wɝk wɪˈðaʊt dɪˈskʌʃən",
+        "əˈsum ðə tʃeɪndʒ ɪn roʊl ɪz ˌʌnrɪˈleɪtɪd",
+        "ˈklɛrəˌfaɪ ˌɛkspɛkˈteɪʃənz ænd ɪkˈsplɔr kəˈpæsəti dɪˈpɛndənsiz ænd səˈpɔrt ˈpraɪvətli",
+        "ˈpʌblɪkli ˈleɪbəl ðɛm ʌnˈrɪləəbəl"
+      ],
+      "optionTranslationsVi": [
+        "Phân lại toàn bộ công việc của họ mà không trao đổi.",
+        "Cho rằng thay đổi vai trò không liên quan.",
+        "Trao đổi rõ kỳ vọng, năng lực, sự phụ thuộc và hỗ trợ trong cuộc trò chuyện riêng.",
+        "Công khai gắn nhãn họ là người không đáng tin."
+      ]
     },
     {
       "questionId": "c1-q079",
@@ -2167,7 +2263,19 @@
       ],
       "correctIndex": 1,
       "explanation": "The most appropriate response is “Use multiple accessible channels and compensate or support participation where possible.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Use multiple accessible channels and compensate or support participation where possible.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Use multiple accessible channels and compensate or support participation where possible.”.",
+      "optionIpa": [
+        "kəˈlɛkt ˈfidˌbæk ˈæftər ɔl dɪˈsɪʒənz ɑr ˈfaɪnəl",
+        "juz ˈmʌltəpəl ækˈsɛsəbəl ˈtʃænəlz ænd ˈkɑmpənˌseɪt ɔr səˈpɔrt pɑrˌtɪsəˈpeɪʃən wɛr ˈpɑsəbəl",
+        "rɪˈlaɪ ˈoʊnli ɑn ˈpipəl hu kæn əˈtɛnd ˈdeɪˌtaɪm ˈmitɪŋz",
+        "əˈsum ˈsaɪləns ˈɪndəˌkeɪts ˌsætɪsˈfækʃən"
+      ],
+      "optionTranslationsVi": [
+        "Chỉ thu thập phản hồi sau khi mọi quyết định đã hoàn tất.",
+        "Dùng nhiều kênh dễ tiếp cận và hỗ trợ người tham gia khi có thể.",
+        "Chỉ dựa vào người có thể dự họp ban ngày.",
+        "Cho rằng im lặng có nghĩa là hài lòng."
+      ]
     },
     {
       "questionId": "c1-q080",
@@ -2183,7 +2291,19 @@
       ],
       "correctIndex": 0,
       "explanation": "The most appropriate response is “Record what contributed, what did not, and how future teams can verify the lessons.”.",
-      "explanationVi": "Phản hồi phù hợp nhất là “Record what contributed, what did not, and how future teams can verify the lessons.”."
+      "explanationVi": "Phản hồi phù hợp nhất là “Record what contributed, what did not, and how future teams can verify the lessons.”.",
+      "optionIpa": [
+        "rɪˈkɔrd wʌt kənˈtrɪbjətɪd wʌt dɪd nɑt ænd haʊ ˈfjutʃər timz kæn ˈvɛrəˌfaɪ ðə ˈlɛsənz",
+        "raɪt ˈoʊnli ə ˈsɛləˌbreɪtəri ˈsʌməˌri",
+        "lɪst ˌɪndəˈvɪdʒuəl bleɪm wɪˈðaʊt ˈprɑsɛs əˈnæləsɪs",
+        "kloʊz ðə rɪˈvju bɪˈkɔz ˈaʊtˌkʌmz wər ˈpɑzətɪv"
+      ],
+      "optionTranslationsVi": [
+        "Ghi lại yếu tố nào góp phần, yếu tố nào không và các nhóm sau có thể xác minh bài học ra sao.",
+        "Chỉ viết bản tổng kết ăn mừng.",
+        "Quy trách nhiệm cá nhân mà không phân tích quy trình.",
+        "Kết thúc đánh giá vì kết quả tích cực."
+      ]
     },
     {
       "questionId": "c1-q081",
